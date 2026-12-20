@@ -1,0 +1,121 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "datagma",
+  "name": "Datagma",
+  "legalName": null,
+  "website": "https://datagma.com",
+  "categories": [
+    "data-enrichment",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Datagma is a Paris data enrichment service that, when a client asks, collects identification, contact and professional data on business people, such as organisation, position or seniority, from trusted business partners. It says it acts as a processor for its clients and does not keep a copy for its own use.",
+    "de": "Datagma ist ein Pariser Dienst zur Datenanreicherung, der auf Anfrage eines Kunden Identifikations-, Kontakt- und Berufsdaten zu Geschäftsleuten wie Organisation, Position oder Hierarchiestufe bei vertrauenswürdigen Geschäftspartnern abruft. Nach eigenen Angaben handelt Datagma als Auftragsverarbeiter seiner Kunden und behält keine Kopie für eigene Zwecke."
+  },
+  "dataCategories": [
+    "name",
+    "employer",
+    "jobTitle"
+  ],
+  "removal": {
+    "email": "gdpr@datagma.com",
+    "emailLanguages": [
+      "en",
+      "fr"
+    ],
+    "formUrl": "https://tally.so/r/2EZ84A",
+    "postal": "Datagma, 3 bld de Sebastopol, 75001 Paris, France",
+    "identifiers": [
+      "name",
+      "profileUrl"
+    ],
+    "optionalIdentifiers": [
+      "email"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "The published opt-out form blocks future searches for the person by Datagma's clients and asks for first and last name, the LinkedIn profile URL and optionally an email address for confirmation; requests are processed in under 72 hours. The privacy policy names gdpr@datagma.com for questions about personal data, may ask for identity verification, and keeps opt-out data for at least three years so that the opt-out stays effective.",
+      "de": "Das veröffentlichte Opt-out-Formular verhindert künftige Suchen der Datagma-Kunden nach der Person und fragt nach Vor- und Nachname, der LinkedIn-Profil-URL und optional einer E-Mail-Adresse für die Bestätigung; Anfragen werden in weniger als 72 Stunden bearbeitet. Die Datenschutzerklärung nennt gdpr@datagma.com für Fragen zu personenbezogenen Daten, kann eine Identitätsprüfung verlangen und speichert Opt-out-Daten mindestens drei Jahre, damit der Opt-out wirksam bleibt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://datagma.com/privacy-policy",
+      "evidence": "For any question relating to your personal data, you may contact Datagma, as data controller, at the following addresses: [email protected]",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://datagma.com/privacy-policy",
+      "evidence": "Informations, 3 bld de Sebastopol, 75001, Paris, France",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://datagma.com/privacy-policy",
+      "evidence": "identification data, contact data and professional data (for instance, organization, position, or seniority) ... either directly provided by the data subject or collected from trusted business partners",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://datagma.com/privacy-policy",
+      "evidence": "We may request identity verification before processing your request.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://datagma.com/privacy-policy",
+      "evidence": "Opt-out data are retained for at least 3 years to ensure the effectivity of the opt-out,",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://help.datagma.com/en/articles/6661408-exercise-your-data-rights",
+      "evidence": "our clients do not search for you in the future ... we collect it from trusted business partners",
+      "supports": [
+        "summary",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://tally.so/r/2EZ84A",
+      "evidence": "Your LinkedIn profile URL (it will allow us to block search based on LinkedIn profile) ... Your email addresses (if you wish to be notified of the withdrawal)",
+      "supports": [
+        "identifiers",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

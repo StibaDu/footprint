@@ -1,0 +1,102 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "telefonabc-at",
+  "name": "TelefonABC",
+  "legalName": "FirmenABC Marketing GmbH",
+  "website": "https://www.telefonabc.at",
+  "categories": [
+    "phone-directory",
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "AT"
+  ],
+  "headquarters": "AT",
+  "summary": {
+    "en": "TelefonABC.at is an Austrian online telephone directory with phone numbers, mobile numbers and addresses of more than 4.2 million subscribers and a reverse phone lookup. Its data comes from telecom providers, from Creditreform Wirtschaftsauskunftei Kubicki KG, from contract partners and from self entries.",
+    "de": "TelefonABC.at ist ein österreichisches Online-Telefonbuch mit Telefonnummern, Handynummern und Adressen von mehr als 4,2 Millionen Teilnehmern und einer Rückwärtssuche. Die Daten stammen von Telekom-Providern, von der Creditreform Wirtschaftsauskunftei Kubicki KG, von Vertragspartnern und aus Selbsteintragungen."
+  },
+  "dataCategories": [
+    "name",
+    "phone",
+    "address"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": "https://www.telefonabc.at/adressen-telefon-aendern.html",
+    "postal": "FirmenABC Marketing GmbH, Strass 1, 5301 Eugendorf, Österreich",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy notice says data is deleted once the person objects to its use and that an informal message is enough, but the page shows no email address for it. The operator may ask for additional information to confirm identity.",
+      "de": "Die Datenschutzerklärung sagt, dass Daten gelöscht werden, sobald die Person der Nutzung widerspricht, und dass eine formlose Mitteilung genügt, nennt dafür aber keine E-Mail-Adresse. Der Betreiber kann zusätzliche Informationen zur Bestätigung der Identität anfordern."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.telefonabc.at/",
+      "evidence": "Telefonnummern, Handynummern und Adressen von mehr als 4.200.000 Teilnehmern aus Österreich",
+      "supports": [
+        "exists",
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.telefonabc.at/agb.html",
+      "evidence": "Kontakt/Verantwortliche(r): FirmenABC Marketing GmbH Strass 1 5301 Eugendorf",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.telefonabc.at/agb.html",
+      "evidence": "Die Daten stammen einerseits von den Providern, aufgelistet unter https://www.telefonabc.at/providerinfo.aspx, andererseits von der Creditreform Wirtschaftsauskunftei Kubicki KG, zudem von den Vertragspartnern sowie durch Selbsteintragung",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.telefonabc.at/agb.html",
+      "evidence": "Im Zweifel können wir zusätzliche Informationen zur Bestätigung Ihrer Identität anfordern.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.telefonabc.at/agb.html",
+      "evidence": "durch eine formlose Mitteilung an widersprechen",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

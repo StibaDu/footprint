@@ -1,0 +1,110 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "leadinfo-nl",
+  "name": "Leadinfo",
+  "legalName": "Leadinfo B.V.",
+  "website": "https://www.leadinfo.com",
+  "categories": [
+    "b2b-contacts",
+    "data-enrichment"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "NL",
+  "summary": {
+    "en": "Leadinfo identifies companies that visit its customers' websites and builds company profiles that may include names, contact details and job titles of employees and directors, mostly from publicly available databases.",
+    "de": "Leadinfo erkennt Unternehmen, die Websites seiner Kunden besuchen, und erstellt Firmenprofile, die Namen, Kontaktdaten und Positionen von Mitarbeitern und Geschäftsführern enthalten können, überwiegend aus öffentlich zugänglichen Datenbanken."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "employer"
+  ],
+  "removal": {
+    "email": "privacy@leadinfo.com",
+    "emailLanguages": [
+      "nl",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Leadinfo B.V., Rivium Quadrant 141, 2909 LC Capelle aan den IJssel, Netherlands",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "workEmail"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Leadinfo states that after an objection it deletes the data and does not collect it again. An opt-out button is also offered in the website footer.",
+      "de": "Leadinfo erklärt, nach einem Widerspruch die Daten zu löschen und nicht erneut zu erheben. Zusätzlich gibt es einen Opt-out-Button in der Fußzeile der Website."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.leadinfo.com/en/privacy-statement/",
+      "evidence": "If you would like to exercise any of your rights, please email us at privacy@leadinfo.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.leadinfo.com/en/privacy-statement/",
+      "evidence": "We focus on company profiles. These may include names, contact details and job titles of employees and directors.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.leadinfo.com/en/privacy-statement/",
+      "evidence": "Our sources are, for the most part, publicly available databases which include company data and IP addresses.",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.leadinfo.com/en/privacy-statement/",
+      "evidence": "If you do object, we will delete your data and not collect them again.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.leadinfo.com/en/privacy-statement/",
+      "evidence": "When you make your request, we may ask you to identify yourself.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.leadinfo.com/en/privacy-statement/",
+      "evidence": "Rivium Quadrant 141 2909 LC Capelle aan den IJssel, the Netherlands",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

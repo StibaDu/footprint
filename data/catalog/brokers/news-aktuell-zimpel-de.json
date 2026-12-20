@@ -1,0 +1,101 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "news-aktuell-zimpel-de",
+  "name": "news aktuell · zimpel",
+  "legalName": "news aktuell GmbH",
+  "website": "https://www.newsaktuell.de",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "news aktuell runs the zimpel media database with business contact details, positions and topics of journalists and other media contacts. Licensed customers such as press offices and PR agencies use these data for their media relations.",
+    "de": "news aktuell betreibt die Mediendatenbank zimpel mit geschäftlichen Kontaktdaten, Positionen und Themen von Journalistinnen, Journalisten und weiteren Medienkontakten. Lizenzkunden wie Pressestellen und PR-Agenturen nutzen diese Daten für ihre Pressearbeit."
+  },
+  "dataCategories": [
+    "name",
+    "workEmail",
+    "phone",
+    "jobTitle",
+    "socialProfiles",
+    "address"
+  ],
+  "removal": {
+    "email": "datenschutz@newsaktuell.de",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": null,
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "workEmail"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "news aktuell states that it deletes the whole zimpel record or single contact details promptly on request and confirms this in writing. Entries are only created with consent, and listed people can also edit their data in a personal area.",
+      "de": "news aktuell löscht laut eigener Angabe auf Wunsch den gesamten zimpel-Datensatz oder einzelne Kontaktangaben umgehend und bestätigt dies schriftlich. Einträge entstehen nur mit Zustimmung, und Eingetragene können ihre Daten auch in einem persönlichen Bereich bearbeiten."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.newsaktuell.de/datenschutz/",
+      "evidence": "Mail: datenschutz@newsaktuell.de",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.newsaktuell.de/datenschutz/akkreditierung/",
+      "evidence": "Der Eintrag enthält Ihren Namen, geschäftliche Kontaktdaten (E-Mail, Telefonnummer, ggf. Faxnummer",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.newsaktuell.de/datenschutz/akkreditierung/",
+      "evidence": "Unseren Lizenzkunden stellen wir die Medien- und Journalistendaten im zimpel ausschließlich",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.newsaktuell.de/datenschutz/akkreditierung/",
+      "evidence": "Auf Ihren Wunsch löschen wir Ihren Datensatz bzw. einzelne Kontaktdaten umgehend und bestätigen dies schriftlich.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.newsaktuell.de/impressum/",
+      "evidence": "Registergericht: Hamburg",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

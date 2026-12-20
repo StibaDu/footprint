@@ -1,0 +1,118 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "bettercontact-fr",
+  "name": "BetterContact",
+  "legalName": "BETTERCONTACT SAS",
+  "website": "https://bettercontact.rocks",
+  "categories": [
+    "data-enrichment",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "BetterContact is a Paris based enrichment service that queries third party data providers and stores phone numbers and email addresses in its database to enrich the business profiles its customers use.",
+    "de": "BetterContact ist ein Anreicherungsdienst aus Paris, der Drittanbieter von Daten abfragt und Telefonnummern und E-Mail-Adressen in seiner Datenbank speichert, um die Geschäftsprofile seiner Kunden anzureichern."
+  },
+  "dataCategories": [
+    "phone",
+    "workEmail"
+  ],
+  "removal": {
+    "email": "contact@bettercontact.rocks",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://tally.so/r/wkr8gd",
+    "postal": "BETTERCONTACT, 1 Rue Favart, 75002 Paris, France",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "phone",
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "BetterContact keeps opt-out requests on an opt-out list for three years from the request. Its data comes from customer uploads and from data providers.",
+      "de": "BetterContact führt Opt-out Anträge drei Jahre lang auf einer Sperrliste. Die Daten stammen aus Kunden Uploads und von Datenlieferanten."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://bettercontact.rocks/privacy/",
+      "evidence": "By contacting us via contact@bettercontact.rocks",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bettercontact.rocks/privacy/",
+      "evidence": "BETTERCONTACT, a French simplified joint stock company, with its registered office at 1 Rue Favart, 75002 Paris, France",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bettercontact.rocks/privacy/",
+      "evidence": "It also applies to the processing of personal data relating to certain business profiles that we make available to our customers and their authorized users as part of our data aggregation and enrichment services.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bettercontact.rocks/privacy/",
+      "evidence": "We store and use your contact information (such as your telephone number and email address) in our database in order to enrich the contact details of business profiles used by our customers through our services.",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bettercontact.rocks/privacy/",
+      "evidence": "We will retain your data on our opt-out list for a period of three (3) years from the date you submitted your opt-out request.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bettercontact.rocks/privacy/",
+      "evidence": "or by submitting a request via our Opt-Out form available here.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bettercontact.rocks/privacy/",
+      "evidence": "In accordance with the European regulation on the protection of personal data, you benefit from the following rights:",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "beauhurst-uk",
+  "name": "Beauhurst",
+  "legalName": "Business Funding Research Limited",
+  "website": "https://www.beauhurst.com",
+  "categories": [
+    "business-information",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "GB",
+    "IE",
+    "DE"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Beauhurst runs a company intelligence platform that subscribing investors, advisers, public bodies and companies use under contract. It holds data on directors, shareholders, founders and senior employees of companies it tracks in the United Kingdom, Germany and Ireland, including names, roles, professional contact details, birth month and year and publicly filed addresses, from company registries, news and contact data services.",
+    "de": "Beauhurst betreibt eine Unternehmensdatenplattform, die Investoren, Berater, Behörden und Unternehmen per Abonnement nutzen. Sie enthält Daten über Geschäftsführer, Gesellschafter, Gründer und leitende Angestellte der beobachteten Unternehmen im Vereinigten Königreich, in Deutschland und Irland, darunter Namen, Funktionen, berufliche Kontaktdaten, Geburtsmonat und Geburtsjahr sowie öffentlich hinterlegte Adressen aus Unternehmensregistern, Nachrichten und Kontaktdatendiensten."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "workEmail",
+    "employer",
+    "companyRoles",
+    "birthDate",
+    "address"
+  ],
+  "removal": {
+    "email": "dataprotection@beauhurst.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Business Funding Research Limited, Fourth Floor, Brixton House, 385 Coldharbour Lane, London SW9 8GL, United Kingdom",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "workEmail"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "People listed because of a company role can object by writing to the Data Protection Officer. Beauhurst stops processing unless it can show compelling legitimate grounds, and may offer partial fixes such as suppressing a home address while keeping a public directorship. It may ask the person to confirm their identity.",
+      "de": "Personen, die wegen einer Unternehmensfunktion erfasst sind, können beim Datenschutzbeauftragten widersprechen. Beauhurst stellt die Verarbeitung ein, sofern keine zwingenden berechtigten Gründe überwiegen, und kann Teillösungen anbieten, etwa die Privatadresse zu sperren und eine öffentliche Geschäftsführerfunktion zu behalten. Es kann eine Bestätigung der Identität verlangen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.beauhurst.com/privacy-notice/",
+      "evidence": "Our General Counsel is also our Data Protection Officer, and can be reached at dataprotection@beauhurst.com",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.beauhurst.com/privacy-notice/",
+      "evidence": "Business Funding Research Limited, a company registered in England and Wales (number 07312969)",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.beauhurst.com/privacy-notice/",
+      "evidence": "with its registered office at Fourth Floor, Brixton House, 385 Coldharbour Lane, London SW9 8GL.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.beauhurst.com/privacy-notice/",
+      "evidence": "associated with companies we track in the United Kingdom, Germany and Ireland.",
+      "supports": [
+        "jurisdictions",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.beauhurst.com/privacy-notice/",
+      "evidence": "Your name; your professional title and role; whether you are recorded as a key person at the company,",
+      "supports": [
+        "dataCategories",
+        "identifiers",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.beauhurst.com/privacy-notice/",
+      "evidence": "the month and year of your birth as filed at Companies House;",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.beauhurst.com/privacy-notice/",
+      "evidence": "your correspondence or residential address and country of residence as publicly filed;",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.beauhurst.com/privacy-notice/",
+      "evidence": "by working them out from a person's name and their employer's email format and checking that they are valid;",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.beauhurst.com/privacy-notice/",
+      "evidence": "Platform data is made available to subscribing organisations under contract.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.beauhurst.com/privacy-notice/",
+      "evidence": "If you are in our company intelligence because of a role you hold, you have the right to object.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.beauhurst.com/privacy-notice/",
+      "evidence": "We may ask you to confirm your identity.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

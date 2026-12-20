@@ -1,0 +1,135 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "data8-uk",
+  "name": "Data8",
+  "legalName": "Data8 Limited",
+  "website": "https://www.data-8.co.uk",
+  "categories": [
+    "data-enrichment",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Data8 is a UK data quality company that appends telephone numbers from the BT OSIS directory database and its own Business Universe to client records and classifies UK households and their residents with demographic codes. It also keeps a business contact database with names, job titles, telephone numbers and email addresses taken from public websites, purchased lists and events.",
+    "de": "Data8 ist ein britisches Datenqualitätsunternehmen, das Kundendatensätze mit Telefonnummern aus der BT-OSIS-Verzeichnisdatenbank und dem eigenen Business Universe anreichert und britische Haushalte und ihre Bewohner mit demografischen Codes klassifiziert. Außerdem führt es eine Datenbank mit Geschäftskontakten mit Namen, Positionen, Telefonnummern und E-Mail-Adressen aus öffentlichen Websites, gekauften Listen und Veranstaltungen."
+  },
+  "dataCategories": [
+    "name",
+    "phone",
+    "address",
+    "workEmail",
+    "jobTitle",
+    "employer"
+  ],
+  "removal": {
+    "email": "datagovernance@data-8.co.uk",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Data8 Limited, Unit 2, Venture Point, Stanney Mill Road, Chester, CH2 4NE, United Kingdom",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "workEmail",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests go to the data protection lead by email. The policy offers an opt-out from Data8's business contact database and lists the right to prevent processing for direct marketing. Telephone numbers appended to client records come from the BT OSIS database, so the directory entry itself is handled by the phone provider.",
+      "de": "Anfragen gehen per E-Mail an die Datenschutzverantwortliche Stelle. Die Erklärung bietet einen Widerspruch gegen die Aufnahme in die Geschäftskontaktdatenbank von Data8 und nennt das Recht, Verarbeitung für Direktwerbung zu unterbinden. Angehängte Telefonnummern stammen aus der BT-OSIS-Datenbank, der Verzeichniseintrag selbst liegt also beim Telefonanbieter."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.data-8.co.uk/privacy-policy/",
+      "evidence": "please contact the data protection lead at Data8 ltd via email on datagovernance@data-8.co.uk",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.data-8.co.uk/privacy-policy/",
+      "evidence": "Data8 Limited Unit 2 Venture Point Stanney Mill Road Chester CH2 4NE",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.data-8.co.uk/privacy-policy/",
+      "evidence": "You have the option to opt out of being included in our CRM solution at any time.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.data-8.co.uk/privacy-policy/",
+      "evidence": "bought in from lists that we purchase of potential customers",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.data-8.co.uk/privacy-policy/",
+      "evidence": "provided through information found on publicly accessible websites",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.data-8.co.uk/solutions/data-cleansing/appending-enhancement-services/",
+      "evidence": "We can match a name and address against the BT OSIS which will then provide a phone number",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.data-8.co.uk/solutions/data-cleansing/appending-enhancement-services/",
+      "evidence": "Data8 Demographic Services allow you to classify UK households and their residents",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.data-8.co.uk/solutions/data-cleansing/appending-enhancement-services/",
+      "evidence": "Our own Data8 Business Universe also contains over 2 million business telephone numbers.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

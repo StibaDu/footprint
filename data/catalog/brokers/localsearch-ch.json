@@ -1,0 +1,132 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "localsearch-ch",
+  "name": "localsearch",
+  "legalName": "Swisscom Directories AG",
+  "website": "https://www.localsearch.ch",
+  "categories": [
+    "phone-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "CH"
+  ],
+  "headquarters": "CH",
+  "summary": {
+    "en": "localsearch, the brand of Swisscom Directories AG in Zurich, runs the Swiss directories local.ch, search.ch and localcities.ch. Its directory data may include names, addresses, contact details and job titles from group companies, business partners and public sources such as the commercial register.",
+    "de": "localsearch, die Marke der Swisscom Directories AG in Zürich, betreibt die Schweizer Verzeichnisse local.ch, search.ch und localcities.ch. Die Verzeichnisdaten können Namen, Adressen, Kontaktangaben und Berufsbezeichnungen enthalten und stammen von Konzerngesellschaften, Geschäftspartnern und öffentlichen Quellen wie dem Handelsregister."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "jobTitle"
+  ],
+  "removal": {
+    "email": "dataprivacy@localsearch.ch",
+    "emailLanguages": [
+      "de",
+      "fr",
+      "it",
+      "en"
+    ],
+    "formUrl": "https://www.localsearch.ch/en/delete-private-listing/",
+    "postal": "Swisscom Directories AG, Förrlibuckstrasse 62, 8005 Zürich, Switzerland",
+    "identifiers": [
+      "name",
+      "phone"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The form deletes private listings on local.ch, search.ch and localcities.ch and asks for a reason, first and last name, the phone number to delete, an email address and a phone number for queries. localsearch checks the listing, deletes it within two working days and informs its data supplier Swisscom Directories AG. The privacy statement gives dataprivacy@localsearch.ch for data protection concerns; exercising rights generally presumes that the person can unequivocally prove their identity. The EU representative is VGS Datenschutzpartner UG in Hamburg (info@datenschutzpartner.eu).",
+      "de": "Das Formular löscht private Einträge auf local.ch, search.ch und localcities.ch und fragt nach einem Grund, Vor- und Nachname, der zu löschenden Telefonnummer, einer E-Mail-Adresse und einer Telefonnummer für Rückfragen. localsearch prüft den Eintrag, löscht ihn innerhalb von zwei Arbeitstagen und informiert den Datenlieferanten Swisscom Directories AG. Die Datenschutzerklärung nennt dataprivacy@localsearch.ch für Datenschutzanliegen; die Ausübung der Rechte setzt in der Regel voraus, dass die Person ihre Identität eindeutig nachweisen kann. EU-Vertreter ist die VGS Datenschutzpartner UG in Hamburg (info@datenschutzpartner.eu)."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.localsearch.ch/en/privacy-statement/",
+      "evidence": "For any concerns and questions in connection with data protection, please contact us at dataprivacy@localsearch.ch",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.localsearch.ch/en/privacy-statement/",
+      "evidence": "Swisscom Directories Ltd, Förrlibuckstrasse 62, 8005 Zurich, Switzerland, is the Controller for the Data Processing.",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.localsearch.ch/en/privacy-statement/",
+      "evidence": "Exercise of these rights generally presumes that the data subject can unequivocally prove his or her identity.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.localsearch.ch/en/privacy-statement/",
+      "evidence": "may include names, addresses, contact details, job titles, etc. ... public sources (e.g., Commercial Register entries, other public listings)",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.localsearch.ch/en/privacy-statement/",
+      "evidence": "VGS Datenschutzpartner UG, Am Kaiserkai 69, 20457 Hamburg ... info@datenschutzpartner.eu ... November 2025",
+      "supports": [
+        "jurisdictions",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.localsearch.ch/en/delete-private-listing/",
+      "evidence": "You can use the form below to request the deletion of your listing on local.ch, search.ch and localcities.ch.",
+      "supports": [
+        "formUrl",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.localsearch.ch/en/delete-private-listing/",
+      "evidence": "Reason for deletion:* ... First name* ... Last name* ... Telephone number to be deleted * ... Email address* ... Telephone number for queries *",
+      "supports": [
+        "identifiers",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.localsearch.ch/en/delete-private-listing/",
+      "evidence": "After receiving your request for deletion, we will check your listing and delete it within two working days. ... We will inform our data supplier Swisscom Directories AG of the deletion.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

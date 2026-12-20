@@ -1,0 +1,110 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "coresignal",
+  "name": "Coresignal",
+  "legalName": "Binary House LLC",
+  "website": "https://coresignal.com",
+  "categories": [
+    "b2b-contacts",
+    "data-enrichment"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": null,
+  "summary": {
+    "en": "Coresignal provides customers with public web data on companies and people, including public professional profile information such as names, job titles, industries, work experience and profile URLs.",
+    "de": "Coresignal stellt Kunden öffentliche Webdaten zu Unternehmen und Personen bereit, darunter öffentliche Berufsprofilangaben wie Namen, Berufsbezeichnungen, Branchen, Berufserfahrung und Profil-URLs."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "employer",
+    "socialProfiles"
+  ],
+  "removal": {
+    "email": "privacy@coresignal.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://coresignal.com/privacy-rights/",
+    "postal": null,
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Section 9 of the privacy policy accepts requests through the Web Request Form or by email to privacy@coresignal.com and answers them if the requester's identity can be verified. Section 10 allows an authorised agent to submit an opt-out with the person's written permission, a copy of which must be provided; an agent request should therefore be framed as an objection. The policy names Binary House LLC as controller without giving an address.",
+      "de": "Abschnitt 9 der Datenschutzerklärung nimmt Anfragen über das Web Request Form oder per E-Mail an privacy@coresignal.com an und beantwortet sie, wenn die Identität der antragstellenden Person geprüft werden kann. Abschnitt 10 erlaubt Bevollmächtigten einen Opt-out mit schriftlicher Erlaubnis der Person, von der eine Kopie vorzulegen ist; eine Anfrage in Vertretung sollte daher als Widerspruch formuliert werden. Als Verantwortliche nennt die Erklärung die Binary House LLC ohne Anschrift."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://coresignal.com/privacy-policy/",
+      "evidence": "You may submit a request through our Web Request Form or by submitting a request by email at [email protected].",
+      "supports": [
+        "email",
+        "formUrl",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://coresignal.com/privacy-policy/",
+      "evidence": "You may use an authorized agent to submit a request to opt out on your behalf if you provide us with written permission ... Please provide us with a copy of this permission.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://coresignal.com/privacy-policy/",
+      "evidence": "Name: Binary House LLC",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://coresignal.com/privacy-policy/",
+      "evidence": "to provide our customers with public web data on companies and people",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://coresignal.com/privacy-policy/",
+      "evidence": "Name, surname, public profile information, title, URL, job title, industry, work experience",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://coresignal.com/privacy-policy/",
+      "evidence": "if it can verify/authenticate the identity of the individual submitting the request",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

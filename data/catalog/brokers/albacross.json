@@ -1,0 +1,111 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "albacross",
+  "name": "Albacross",
+  "legalName": "Albacross Nordic AB",
+  "website": "https://www.albacross.com",
+  "categories": [
+    "b2b-contacts",
+    "ad-tech"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "SE",
+  "summary": {
+    "en": "Albacross identifies companies that visit its customers' websites by their IP address and collects lead contact data such as the name, employer, job title, professional email address and work phone number of company representatives.",
+    "de": "Albacross erkennt Unternehmen, die Websites seiner Kunden besuchen, anhand der IP-Adresse und erhebt Lead-Kontaktdaten wie Name, Arbeitgeber, Position, geschäftliche E-Mail-Adresse und dienstliche Telefonnummer von Firmenvertretern."
+  },
+  "dataCategories": [
+    "name",
+    "employer",
+    "jobTitle",
+    "workEmail",
+    "phone"
+  ],
+  "removal": {
+    "email": "support@albacross.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Albacross Nordic AB, Epicenter, Malmskillnadsgatan 42, 111 57 Stockholm, Sweden",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy names support@albacross.com for rights requests and asks for the IP address and company name, which matter for website visitor data.",
+      "de": "Die Datenschutzerklärung nennt support@albacross.com für Betroffenenanträge und bittet um IP-Adresse und Firmennamen, die für Daten über Website-Besuche nötig sind."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.albacross.com/privacy-policy/",
+      "evidence": "To exercise your rights, please contact us via support@albacross.com and provide us with your IP-address and company name.",
+      "supports": [
+        "email",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.albacross.com/privacy-policy/",
+      "evidence": "the name, employer, title/position, professional email address and job telephone number",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.albacross.com/privacy-policy/",
+      "evidence": "The data processed is the IP-address from which you visited our customer´s website",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.albacross.com/privacy-policy/",
+      "evidence": "we may collect Lead Contact Data (as defined below) regarding representatives of companies which have visited our Website",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.albacross.com/privacy-policy/",
+      "evidence": "Company reg. no 556942-7338",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.albacross.com/privacy-policy/",
+      "evidence": "Epicenter Malmskillnadsgatan 42 111 57 Stockholm Sweden",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

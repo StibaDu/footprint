@@ -1,0 +1,100 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "hiya",
+  "name": "Hiya",
+  "legalName": "Hiya, Inc.",
+  "website": "https://www.hiya.com",
+  "categories": [
+    "phone-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Hiya provides caller ID and spam call protection. It may process data about people who are not its users when they call or are called by a user, using call logs, spam reports and comments from users, data licensors, public records and third party data vendors that help identify unknown numbers.",
+    "de": "Hiya bietet Anruferkennung und Schutz vor Spam-Anrufen. Es kann Daten über Personen verarbeiten, die keine Nutzer sind, wenn sie einen Nutzer anrufen oder von ihm angerufen werden, und nutzt dafür Anruflisten, Spam-Meldungen und Kommentare von Nutzern, Datenlizenzgeber, öffentliche Register und externe Datenanbieter, die unbekannte Nummern identifizieren helfen."
+  },
+  "dataCategories": [
+    "name",
+    "phone"
+  ],
+  "removal": {
+    "email": "dpo@hiya.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://hiyahelp.zendesk.com/hc/en-us/requests/new?ticket_form_id=360000113547",
+    "postal": "Hiya, EU/Hungary office, Mozsár utca 16, 5th floor, 1066 Budapest, Ungarn",
+    "identifiers": [
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Erasure and other requests go to the data protection officer at dpo@hiya.com, corrections through the rectification form. A wrong spam or scam label can be challenged with a request for human review. Hiya may ask for further information to confirm identity.",
+      "de": "Löschung und andere Anfragen gehen an den Datenschutzbeauftragten unter dpo@hiya.com, Berichtigungen über das Formular. Eine falsche Spam- oder Betrugskennzeichnung kann mit der Bitte um menschliche Prüfung angefochten werden. Hiya kann zur Identitätsbestätigung weitere Angaben verlangen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.hiya.com/legal/app-data-protection-and-privacy-policy",
+      "evidence": "Data Protection Officer: dpo@hiya.com",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.hiya.com/legal/app-data-protection-and-privacy-policy",
+      "evidence": "In case you are not one of our users, but you made a call to one of our users or received a call from one of our users",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.hiya.com/legal/app-data-protection-and-privacy-policy",
+      "evidence": "For example, if an unknown number has called you and we do not have sufficient information about the number then we may ask",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.hiya.com/legal/app-data-protection-and-privacy-policy",
+      "evidence": "Please note that we may be required to ask you for further information so we may confirm your identity before we respond",
+      "supports": [
+        "identityCheck",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.hiya.com/legal/app-data-protection-and-privacy-policy",
+      "evidence": "EU/ Hungary office: 1066 Budapest, Mozsár utca 16, 5th floor, Contact: Lilla Szabo",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

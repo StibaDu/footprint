@@ -1,0 +1,117 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "ad735-es",
+  "name": "AD735",
+  "legalName": "AD735 Data Media Advertising SL",
+  "website": "https://www.ad735.es",
+  "categories": [
+    "marketing-lists"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "ES"
+  ],
+  "headquarters": "ES",
+  "summary": {
+    "en": "AD735 Data Media Advertising is a Spanish marketing agency that collects personal data through contest, promotion and sweepstakes forms into its own files. It sends advertising for third-party companies and may share the data with third-party companies so that advertisers can contact the people concerned.",
+    "de": "AD735 Data Media Advertising ist eine spanische Marketingagentur, die personenbezogene Daten über Formulare für Wettbewerbe, Aktionen und Gewinnspiele in eigenen Dateien sammelt. Sie verschickt Werbung für Drittfirmen und kann die Daten an Drittfirmen weitergeben, damit Werbetreibende die Betroffenen kontaktieren können."
+  },
+  "dataCategories": [
+    "name",
+    "email"
+  ],
+  "removal": {
+    "email": "bajas@ad735.es",
+    "emailLanguages": [
+      "es"
+    ],
+    "formUrl": null,
+    "postal": "AD735 Data Media Advertising SL, Calle Ibersierra 15 Bajo, 28440 Madrid, Spain",
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "To stop commercial emails, AD735 asks for the subject line \"No enviar correos\". The policy asks for a copy of an identity document when consent is withdrawn. Companies that already received the data need their own request.",
+      "de": "Um Werbe-E-Mails zu stoppen, bittet AD735 um den Betreff \"No enviar correos\". Für den Widerruf der Einwilligung verlangt die Datenschutzerklärung eine Kopie eines Ausweisdokuments. Firmen, die die Daten bereits erhalten haben, brauchen einen eigenen Antrag."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://ad735.es/pol.html",
+      "evidence": "o el envío de un correo electrónico a la dirección bajas@ad735.es",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://ad735.es/pol.html",
+      "evidence": "titularidad de la AD735 Data Media Advertising SL, con CIF B87781795, y domicilio en la calle Ibersierra 15 Bajo, de 28440 Madrid.",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://ad735.es/pol.html",
+      "evidence": "podrá compartir tus datos personales con terceras empresas",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://ad735.es/pol.html",
+      "evidence": "nombre y apellidos, sexo, dirección de correo electrónico y código postal",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://ad735.es/pol.html",
+      "evidence": "aportando copia de un documento que permita acreditar tu identidad",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.ad735.es/",
+      "evidence": "Te ayudamos a generar tu propia base de datos de clientes potenciales para convertirlos en clientes.",
+      "supports": [
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.aepd.es/es/documento/e-02801-2020.pdf",
+      "evidence": "La reclamación se dirige contra AD735 DATA MEDIA ADVERTISING S.L.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

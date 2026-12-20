@@ -1,0 +1,111 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "merk-cz",
+  "name": "Merk",
+  "legalName": "Imper CZ s.r.o.",
+  "website": "https://www.merk.cz",
+  "categories": [
+    "b2b-contacts",
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "CZ",
+    "SK"
+  ],
+  "headquarters": "CZ",
+  "summary": {
+    "en": "Merk is a sales and marketing database of companies and persons doing business in the Czech Republic and Slovakia. It says it combines more than 4,000 data sources and lists about 2.2 million persons and verified phone numbers and email addresses.",
+    "de": "Merk ist eine Vertriebs- und Marketingdatenbank über Unternehmen und Personen, die in Tschechien und der Slowakei geschäftlich tätig sind. Nach eigenen Angaben verknüpft Merk mehr als 4.000 Datenquellen und führt rund 2,2 Millionen Personen sowie geprüfte Telefonnummern und E-Mail-Adressen."
+  },
+  "dataCategories": [
+    "name",
+    "phone",
+    "email"
+  ],
+  "removal": {
+    "email": "info@imper.cz",
+    "emailLanguages": [
+      "cs"
+    ],
+    "formUrl": null,
+    "postal": "Imper CZ s.r.o., Nádražní 762/32, 150 00 Praha 5, Czech Republic",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "workEmail",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy of the operator Imper CZ names info@imper.cz as the contact e-mail for data requests. It does not describe a separate opt-out for persons listed in Merk.",
+      "de": "Die Datenschutzerklärung des Betreibers Imper CZ nennt info@imper.cz als Kontakt für Datenanfragen. Ein eigenes Opt-out für in Merk geführte Personen beschreibt sie nicht."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.merk.cz/",
+      "evidence": "přes 4 miliony subjektů, 2.2 milionu osob a 750 tisíc ověřených telefonních čísel",
+      "supports": [
+        "exists",
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.merk.cz/",
+      "evidence": "na jednom místě tak najdete detailní informace o všech, kteří v České a Slovenské republice podnikají",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.merk.cz/",
+      "evidence": "Propojili jsme data z více než 4000 datových zdrojů",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.merk.cz/",
+      "evidence": "100 % ověřené telefonní číslo, e-mail, webová stránka",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://imper.cz/ochrana-osobnich-udaju/",
+      "evidence": "využijte tento kontaktní e- mail: info@imper.cz.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://imper.cz/ochrana-osobnich-udaju/",
+      "evidence": "Společnost Imper CZ s.r.o., IČO: 28547888, se sídlem Nádražní 762/32, Smíchov, 150 00 Praha 5,",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

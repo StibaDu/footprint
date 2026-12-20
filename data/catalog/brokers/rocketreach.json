@@ -1,0 +1,138 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "rocketreach",
+  "name": "RocketReach",
+  "legalName": null,
+  "website": "https://rocketreach.co",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "RocketReach runs a search service for professional contact information that scans the web and collects publicly available information from third party websites, people directories, data brokers and corporate directories. Profiles may include name, email address, phone, work history, education, location and social profiles.",
+    "de": "RocketReach betreibt einen Suchdienst für berufliche Kontaktdaten, der das Web durchsucht und öffentlich verfügbare Informationen von Websites Dritter, Personenverzeichnissen, Datenhändlern und Unternehmensverzeichnissen sammelt. Profile können Name, E-Mail-Adresse, Telefonnummer, beruflichen Werdegang, Ausbildung, Wohnort und Social-Media-Profile enthalten."
+  },
+  "dataCategories": [
+    "name",
+    "email",
+    "phone",
+    "employer",
+    "location",
+    "socialProfiles"
+  ],
+  "removal": {
+    "email": "privacy@rocketreach.co",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://rocketreach.co/remove-profile",
+    "postal": "RocketReach, 144 N 7th St, PO #421, Brooklyn, NY 11211, US",
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Deletion requests go through the Remove Your Profile form or to privacy@rocketreach.co, which the policy also names as the contact of its data protection officer. RocketReach may require identity verification before it responds. According to its help center the form sends a verification email when the submitted address matches a profile, and following the link completes the removal. Where the jurisdiction allows, agents are accepted with a valid power of attorney or a written authorization signed by the person and the agent. The EU representative is VeraSafe Ireland Ltd. and the UK representative is VeraSafe United Kingdom Ltd.",
+      "de": "Löschanträge laufen über das Formular Remove Your Profile oder an privacy@rocketreach.co, das die Richtlinie auch als Kontakt des Datenschutzbeauftragten nennt. RocketReach kann vor einer Antwort eine Identitätsprüfung verlangen. Laut Hilfecenter verschickt das Formular eine Bestätigungs-E-Mail, wenn die angegebene Adresse zu einem Profil passt, und der Link darin schließt die Entfernung ab. Soweit das jeweilige Recht es erlaubt, werden Vertreter mit einer gültigen Vollmacht oder einer von der Person und dem Vertreter unterschriebenen schriftlichen Erlaubnis akzeptiert. Vertreter in der EU ist VeraSafe Ireland Ltd., im Vereinigten Königreich VeraSafe United Kingdom Ltd."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://rocketreach.co/privacy",
+      "evidence": "All other privacy requests: privacy@rocketreach.co ... you may contact our data protection officer at privacy@rocketreach.co",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://rocketreach.co/privacy",
+      "evidence": "To request deletion of your Personal Data, visit https://rocketreach.co/remove-profile.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://rocketreach.co/privacy",
+      "evidence": "Depending on your jurisdiction, you may be able to empower an \"authorized agent\" to submit requests on their behalf. ... We accept documentation of your designation in the form of a valid power of attorney and/or a written authorization",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://rocketreach.co/privacy",
+      "evidence": "Please note that, prior to any response to the exercise of such rights, we may require you to verify your identity.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://rocketreach.co/privacy",
+      "evidence": "This information may include your name, email address, phone, work history, education, location, social profile,",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://rocketreach.co/privacy",
+      "evidence": "Our search technology scans the web and collects publicly available information from third party websites, ... people directories, data brokers, corporate information directories",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://rocketreach.co/privacy",
+      "evidence": "RocketReach is the entity responsible for the processing of your Personal Data described in this Policy ... 144 N 7th St, PO #421 Brooklyn, NY 11211, US",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://rocketreach.co/privacy",
+      "evidence": "VeraSafe Ireland Ltd. ... Cork T23AT2P Ireland ... VeraSafe United Kingdom Ltd. ... London SE1 7TL United Kingdom",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://knowledgebase.rocketreach.co/hc/en-us/articles/33925148823323-How-do-I-Remove-My-Information-from-RocketReach",
+      "evidence": "If your email matches a profile, you get a verification email.",
+      "supports": [
+        "identifiers",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

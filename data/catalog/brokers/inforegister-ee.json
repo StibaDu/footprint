@@ -1,0 +1,175 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "inforegister-ee",
+  "name": "Inforegister",
+  "legalName": "KREEDIX OÜ",
+  "website": "https://www.inforegister.ee",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EE"
+  ],
+  "headquarters": "EE",
+  "summary": {
+    "en": "Inforegister, run by the Kreedix group, publishes Estonian company and person profiles that bring together business roles and their dates, connections, beneficial owner status and business contact details from sources such as the business register, the tax board, official announcements, court data and company websites.",
+    "de": "Inforegister, betrieben von der Kreedix-Gruppe, veröffentlicht estnische Unternehmens- und Personenprofile mit beruflichen Rollen und deren Zeiträumen, Verbindungen, wirtschaftlich Berechtigten und geschäftlichen Kontaktdaten aus Quellen wie Handelsregister, Steuerbehörde, amtlichen Bekanntmachungen, Gerichtsdaten und Unternehmenswebseiten."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles",
+    "workEmail",
+    "phone",
+    "birthDate"
+  ],
+  "removal": {
+    "email": "andmekaitse@ir.ee",
+    "emailLanguages": [
+      "et",
+      "en",
+      "ru"
+    ],
+    "formUrl": "https://www.inforegister.ee/profiili_piiramine/",
+    "postal": "KREEDIX OÜ, Tähe tn 129b, 50113 Tartu",
+    "identifiers": [
+      "name",
+      "profileUrl"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "accepted",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Inforegister's preferred channel for restricting the visibility of a person profile is its request form; email is accepted when the form cannot objectively be used, and a digitally signed request can help identification. Inforegister may ask for more information if it has reasonable doubts about the requester's identity, right of representation or the lawfulness of the request. Restricting the person profile does not automatically remove the name, role or connection from company profiles. General privacy requests can also go to info@kreedix.ee.",
+      "de": "Bevorzugter Weg zur Einschränkung der Sichtbarkeit eines Personenprofils ist das Antragsformular von Inforegister. E-Mail wird angenommen, wenn das Formular objektiv nicht nutzbar ist, und eine digital signierte Anfrage kann bei der Identifizierung helfen. Bei begründeten Zweifeln an Identität, Vertretungsbefugnis oder Rechtmäßigkeit kann Inforegister weitere Angaben verlangen. Die Einschränkung des Personenprofils entfernt Name, Rolle oder Verbindung nicht automatisch aus Unternehmensprofilen. Allgemeine Datenschutzanfragen können auch an info@kreedix.ee gehen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://group.kreedix.ee/privaatsuspoliitika/",
+      "evidence": "Andmekaitsega seotud küsimustes saab ühendust võtta aadressil: andmekaitse@ir.ee",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://group.kreedix.ee/privaatsuspoliitika/",
+      "evidence": "KREEDIX OÜ Tähe tn 129b, 50113 Tartu info@kreedix.ee",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://group.kreedix.ee/privaatsuspoliitika/",
+      "evidence": "Isikuprofiil on füüsilise isiku eraldiseisev profiil või vaade",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://group.kreedix.ee/privaatsuspoliitika/",
+      "evidence": "ees- ja perekonnanimi",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://group.kreedix.ee/privaatsuspoliitika/",
+      "evidence": "rolli algus- ja lõppkuupäev",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://group.kreedix.ee/privaatsuspoliitika/",
+      "evidence": "ettevõtlusega seotud kontaktandmed",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://group.kreedix.ee/privaatsuspoliitika/",
+      "evidence": "isikukood, sünniaeg või sünnikuupäev vajalikus või piiratud ulatuses",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://group.kreedix.ee/privaatsuspoliitika/",
+      "evidence": "kohtulahendite ja kohtumenetluste avalikud andmed;",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://group.kreedix.ee/isikuprofiili-nahtavuse-piiramise-kord/",
+      "evidence": "Isikuprofiili nähtavuse piiramise taotluse eelistatud ja tavapärane esitamise kanal on Inforegistri taotlusvorm.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://group.kreedix.ee/isikuprofiili-nahtavuse-piiramise-kord/",
+      "evidence": "Kui taotlejal ei ole vormi kasutamine objektiivselt võimalik, võib taotluse esitada e-posti teel.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://group.kreedix.ee/isikuprofiili-nahtavuse-piiramise-kord/",
+      "evidence": "põhjendatud kahtlus taotleja isikusamasuse, esindusõiguse või taotluse õiguspärasuse osas",
+      "supports": [
+        "agents",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://group.kreedix.ee/isikuprofiili-nahtavuse-piiramise-kord/",
+      "evidence": "Digiallkirjastatud pöördumine võib aidata taotleja isikut tuvastada.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://group.kreedix.ee/isikuprofiili-nahtavuse-piiramise-kord/",
+      "evidence": "ei tähenda automaatselt, et isiku nimi, roll või seos eemaldatakse ettevõtte profiililt",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

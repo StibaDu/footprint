@@ -1,0 +1,153 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "experian-badexcug-es",
+  "name": "Experian BADEXCUG",
+  "legalName": "Experian Bureau de Crédito, S.A.U.",
+  "website": "https://www.experian.es",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "ES"
+  ],
+  "headquarters": "ES",
+  "summary": {
+    "en": "Experian Bureau de Crédito maintains BADEXCUG, a Spanish file of negative payment data on unpaid monetary obligations, provided by creditors or those acting on their behalf.",
+    "de": "Experian Bureau de Crédito führt BADEXCUG, ein spanisches Register mit negativen Zahlungsdaten zu unbezahlten Geldforderungen, die Gläubiger oder in deren Auftrag Handelnde melden."
+  },
+  "dataCategories": [
+    "name",
+    "creditData"
+  ],
+  "removal": {
+    "email": "dpospain@experian.com",
+    "emailLanguages": [
+      "es"
+    ],
+    "formUrl": "https://portaldelconsumidor.experian.es/",
+    "postal": "Experian Bureau de Crédito, S.A., Apartado de Correos 1188, 28108 Alcobendas (Madrid)",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "email"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Experian's designated channels for BADEXCUG requests are the consumer portal, which requires prior registration and identification, and post to Apartado de Correos 1188 in Alcobendas with prior proof of identity; a rights request must include a copy of the identity document. A voluntary representative specially appointed for the request can apply and must prove the representation. Experian states that the data protection officer's mailbox dpospain@experian.com is not the channel for exercising rights. Data are kept for at most five years from the date the debt was due.",
+      "de": "Vorgesehene Wege für Anträge zu BADEXCUG sind das Verbraucherportal, das eine vorherige Registrierung und Identifizierung verlangt, und der Postweg an das Apartado de Correos 1188 in Alcobendas mit vorherigem Identitätsnachweis. Ein Antrag muss eine Kopie des Ausweisdokuments enthalten. Ein eigens für den Antrag bestellter Vertreter kann den Antrag stellen und muss die Vertretung nachweisen. Experian erklärt, dass das Postfach des Datenschutzbeauftragten dpospain@experian.com kein Kanal für die Ausübung der Rechte ist. Die Daten werden höchstens fünf Jahre ab Fälligkeit der Schuld gespeichert."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.experian.es/legal/salir-fichero/tratamiento-datos",
+      "evidence": "EXPERIAN dispone un delegado de protección de datos, cuyos datos de contacto son dpospain@experian.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.es/legal/salir-fichero/tratamiento-datos",
+      "evidence": "Le informamos que esta cuenta de email NO es el medio habilitado para el ejercicio de sus derechos",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.es/legal/salir-fichero/tratamiento-datos",
+      "evidence": "EXPERIAN BUREAU DE CRÉDITO, S.A.U., con NIF Nº A-82120601",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.es/legal/salir-fichero/tratamiento-datos",
+      "evidence": "Experian Bureau de Crédito, S.A. Apartado de Correos 1188 28108 Alcobendas (Madrid)",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.es/legal/salir-fichero/tratamiento-datos",
+      "evidence": "acompañada de una fotocopia de su documento identificativo.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.es/legal/salir-fichero/tratamiento-datos",
+      "evidence": "datos negativos o relativos a incumplimientos de morosidad",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.es/legal/salir-fichero/tratamiento-datos",
+      "evidence": "facilitada por el acreedor o por quien actúe por su cuenta o interés",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.es/legal/salir-fichero/tratamiento-datos",
+      "evidence": "se conservará hasta un máximo de cinco años desde la fecha en que la deuda debió ser pagada",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.es/legal/salir-fichero",
+      "evidence": "deberá realizar su solicitud a través del Portal del Consumidor de Experian:",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.es/legal/salir-fichero",
+      "evidence": "un representante voluntario especialmente designado para este acto",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.es/legal/salir-fichero",
+      "evidence": "será necesario registrarse previamente e identificarse adecuadamente.",
+      "supports": [
+        "identityCheck",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

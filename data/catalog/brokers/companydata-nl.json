@@ -1,0 +1,103 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "companydata-nl",
+  "name": "CompanyData.com",
+  "legalName": "CompanyData.com B.V.",
+  "website": "https://companydata.com",
+  "categories": [
+    "b2b-contacts",
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "NL"
+  ],
+  "headquarters": "NL",
+  "summary": {
+    "en": "CompanyData.com is an Amsterdam company data provider that sells company records from official trade registers and other sources, including a Dutch database built from the KvK register. Records can include names, gender and job titles of contact persons, names of directors, and business email addresses and phone numbers.",
+    "de": "CompanyData.com ist ein Amsterdamer Anbieter von Unternehmensdaten, der Firmendatensätze aus amtlichen Handelsregistern und weiteren Quellen verkauft, darunter eine niederländische Datenbank auf Basis des KvK-Registers. Die Datensätze können Namen, Geschlecht und Funktion von Kontaktpersonen, Namen von Geschäftsführern sowie geschäftliche E-Mail-Adressen und Telefonnummern enthalten."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "workEmail",
+    "phone",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en",
+      "nl"
+    ],
+    "formUrl": null,
+    "postal": "CompanyData.com B.V., Vijzelgracht 53D, 1017 HP Amsterdam, Netherlands",
+    "identifiers": [],
+    "optionalIdentifiers": [
+      "name",
+      "workEmail"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy statement (December 2026) lists access, rectification, deletion, restriction, objection and portability and gives info@companydata.com as the contact; after an objection CompanyData.com says it stops that processing immediately. For data it processes on behalf of a client, it acts as processor and the client is responsible, so a request may also have to go to that client.",
+      "de": "Die Datenschutzerklärung (Dezember 2026) nennt Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch und Datenübertragbarkeit und gibt info@companydata.com als Kontakt an; nach einem Widerspruch stellt CompanyData.com die betreffende Verarbeitung nach eigener Aussage sofort ein. Bei Daten, die es im Auftrag eines Kunden verarbeitet, handelt es als Auftragsverarbeiter und der Kunde ist verantwortlich, sodass ein Antrag auch an diesen Kunden gehen kann."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://companydata.com/privacy-statement/",
+      "evidence": "CompanyData.com can be reached by regular mail, phone: +31 (0)20 7052360 and email: info@companydata.com. ... Data subjects can contact CompanyData.com for more information.",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://companydata.com/privacy-statement/",
+      "evidence": "CompanyData.com may process the following personal data of data subjects: first and last name of contact person, gender of contact person, job title of contact person, first and last name of director.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://companydata.com/privacy-statement/",
+      "evidence": "Object to a particular processing of personal data, in which case CompanyData.com will stop such processing immediately ... CompanyData.com acts as processor on behalf of the client, who is responsible for its own legal basis",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://companydata.com/privacy-statement/",
+      "evidence": "CompanyData.com B.V. ... registered under number 67371485. ... Vijzelgracht 53D, 1017 HP Amsterdam",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://companydata.com/database/netherlands/",
+      "evidence": "the file you order carries the email addresses, phone numbers, group structure and financials you select.",
+      "supports": [
+        "summary",
+        "jurisdictions",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

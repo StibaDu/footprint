@@ -1,0 +1,157 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "dnb-hr",
+  "name": "Dun & Bradstreet Croatia",
+  "legalName": "Dun & Bradstreet d.o.o.",
+  "website": "https://www.dnb.com/hr-hr/",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "HR"
+  ],
+  "headquarters": "HR",
+  "summary": {
+    "en": "Dun & Bradstreet Croatia runs a database of business entities in Croatia used for credit assessment and business analysis. It processes data on founders, owners and legal representatives of businesses and on sole traders, such as names, tax numbers, addresses and contact details, and names, addresses and birth dates of people in personal bankruptcy proceedings, taken from public registers, official publications and partners.",
+    "de": "Dun & Bradstreet Kroatien betreibt eine Datenbank über Unternehmen in Kroatien für Bonitätsbewertung und Unternehmensanalyse. Verarbeitet werden Daten über Gründer, Eigentümer und gesetzliche Vertreter von Unternehmen sowie über Einzelunternehmer, etwa Namen, Steuernummern, Adressen und Kontaktdaten, sowie Namen, Adressen und Geburtsdaten von Personen in Privatinsolvenzverfahren, aus öffentlichen Registern, amtlichen Veröffentlichungen und von Partnern."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "birthDate",
+    "companyRoles",
+    "creditData"
+  ],
+  "removal": {
+    "email": "dpo.hr@dnb.com",
+    "emailLanguages": [
+      "hr"
+    ],
+    "formUrl": null,
+    "postal": null,
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "email",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests by post or e-mail should state name, address, e-mail or phone and any further identifier. For data taken from public registers, D&B asks people to correct it with the registering authority first. The notice for persons in the business database is a PDF linked from the Croatian privacy page and was last updated in December 2021.",
+      "de": "Anträge per Post oder E-Mail sollen Name, Adresse, E-Mail oder Telefon und weitere Identifikationsmerkmale enthalten. Bei Daten aus öffentlichen Registern bittet D&B, diese zuerst bei der registerführenden Stelle zu berichtigen. Der Hinweis für Personen in der Unternehmensdatenbank ist ein PDF, das auf der kroatischen Datenschutzseite verlinkt ist, Stand Dezember 2021."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.dnb.com/hr-hr/zasto-dnb/zastita-osobnih-podataka.html",
+      "evidence": "OBAVIJEST O PRIVATNOSTI ZA POJEDINCE ČIJI SE PODACI OBRAĐUJU U POSLOVNIM RJEŠENJIMA",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://accounts.bisnode.si/content/pdf/obavjest-o-privatnosti-pojedinci-dnb-HR.pdf",
+      "evidence": "Dun & Bradstreet d.o.o., sa sjedištem u Zagrebu, Hrvatska dio je međunarodne korporacije Dun & Bradstreet,",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://accounts.bisnode.si/content/pdf/obavjest-o-privatnosti-pojedinci-dnb-HR.pdf",
+      "evidence": "osnivači, vlasnici ili zakonski zastupnici poslovnih subjekata, kao što su d.o.o., itd. (ime, prezime,",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://accounts.bisnode.si/content/pdf/obavjest-o-privatnosti-pojedinci-dnb-HR.pdf",
+      "evidence": "klijenata u postupku osobnog stečaja (ime, prezime, adresa, datum rođenja, datum smrti (u slučaju",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://accounts.bisnode.si/content/pdf/obavjest-o-privatnosti-pojedinci-dnb-HR.pdf",
+      "evidence": "javno dostupni izvori (javni registri, službene publikacije, popisi itd.);",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://accounts.bisnode.si/content/pdf/obavjest-o-privatnosti-pojedinci-dnb-HR.pdf",
+      "evidence": "u sklopu sveobuhvatne kreditne ocjene i analize poslovnog subjekta",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://accounts.bisnode.si/content/pdf/obavjest-o-privatnosti-pojedinci-dnb-HR.pdf",
+      "evidence": "Možete kontaktirati i našu ovlaštenu osobu za zaštitu osobnih podataka (DPO) na: dpo.hr@dnb.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://accounts.bisnode.si/content/pdf/obavjest-o-privatnosti-pojedinci-dnb-HR.pdf",
+      "evidence": "sa sljedećim podacima: ime i prezime, adresa, elektronička adresa ili telefonski broj i bilo koji dodatni",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://accounts.bisnode.si/content/pdf/obavjest-o-privatnosti-pojedinci-dnb-HR.pdf",
+      "evidence": "Možemo zahtijevati i dodatne informacije potrebne za potvrdu vašeg identiteta.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://accounts.bisnode.si/content/pdf/obavjest-o-privatnosti-pojedinci-dnb-HR.pdf",
+      "evidence": "Imate pravo zahtijevati brisanje svojih osobnih podataka iz naših baza podataka.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://accounts.bisnode.si/content/pdf/obavjest-o-privatnosti-pojedinci-dnb-HR.pdf",
+      "evidence": "Zadnje ažuriranje bilo je u prosincu 2021.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

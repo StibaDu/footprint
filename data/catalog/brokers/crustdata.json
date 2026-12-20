@@ -1,0 +1,119 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "crustdata",
+  "name": "Crustdata",
+  "legalName": "Crustdata Technologies Inc.",
+  "website": "https://crustdata.com",
+  "categories": [
+    "data-enrichment",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Crustdata provides datasets and data products that contain personal data such as names, email addresses, job titles and company names, and runs a removal portal for people whose data appears in its datasets.",
+    "de": "Crustdata stellt Datensätze und Datenprodukte bereit, die personenbezogene Daten wie Namen, E-Mail-Adressen, Positionen und Firmennamen enthalten, und betreibt ein Portal zur Entfernung für Personen, deren Daten in diesen Datensätzen vorkommen."
+  },
+  "dataCategories": [
+    "name",
+    "email",
+    "jobTitle",
+    "employer"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://app.crustdata.com/privacy/opt-out",
+    "postal": "Crustdata Technologies Inc., 95 Third Street, 2nd Floor, San Francisco, California 94103, USA",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "email",
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Objections to the datasets go through the removal portal. The privacy policy lists info@crustdata.com only as a general contact for privacy questions. Crustdata says it removes or suppresses the data within 30 days.",
+      "de": "Widersprüche gegen die Datensätze laufen über das Portal zur Entfernung. Die Datenschutzerklärung nennt info@crustdata.com nur als allgemeinen Kontakt für Datenschutzfragen. Crustdata gibt an, die Daten innerhalb von 30 Tagen zu entfernen oder zu sperren."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://crustdata.com/privacy",
+      "evidence": "Individuals whose personal data appears in Crustdata's datasets have the right to object",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://crustdata.com/privacy",
+      "evidence": "please submit the removal request in the portal here",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://crustdata.com/privacy",
+      "evidence": "Identifiers: Name, email address, IP address, and other similar identifiers.",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://crustdata.com/privacy",
+      "evidence": "Professional Information: Job title, company name, and industry.",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://crustdata.com/privacy",
+      "evidence": "we will take reasonable steps to remove or suppress your personal information from our products and services within 30 days",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://crustdata.com/privacy",
+      "evidence": "for us to verify your identity and locate the relevant data",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://crustdata.com/privacy",
+      "evidence": "95 Third Street, 2nd Floor, San Francisco, California 94103, United States of America",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,109 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "index-exchange-eu",
+  "name": "Index Exchange",
+  "legalName": "Index Exchange Inc.",
+  "website": "https://www.indexexchange.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "CH",
+    "US-CA"
+  ],
+  "headquarters": "CA",
+  "summary": {
+    "en": "Index Exchange is a global digital advertising marketplace that hosts auctions between buyers and sellers of online ads and processes cookie IDs, device advertising IDs, IP addresses, device information and imprecise location.",
+    "de": "Index Exchange ist ein weltweiter Marktplatz für digitale Werbung, der Auktionen zwischen Käufern und Verkäufern von Online-Werbung abwickelt und dabei Cookie-IDs, Geräte-Werbe-IDs, IP-Adressen, Geräteangaben und ungefähre Standorte verarbeitet."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "location"
+  ],
+  "removal": {
+    "email": "privacy@indexexchange.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.indexexchange.com/privacy/user-privacy-rights-form/",
+    "postal": "Index Exchange, Attn: Privacy, Schadowstraße 56, 40212 Düsseldorf, Germany",
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Access or deletion for a mobile or TV advertising ID is requested by email to privacy@indexexchange.com with a copy of the device advertising ID, for example IDFA or AAID. Browser cookie data is handled through the rights form, which only covers the browser used to send it. Agents need signed written permission, and the person may have to verify their identity directly. The DPO is reachable at dpo@indexexchange.com; the opt-out from personalized advertising works with a cookie and lasts only while that cookie exists.",
+      "de": "Auskunft oder Löschung zu einer mobilen oder TV-Werbe-ID beantragt man per E-Mail an privacy@indexexchange.com mit einer Kopie der Geräte-Werbe-ID, etwa IDFA oder AAID. Browser-Cookie-Daten laufen über das Rechteformular, das nur den verwendeten Browser erfasst. Vertreter brauchen eine unterschriebene schriftliche Erlaubnis, und die Person muss gegebenenfalls ihre Identität selbst bestätigen. Der Datenschutzbeauftragte ist unter dpo@indexexchange.com erreichbar; der Widerspruch gegen personalisierte Werbung beruht auf einem Cookie und gilt nur, solange dieses besteht."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.indexexchange.com/privacy/rights-exercising-rights/",
+      "evidence": "To make an access or deletion request for other Digital Identifiers on the Exchange Platform, please email privacy@indexexchange.com with a copy of your device advertising ID.",
+      "supports": [
+        "exists",
+        "email",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.indexexchange.com/privacy/rights-exercising-rights/",
+      "evidence": "If you do so, the agent must provide signed written permission to act on your behalf, and you may also be required to independently verify your identity.",
+      "supports": [
+        "agents",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.indexexchange.com/privacy/rights-exercising-rights/",
+      "evidence": "only applies to the specific web browser you are using to make that request ... If you block, clear, delete, or restrict all cookies on your web browser, your opt-out cookie will also be deleted.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.indexexchange.com/privacy/rights-exercising-rights/",
+      "evidence": "the rights available to you if you live in Europe, and certain U.S. states ... Swiss Data Protection Authority: ... UK Information Commissioner's Office:",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.indexexchange.com/privacy/exchange-platform-privacy-policy/",
+      "evidence": "Index Exchange is a global digital advertising marketplace. ... unique identifiers used for advertising purposes on various devices ... imprecise geolocation information such as city, country, zip code/postal code.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.indexexchange.com/privacy/exchange-platform-privacy-policy/",
+      "evidence": "Attn: Index Exchange c/o Privacy ... Schadowstraße 56, 40212 Düsseldorf, Germany ... You can also contact our DPO at",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

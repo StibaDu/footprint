@@ -1,0 +1,121 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "crif-visionnet-ie",
+  "name": "CRIF Vision-net · SoloCheck",
+  "legalName": "CRIF VisionNet Limited",
+  "website": "https://www.solocheck.ie",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "IE"
+  ],
+  "headquarters": "IE",
+  "summary": {
+    "en": "CRIF VisionNet runs Vision-net and SoloCheck, which provide Irish company reports including the names, business and residential addresses, dates of birth, shareholdings and directorships of directors and owners, drawn from the Companies Registration Office, the Revenue Commissioners, the courts and commercial providers.",
+    "de": "CRIF VisionNet betreibt Vision-net und SoloCheck, die irische Unternehmensberichte anbieten, darunter Namen, Geschäfts- und Wohnanschriften, Geburtsdaten, Beteiligungen und Direktorenposten von Direktoren und Inhabern, aus dem Unternehmensregister CRO, der Steuerverwaltung, Gerichten und kommerziellen Anbietern."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "birthDate",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "privacy@solocheck.ie",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.crif.ie/privacy-policy/",
+    "postal": "CRIF VisionNet Limited, Data Protection Officer, 3rd Floor, Adelphi Plaza, George's Street Upper, Dun Laoghaire, County Dublin, A96 T927, Ireland",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "birthDate"
+    ],
+    "agents": "accepted",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The SoloCheck privacy policy names the data protection officer at privacy@solocheck.ie; the CRIF Ireland policy names DPO.IE@crif.com and has a rights request form with an option for a legal or authorised agent acting for the data subject. Because director data comes from public sources, the policy says there is no absolute right to erasure, but objection and restriction remain possible. Identity is verified where necessary.",
+      "de": "Die SoloCheck-Datenschutzerklärung nennt den Datenschutzbeauftragten unter privacy@solocheck.ie; die Richtlinie von CRIF Ireland nennt DPO.IE@crif.com und bietet ein Antragsformular mit einer Option für bevollmächtigte Vertreter der betroffenen Person. Da Direktorendaten aus öffentlichen Quellen stammen, besteht laut Richtlinie kein absolutes Recht auf Löschung, Widerspruch und Einschränkung bleiben aber möglich. Die Identität wird bei Bedarf geprüft."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.solocheck.ie/privacy.jsp",
+      "evidence": "Our Data Protection Officer is contactable at privacy@solocheck.ie",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.solocheck.ie/privacy.jsp",
+      "evidence": "Names, business and residential addresses and date of birth, shareholding, and directorships.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.solocheck.ie/privacy.jsp",
+      "evidence": "We may obtain this information from public sources such as the Companies' Registration Office, the Revenue Commissioners or the courts, or from commercial providers of business and risk intelligence data.",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.solocheck.ie/privacy.jsp",
+      "evidence": "This means there is no absolute right to have such data erased but you may have rights to both object to such processing or to restrict it.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.solocheck.ie/privacy.jsp",
+      "evidence": "As and if necessary to verify identity of data subject.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.ie/privacy-policy/",
+      "evidence": "Via email: DPO.IE@crif.com",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.ie/privacy-policy/",
+      "evidence": "Legal/Authorized Agent Acting on Behalf of an Individual Data Subject",
+      "supports": [
+        "agents",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

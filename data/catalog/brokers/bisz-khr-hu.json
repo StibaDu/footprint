@@ -1,0 +1,120 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "bisz-khr-hu",
+  "name": "BISZ · KHR",
+  "legalName": "BISZ Központi Hitelinformációs Zártkörűen Működő Részvénytársaság",
+  "website": "https://bisz.hu",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "HU"
+  ],
+  "headquarters": "HU",
+  "summary": {
+    "en": "BISZ Zrt. operates KHR, the Hungarian central credit information system, which holds reference data on the credit contracts and payment defaults of individuals as bank secrets defined by law.",
+    "de": "Die BISZ Zrt. betreibt das KHR, das ungarische zentrale Kreditinformationssystem, das Referenzdaten zu Kreditverträgen und Zahlungsausfällen von Personen als gesetzlich geschütztes Bankgeheimnis führt."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address",
+    "creditData"
+  ],
+  "removal": {
+    "email": "adatvedelmitisztviselo@bisz.hu",
+    "emailLanguages": [
+      "hu"
+    ],
+    "formUrl": "https://bisz.hu/kifogas-benyujtasa/",
+    "postal": "BISZ Zrt., 1205 Budapest, Mártonffy u. 25-27., Hungary",
+    "identifiers": [
+      "name",
+      "birthDate",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Correction or erasure of KHR data is possible only when the data was not processed as the KHR Act requires. An objection goes electronically via Ügyfélkapu+ or the DÁP app, or in writing to BISZ or the reporting institution; BISZ accepts written objections by post, in person or at info@bisz.hu. A written objection needs birth name, date and place of birth, mother's birth name, mailing address, the reporting institution, the contract identifier, a short reason, place and date, a handwritten signature and the names, addresses and signatures of two witnesses. A representative needs a power of attorney that meets the Civil Procedure Act and allows BISZ to release the bank secret data to the representative. The data protection officer is reachable at adatvedelmitisztviselo@bisz.hu.",
+      "de": "Berichtigung oder Löschung von KHR-Daten ist nur möglich, wenn die Daten nicht nach dem KHR-Gesetz verarbeitet wurden. Ein Einwand geht elektronisch über Ügyfélkapu+ oder die DÁP-App oder schriftlich an BISZ oder das meldende Institut; BISZ nimmt schriftliche Einwände per Post, persönlich oder an info@bisz.hu entgegen. Ein schriftlicher Einwand braucht Geburtsnamen, Geburtsdatum und -ort, Geburtsnamen der Mutter, Postanschrift, das meldende Institut, die Vertragskennung, eine kurze Begründung, Ort und Datum, eine eigenhändige Unterschrift sowie Namen, Adressen und Unterschriften zweier Zeugen. Eine Vertretung braucht eine Vollmacht nach der Zivilprozessordnung, die BISZ erlaubt, die bankgeheimen Daten an die Vertretung herauszugeben. Der Datenschutzbeauftragte ist unter adatvedelmitisztviselo@bisz.hu erreichbar."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://bisz.hu/wp-content/uploads/2026/03/Adatkezelesi_tajekoztato_ugyfelszolgalati_tevekenysegek.pdf",
+      "evidence": "Az adatvédelmi tisztviselő neve és elérhetőségei ... E-mail: adatvedelmitisztviselo@bisz.hu",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bisz.hu/wp-content/uploads/2026/01/Panaszkezelesi_szabalyzat_v16.pdf",
+      "evidence": "kizárólag írásban vagy személyesen behozott irat formájában nyújtható be, az alábbi elérhetőségen: Cím: és levelezési cím BISZ Zrt., 1205 Budapest, Mártonffy u. 25-27. Elektronikus levelezési cím: info@bisz.hu",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bisz.hu/wp-content/uploads/2026/01/Panaszkezelesi_szabalyzat_v16.pdf",
+      "evidence": "a születés dátuma; ... anyja születési családi és utóneve(i); ... k) a kifogást benyújtó személy sajátkezű aláírása; l) két tanú neve, állandó lakhelyének címe, és sajátkezű aláírása.",
+      "supports": [
+        "identifiers",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bisz.hu/wp-content/uploads/2026/01/Panaszkezelesi_szabalyzat_v16.pdf",
+      "evidence": "Amennyiben a kifogást benyújtó személy meghatalmazott útján szeretne eljárni, a meghatalmazásnak a polgári perrendtartásról szóló 2016. évi CXXX. törvényben foglaltaknak kell megfelelnie",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bisz.hu/wp-content/uploads/2026/01/Panaszkezelesi_szabalyzat_v16.pdf",
+      "evidence": "Amennyiben az adatok kezelése nem a Khrtv.-ben meghatározottak alapján történt, kérheti a referenciaadat helyesbítését, illetve törlését.",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bisz.hu/kifogas-benyujtasa/",
+      "evidence": "Elindítom a kifogást",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bisz.hu/khr/",
+      "evidence": "A KHR adattartalma banktitok és jelentős részben személyes adat,",
+      "supports": [
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

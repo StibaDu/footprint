@@ -1,0 +1,127 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "crif-at",
+  "name": "CRIF Österreich",
+  "legalName": "CRIF GmbH",
+  "website": "https://www.crif.at",
+  "categories": [
+    "address-trading",
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "AT"
+  ],
+  "headquarters": "AT",
+  "summary": {
+    "en": "CRIF GmbH in Vienna runs an address publishing business that supplies names, addresses, dates of birth and professions for third party marketing, and a credit agency that gives creditors negative payment data, insolvency data and payment default scores.",
+    "de": "Die CRIF GmbH in Wien betreibt einen Adressverlag, der Namen, Anschriften, Geburtsdaten und Berufsangaben für Marketingaktionen Dritter liefert, und eine Auskunftei, die Kreditgebern Negativdaten, Insolvenzdaten und Scorewerte zur Zahlungsausfallswahrscheinlichkeit bereitstellt."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "birthDate",
+    "creditData"
+  ],
+  "removal": {
+    "email": "auskunft@crif.com",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": "https://www.crif.at/kontakt/",
+    "postal": "CRIF GmbH, Rothschildplatz 3/Top 3.06.B, 1020 Wien, Österreich",
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests go preferably by email to auskunft@crif.com or via the contact form; the data protection officer is datenschutz.at@crif.com. CRIF may ask for proof of identity (photo ID or registration certificate) and deletes it after one month; a self access request needs a copy of an official photo ID. Representatives can act with a special power of attorney. An objection to direct marketing ends that use, while an objection to credit data needs grounds from the person's particular situation.",
+      "de": "Anträge gehen bevorzugt per E-Mail an auskunft@crif.com oder über das Kontaktformular; der Datenschutzbeauftragte ist unter datenschutz.at@crif.com erreichbar. CRIF kann einen Identitätsnachweis (Lichtbildausweis oder Meldezettel) verlangen und löscht ihn nach einem Monat; einer Selbstauskunft ist eine Kopie eines amtlichen Lichtbildausweises beizulegen. Vertreter können mit einer Spezialvollmacht handeln. Ein Widerspruch gegen Direktwerbung beendet diese Nutzung, ein Widerspruch gegen Bonitätsdaten braucht Gründe aus der besonderen Situation der Person."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.crif.at/datenschutz/",
+      "evidence": "CRIF GmbH (kurz „CRIF“ bzw. „wir“), Rothschildplatz 3/Top 3.06.B, 1020 Wien",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.at/datenschutz/",
+      "evidence": "Diesbezügliche Anträge und Anfragen können jederzeit unter den untenstehenden Kontaktdaten, vorzugsweise aber per E-Mail an auskunft@crif.com oder über das auf unserer Website im Bereich „Selbstauskunft“ befindliche Kontaktformular gestellt werden.",
+      "supports": [
+        "email",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.at/datenschutz/",
+      "evidence": "Inhalte der Spezialvollmacht Ihres Vertreters, sofern Sie sich bei der Ausübung Ihrer Betroffenenrechte vertreten lassen",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.at/datenschutz/",
+      "evidence": "Identitätsnachweis (etwa Lichtbildausweis oder Meldezettel), sofern zur Bestätigung Ihrer Identität erforderlich ... Die für die Identifikation erforderlichen Daten (Identitätsnachweise) werden nach einem Monat gelöscht.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.at/datenschutz/",
+      "evidence": "Als Adressverlag sind wir gemäß § 151 GewO berechtigt, Daten ... für die Vorbereitung und Durchführung von Marketingaktionen Dritter ... Vorname, Nachname, Geschlecht, Titel, Akademischer Grad, Anschrift, Geburtsdatum",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.at/datenschutz/",
+      "evidence": "Negative Zahlungserfahrungsdaten (Negativdaten) ... Daten zu gerichtlichen Publikationen (Insolvenzdaten, Versteigerungen) ... Aus den Daten berechneter Scorewert über die Zahlungsausfallswahrscheinlichkeit",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.at/fuer-privatpersonen/faqs-zur-selbtsauskunft/fragen-fuer-konsumentinnen/",
+      "evidence": "Identitätsnachweis (Kopie Ihres amtlichen Lichtbildausweises)",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.at/fuer-privatpersonen/wie-komme-ich-zu-meiner-selbstauskunft/",
+      "evidence": "Identitätsnachweis (Kopie eines amtlichen Lichtbildausweise) im E-Mail mitgesendet werden.",
+      "supports": [
+        "identityCheck",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

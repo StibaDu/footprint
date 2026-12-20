@@ -1,0 +1,92 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "paginebianche-it",
+  "name": "PagineBianche",
+  "legalName": "Italiaonline S.p.A.",
+  "website": "https://www.paginebianche.it",
+  "categories": [
+    "phone-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "IT"
+  ],
+  "headquarters": "IT",
+  "summary": {
+    "en": "PagineBianche is the Italian white pages directory of Italiaonline. It publishes data of fixed and mobile phone subscribers from the single subscriber database fed by the phone operators, including reverse search from a number to a name.",
+    "de": "PagineBianche ist das italienische Telefonbuch von Italiaonline. Es veröffentlicht Daten von Festnetz- und Mobilfunkteilnehmern aus der gemeinsamen Teilnehmerdatenbank der Telefonanbieter, einschließlich Rückwärtssuche von einer Nummer zu einem Namen."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone"
+  ],
+  "removal": {
+    "email": "info@italiaonline.it",
+    "emailLanguages": [
+      "it"
+    ],
+    "formUrl": "https://privacy.italiaonline.it/dpo/form-contatto-dpo",
+    "postal": "Italiaonline S.p.A., via del Bosco Rinnovato 8, 20057 Milanofiori Nord, Assago (MI), Italy",
+    "identifiers": [
+      "name",
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Listings come from the single subscriber database that the phone operators feed. Only the subscriber's own operator can change or delete an entry there, on written request, and the change then carries over to PagineBianche. For its own processing Italiaonline takes rights requests at info@italiaonline.it, by post or through the DPO contact form. Phone marketing can be stopped through the Registro delle Opposizioni.",
+      "de": "Die Einträge stammen aus der gemeinsamen Teilnehmerdatenbank, die die Telefonanbieter befüllen. Nur der eigene Anbieter kann einen Eintrag dort auf schriftlichen Antrag ändern oder löschen, die Änderung wird dann in PagineBianche übernommen. Für die eigene Verarbeitung nimmt Italiaonline Anträge unter info@italiaonline.it, per Post oder über das Kontaktformular des Datenschutzbeauftragten entgegen. Telefonwerbung lässt sich über das Registro delle Opposizioni stoppen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.paginebianche.it/termini-condizioni",
+      "evidence": "Italiaonline può essere contattata al seguente indirizzo e-mail info@italiaonline.it per tutti i temi relativi alla protezione dei dati personali e all'esercizio dei diritti degli interessati.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.italiaonline.it/archivio/wp-content/uploads/sites/3/2026/05/Informativa-privacy-corporate-Italiaonline_05.2026.pdf",
+      "evidence": "In ogni momento puoi esercitare i tuoi diritti ... scrivendo a Italiaonline, via del Bosco Rinnovato, 8, 20057 Milanofiori Nord, Assago (MI) oppure inviare una e-mail all’indirizzo info@italiaonline.it",
+      "supports": [
+        "email",
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy.italiaonline.it/common/cookie/privacy_paginebianche.html",
+      "evidence": "rivolgendosi per iscritto al proprio operatore telefonico ... gli abbonati ai servizi di telefonia fissa e mobile",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy.italiaonline.it/dpo/form-contatto-dpo",
+      "evidence": "Puoi utilizzare il modulo presente in questa pagina per inviare al DPO richieste e segnalazioni",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

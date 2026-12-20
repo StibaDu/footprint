@@ -1,0 +1,107 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "infolegale-fr",
+  "name": "Infolegale",
+  "legalName": "Infolegale SAS",
+  "website": "https://www.infolegale.fr",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Infolegale produces, aggregates and distributes legal, financial, ownership and reputational information on companies and their directors, sold through a third party risk management platform.",
+    "de": "Infolegale erstellt, bündelt und vertreibt rechtliche, finanzielle, gesellschaftsrechtliche und reputationsbezogene Informationen über Unternehmen und ihre Führungskräfte über eine Plattform für Lieferanten und Geschäftspartnerrisiken."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "dpo@infolegale.fr",
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": null,
+    "postal": "Infolegale, Délégué à la Protection des Données, 20 bd Eugène Deruelle, CS 83755, 69432 Lyon Cedex 03, France",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Rights requests go to the data protection officer by email or by post to the address in the site footer.",
+      "de": "Betroffenenanfragen gehen per E-Mail oder per Post an die Adresse in der Fußzeile an den Datenschutzbeauftragten."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.infolegale.fr/donnees-personnelles",
+      "evidence": "auprès du délégué à la Protection des Données Personnelles via l'adresse mail suivante : dpo@infolegale.fr",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.infolegale.fr/donnees-personnelles",
+      "evidence": "Dans le cadre de son activité, Infolegale collecte donc des données professionnelles sur les entreprises.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.infolegale.fr/",
+      "evidence": "producteur, agrégateur et diffuseur d’informations légales, financières, capitalistiques, et réputationnelles sur les entreprises et leurs dirigeants",
+      "supports": [
+        "exists",
+        "summary",
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.infolegale.fr/mentions-legales",
+      "evidence": "RCS Lyon B 503 207 896",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.infolegale.fr/mentions-legales",
+      "evidence": "SAS au capital de 509 304,4 €",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.infolegale.fr/donnees-personnelles",
+      "evidence": "20, bd Eugène Deruelle - 69003 Lyon",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,108 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "beenverified",
+  "name": "BeenVerified",
+  "legalName": "BeenVerified, Inc.",
+  "website": "https://www.beenverified.com",
+  "categories": [
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "US"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "BeenVerified, Inc. is a registered data broker whose people search site curates publicly sourced records and lets users look up a person by name, with results organised by age, aliases, known relatives and locations. Its registration also lists sister sites such as PeopleLooker, PeopleSmart, NumberGuru, NeighborWho and Ownerly.",
+    "de": "BeenVerified, Inc. ist ein registrierter Datenhändler, dessen Personensuchseite Daten aus öffentlichen Quellen zusammenstellt und die Suche nach Personen über den Namen ermöglicht, mit Ergebnissen nach Alter, Aliasnamen, bekannten Verwandten und Wohnorten. Die Registrierung nennt außerdem Schwesterseiten wie PeopleLooker, PeopleSmart, NumberGuru, NeighborWho und Ownerly."
+  },
+  "dataCategories": [
+    "name",
+    "relatives",
+    "address"
+  ],
+  "removal": {
+    "email": "privacy@moneybot5000.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.beenverified.com/svc/optout/search/comprehensive_optouts",
+    "postal": null,
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "email-confirmation",
+    "suppressionList": null,
+    "notes": {
+      "en": "BeenVerified registered privacy@moneybot5000.com as its contact address in the California data broker registry; moneybot5000.com is listed there among the company's own websites. The opt-out flow searches by first and last name, then asks for an email address and only takes effect after the Verify Opt Out button in the confirmation email is clicked. BeenVerified blocks automated reading of its own pages, so its agent rules could not be checked.",
+      "de": "BeenVerified hat im kalifornischen Datenhändlerregister privacy@moneybot5000.com als Kontaktadresse eingetragen, moneybot5000.com ist dort unter den eigenen Websites des Unternehmens aufgeführt. Das Opt-out sucht nach Vor- und Nachname, fragt dann nach einer E-Mail-Adresse und wird erst wirksam, wenn der Button Verify Opt Out in der Bestätigungs-E-Mail angeklickt wird. BeenVerified sperrt das automatische Lesen seiner Seiten, daher ließen sich die Regeln für Bevollmächtigte nicht prüfen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry2025.csv",
+      "evidence": "Data broker name: BeenVerified, Inc. and its subsidiaries and affiliates ... https://www.beenverified.com; https://www.peoplelooker.com; https://www.numberguru.com; https://www.ownerly.com; https://www.neighborwho.com; https://www.peoplesmart.com",
+      "supports": [
+        "exists",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry2025.csv",
+      "evidence": "https://www.moneybot5000.com/ ... Data broker primary contact email address: privacy@moneybot5000.com ... https://www.beenverified.com/svc/optout/search/comprehensive_optouts",
+      "supports": [
+        "email",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.techradar.com/how-to/how-to-opt-out-of-beenverified",
+      "evidence": "BeenVerified is one of the best people search finder sites, which lets users find information about a person by searching for their name. ... These sites curate publicly sourced records into a database.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.techradar.com/how-to/how-to-opt-out-of-beenverified",
+      "evidence": "age, aliases, known relatives, locations, and other information.",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.techradar.com/how-to/how-to-opt-out-of-beenverified",
+      "evidence": "Enter your first and last name and click the Search button. ... Enter your email address and click the 'Send Verification Email' button.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.techradar.com/how-to/how-to-opt-out-of-beenverified",
+      "evidence": "BeenVerified will send an email to your specified address. ... includes a 'Verify Opt Out' button",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

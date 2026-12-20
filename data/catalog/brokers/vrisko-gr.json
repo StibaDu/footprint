@@ -1,0 +1,111 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "vrisko-gr",
+  "name": "Vrisko.gr",
+  "legalName": "ΕΙΔΗΣΕΟΦΩΝΙΚΗ ΕΛΛΑΣ Α.Ε. (Newsphone Hellas S.A.)",
+  "website": "https://www.vrisko.gr",
+  "categories": [
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "GR"
+  ],
+  "headquarters": "GR",
+  "summary": {
+    "en": "Vrisko.gr is the online business directory of the 11880 directory service of the Newsphone Hellas group. It lists businesses and self-employed professionals with their contact details.",
+    "de": "Vrisko.gr ist das Online-Branchenverzeichnis des Auskunftsdienstes 11880 der Newsphone-Hellas-Gruppe. Es listet Unternehmen und Selbstständige mit ihren Kontaktdaten."
+  },
+  "dataCategories": [
+    "name",
+    "phone"
+  ],
+  "removal": {
+    "email": "privacy@newsphone.gr",
+    "emailLanguages": [
+      "el",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Newsphone Hellas S.A., Attn: Privacy Department, 280 Thiseos Ave., Kallithea, Attica, Greece",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "phone",
+      "address",
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "For free listings the terms ask the listed business for a signed deletion statement sent by email to info@vrisko.gr or by fax to 210 9472280. The privacy policy of the Newsphone group names privacy@newsphone.gr and a postal address of its Privacy Department. Legal retention duties for tax, evidence or court purposes can limit erasure.",
+      "de": "Für kostenlose Einträge verlangen die Bedingungen eine unterschriebene Löschungserklärung des eingetragenen Unternehmens per E-Mail an info@vrisko.gr oder per Fax an 210 9472280. Die Datenschutzerklärung der Newsphone-Gruppe nennt privacy@newsphone.gr und eine Postanschrift ihrer Datenschutzabteilung. Gesetzliche Aufbewahrungspflichten für Steuer-, Beweis- oder Gerichtszwecke können einer Löschung entgegenstehen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://newsphone.gr/en/privacy-policy/",
+      "evidence": "please email us at privacy@newsphone.gr or contact us at the following postal address: 280 Thiseos Ave., Kallithea, Attica, Greece. Attn: Privacy Department.",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.vrisko.gr/en/TermsAndConditions/PrivacyPolicy/",
+      "evidence": "you can withdraw your consent or change your preferences at any time by sending an e-mail to privacy@newsphone.gr stating the relevant service",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.vrisko.gr/TermsAndConditions/",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.vrisko.gr/en/TermsAndConditions/",
+      "evidence": "Only the professional or business wishing to be listed can complete the \"Free Listing\" form or make the relevant communication",
+      "supports": [
+        "summary",
+        "agents",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.vrisko.gr/en/AboutUs/",
+      "evidence": "web presence of the 11880 Business Directory, part of the Newsphone Hellas Group",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.vrisko.gr/Faq/",
+      "evidence": "on hiding a phone number from listings: info@vrisko.gr or the phone line 210 9499100",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

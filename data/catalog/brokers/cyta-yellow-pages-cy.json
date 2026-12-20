@@ -1,0 +1,101 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "cyta-yellow-pages-cy",
+  "name": "Cyta Χρυσός Οδηγός",
+  "legalName": "Cyprus Telecommunications Authority (Cyta)",
+  "website": "https://www.cytayellowpages.com.cy",
+  "categories": [
+    "phone-directory",
+    "company-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "CY"
+  ],
+  "headquarters": "CY",
+  "summary": {
+    "en": "Cyta, the Cyprus Telecommunications Authority, publishes the Cyta Yellow Pages and a named telephone directory of Cyprus with the contact details of individuals and businesses, which can be searched by name or by telephone number.",
+    "de": "Cyta, die zyprische Telekommunikationsbehörde, gibt die Cyta Gelben Seiten und ein Namensverzeichnis für ganz Zypern heraus. Es enthält Kontaktdaten von Privatpersonen und Unternehmen und lässt sich nach Namen oder Telefonnummer durchsuchen."
+  },
+  "dataCategories": [
+    "name",
+    "phone"
+  ],
+  "removal": {
+    "email": "dpo@cyta.com.cy",
+    "emailLanguages": [
+      "el",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Cyta, Telecommunications Street, P.O. Box 24929, CY-1396 Nicosia, Cyprus",
+    "identifiers": [
+      "name",
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Cyta handles rights requests only after authenticating the legal subscriber. The subscriber's choice about inclusion in the telephone directory is stored with the subscriber record.",
+      "de": "Cyta bearbeitet Betroffenenanfragen erst nach Authentifizierung des eingetragenen Teilnehmers. Die Wahl des Teilnehmers zur Aufnahme in das Telefonverzeichnis wird beim Teilnehmerdatensatz gespeichert."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.cyta.com.cy/redid/c31/en",
+      "evidence": "For any inquiry or complaint they may contact Cyta at www.cyta.com.cy/contact-form, or at: dpo@cyta.com.cy.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cyta.com.cy/redid/c31/en",
+      "evidence": "customer's preferences regarding inclusion in CYTA's telephone directory service databases.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cyta.com.cy/redid/c31/en",
+      "evidence": "the prior authentication of the legal subscriber",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cyta.com.cy/redid/c31/en",
+      "evidence": "or by post at Telecommunications street, P.O Box 24929, CY-1396 Nicosia.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cytayellowpages.com.cy/telephone",
+      "evidence": "Πλήρης και ενημερωμένος ονομαστικός κατάλογος με τα στοιχεία επικοινωνίας ατόμων ή επιχειρήσεων σε όλη την Κύπρο.",
+      "supports": [
+        "exists",
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

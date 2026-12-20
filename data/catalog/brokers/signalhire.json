@@ -1,0 +1,179 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "signalhire",
+  "name": "SignalHire",
+  "legalName": "SignalHire Sp. z o. o.",
+  "website": "https://www.signalhire.com",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "PL",
+  "summary": {
+    "en": "SignalHire, a company based in Warsaw, compiles profiles of professionals with name, location, work experience, education, phone number and email address from publicly available web sources and from its users, and gives its users access to these contact details.",
+    "de": "SignalHire, ein Unternehmen mit Sitz in Warschau, erstellt Profile von Berufstätigen mit Name, Standort, Berufserfahrung, Ausbildung, Telefonnummer und E-Mail-Adresse aus öffentlich zugänglichen Webquellen und von seinen Nutzern und macht diese Kontaktdaten seinen Nutzern zugänglich."
+  },
+  "dataCategories": [
+    "name",
+    "location",
+    "employer",
+    "phone",
+    "email",
+    "workEmail"
+  ],
+  "removal": {
+    "email": "support@signalhire.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.signalhire.com/opt-out",
+    "postal": "SignalHire Sp. z o. o., Attn. Data Protection Officer, Złota Street No. 75A, Loc. 7, 00-819 Warszawa, Poland",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "The opt-out form marks only the business email as mandatory and also takes the URL of the profile page to remove. The privacy policy names support@signalhire.com as the contact of its Data Protection Officer and for access requests. SignalHire keeps the email on its opt-out list so the data is not collected again. It may ask for photo identification, and an authorized agent needs written permission or a power of attorney. A UK representative under Art. 27 UK GDPR is named.",
+      "de": "Das Opt-out-Formular verlangt nur die geschäftliche E-Mail-Adresse als Pflichtangabe und nimmt zusätzlich die URL der zu entfernenden Profilseite an. Die Datenschutzerklärung nennt support@signalhire.com als Kontakt des Datenschutzbeauftragten und für Auskunftsanfragen. SignalHire behält die E-Mail-Adresse auf seiner Opt-out-Liste, damit die Daten nicht erneut erfasst werden. Das Unternehmen kann einen Lichtbildausweis verlangen, und Bevollmächtigte brauchen eine schriftliche Erlaubnis oder eine Vollmacht. Ein UK-Vertreter nach Art. 27 UK GDPR ist benannt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.signalhire.com/opt-out",
+      "evidence": "Enter your business email (mandatory) ... Page url to remove (e.g. https://www.signalhire.com/profiles/john-doe/0000)",
+      "supports": [
+        "formUrl",
+        "identifiers",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.signalhire.com/opt-out",
+      "evidence": "confirm that you are the person who is requesting the opt-out, or you are a person authorized to do so on their behalf.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.signalhire.com/opt-out",
+      "evidence": "maintain your email on our Opt-Out list",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.signalhire.com/privacy",
+      "evidence": "Should you have any reason to contact our Data Protection Officer, they can be contacted by writing to the above address, marked for their attention, or by emailing support@signalhire.com.",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.signalhire.com/privacy",
+      "evidence": "simply email support@signalhire.com stating that you wish to request a copy of all personal data that we have about you",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.signalhire.com/privacy",
+      "evidence": "SignalHire Sp. z o. o. ... ZŁOTA Street, No. 75A, Loc. 7 ... 00-819 ... WARSZAWA ... POLAND ... Last Updated: 15 September 2026",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.signalhire.com/privacy",
+      "evidence": "your name, location, work experience, education history (including language skills), phone number, email address",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.signalhire.com/privacy",
+      "evidence": "We may collect personal data about you through publicly available information sources on the web ... We may collect personal data about you through other Users, Site Visitors or other third parties",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.signalhire.com/privacy",
+      "evidence": "You have the right to appoint an authorized agent to submit a request to opt-out of the sale of personal information on your behalf if you provide the authorized agent written permission to do so.",
+      "supports": [
+        "agents",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.signalhire.com/privacy",
+      "evidence": "Written permission is not required if the agent provides proof of power of attorney.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.signalhire.com/privacy",
+      "evidence": "We may require you to provide identification if you are exercising some of these rights ... which currently involves providing us with photographic identification",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.signalhire.com/privacy",
+      "evidence": "we will retain your email address for the purpose of our opt out list only",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.signalhire.com/privacy",
+      "evidence": "we comply as a baseline across our business with the General Data Protection Regulation ... in California, USA, we comply with the California Consumer Privacy Act ... Data subjects located in the UK may contact our UK Representative pursuant to Art. 27 UK GDPR",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

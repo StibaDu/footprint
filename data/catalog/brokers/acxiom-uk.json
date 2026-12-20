@@ -1,0 +1,118 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "acxiom-uk",
+  "name": "Acxiom UK",
+  "legalName": "Acxiom Limited",
+  "website": "https://www.acxiom.co.uk",
+  "categories": [
+    "marketing-lists",
+    "data-enrichment"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Acxiom Limited compiles UK consumer data such as addresses, demographic and lifestyle data from partner companies and public sources including the open electoral register. It uses this data to build insight, recognition and contact solutions for clients, including a direct marketing file.",
+    "de": "Acxiom Limited stellt britische Verbraucherdaten wie Adressen sowie demografische und Lifestyle-Daten aus Partnerunternehmen und öffentlichen Quellen einschließlich des offenen Wählerverzeichnisses zusammen. Daraus erstellt das Unternehmen Lösungen für Analyse, Wiedererkennung und Kontaktaufnahme für Kunden, darunter eine Direktmarketing-Datei."
+  },
+  "dataCategories": [
+    "address",
+    "interests"
+  ],
+  "removal": {
+    "email": "ukconsumerservices@acxiom.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Consumer Services Department, Acxiom Limited, Bankside 3, 90-100 Southwark St, London, SE1 0SW, United Kingdom",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The UK privacy policy names the Consumer Services Department as the contact for individuals, by email or post. It says insight data is held in aggregated form, while contact data feeds a direct marketing file. It does not describe an opt-out form, identity checks or a suppression file.",
+      "de": "Die britische Datenschutzerklärung nennt die Verbraucherserviceabteilung als Kontakt für Betroffene, per E-Mail oder Post. Analysedaten werden laut Erklärung aggregiert gehalten, Kontaktdaten fließen in eine Direktmarketing-Datei. Ein Widerspruchsformular, Identitätsprüfungen oder eine Sperrdatei werden nicht beschrieben."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.acxiom.com/privacy/uk-privacy-policy/",
+      "evidence": "by emailing us at ukconsumerservices@acxiom.com",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.acxiom.com/privacy/uk-privacy-policy/",
+      "evidence": "Our company is Acxiom Limited. Our registered office is Bankside 3, 90-100 Southwark St, London, England, SE1 0SW and company registered number is 1182318.",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.acxiom.com/privacy/uk-privacy-policy/",
+      "evidence": "Acxiom holds data such as addresses, lifestyle and demographic data.",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.acxiom.com/privacy/uk-privacy-policy/",
+      "evidence": "demographics such as age and income, hobbies and interests",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.acxiom.com/privacy/uk-privacy-policy/",
+      "evidence": "We use this data to create solutions to be used for insight, recognition and contact purposes.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.acxiom.com/privacy/uk-privacy-policy/",
+      "evidence": "Contact: we use contact information from this data to create a direct marketing file.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.acxiom.com/privacy/uk-privacy-policy/",
+      "evidence": "such as the open electoral register and register of company directors",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

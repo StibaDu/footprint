@@ -1,0 +1,105 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "global-database",
+  "name": "Global Database",
+  "legalName": "GLOBAL DATA INTELLIGENCE Ltd",
+  "website": "https://www.globaldatabase.com",
+  "categories": [
+    "b2b-contacts",
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "GB",
+    "EU"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Global Database is a UK company that provides company and business contact data. It processes names, email addresses, phone numbers, employers and positions of professionals collected from public sources such as websites and government records and from third party data providers, and shares the data with its customers.",
+    "de": "Global Database ist ein britisches Unternehmen, das Firmen- und Geschäftskontaktdaten anbietet. Es verarbeitet Namen, E-Mail-Adressen, Telefonnummern, Arbeitgeber und Positionen von Berufstätigen aus öffentlichen Quellen wie Websites und Behördenregistern sowie von Drittanbietern und gibt die Daten an seine Kunden weiter."
+  },
+  "dataCategories": [
+    "name",
+    "email",
+    "phone",
+    "employer",
+    "jobTitle"
+  ],
+  "removal": {
+    "email": "privacy@globaldatabase.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": null,
+    "identifiers": [
+      "name",
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Customers who received the data become controllers themselves, so a deletion at Global Database does not remove copies already delivered to them.",
+      "de": "Kunden, die die Daten erhalten haben, werden selbst Verantwortliche, daher entfernt eine Löschung bei Global Database keine bereits ausgelieferten Kopien."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.globaldatabase.com/privacy-policy",
+      "evidence": "To exercise these rights please contact us at privacy@globaldatabase.com.",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.globaldatabase.com/privacy-policy",
+      "evidence": "GLOBAL DATA INTELLIGENCE Ltd is a personal data controller. We process the following types of personal data from you: Name, surname, Email, Career, Company, Position, Phone",
+      "supports": [
+        "dataCategories",
+        "identifiers",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.globaldatabase.com/privacy-policy",
+      "evidence": "Collection of data from public data sources such as websites and government records",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.globaldatabase.com/privacy-policy",
+      "evidence": "They are data controllers of your personal data, and they must provide you with a detailed notification",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.globaldatabase.com/privacy-policy",
+      "evidence": "GLOBAL DATA INTELLIGENCE Ltd is a limited company registered in the United Kingdom.",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

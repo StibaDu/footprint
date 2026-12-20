@@ -1,0 +1,146 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "zlatestranky-cz",
+  "name": "Zlaté stránky",
+  "legalName": "MEDIATEL CZ, s.r.o.",
+  "website": "https://www.zlatestranky.cz",
+  "categories": [
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "CZ"
+  ],
+  "headquarters": "CZ",
+  "summary": {
+    "en": "Zlaté stránky is a Czech catalogue of firms with about 823,000 business contacts, run by MEDIATEL CZ. MEDIATEL processes names, email addresses, phone numbers and postal addresses and says it also obtains personal data from public sources such as lists and registers.",
+    "de": "Zlaté stránky ist ein tschechischer Firmenkatalog mit rund 823.000 Firmenkontakten, betrieben von MEDIATEL CZ. MEDIATEL verarbeitet Namen, E-Mail-Adressen, Telefonnummern und Postanschriften und bezieht nach eigenen Angaben personenbezogene Daten auch aus öffentlichen Quellen wie Verzeichnissen und Registern."
+  },
+  "dataCategories": [
+    "name",
+    "email",
+    "phone",
+    "address"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "cs"
+    ],
+    "formUrl": null,
+    "postal": "MEDIATEL CZ, s.r.o., Bohdalecká 1490/25, 101 00 Praha 10, Czech Republic",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "phone",
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy section gives a malformed e-mail address for rights requests ('oou@MEDIATEL CZ.cz'), so only a written request to the registered office, or a visit in person, could be confirmed as a route.",
+      "de": "Der Datenschutzabschnitt nennt für Betroffenenanträge eine fehlerhafte E-Mail-Adresse ('oou@MEDIATEL CZ.cz'), bestätigt werden konnten daher nur ein schriftlicher Antrag an den Firmensitz oder ein persönlicher Besuch."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.zlatestranky.cz/",
+      "evidence": "823 315 kontaktů na firmy",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zlatestranky.cz/",
+      "evidence": "© 2026 MEDIATEL CZ, s.r.o.,",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mediatel.cz/o-nas/obchodni-podminky/",
+      "evidence": "Správcem Vašich osobních údajů je obchodní společnost MEDIATEL CZ, s.r.o., se sídlem Bohdalecká 1490/25, 101 00 Praha 10",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mediatel.cz/o-nas/obchodni-podminky/",
+      "evidence": "Osobní údaje získáváme také z veřejných zdrojů (např. seznamy a rejstříky",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mediatel.cz/o-nas/obchodni-podminky/",
+      "evidence": "jméno a příjmení",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mediatel.cz/o-nas/obchodni-podminky/",
+      "evidence": "e-mailová adresa",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mediatel.cz/o-nas/obchodni-podminky/",
+      "evidence": "telefonní číslo",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mediatel.cz/o-nas/obchodni-podminky/",
+      "evidence": "poštovní adresa",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mediatel.cz/o-nas/obchodni-podminky/",
+      "evidence": "Svá práva uvedená níže můžete uplatnit (i) osobně v našem sídle, (ii) elektronicky na adrese",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mediatel.cz/o-nas/obchodni-podminky/",
+      "evidence": "oou@MEDIATEL CZ.cz nebo zasláním písemné žádosti na adresu našeho sídla.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

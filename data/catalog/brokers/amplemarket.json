@@ -1,0 +1,139 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "amplemarket",
+  "name": "Amplemarket",
+  "legalName": null,
+  "website": "https://www.amplemarket.com",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": null,
+  "summary": {
+    "en": "Amplemarket is a sales platform that licenses business contact information it did not collect directly from individuals, such as names, email and postal addresses, employment history, roles and titles, drawn from public sources, customers, data resellers and inference.",
+    "de": "Amplemarket ist eine Vertriebsplattform, die geschäftliche Kontaktdaten lizenziert, die sie nicht direkt bei den Personen erhoben hat, etwa Namen, E-Mail- und Postanschriften, beruflichen Werdegang, Funktionen und Titel aus öffentlichen Quellen, von Kunden, von Datenhändlern und aus Ableitungen."
+  },
+  "dataCategories": [
+    "name",
+    "email",
+    "address",
+    "jobTitle",
+    "employer",
+    "location"
+  ],
+  "removal": {
+    "email": "privacy@amplemarket.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://portal.usepylon.com/amplemarket/forms/privacy-request-form",
+    "postal": null,
+    "identifiers": [
+      "name",
+      "workEmail"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The European GDPR page invites people whose publicly available data may be in the contact database to email privacy@amplemarket.com; Amplemarket says whether it processes their data, names the controllers to contact and can ask those controllers for authorisation to edit or delete the data directly. The data broker notice routes requests through a Privacy Center form, may ask for information to verify identity, and asks agents to email a copy of the consumer's signed authorisation.",
+      "de": "Die europäische DSGVO-Seite lädt Personen, deren öffentlich zugängliche Daten in der Kontaktdatenbank sein könnten, zu einer E-Mail an privacy@amplemarket.com ein; Amplemarket teilt mit, ob es ihre Daten verarbeitet, nennt die zuständigen Verantwortlichen und kann diese um die Erlaubnis bitten, die Daten direkt zu ändern oder zu löschen. Der Data-Broker-Hinweis leitet Anfragen über ein Formular im Privacy Center, kann Angaben zur Identitätsprüfung verlangen und verlangt von Bevollmächtigten eine Kopie der unterschriebenen Vollmacht per E-Mail."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.amplemarket.com/legal/gdpr",
+      "evidence": "Feel free to email us at privacy@amplemarket.com.",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.amplemarket.com/legal/gdpr",
+      "evidence": "request authorization to take those actions directly for you",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.amplemarket.com/legal/data-broker-privacy-notice",
+      "evidence": "Amplemarket sells or rather ‘licenses’ personal information that we did not directly collect from individuals.",
+      "supports": [
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.amplemarket.com/legal/data-broker-privacy-notice",
+      "evidence": "Directly identifiable information such as name, postal address, email address ... Previous, prospective and current employment information including roles and titles",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.amplemarket.com/legal/data-broker-privacy-notice",
+      "evidence": "including those whose residence is in the United Kingdom or European Union.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.amplemarket.com/legal/data-broker-privacy-notice",
+      "evidence": "California residents may view metrics for California Consumer Privacy Act",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.amplemarket.com/legal/data-broker-privacy-notice",
+      "evidence": "you may do so by visiting our Privacy Center by clicking here.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.amplemarket.com/legal/data-broker-privacy-notice",
+      "evidence": "be prepared to provide information that will help us verify your identity",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.amplemarket.com/legal/data-broker-privacy-notice",
+      "evidence": "you must email us a copy of the authorization signed by the consumer",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

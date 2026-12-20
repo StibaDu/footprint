@@ -1,0 +1,154 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "applovin-eu",
+  "name": "AppLovin",
+  "legalName": "AppLovin Corporation",
+  "website": "https://www.applovin.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "CH"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "AppLovin runs advertising services that place ads in mobile apps and other media. It collects advertising IDs, IP addresses, device and app information and event data about people's interactions with apps and websites, which can be used for interest based advertising.",
+    "de": "AppLovin betreibt Werbedienste, die Anzeigen in mobilen Apps und anderen Medien ausspielen. Dafür erhebt AppLovin Werbe-IDs, IP-Adressen, Geräte- und App-Informationen sowie Ereignisdaten zu Interaktionen mit Apps und Websites, die für interessenbasierte Werbung genutzt werden können."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "interests"
+  ],
+  "removal": {
+    "email": "dataprotection@applovin.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://applovin.com/en/privacy-data-request",
+    "postal": "AppLovin Corporation, Attn: Data Protection, 1100 Page Mill Road, Palo Alto, CA 94304, USA",
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [
+      "email"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Data collected from a device is linked to its advertising ID, so a request should include it; data linked to an email address needs a valid email address. AppLovin's advertising partners are independent controllers of the data they receive. The policy names Prighter Group as EU and UK representative. After resetting the advertising ID, choices may have to be made again.",
+      "de": "Von einem Gerät erhobene Daten hängen an dessen Werbe-ID, eine Anfrage sollte sie daher enthalten, für Daten zu einer E-Mail-Adresse ist eine gültige E-Mail-Adresse nötig. Die Werbepartner von AppLovin sind für die Daten, die sie erhalten, selbst verantwortlich. Die Richtlinie nennt Prighter Group als Vertreter in der EU und im Vereinigten Königreich. Nach dem Zurücksetzen der Werbe-ID müssen Einstellungen eventuell neu getroffen werden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://legal.applovin.com/privacy/",
+      "evidence": "AppLovin Corporation (“AppLovin,” “we,” “us,” or “our”)",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.applovin.com/privacy/",
+      "evidence": "If you are located in the European Union, United Kingdom, or Switzerland, the following additional provisions apply to you.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.applovin.com/privacy/",
+      "evidence": "Advertising IDs (IDFA/GAID/Amazon Advertising ID); IP Address; Device make, model, hardware, and operating system;",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.applovin.com/privacy/",
+      "evidence": "selected events on an app or website (such as pages you view or purchases you make) can be stored and used",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.applovin.com/privacy/",
+      "evidence": "AppLovin’s Privacy Rights Request Portal available at https://applovin.com/en/privacy-data-request",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.applovin.com/privacy/",
+      "evidence": "You can also contact us or our Data Protection Officer via email at",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.datarequests.org/company/applovin/",
+      "evidence": "AppLovin Corporation / Attn: Data Protection / 1100 Page Mill Road / Palo Alto CA 94304 / United States of America ... dataprotection@applovin.com",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.applovin.com/privacy/",
+      "evidence": "you may appoint an authorized agent to exercise any rights that you may have on your behalf. ... we will need written documentation demonstrating the authorized agent’s authority",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.applovin.com/privacy/",
+      "evidence": "you will need to verify your identity directly with us before we can process any requests.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.applovin.com/privacy/",
+      "evidence": "To access or delete the data collected by AppLovin from your device linked to your advertising identifier",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.applovin.com/privacy/",
+      "evidence": "We have appointed Prighter Group as our privacy representatives in the EU and UK.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,121 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "infoempresa-es",
+  "name": "Infoempresa",
+  "legalName": "INFOEMPRESA EUROPA S.L.",
+  "website": "https://www.infoempresa.com",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "ES"
+  ],
+  "headquarters": "ES",
+  "summary": {
+    "en": "Infoempresa processes names, business addresses and phone numbers of persons linked to companies, including Spanish executives, taken from official bulletins and other publicly accessible sources, to report on companies and their managers.",
+    "de": "Infoempresa verarbeitet Namen, geschäftliche Adressen und Telefonnummern von Personen mit Unternehmensbezug, darunter spanische Führungskräfte, aus amtlichen Bekanntmachungen und anderen öffentlich zugänglichen Quellen, um über Unternehmen und ihre Leitung zu informieren."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "privacy@infoempresa.com",
+    "emailLanguages": [
+      "es"
+    ],
+    "formUrl": null,
+    "postal": "INFOEMPRESA EUROPA S.L., a la atención del Delegado de Protección de Datos, Paseo de la Castellana 95, 28046 Madrid",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Rights requests go by email to privacy@infoempresa.com with the reference \"Protección de Datos\", or by letter to the data protection officer, and must include a copy of an identity document. The policy lists access, rectification, erasure, objection, restriction and portability. It was last updated on 8 June 2018.",
+      "de": "Anträge gehen per E-Mail an privacy@infoempresa.com mit dem Betreff \"Protección de Datos\" oder per Brief an den Datenschutzbeauftragten und müssen eine Kopie eines Ausweisdokuments enthalten. Die Erklärung nennt Auskunft, Berichtigung, Löschung, Widerspruch, Einschränkung und Datenübertragbarkeit. Sie wurde zuletzt am 8. Juni 2018 aktualisiert."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.infoempresa.com/es-es/es/privacidad",
+      "evidence": "por medio de un correo electrónico a la dirección privacy@infoempresa.com con la Referencia \"Protección de Datos\"",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.infoempresa.com/es-es/es/privacidad",
+      "evidence": "adjuntando fotocopia de su documento de identidad, en cualquier momento y de manera gratuita",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.infoempresa.com/es-es/es/privacidad",
+      "evidence": "a la atención del \"Delegado de Protección de Datos\"",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.infoempresa.com/es-es/es/privacidad",
+      "evidence": "Paseo de la Castellana 95, 28046, Madrid",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.infoempresa.com/es-es/es/privacidad",
+      "evidence": "Datos identificativos, como nombre y apellidos, dirección, teléfono asociados a su actividad empresarial.",
+      "supports": [
+        "dataCategories",
+        "identifiers",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.infoempresa.com/es-es/es/privacidad",
+      "evidence": "informar del posicionamiento de Directivos españoles",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.infoempresa.com/es-es/es/privacidad",
+      "evidence": "Boletines y tablones oficiales publicados por las diferentes administraciones públicas",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

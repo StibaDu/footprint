@@ -1,0 +1,99 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "company-check-uk",
+  "name": "Company Check",
+  "legalName": "Company Check Ltd",
+  "website": "https://companycheck.co.uk",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Company Check provides information on UK companies and their directors that it takes from publicly available Companies House data.",
+    "de": "Company Check stellt Informationen über britische Unternehmen und ihre Direktoren bereit, die aus öffentlich verfügbaren Daten des Companies House stammen."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "dpo@companycheck.co.uk",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://help.companycheck.co.uk/support/tickets/new",
+    "postal": "Company Check Ltd, Caspian Point One, Pierhead Street, Cardiff, CF10 4DQ, United Kingdom",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Company Check says its director data is public Companies House data and points to data protection exemptions for publicly available data, so it may refuse erasure of register details. Its help centre takes data protection inquiries through a ticket form, and its transparency statement names a DPO email. Data on the official register itself must be changed at Companies House.",
+      "de": "Company Check gibt an, dass seine Direktorendaten öffentliche Daten des Companies House sind, und verweist auf Datenschutzausnahmen für öffentlich verfügbare Daten, eine Löschung von Registerangaben kann also abgelehnt werden. Das Hilfecenter nimmt Datenschutzanfragen über ein Ticketformular an, die Transparenzerklärung nennt eine E-Mail-Adresse des Datenschutzbeauftragten. Angaben im amtlichen Register selbst müssen beim Companies House geändert werden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://companycheck.co.uk/cookies",
+      "evidence": "Company Check Ltd can be contacted at: Company Check Ltd, E-Mail: dpo@companycheck.co.uk, Website: https://companycheck.co.uk",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://help.companycheck.co.uk/support/solutions/articles/7000075828-how-about-data-protection-",
+      "evidence": "the information Company Check Ltd provides is publicly available data from Companies House",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://help.companycheck.co.uk/support/solutions/articles/7000075828-how-about-data-protection-",
+      "evidence": "Although Company and Director data is not subject to the Data Protection Act",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://help.companycheck.co.uk/support/solutions/articles/7000075902-transparency-notice-for-business-information-data-",
+      "evidence": "Company Check Ltd Caspian Point One, Pierhead Street, Cardiff, CF10 4DQ. Contact: submit a ticket",
+      "supports": [
+        "postal",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://help.companycheck.co.uk/support/solutions/articles/7000075902-transparency-notice-for-business-information-data-",
+      "evidence": "Please direct any inquiries for information about the data we store about you",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

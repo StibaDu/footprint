@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "rekvizitai-lt",
+  "name": "Rekvizitai.lt",
+  "legalName": "UAB Verslo žinios",
+  "website": "https://rekvizitai.vz.lt",
+  "categories": [
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "LT"
+  ],
+  "headquarters": "LT",
+  "summary": {
+    "en": "Rekvizitai.lt, published by UAB Verslo žinios, is a Lithuanian company directory with company data. According to the earlier research it shows names, business contact details and positions of people linked to companies.",
+    "de": "Rekvizitai.lt, herausgegeben von der UAB Verslo žinios, ist ein litauisches Unternehmensverzeichnis mit Firmendaten. Laut der früheren Recherche zeigt es Namen, berufliche Kontaktdaten und Funktionen von Personen mit Unternehmensbezug."
+  },
+  "dataCategories": [
+    "name",
+    "phone",
+    "workEmail",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "lt",
+      "en"
+    ],
+    "formUrl": "https://rekvizitai.vz.lt/kontaktai/",
+    "postal": null,
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Not re-verified on 2026-12-06: robots.txt of rekvizitai.vz.lt blocks ClaudeBot and anthropic-ai from the whole site, and the search index does not expose vz.lt pages. Facts from the earlier research are kept: the privacy policy asks for a signed request with the name and a reply contact, plus the representative's details and the power of attorney or a copy if a representative acts; the contact form route and a certified copy of an identity document for postal requests are described there. No privacy email was found.",
+      "de": "Am 2026-12-06 nicht erneut geprüft: Die robots.txt von rekvizitai.vz.lt sperrt ClaudeBot und anthropic-ai für die gesamte Website, und der Suchindex liefert keine vz.lt-Seiten. Die Fakten der früheren Recherche bleiben: Die Datenschutzrichtlinie verlangt einen unterschriebenen Antrag mit Namen und Antwortkontakt, bei Vertretung zusätzlich die Angaben des Vertreters und die Vollmacht oder eine Kopie; dort sind auch der Weg über das Kontaktformular und eine beglaubigte Ausweiskopie für Anträge per Post beschrieben. Eine Datenschutz-E-Mail-Adresse wurde nicht gefunden."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://rekvizitai.vz.lt/robots.txt",
+      "evidence": "UAB \"Verslo žinios\", in respect of its rights under the Copyright Law, reserves all rights to reproduce and extract, for text and data mining purposes, the content of this website, including its databases",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://rekvizitai.vz.lt/privatumo-politika/",
+      "evidence": "Not re-read: robots.txt disallows ClaudeBot and anthropic-ai for /, and search returns no vz.lt snippets; prototype facts kept",
+      "supports": [
+        "agents",
+        "identityCheck",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://rekvizitai.vz.lt/kontaktai/",
+      "evidence": "Not re-read: robots.txt disallows ClaudeBot and anthropic-ai for /; prototype form route kept",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "unverified"
+}

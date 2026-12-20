@@ -1,0 +1,119 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "bizzy-be",
+  "name": "Bizzy",
+  "legalName": "Bizzy AI BV",
+  "website": "https://bizzy.ai",
+  "categories": [
+    "b2b-contacts",
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "BE",
+    "NL"
+  ],
+  "headquarters": "BE",
+  "summary": {
+    "en": "Bizzy AI BV in Ghent offers a platform that identifies relevant companies and decision makers and provides professional contact details, using data from official registers, government publications and professional websites.",
+    "de": "Die Bizzy AI BV in Gent bietet eine Plattform, die relevante Unternehmen und Entscheidungsträger identifiziert und berufliche Kontaktdaten bereitstellt, gestützt auf amtliche Register, Behördenveröffentlichungen und berufliche Websites."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "employer",
+    "workEmail",
+    "phone"
+  ],
+  "removal": {
+    "email": "privacy@bizzy.ai",
+    "emailLanguages": [
+      "nl",
+      "fr",
+      "en"
+    ],
+    "formUrl": "https://form.bizzy.ai/report-an-issue",
+    "postal": "Bizzy AI BV, Dok-Noord 5A, 9000 Ghent, Belgium",
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "The GDPR page tells listed persons to email privacy@bizzy.ai and links a 'Remove your data' form; the general privacy statement routes requests to legal@bizzy.org or post and asks for a copy of the front of an ID card or another identifying document. Bizzy says it respects opt-out and objection requests across the platform through a blocklist, with Do Not Call checks in the Netherlands and Belgium. Data not collected from the person is described in a Data Collection Statement available on request.",
+      "de": "Die DSGVO-Seite verweist gelistete Personen an privacy@bizzy.ai und verlinkt ein Formular 'Remove your data'; die allgemeine Datenschutzerklärung leitet Anfragen an legal@bizzy.org oder per Post und verlangt eine Kopie der Ausweisvorderseite oder ein anderes Identifikationsdokument. Bizzy berücksichtigt nach eigenen Angaben Opt-out und Widersprüche plattformweit über eine Sperrliste, mit Abgleich gegen Do-Not-Call-Listen in den Niederlanden und Belgien. Daten, die nicht bei der Person erhoben wurden, beschreibt ein Data Collection Statement, das auf Anfrage erhältlich ist."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://bizzy.ai/legal/privacy-statement",
+      "evidence": "Bizzy AI BV, with its registered office at Dok-Noord 5A, 9000 Ghent, Belgium, with company/VAT number BE 0770.493.071",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bizzy.ai/gdpr",
+      "evidence": "How to exercise your rights: Email us at privacy@bizzy.ai and we’ll respond without undue delay.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bizzy.ai/gdpr",
+      "evidence": "Data comes from official registers, government publications, and professional sites. ... Identifying relevant accounts and decision-makers ... Providing professional contact details",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bizzy.ai/gdpr",
+      "evidence": "Comprehensive blocklist ... We respect opt-out and objection requests across the platform (Do Not Call cross-checking available where required by law, such as in the Netherlands and Belgium).",
+      "supports": [
+        "suppressionList",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bizzy.ai/gdpr",
+      "evidence": "Remove your data [footer link to https://form.bizzy.ai/report-an-issue]",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bizzy.ai/legal/privacy-statement",
+      "evidence": "Identification data: E.g., name, job title and employer information for company representatives included in our professional database ... Business contact information (such as e-mail address and phone number);",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bizzy.ai/legal/privacy-statement",
+      "evidence": "You can exercise your rights by contacting us, either by email at legal@bizzy.org or by regular post at Dok-Noord 5A, 9000 Ghent, Belgium, provided you include a copy of the front of your ID card or another document that can be used to identify you.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

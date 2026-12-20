@@ -1,0 +1,103 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "ote-11888-gr",
+  "name": "11888",
+  "legalName": "ΟΡΓΑΝΙΣΜΟΣ ΤΗΛΕΠΙΚΟΙΝΩΝΙΩΝ ΕΛΛΑΔΟΣ Α.Ε.",
+  "website": "https://www.11888.gr",
+  "categories": [
+    "phone-directory",
+    "people-search",
+    "company-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "GR"
+  ],
+  "headquarters": "GR",
+  "summary": {
+    "en": "OTE, the Greek telecommunications operator, runs 11888.gr with a white pages search for private individuals by name and area and a directory of businesses. For published lines the search shows the holder's phone number and address.",
+    "de": "OTE, der griechische Telekommunikationsanbieter, betreibt 11888.gr mit einer Suche nach Privatpersonen über Name und Ort und einem Unternehmensverzeichnis. Zu veröffentlichten Anschlüssen zeigt die Suche Telefonnummer und Anschrift des Inhabers."
+  },
+  "dataCategories": [
+    "name",
+    "phone",
+    "address"
+  ],
+  "removal": {
+    "email": "customerprivacy@telekom.gr",
+    "emailLanguages": [
+      "el"
+    ],
+    "formUrl": null,
+    "postal": "Εξυπηρέτηση Πελατών Telekom, Λ. Κηφισίας 99, 15124 Μαρούσι, Greece",
+    "identifiers": [
+      "name",
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Rights requests go to customerprivacy@telekom.gr, by fax or by post to Telekom customer service in Marousi, and must include a copy of the person's identity card, their full name and the number of their fixed or mobile line. Because an ID copy is always required, the request has to be prepared together with the person. The notice does not say whether representatives may act. The 11888.gr privacy notice was last updated on 10 April 2025.",
+      "de": "Anträge gehen an customerprivacy@telekom.gr, per Fax oder per Post an den Telekom-Kundenservice in Marousi und müssen eine Kopie des Personalausweises, den vollständigen Namen und die Nummer des eigenen Festnetz- oder Mobilanschlusses enthalten. Da immer eine Ausweiskopie verlangt wird, muss der Antrag gemeinsam mit der Person vorbereitet werden. Ob Vertreter handeln dürfen, sagt die Erklärung nicht. Die Datenschutzerklärung von 11888.gr wurde zuletzt am 10. April 2025 aktualisiert."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.11888.gr/terms_of_use/privacy/",
+      "evidence": "Για την άσκηση των δικαιωμάτων σας, μπορείτε να στείλετε e-mail στο customerprivacy@Telekom.gr ή fax στο 2102511888",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.11888.gr/terms_of_use/privacy/",
+      "evidence": "συνοδευόμενα από αντίγραφο της ταυτότητάς σας και αναφέροντας το ονοματεπώνυμό σας",
+      "supports": [
+        "identityCheck",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.11888.gr/terms_of_use/privacy/",
+      "evidence": "Εξυπηρέτηση Πελατών Telekom, Λ. Κηφισίας 99, 15124, Μαρούσι.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.11888.gr/terms_of_use/privacy/",
+      "evidence": "Τελευταία Ενημέρωηση: 10/04/2025",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.11888.gr/white-pages/",
+      "evidence": "Ονομαστικός Κατάλογος",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

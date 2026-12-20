@@ -1,0 +1,126 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "openx-eu",
+  "name": "OpenX",
+  "legalName": "OpenX Poland Sp. z o.o.",
+  "website": "https://www.openx.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "OpenX operates an advertising exchange. It processes online identifiers such as IP addresses, cookie IDs, mobile advertising IDs and hashed email addresses together with browsing history, non precise location and inferred interests.",
+    "de": "OpenX betreibt eine Werbebörse. Dabei verarbeitet OpenX Online-Kennungen wie IP-Adressen, Cookie-IDs, mobile Werbe-IDs und gehashte E-Mail-Adressen zusammen mit dem Surfverlauf, ungefähren Standortdaten und abgeleiteten Interessen."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "email",
+    "location",
+    "interests"
+  ],
+  "removal": {
+    "email": "dpo@openx.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.requesteasy.com/611c-1551",
+    "postal": "OpenX Poland Sp. z o.o., Aleja 29 Listopada 20, 31-401 Krakow, Poland",
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "OpenX Poland is the controller for people in the UK and the EEA. Most data is linked only to online identifiers, so a request should include the cookie ID or mobile advertising ID; mobile and connected TV opt-outs require the device ID. Browser opt-outs only apply to the browser used and must be repeated after clearing cookies.",
+      "de": "OpenX Poland ist für Personen im Vereinigten Königreich und im EWR verantwortlich. Die meisten Daten sind nur mit Online-Kennungen verknüpft, eine Anfrage sollte daher die Cookie-ID oder die mobile Werbe-ID enthalten, für Opt-outs auf Mobilgeräten und Smart-TVs ist die Geräte-ID nötig. Browser-Opt-outs gelten nur für den jeweiligen Browser und müssen nach dem Löschen von Cookies wiederholt werden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.openx.com/privacy-center/ad-exchange-privacy-policy/",
+      "evidence": "If you are a UK- or EEA-based individual, the data controller for your personal data is OpenX Poland Sp. z o.o.",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.openx.com/privacy-center/ad-exchange-privacy-policy/",
+      "evidence": "Aleja 29 Listopada 20 ... 31-401 Krakow ... Poland",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.openx.com/privacy-center/ad-exchange-privacy-policy/",
+      "evidence": "your IP address, cookie ID, mobile advertising ID, connected television ID, hashed email address ... such as your browsing history and online behavior",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.openx.com/privacy-center/ad-exchange-privacy-policy/",
+      "evidence": "non-precise location, such as your country, region, metro, zip or postal code ... likelihood to be interested in buying a particular product",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.openx.com/privacy-center/ad-exchange-privacy-policy/",
+      "evidence": "contact our data protection officer at dpo@openx.com or by calling us at (855) 231-3834.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.openx.com/privacy-center/ad-exchange-privacy-policy/",
+      "evidence": "https://www.requesteasy.com/611c-1551",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.openx.com/privacy-center/ad-exchange-privacy-policy/",
+      "evidence": "you may designate an authorized agent to make a data subject request on your behalf. ... written permission to your agent to make the request for you.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.openx.com/privacy-center/ad-exchange-privacy-policy/",
+      "evidence": "to verify your identity or understand the scope of your request. ... your online identifier (e.g. your cookie or mobile advertising ID) and your state of residence.",
+      "supports": [
+        "identityCheck",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

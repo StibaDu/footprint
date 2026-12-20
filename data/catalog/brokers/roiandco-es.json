@@ -1,0 +1,118 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "roiandco-es",
+  "name": "ROI&CO",
+  "legalName": "ROIANDCO CONSULTING, S.L.",
+  "website": "https://www.roiandco.com",
+  "categories": [
+    "marketing-lists"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "ES"
+  ],
+  "headquarters": "ES",
+  "summary": {
+    "en": "ROI&CO is a lead generation agency in Barcelona and Madrid that collects contact data through its campaigns and delivers leads to client companies. Its privacy policy says the data may be passed to third parties for commercial messages from sectors such as finance, consumer goods, telecoms, energy and education.",
+    "de": "ROI&CO ist eine Agentur für Leadgenerierung in Barcelona und Madrid, die über Kampagnen Kontaktdaten sammelt und Leads an Kundenunternehmen liefert. Laut Datenschutzerklärung können die Daten für Werbung von Firmen etwa aus Finanzen, Konsumgütern, Telekommunikation, Energie und Bildung an Dritte weitergegeben werden."
+  },
+  "dataCategories": [
+    "name",
+    "email",
+    "phone"
+  ],
+  "removal": {
+    "email": "lopd@roiandco.com",
+    "emailLanguages": [
+      "es"
+    ],
+    "formUrl": null,
+    "postal": "ROIANDCO Consulting, S.L., Calle Bruc 21, 3º 3ª, 08010 Barcelona, Spain",
+    "identifiers": [
+      "email",
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The request should state its reason and include the person's first and last name. The data protection officer is dpo@roiandco.com. Companies that already received the data need their own request.",
+      "de": "Der Antrag soll den Grund nennen und Vor- und Nachnamen enthalten. Der Datenschutzbeauftragte ist unter dpo@roiandco.com erreichbar. Firmen, die die Daten bereits erhalten haben, brauchen einen eigenen Antrag."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.roiandco.com/politica-privacidad/",
+      "evidence": "El Usuario puede ejercer todos estos derechos en la siguiente dirección de email lopd@roiandco.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.roiandco.com/politica-privacidad/",
+      "evidence": "se informa al Usuario de que sus datos podrán ser cedidos o compartidos con terceros",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.roiandco.com/politica-privacidad/",
+      "evidence": "Datos de identificación: nombre y apellidos. Datos de contacto: email, teléfono de contacto.",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.roiandco.com/politica-privacidad/",
+      "evidence": "ROIANDCO CONSULTING, S.L. (en adelante, “ROIANDCO”), con CIF B66692377",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.roiandco.com/politica-privacidad/",
+      "evidence": "mediante carta dirigida a Calle Bruc c 21, 3º-3ª, 08010, Barcelona",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.roiandco.com/",
+      "evidence": "Generamos leads cualificados y fidelización para tu negocio con marketing performance.",
+      "supports": [
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.aepd.es/documento/e-06593-2019.pdf",
+      "evidence": "el reclamante interpone reclamación contra ROIANDCO CONSULTING, ya que vio una promoción para un sorteo, procedió a registrarme",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

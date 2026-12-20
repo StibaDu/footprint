@@ -1,0 +1,135 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "data-axle",
+  "name": "Data Axle",
+  "legalName": "Data Axle, Inc.",
+  "website": "https://www.data-axle.com",
+  "categories": [
+    "address-trading",
+    "marketing-lists"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "US"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Data Axle, formerly Infogroup, compiles consumer and business data, including a consumer marketing database and consumer purchase data, and supplies it to clients for marketing and market intelligence.",
+    "de": "Data Axle, früher Infogroup, sammelt Verbraucher- und Unternehmensdaten, darunter eine Verbraucher-Marketingdatenbank und Kaufdaten von Verbrauchern, und liefert sie Kunden für Marketing und Marktanalysen."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "email",
+    "phone",
+    "purchaseData"
+  ],
+  "removal": {
+    "email": "privacyteam@data-axle.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.data-axle.com/privacy-rights-request-authorized-agent/",
+    "postal": "Data Axle Inc., Chief Privacy Officer, 2451 W Grapevine Mills Cir #538, Grapevine, TX 76051, United States",
+    "identifiers": [
+      "name",
+      "address",
+      "email",
+      "phone"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "The privacy policy routes requests to the Consumer Privacy Rights Request form (https://www.data-axle.com/privacy-rights-request/) and a separate Authorized Agent form, where the agent uploads an authorization form and attests that the consumer authorized the request; access, deletion, correction and opt-out of sale or sharing are offered. Data Axle's California data broker registration names privacyteam@data-axle.com for CCPA requests. To locate and suppress records Data Axle asks for first and last name, email, address and phone number, and it may ask for government identification. Agents with more than 100 requests at once should contact Data Axle directly. The opt-out does not cover other companies' databases or customer databases that Data Axle only analyzes or cleans.",
+      "de": "Die Datenschutzerklärung leitet Anträge an das Formular Consumer Privacy Rights Request (https://www.data-axle.com/privacy-rights-request/) und an ein eigenes Formular für Bevollmächtigte, in dem die vertretende Stelle ein Vollmachtsformular hochlädt und versichert, dass die Person den Antrag genehmigt hat; angeboten werden Auskunft, Löschung, Berichtigung und Widerspruch gegen Verkauf oder Weitergabe. Die kalifornische Datenhändler-Registrierung von Data Axle nennt privacyteam@data-axle.com für Anträge nach dem CCPA. Um Datensätze zu finden und zu sperren, verlangt Data Axle Vor- und Nachname, E-Mail-Adresse, Anschrift und Telefonnummer und kann einen amtlichen Ausweis anfordern. Wer mehr als 100 Anträge auf einmal einreicht, soll Data Axle direkt kontaktieren. Das Opt-out erfasst keine Datenbanken anderer Unternehmen und keine Kundendatenbanken, die Data Axle nur analysiert oder bereinigt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://oag.ca.gov/node/562105",
+      "evidence": "Data Broker Name: Data Axle, Inc. f/k/a Infogroup Inc. Email Address (Accessible to the public): privacyteam [at] data-axle.com",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://oag.ca.gov/node/198125",
+      "evidence": "Individuals can opt out and make do-not-sell requests at the company's website, or email privacyteam@data-axle.com for any CCPA requests.",
+      "supports": [
+        "email",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.data-axle.com/privacy-policy/",
+      "evidence": "you opt out of this use of your personal information by submitting a request to Data Axle using our Consumer Privacy Rights Request form or Authorized Agent Privacy Rights Request form.",
+      "supports": [
+        "formUrl",
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.data-axle.com/privacy-policy/",
+      "evidence": "2451 W Grapevine Mills Cir #538 Grapevine, TX 76051",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.data-axle.com/privacy-rights-request-authorized-agent/",
+      "evidence": "the agent attests they are authorized by the consumer to submit the request on their behalf",
+      "supports": [
+        "agents",
+        "formUrl",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.data-axle.com/do-not-sell-my-data/",
+      "evidence": "first and last name, email, address, and phone number so Data Axle can locate and suppress records",
+      "supports": [
+        "identifiers",
+        "suppressionList",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://referencesolutions.data-axle.com/privacy-policy/",
+      "evidence": "will verify the consumer's identity before fulfilling a request, which may require government identification",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "unknown"
+    },
+    {
+      "url": "https://www.dataaxleusa.com/i",
+      "evidence": "suppresses records in its own consumer marketing database, but not databases belonging to other companies or proprietary customer databases where Data Axle provides analytics or hygiene services",
+      "supports": [
+        "summary",
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "unknown"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

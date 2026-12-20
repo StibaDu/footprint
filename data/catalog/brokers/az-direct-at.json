@@ -1,0 +1,108 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "az-direct-at",
+  "name": "AZ Direct Österreich",
+  "legalName": "AZ Direct Österreich GmbH",
+  "website": "https://at.az-direct.com",
+  "categories": [
+    "address-trading"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "AT"
+  ],
+  "headquarters": "AT",
+  "summary": {
+    "en": "AZ Direct Österreich is a Vienna address publisher that compiles names, postal addresses, titles and years of birth from partners' customer files, other market participants and its own research, and uses them for advertising by client companies.",
+    "de": "AZ Direct Österreich ist ein Wiener Adressverlag, der Namen, Postanschriften, Titel und Geburtsjahre aus Kundendateien von Vertragspartnern, von anderen Marktteilnehmern und aus eigener Recherche zusammenführt und für Werbung von Partnerunternehmen nutzt."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "birthDate"
+  ],
+  "removal": {
+    "email": "datenschutz@bertelsmann.at",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "AZ Direct Österreich GmbH, Datenschutzbeauftragter, Donau-City-Straße 6, 1220 Wien, Österreich",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "The data protection officer is reached at a bertelsmann.at address that also covers the address publishing business. AZ Direct checks identity by all reasonable means and deletes ID copies after the check; for access it asks for name, current address and addresses of the last two years. An advertising objection is kept permanently on an internal suppression list.",
+      "de": "Der Datenschutzbeauftragte ist über eine bertelsmann.at-Adresse erreichbar, die auch den Adressverlag abdeckt. AZ Direct prüft die Identität mit allen vertretbaren Mitteln und löscht Ausweiskopien nach der Prüfung; für eine Auskunft fragt der Anbieter nach Name, aktueller Anschrift und Voranschriften der letzten zwei Jahre. Ein Werbewiderspruch wird dauerhaft in einer internen Werbesperrliste gespeichert."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://at.az-direct.com/links/betroffenenrechte",
+      "evidence": "Unseren Datenschutzbeauftragten erreichen Sie unter der oben genannten Postadresse ... unter der E-Mail-Adresse: datenschutz(at)bertelsmann.at",
+      "supports": [
+        "exists",
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://at.az-direct.com/links/betroffenenrechte",
+      "evidence": "Ohne Klärung Ihrer Identität sind wir nicht in der Lage, Ihrem Betroffenenrecht zu entsprechen. ... Übersandte Kopien von Personalausweisen werden unmittelbar nach Feststellung Ihrer Identität wieder gelöscht.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://at.az-direct.com/links/datenschutz-adressverlag",
+      "evidence": "AZ Direct Österreich GmbH ... 1220 Wien, Donau-City Straße 6, Andromeda Tower ... Vorname, Nachname, Straße, Hausnummer, PLZ, Ort, Titel, Akademischer Grad, Geburtsjahr",
+      "supports": [
+        "postal",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://at.az-direct.com/links/datenschutz-adressverlag",
+      "evidence": "durch unsere Vertragspartner oder durch andere Marktteilnehmer, aus deren Kunden- und Interessentendateisystemen ... sohin insbesondere um Ihnen Werbung von namhaften Unternehmen (im Folgenden „Vertragspartner“) zukommen zu lassen",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://at.az-direct.com/links/datenschutz-adressverlag",
+      "evidence": "Um einen Missbrauch des Auskunftsrechts durch Dritte zu vermeiden, benötigen wir folgende Angaben: Name (ggf. Geburtsname), Vorname(n) ... Aktuelle Anschrift (Straße, Hausnummer, Postleitzahl und Ort)",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://at.az-direct.com/links/datenschutz-adressverlag",
+      "evidence": "Liegt uns Ihr Widerspruch vor, speichern wir Ihre Adresse in unserer Werbewiderspruchsliste",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

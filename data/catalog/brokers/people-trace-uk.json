@@ -1,0 +1,116 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "people-trace-uk",
+  "name": "People Trace UK",
+  "legalName": "People Trace UK Ltd",
+  "website": "https://www.peopletraceuk.com",
+  "categories": [
+    "people-search",
+    "background-check"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "People Trace UK is a UK people tracing site that publishes personal data from sources such as the open electoral register, directory enquiries, insolvency and county court judgment records, Land Registry, births, marriages and deaths, and company director data. It offers electoral roll, phone, address and date of birth searches.",
+    "de": "People Trace UK ist eine britische Personensuchseite, die personenbezogene Daten aus Quellen wie dem offenen Wählerverzeichnis, Telefonauskunft, Insolvenz- und Gerichtsurteilsregistern, Grundbuch, Geburts-, Heirats- und Sterberegistern sowie Geschäftsführerdaten veröffentlicht. Angeboten werden Suchen nach Wählerverzeichnis, Telefon, Adresse und Geburtsdatum."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "birthDate",
+    "companyRoles",
+    "creditData"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.peopletraceuk.com/RequestRecordRemoval.asp",
+    "postal": "People Trace UK Ltd, Office 1b Swann Business Centre, 4 Higher Swan Lane, Bolton, Lancashire, BL3 3AQ, United Kingdom",
+    "identifiers": [
+      "name",
+      "address",
+      "birthDate"
+    ],
+    "optionalIdentifiers": [
+      "email",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "People Trace UK publishes no email for privacy matters and says it can be contacted by post only. Its online removal form needs one submission per person and per address, and verified removals are completed within 5 working days.",
+      "de": "People Trace UK nennt keine E-Mail für Datenschutzanliegen und ist nach eigener Angabe nur per Post erreichbar. Das Online-Löschformular verlangt eine Einreichung pro Person und pro Adresse, verifizierte Löschungen werden innerhalb von 5 Werktagen erledigt."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.peopletraceuk.com/Privacy_Policy.asp",
+      "evidence": "can be contacted by post only at the following Address",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.peopletraceuk.com/Privacy_Policy.asp",
+      "evidence": "publishes Personal Data from the following source of data",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.peopletraceuk.com/Privacy_Policy.asp",
+      "evidence": "You have a right to request that we remove Your Personal Data from the Service",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.peopletraceuk.com/Privacy_Policy.asp",
+      "evidence": "We may require you to give reasonable proof of your identity before acting on any such requests.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.peopletraceuk.com/RequestRecordRemoval.asp",
+      "evidence": "Record removals for an identified and verified true data subject will be completed within 5 working days upon receipt.",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.peopletraceuk.com/",
+      "evidence": "Tracing People within United Kingdom is best achieved by accessing quality data.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

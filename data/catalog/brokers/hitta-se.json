@@ -1,0 +1,114 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "hitta-se",
+  "name": "Hitta.se",
+  "legalName": "Hittapunktse AB",
+  "website": "https://www.hitta.se",
+  "categories": [
+    "people-search",
+    "phone-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "SE"
+  ],
+  "headquarters": "SE",
+  "summary": {
+    "en": "Hitta.se is a Swedish search service that publishes contact pages with names, addresses and phone numbers obtained from telecom suppliers and, in some cases, the population register. Hitta states that the search service is covered by Swedish constitutional free speech protection.",
+    "de": "Hitta.se ist ein schwedischer Suchdienst, der Kontaktseiten mit Namen, Anschriften und Telefonnummern veröffentlicht, die von Telekommunikationsanbietern und teils aus dem Melderegister stammen. Hitta gibt an, dass der Suchdienst unter den schwedischen verfassungsrechtlichen Schutz der Meinungsfreiheit fällt."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "sv"
+    ],
+    "formUrl": "https://www.hitta.se/kontakta-oss/redigera-kontaktuppgifter",
+    "postal": "Hittapunktse AB, St. Eriksgatan 119, 113 43 Stockholm, Sweden",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Removal is self-service: the person searches for their own contact page, clicks Ta bort and confirms with BankID; changes through customer service or the Stella chatbot are also confirmed with BankID. The privacy policy publishes no email address and says GDPR erasure duties do not apply to the search service, but Hitta may hide data by agreement. Making the number secret with the telephone operator lowers the risk of republication.",
+      "de": "Die Entfernung erfolgt selbst: Die Person sucht ihre eigene Kontaktseite, klickt auf Ta bort und bestätigt per BankID; auch Änderungen über den Kundenservice oder den Chatbot Stella werden per BankID bestätigt. Die Datenschutzerklärung nennt keine E-Mail-Adresse und erklärt, dass die DSGVO-Löschpflichten für den Suchdienst nicht gelten, Hitta kann Angaben aber nach Absprache ausblenden. Eine Geheimnummer beim Telefonanbieter senkt das Risiko einer erneuten Veröffentlichung."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.hitta.se/kontakta-oss/redigera-kontaktuppgifter",
+      "evidence": "Sök fram dina uppgifter här och klicka på \"Ta bort\"",
+      "supports": [
+        "exists",
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.hitta.se/kontakta-oss/redigera-kontaktuppgifter",
+      "evidence": "Tänk på att även göra ditt telefonnummer hemligt hos din teleoperatör. ... Annars riskerar uppgifter att återpubliceras på hitta.se och andra liknande tjänster.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.hitta.se/anvandarvillkor",
+      "evidence": "Person kan själv föreslå ändringar eller ta bort Kontaktuppgifter rörande sig själv ... genom att kontakta Hittas kundservice, använda chatbotten Stella ... bekräfta dessa ändringar via Bank-ID",
+      "supports": [
+        "identityCheck",
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.hitta.se/anvandarvillkor",
+      "evidence": "Hitta inhämtar Kontaktuppgifter (här: namn, adress och telefonnummer) från olika leverantörer ... har vi möjlighet att hämta och publicera uppgifter från folkbokföringsregistret",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.hitta.se/din-integritet",
+      "evidence": "Hittapunktse AB ... 556663-0348 ... St. Eriksgatan 119, 113 43 STOCKHOLM",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.hitta.se/din-integritet",
+      "evidence": "omfattas av grundlagsskyddet i yttrandefrihetsgrundlagen ... har vi inte någon skyldighet att radera dessa eftersom GDPR inte gäller",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

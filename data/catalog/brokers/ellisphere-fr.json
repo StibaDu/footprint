@@ -1,0 +1,117 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "ellisphere-fr",
+  "name": "Ellisphere",
+  "legalName": "Ellisphere SAS",
+  "website": "https://www.ellisphere.com",
+  "categories": [
+    "business-information",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Ellisphere is a French business information company that builds a B2B database with the identity, function and contact data of statutory and operational managers, beneficial owners and people named in legal notices. It sells risk management, marketing and sales, and compliance products based on this database.",
+    "de": "Ellisphere ist ein französischer Anbieter von Wirtschaftsinformationen und baut eine B2B-Datenbank mit Identität, Funktion und Kontaktdaten von gesetzlichen und operativen Führungskräften, wirtschaftlich Berechtigten und in Pflichtbekanntmachungen genannten Personen auf. Darauf beruhen seine Produkte für Risikomanagement, Marketing und Vertrieb sowie Compliance."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "hotline@ellisphere.com",
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": null,
+    "postal": "Ellisphere, Relation Client, Immeuble Alpierre, 74 rue Gorge de Loup, 69009 Lyon, France",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Section 12 of the data protection policy (version 06.2026) sends requests for access, erasure, restriction and objection to the customer relations service at hotline@ellisphere.com or by post to Lyon. The DPO is reachable at dpo@ellisphere.com. Ellisphere notes that it is not always legally required to grant such requests. The policy does not list required identifiers or say whether representatives may act.",
+      "de": "Abschnitt 12 der Datenschutzrichtlinie (Version 06.2026) leitet Anträge auf Auskunft, Löschung, Einschränkung und Widerspruch an den Kundenservice unter hotline@ellisphere.com oder per Post nach Lyon. Der Datenschutzbeauftragte ist unter dpo@ellisphere.com erreichbar. Ellisphere weist darauf hin, dass es solchen Anträgen nicht immer stattgeben muss. Die Richtlinie nennt keine Pflichtangaben und sagt nicht, ob Vertreter handeln dürfen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.ellisphere.com/uploads/documents/rgpd/Politique_RGPD_Ellisphere.pdf#page=8",
+      "evidence": "Si vous souhaitez exercer ces droits, veuillez contacter notre service relation client par e-mail à l’adresse hotline@ellisphere.com ou par écrit à l’adresse suivante :",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.ellisphere.com/uploads/documents/rgpd/Politique_RGPD_Ellisphere.pdf#page=8",
+      "evidence": "Selon les cas, ELLISPHERE ne sera pas toujours légalement tenue de répondre favorablement aux demandes liées à ces droits.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.ellisphere.com/uploads/documents/rgpd/Politique_RGPD_Ellisphere.pdf",
+      "evidence": "Adresse postale : Immeuble Alpierre - 74 rue Gorge de Loup - 69009 Lyon",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.ellisphere.com/uploads/documents/rgpd/Politique_RGPD_Ellisphere.pdf",
+      "evidence": "ELLISPHERE DPO ... Adresse e-mail : dpo@ellisphere.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.ellisphere.com/uploads/documents/rgpd/Politique_RGPD_Ellisphere.pdf#page=6",
+      "evidence": "Dirigeants statutaires (identité, fonction, données de contact) ... Dirigeants opérationnels (identité, fonction, données de contact) ... Liens capitalistiques et bénéficiaires effectifs (identités, fonction, données de contact)",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.ellisphere.com/uploads/documents/rgpd/Politique_RGPD_Ellisphere.pdf#page=6",
+      "evidence": "Commercialiser l’offre « Risk management » ... Commercialiser l’offre « Marketing & Sales » ... Commercialiser l’offre « Compliance »",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.ellisphere.com/uploads/documents/rgpd/Politique_RGPD_Ellisphere.pdf",
+      "evidence": "482755741 RCS Nanterre ... DFJC/R.7.13/06.2026",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,110 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "societe-com-fr",
+  "name": "Societe.com",
+  "legalName": "SOCIETE SAS",
+  "website": "https://www.societe.com",
+  "categories": [
+    "business-information",
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Societe.com publishes information on French companies and their directors, taken from official sources such as SIRENE, the RNE and BODACC.",
+    "de": "Societe.com veröffentlicht Informationen über französische Unternehmen und ihre Führungskräfte aus amtlichen Quellen wie SIRENE, dem RNE und dem BODACC."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles",
+    "birthDate",
+    "location"
+  ],
+  "removal": {
+    "email": "dpo@societe.com",
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": "https://www.societe.com/ia?contact",
+    "postal": "SOCIETE SAS, 10 rue de Penthièvre, 75008 Paris, France",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "birthDate"
+    ],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Every request must include proof of identity. Societe.com only removes the data from its own site; the entries stay in the official registers. Directors can also object to public release in the INSEE Sirene register, which Societe.com then mirrors.",
+      "de": "Jeder Antrag muss einen Identitätsnachweis enthalten. Societe.com löscht die Daten nur auf der eigenen Website, die Einträge bleiben in den amtlichen Registern. Führungskräfte können außerdem im INSEE Sirene Register der Veröffentlichung widersprechen, was Societe.com dann übernimmt."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.societe.com/pages/politique-de-protection-des-donnees-personnelles.html",
+      "evidence": "Pour toute question ou pour exercer vos droits (accès, opposition, effacement), écrivez à dpo@societe.com.",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.societe.com/pages/politique-de-protection-des-donnees-personnelles.html",
+      "evidence": "Toute demande devra être accompagnée d'un justificatif d'identité compte tenu de la nature des activités de Societe.com et de l'absence d'autre moyen fiable d'identification.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.societe.com/pages/politique-de-protection-des-donnees-personnelles.html",
+      "evidence": "dans le cadre de la fourniture de ses produits et services de diffusion d'informations sur les entreprises françaises et leurs dirigeants sous forme de référencement (ci-après les « Services »).",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.societe.com/pages/politique-de-protection-des-donnees-personnelles.html",
+      "evidence": "nom, nom d'usage, pseudonyme, prénoms, fonction, date de nomination, ville de naissance, mois et année de naissance, commune de résidence, nationalité",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.societe.com/pages/politique-de-protection-des-donnees-personnelles.html",
+      "evidence": "Pour exercer vos droits RGPD, vous pouvez formuler vos demandes ici : Formulaires de contact",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.societe.com/valorisation/confidentialite",
+      "evidence": "SOCIETE SAS, RCS Paris B 428 116 065, 10 rue de Penthièvre, 75008 Paris, France",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

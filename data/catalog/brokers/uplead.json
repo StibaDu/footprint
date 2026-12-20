@@ -1,0 +1,170 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "uplead",
+  "name": "UpLead",
+  "legalName": "UpLead, LLC",
+  "website": "https://www.uplead.com",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "UpLead compiles business profiles of professionals with name, business email, business phone, company, job title, city, photo, education, experience and public social media handles, collected from the individuals, from publicly available internet sources and from licensed third party data, and offers them on its B2B data platform.",
+    "de": "UpLead erstellt Geschäftsprofile von Berufstätigen mit Name, geschäftlicher E-Mail-Adresse, geschäftlicher Telefonnummer, Firma, Berufsbezeichnung, Stadt, Foto, Ausbildung, Berufserfahrung und öffentlichen Social-Media-Namen, die von den Personen selbst, aus öffentlich zugänglichen Internetquellen und aus lizenzierten Drittdaten stammen, und bietet sie auf seiner B2B-Datenplattform an."
+  },
+  "dataCategories": [
+    "name",
+    "workEmail",
+    "phone",
+    "employer",
+    "jobTitle",
+    "location",
+    "photos",
+    "socialProfiles"
+  ],
+  "removal": {
+    "email": "support@uplead.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.uplead.com/opt-out/",
+    "postal": "UpLead, LLC, 440 N Barranca Ave #1022, Covina, CA 91723, United States",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "name",
+      "phone"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy names support@uplead.com for rights requests from EEA and UK residents (the address is masked on the page and was decoded from its link) and links the opt-out form. On the form people choose \"Delete my Information\" or \"Request my Information\"; the contact email may differ from the email the request is about. The opt-out stops the sale or sharing of the business profile going forward. An optional SMS link confirms ownership of a phone number in the request, and UpLead may ask for information to confirm identity. Agents may need written permission and proof of authorization. EDPO is the EU and UK GDPR representative.",
+      "de": "Die Datenschutzerklärung nennt support@uplead.com für Betroffenenanfragen aus dem EWR und dem Vereinigten Königreich (die Adresse ist auf der Seite maskiert und wurde aus dem Link dekodiert) und verweist auf das Opt-out-Formular. Im Formular wählt man \"Delete my Information\" oder \"Request my Information\"; die Kontaktadresse darf von der E-Mail-Adresse abweichen, um die es im Antrag geht. Das Opt-out beendet künftig Verkauf und Weitergabe des Geschäftsprofils. Ein freiwilliger SMS-Link bestätigt den Besitz einer angegebenen Telefonnummer, und UpLead kann Angaben zur Identitätsprüfung verlangen. Bevollmächtigte brauchen unter Umständen eine schriftliche Erlaubnis und einen Nachweis ihrer Befugnis. EDPO ist der Vertreter nach DSGVO und UK GDPR."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.uplead.com/privacy/",
+      "evidence": "you may contact us at [email protected] (EEA and U.K. rights section)",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.uplead.com/privacy/",
+      "evidence": "UpLead, LLC, (“UpLead,” “we,” “us” or “our”) ... UpLead is a California Limited Liability Company ... 440 N Barranca Ave #1022 ... Covina, CA 91723 ... United States",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.uplead.com/privacy/",
+      "evidence": "UpLead collects and compiles information about individuals with whom it does not have a direct relationship",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.uplead.com/privacy/",
+      "evidence": "First and last name ... Business e-mail address ... Business telephone (mobile in some cases) ... Company ... Job Title ... Location (City) ... Photo ... Education ... Experience ... Public social media handles",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.uplead.com/privacy/",
+      "evidence": "From the publicly-available information available on the internet or otherwise ... From third-party companies that collect information on our behalf and license it to us",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.uplead.com/privacy/",
+      "evidence": "Individuals whose information is contained in a Business Profile on the Platform may contact us through the Opt-out form",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.uplead.com/privacy/",
+      "evidence": "may require that the Consumer provide the authorized agent written permission to do so ... may deny a request from an agent that does not submit proof that he or she has been authorized",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.uplead.com/privacy/",
+      "evidence": "We may need to request specific information from you to help us confirm your identity.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.uplead.com/privacy/",
+      "evidence": "UpLead LLC has appointed European Data Protection Office (EDPO) as its GDPR Representative in the EU. ... UpLead LLC has appointed EDPO UK Ltd as its UK GDPR representative in the UK.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.uplead.com/privacy/",
+      "evidence": "We have created this CCPA Notice in order to comply with the California Consumer Privacy Act of 2018",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.uplead.com/opt-out/",
+      "evidence": "Contact email can be different or the same as the email you request data for.",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.uplead.com/opt-out/",
+      "evidence": "a confimation link for ownership validation of the phone number from request",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

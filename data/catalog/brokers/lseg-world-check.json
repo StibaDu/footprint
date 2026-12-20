@@ -1,0 +1,155 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "lseg-world-check",
+  "name": "LSEG World-Check",
+  "legalName": "Refinitiv Limited",
+  "website": "https://www.lseg.com/en/risk-intelligence/screening-solutions/world-check-kyc-screening",
+  "categories": [
+    "background-check"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "LSEG World-Check is a risk screening database for KYC and anti money laundering checks with profiles of individuals such as politically exposed persons and their relatives and associates, people on sanctions lists and people linked to crimes, compiled from public domain sources such as news media.",
+    "de": "LSEG World-Check ist eine Datenbank für KYC- und Geldwäsche-Prüfungen mit Profilen von Personen wie politisch exponierten Personen und deren Angehörigen und Bekannten, Personen auf Sanktionslisten und Personen mit Bezug zu Straftaten, zusammengestellt aus öffentlich zugänglichen Quellen wie Nachrichtenmedien."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "jobTitle",
+    "relatives"
+  ],
+  "removal": {
+    "email": "contact@world-check.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.lseg.com/en/risk-intelligence/screening-solutions/world-check-kyc-screening/about/am-i-listed-on-world-check",
+    "postal": "Refinitiv Limited, Attention: Data Protection Officer, 10 Paternoster Square, London EC4M 7LS, United Kingdom",
+    "identifiers": [
+      "name",
+      "birthDate"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "LSEG first asks for information to confirm the requester's identity by email. Information that is no longer needed is deactivated and kept for a standard retention period of seven years. EU representative: Refinitiv Ireland Limited.",
+      "de": "LSEG fragt zunächst per E-Mail nach Angaben zur Bestätigung der Identität. Nicht mehr benötigte Informationen werden deaktiviert und für eine Standardfrist von sieben Jahren aufbewahrt. EU-Vertreter: Refinitiv Ireland Limited."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.lseg.com/en/risk-intelligence/screening-solutions/world-check-kyc-screening/about/privacy-statement",
+      "evidence": "please contact our Privacy Office at contact@world-check.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lseg.com/en/risk-intelligence/screening-solutions/world-check-kyc-screening/about/privacy-statement",
+      "evidence": "Legitimate interests (Article 6(1)(f) GDPR).",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lseg.com/en/risk-intelligence/screening-solutions/world-check-kyc-screening/about/privacy-statement",
+      "evidence": "Details of PEP relations, associates and dependants.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lseg.com/en/risk-intelligence/screening-solutions/world-check-kyc-screening/about/privacy-statement",
+      "evidence": "Public roles (including political, diplomatic, religious, judicial, military and trade union roles)",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lseg.com/en/risk-intelligence/screening-solutions/world-check-kyc-screening/about/privacy-statement",
+      "evidence": "Your inclusion on sanctions lists, lists of disqualified directors and other similar lists.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lseg.com/en/risk-intelligence/screening-solutions/world-check-kyc-screening/about/privacy-statement",
+      "evidence": "we will ask for information to verify your identity.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lseg.com/en/risk-intelligence/screening-solutions/world-check-kyc-screening/about/privacy-statement",
+      "evidence": "we apply a standard retention period of seven years.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lseg.com/en/risk-intelligence/screening-solutions/world-check-kyc-screening/about/privacy-statement",
+      "evidence": "our appointed European representative is Refinitiv Ireland Limited",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lseg.com/en/risk-intelligence/screening-solutions/world-check-kyc-screening/about/privacy-statement",
+      "evidence": "10 Paternoster Square London, EC4M 7LS",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lseg.com/en/risk-intelligence/screening-solutions/world-check-kyc-screening/about/am-i-listed-on-world-check",
+      "evidence": "If you are listed on LSEG World-Check, you may request your information is updated, corrected, subject to restricted processing or removed",
+      "supports": [
+        "formUrl",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lseg.com/en/risk-intelligence/screening-solutions/world-check-kyc-screening/about/am-i-listed-on-world-check",
+      "evidence": "We will then email you at the address you provide to ask for information to confirm your identity.",
+      "supports": [
+        "identityCheck",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

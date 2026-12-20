@@ -1,0 +1,101 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "nexiga",
+  "name": "Nexiga",
+  "legalName": "Nexiga GmbH",
+  "website": "https://nexiga.com",
+  "categories": [
+    "company-directory",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "Nexiga is a Bonn based provider of location and market data. Its company data cover company names, addresses and business features, and contact persons with email and phone are available on request for B2B marketing and sales.",
+    "de": "Nexiga ist ein Anbieter von Standort- und Marktdaten aus Bonn. Seine Firmendaten umfassen Firmennamen, Adressen und Unternehmensmerkmale, Ansprechpartner mit E-Mail und Telefon gibt es auf Anfrage für B2B-Marketing und Vertrieb."
+  },
+  "dataCategories": [
+    "name",
+    "workEmail",
+    "phone"
+  ],
+  "removal": {
+    "email": "datenschutzbeauftragter@nexiga.com",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "Nexiga GmbH, Mozartstraße 4-10, 53115 Bonn",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "workEmail",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy mainly covers the website and names the data protection officer's email for exercising rights. A request concerns the contact person data that Nexiga supplies on request together with its company data.",
+      "de": "Die Datenschutzerklärung betrifft vor allem die Website und nennt für die Ausübung der Rechte die E-Mail-Adresse des Datenschutzbeauftragten. Ein Antrag betrifft die Ansprechpartnerdaten, die Nexiga auf Anfrage zusammen mit seinen Firmendaten liefert."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://nexiga.com/datenschutz/",
+      "evidence": "Zur Ausübung Ihrer Rechte kontaktieren Sie uns unter:",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://nexiga.com/datenschutz/",
+      "evidence": "datenschutzbeauftragter [at] nexiga [dot] com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://nexiga.com/datenschutz/",
+      "evidence": "Nexiga GmbH Mozartstraße 4-10 53115 Bonn",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://nexiga.com/datensuche/spezialdaten-firmen/",
+      "evidence": "Ansprechpartner, E-Mail, Telefon etc. auf Anfrage",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://nexiga.com/datensuche/spezialdaten-firmen/",
+      "evidence": "passende Geschäftskunden gezielt zu identifizieren",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

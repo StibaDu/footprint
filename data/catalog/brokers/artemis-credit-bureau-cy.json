@@ -1,0 +1,97 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "artemis-credit-bureau-cy",
+  "name": "Artemis Credit Bureau",
+  "legalName": "Artemis Credit Bureau Ltd",
+  "website": "https://www.artemis.com.cy",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "CY"
+  ],
+  "headquarters": "CY",
+  "summary": {
+    "en": "Artemis Credit Bureau Ltd in Nicosia runs the Cypriot credit data exchange as joint controller with the Central Bank of Cyprus; it holds credit history, credit scores, bankruptcy data, court judgments and dishonoured cheque data on borrowers, reported by licensed credit institutions and other lenders under a legal obligation.",
+    "de": "Die Artemis Credit Bureau Ltd in Nikosia betreibt den zyprischen Kreditdatenaustausch als gemeinsam Verantwortliche mit der Zentralbank Zyperns; sie führt Kredithistorie, Bonitätswerte, Insolvenzdaten, Gerichtsurteile und Angaben zu ungedeckten Schecks über Kreditnehmer, die lizenzierte Kreditinstitute und andere Kreditgeber aufgrund einer gesetzlichen Pflicht melden."
+  },
+  "dataCategories": [
+    "name",
+    "creditData"
+  ],
+  "removal": {
+    "email": "dpo@artemis.com.cy",
+    "emailLanguages": [
+      "el",
+      "en"
+    ],
+    "formUrl": "https://artemis.com.cy/en/products/credit-report/",
+    "postal": "Artemis Credit Bureau Ltd, 77 Strovolou Avenue, Office 501, 5th floor, 2018 Strovolos, Nicosia, Cyprus",
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Processing rests on a legal obligation, so objection and portability do not apply and erasure is handled as a rectification request with grounds and supporting documents. Individuals file the original access or correction form by post, courier or in person with an identity card or driving licence. The notice names info@artemis.com.cy for rights requests and dpo@artemis.com.cy for the data protection officer. Repaid facilities stay in the report for three years after repayment.",
+      "de": "Die Verarbeitung beruht auf einer gesetzlichen Pflicht, daher gelten Widerspruch und Datenübertragbarkeit nicht und eine Löschung wird als Berichtigungsantrag mit Begründung und Nachweisen behandelt. Privatpersonen reichen das Original des Auskunfts- oder Berichtigungsformulars per Post, Kurier oder persönlich mit Personalausweis oder Führerschein ein. Der Hinweis nennt info@artemis.com.cy für Betroffenenanfragen und dpo@artemis.com.cy für den Datenschutzbeauftragten. Zurückgezahlte Kredite bleiben drei Jahre nach Rückzahlung im Bericht."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.artemis.com.cy/en/artemis-bureau-privacy-notice/",
+      "evidence": "registered in Cyprus with registration number HE 240932 ... registered office at 77 Strovolou Avenue, Office 501, 5th floor, 2018 Strovolos, Nicosia. ... as joint controller together with the Central Bank of Cyprus.",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.artemis.com.cy/en/artemis-bureau-privacy-notice/",
+      "evidence": "You can also contact our organisation's Data Protection Officer by email at [email protected]",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.artemis.com.cy/en/artemis-bureau-privacy-notice/",
+      "evidence": "Every customer with credit facilities whose personal data are obtained from licensed credit institutions ... Compliance with a legal obligation. ... remain in the customer's credit report for three (3) years from the date of repayment.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.artemis.com.cy/en/individuals-businesses/",
+      "evidence": "Identity card or driving license, in physical or digital form ... Application form to correct information/dispute credit score, available at the Customer Service Office or online",
+      "supports": [
+        "identityCheck",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://artemis.com.cy/en/products/credit-report/",
+      "evidence": "Artemis Credit Bureau can provide you with your Credit Report upon request. ... Send it to us via post, courier or return it to our offices in person.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,113 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "geomatic-dk",
+  "name": "Geomatic",
+  "legalName": "Geomatic A/S",
+  "website": "https://www.geomatic.dk",
+  "categories": [
+    "data-enrichment",
+    "marketing-lists",
+    "address-trading"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DK"
+  ],
+  "headquarters": "DK",
+  "summary": {
+    "en": "Geomatic is a Danish data company that collects persons appearing in publicly available sources, such as directory data from telecom operators, CVR company data, property data and Statstidende, and passes the data to its clients for lookup, updating, enrichment, marketing, data modelling and segmentation.",
+    "de": "Geomatic ist ein dänisches Datenunternehmen, das Personen aus öffentlich zugänglichen Quellen erfasst, etwa Verzeichnisdaten von Telekommunikationsanbietern, CVR-Unternehmensdaten, Immobiliendaten und Statstidende, und die Daten an Kunden für Abfrage, Aktualisierung, Anreicherung, Marketing, Datenmodellierung und Segmentierung weitergibt."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "legal@geomatic.dk",
+    "emailLanguages": [
+      "da"
+    ],
+    "formUrl": null,
+    "postal": "Geomatic A/S, Regnbuepladsen 7, 2., 1550 København V, Denmark",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Geomatic asks that rights requests be sent by email to legal@geomatic.dk, which is also its DPO contact. For data from public sources it recommends contacting the register owner directly. Geomatic obtains the Danish Robinson list (marketing opt-out) from the CPR office.",
+      "de": "Geomatic verlangt Anträge auf Betroffenenrechte per E-Mail an legal@geomatic.dk, zugleich der Kontakt des Datenschutzbeauftragten. Für Daten aus öffentlichen Quellen empfiehlt es, sich direkt an den Registerinhaber zu wenden. Geomatic bezieht die dänische Robinsonliste (Werbesperre) vom CPR-Amt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.geomatic.dk/cookie-og-persondatapolitik",
+      "evidence": "Vælger du at gøre en af dine rettigheder gældende, skal du rette din henvendelse via e-mail på: legal@geomatic.dk.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.geomatic.dk/cookie-og-persondatapolitik",
+      "evidence": "Personer, som optræder i offentligt tilgængelige kilder, indsamles og behandles",
+      "supports": [
+        "summary",
+        "exists",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.geomatic.dk/cookie-og-persondatapolitik",
+      "evidence": "opslag, opdatering, berigelse, markedsføring, datamodellering og segmentering",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.geomatic.dk/cookie-og-persondatapolitik",
+      "evidence": "De personoplysninger, der indsamles, videregives til vores klienter",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.geomatic.dk/cookie-og-persondatapolitik",
+      "evidence": "Du kan henvende dig til Geomatic, såfremt du mener, at vi behandler personoplysninger om dig.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.geomatic.dk/cookie-og-persondatapolitik",
+      "evidence": "Geomatic A/S, Regnbuepladsen 7, 2., 1550 København V, CVR: 28862245",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

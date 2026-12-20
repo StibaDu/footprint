@@ -1,0 +1,90 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "creditsafe-it",
+  "name": "Creditsafe Italia",
+  "legalName": "Creditsafe Italia S.r.l.",
+  "website": "https://www.creditsafe.com/it/it.html",
+  "categories": [
+    "business-information",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "IT"
+  ],
+  "headquarters": "IT",
+  "summary": {
+    "en": "Creditsafe Italia supplies business and credit information on companies. It processes personal and company data, passes it on to third parties, and uses information on company representatives for marketing.",
+    "de": "Creditsafe Italia liefert Wirtschafts- und Bonitätsinformationen über Unternehmen. Das Unternehmen verarbeitet personenbezogene und unternehmensbezogene Daten, gibt sie an Dritte weiter und nutzt Angaben zu Unternehmensvertretern für Marketing."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "legal&compliance@creditsafe.it",
+    "emailLanguages": [
+      "it"
+    ],
+    "formUrl": null,
+    "postal": "Creditsafe Italia S.r.l., Via Pantano 2, Milano, Italy",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "workEmail"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The website privacy notice names italiainfo@creditsafe.it as the controller contact and dpocsgroup@creditsafe.com as the group data protection officer.",
+      "de": "Die Datenschutzerklärung der Website nennt italiainfo@creditsafe.it als Kontakt des Verantwortlichen und dpocsgroup@creditsafe.com als Datenschutzbeauftragten der Gruppe."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.creditsafe.com/it/it/forms/prova-gratuita.html",
+      "evidence": "L'interessato può esercitare i propri diritti in qualunque momento inviando una e-mail a legal&compliance@creditsafe.it",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/it/it/legal/informativa-privacy.html",
+      "evidence": "il Titolare del trattamento è Creditsafe Italia S.r.l., con sede legale a Milano, in via Pantano 2",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/it/it/legal/informativa-privacy.html",
+      "evidence": "essa tratta dati personali e aziendali, trasferendoli anche a terze parti.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/it/it/legal/informativa-privacy.html",
+      "evidence": "comprese le informazioni relative ai rappresentanti delle aziende, per finalità di marketing.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

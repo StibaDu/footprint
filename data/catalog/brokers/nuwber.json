@@ -1,0 +1,116 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "nuwber",
+  "name": "Nuwber",
+  "legalName": "Nuwber Inc",
+  "website": "https://nuwber.com",
+  "categories": [
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "US"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Nuwber Inc is a registered data broker that runs the Nuwber people search site. Its free version shows details such as a person's full name, home address and email addresses.",
+    "de": "Nuwber Inc ist ein registrierter Datenhändler, der die Personensuchseite Nuwber betreibt. Die kostenlose Version zeigt Angaben wie den vollständigen Namen, die Wohnadresse und E-Mail-Adressen einer Person."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "email"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://nuwber.com/removal/link",
+    "postal": "Nuwber Inc, 700 North Fairfax Street, Suite 614, Alexandria, VA 22314, USA",
+    "identifiers": [
+      "profileUrl"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "email-confirmation",
+    "suppressionList": null,
+    "notes": {
+      "en": "The removal form takes the URL of the person's own Nuwber listing and an email address; the request is finalised with the Confirm Request button in the email Nuwber sends. The California data broker registry lists support@nuwber.com as general contact address, but no policy text naming it for rights requests could be read. Nuwber says it tries to keep removed data from reappearing but gives no guarantee.",
+      "de": "Das Entfernungsformular nimmt die URL des eigenen Nuwber-Eintrags und eine E-Mail-Adresse entgegen, abgeschlossen wird die Anfrage über den Button Confirm Request in der E-Mail von Nuwber. Das kalifornische Datenhändlerregister nennt support@nuwber.com als allgemeine Kontaktadresse, ein Richtlinientext, der sie für Betroffenenanfragen nennt, ließ sich jedoch nicht lesen. Nuwber will verhindern, dass entfernte Daten wieder erscheinen, gibt dafür aber keine Garantie."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry2025.csv",
+      "evidence": "Data broker name: Nuwber Inc ... https://www.nuwber.com/ ... support@nuwber.com ... https://www.nuwber.com/policy",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry2025.csv",
+      "evidence": "700 North Fairfax Street, Suite 614 ... Alexandria ... VA ... 22314",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.security.org/data-removal/opt-out/nuwber/",
+      "evidence": "Nuwber is a people-search site, which is also called a data broker service.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.security.org/data-removal/opt-out/nuwber/",
+      "evidence": "full name, home address, and email addresses",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.recordinglaw.com/us-laws/data-privacy-laws/data-broker-opt-out/nuwber-opt-out/",
+      "evidence": "nuwber.com/removal/link ... Copy the listing's url and paste it in the field below, then click 'Opt Out'.",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.security.org/data-removal/opt-out/nuwber/",
+      "evidence": "Nuwber will use it to send you an opt-out link. ... click the 'CONFIRM REQUEST' button to finalize the data removal.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.security.org/data-removal/opt-out/nuwber/",
+      "evidence": "there's no absolute guarantee that your personal data won't resurface on Nuwber down the line.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

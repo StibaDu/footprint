@@ -1,0 +1,141 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "deeplead",
+  "name": "Deeplead",
+  "legalName": "Wagner Consulting UG (haftungsbeschränkt)",
+  "website": "https://www.deeplead.io",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "Deeplead runs a B2B database that lets businesses find companies and the people who work there, with names, job titles, employers, work email addresses, business phone numbers and LinkedIn profile URLs.",
+    "de": "Deeplead betreibt eine B2B-Datenbank, mit der Unternehmen Firmen und deren Beschäftigte finden, mit Namen, Funktionen, Arbeitgebern, geschäftlichen E-Mail-Adressen, geschäftlichen Telefonnummern und LinkedIn-Profiladressen."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "employer",
+    "workEmail",
+    "phone",
+    "socialProfiles"
+  ],
+  "removal": {
+    "email": "privacy@deeplead.io",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.deeplead.io/opt-out",
+    "postal": "Wagner Consulting UG (haftungsbeschränkt), Reuterweg 63, 60320 Frankfurt, Germany",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "The opt-out form takes an email address, a LinkedIn profile URL or both, needs no account and removes the profile from search, lookups and the API within 24 hours. Full deletion of every record, or access, is requested by email to privacy@deeplead.io. Deeplead keeps the submitted email or LinkedIn URL so the person stays removed. Authorized agents are mentioned only in the California section.",
+      "de": "Das Opt-out-Formular nimmt eine E-Mail-Adresse, eine LinkedIn-Profiladresse oder beides an, braucht kein Konto und entfernt das Profil innerhalb von 24 Stunden aus Suche, Abfragen und API. Die vollständige Löschung aller Einträge oder eine Auskunft beantragt man per E-Mail an privacy@deeplead.io. Deeplead behält die angegebene E-Mail-Adresse oder LinkedIn-Adresse, damit die Person entfernt bleibt. Bevollmächtigte werden nur im kalifornischen Abschnitt erwähnt."
+    },
+    "formRecipe": {
+      "url": "https://www.deeplead.io/opt-out",
+      "hosts": [
+        "deeplead.io"
+      ],
+      "replies": "person",
+      "outcome": "deleted",
+      "steps": [
+        {
+          "action": "fill",
+          "selector": "form:has(input[name=\"linkedin\"]) input[name=\"email\"]",
+          "value": "workEmail"
+        },
+        {
+          "action": "submit",
+          "selector": "form:has(input[name=\"linkedin\"]) button[type=\"submit\"]"
+        }
+      ],
+      "success": {
+        "response": "/opt-out",
+        "text": [
+          "You are removed"
+        ]
+      },
+      "checkedAt": "2026-12-09"
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.deeplead.io/info/privacy-policy",
+      "evidence": "To have every record we hold about you deleted, or to ask what we hold and where it came from, email privacy@deeplead.io.",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.deeplead.io/info/privacy-policy",
+      "evidence": "We keep only the email address or LinkedIn URL you entered, so that you stay removed.",
+      "supports": [
+        "suppressionList",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.deeplead.io/info/privacy-policy",
+      "evidence": "Deeplead is operated by Wagner Consulting UG (haftungsbeschränkt), Germany. ... Registered office: Reuterweg 63, 60320 Frankfurt, Germany",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.deeplead.io/info/privacy-policy",
+      "evidence": "we may hold your name, job title, seniority and role, your employer and its details, your work email address, business phone numbers ... your LinkedIn profile URL.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.deeplead.io/info/privacy-policy",
+      "evidence": "EU and UK (GDPR) ... California (CCPA/CPRA) ... An authorized agent may make a request on your behalf.",
+      "supports": [
+        "jurisdictions",
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.deeplead.io/opt-out",
+      "evidence": "Fill in one or both. ... Within 24 hours you no longer appear in Deeplead search, lookups, the API or our AI connectors.",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

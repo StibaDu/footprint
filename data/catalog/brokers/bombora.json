@@ -1,0 +1,146 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "bombora",
+  "name": "Bombora",
+  "legalName": "Bombora, Inc.",
+  "website": "https://bombora.com",
+  "categories": [
+    "ad-tech",
+    "data-enrichment"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Bombora analyzes content consumed across websites to infer business research interests, linked to cookie IDs, device advertising IDs, IP addresses and hashed email addresses, and provides this intent data to its subscribers.",
+    "de": "Bombora wertet aus, welche Inhalte auf Websites gelesen werden, leitet daraus geschäftliche Recherche-Interessen ab, verknüpft sie mit Cookie-IDs, Werbe-IDs von Geräten, IP-Adressen und gehashten E-Mail-Adressen und liefert diese Intent-Daten an Abonnenten."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "email",
+    "interests"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://preferences.bombora.com/privacy",
+    "postal": "Bombora, Inc., Attn: Legal Department, 102 Madison Ave, Floor 5, New York, NY 10016, USA",
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "advertisingId"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy notice also names an email address for requests, but it is only shown in obfuscated form. EEA representative: Lionheart Squared (Europe), Dublin; UK representative: Lionheart Squared Limited, Fordingbridge.",
+      "de": "Die Datenschutzerklärung nennt auch eine E-Mail-Adresse für Anträge, zeigt sie aber nur verschleiert an. EWR-Vertreter: Lionheart Squared (Europe), Dublin; UK-Vertreter: Lionheart Squared Limited, Fordingbridge."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://bombora.com/privacy/",
+      "evidence": "Bombora, Inc. is the controller of your personal data described in this Privacy Notice.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bombora.com/privacy/",
+      "evidence": "Technical Identifiers: unique ids (including cookie ids), ip addresses, email addresses, hashed emails,",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bombora.com/privacy/",
+      "evidence": "device-specific advertising identifiers such as IDFA or AAID/GAID.",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bombora.com/privacy/",
+      "evidence": "Bombora analyzes content consumed across Digital Properties and categorizes it using the Bombora topic taxonomy.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bombora.com/privacy/",
+      "evidence": "To submit a request please complete the Data Subject Request Form or email",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bombora.com/privacy/",
+      "evidence": "providing us with a signed Power of Attorney",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bombora.com/privacy/",
+      "evidence": "Bombora will take steps both to verify the identity of the person seeking to exercise their rights",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bombora.com/privacy/",
+      "evidence": "The information provided in this supplemental notice applies only to individuals located in the European Economic Area",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bombora.com/privacy/",
+      "evidence": "Lionheart Squared Limited 17 Glasshouse Studios Fryern Court Road Fordingbridge Hampshire SP6 1QX",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://bombora.com/privacy/",
+      "evidence": "102 Madison Ave, Floor 5",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

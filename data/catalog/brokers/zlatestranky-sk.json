@@ -1,0 +1,104 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "zlatestranky-sk",
+  "name": "Zlaté stránky",
+  "legalName": "WeNet SK, s.r.o.",
+  "website": "https://www.zlatestranky.sk",
+  "categories": [
+    "company-directory",
+    "phone-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "SK"
+  ],
+  "headquarters": "SK",
+  "summary": {
+    "en": "Zlaté stránky is a Slovak business directory with a telephone directory, run by WeNet SK. Listings show names, addresses, phone numbers and email addresses, and telephone operators pass subscriber data to WeNet SK for the directory with the subscriber's consent.",
+    "de": "Zlaté stránky ist ein slowakisches Firmenverzeichnis mit Telefonbuch, betrieben von WeNet SK. Einträge zeigen Namen, Adressen, Telefonnummern und E-Mail-Adressen, und Telefonanbieter übermitteln Teilnehmerdaten mit Einwilligung der Teilnehmer an WeNet SK für das Verzeichnis."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "email"
+  ],
+  "removal": {
+    "email": "gdpr@wenetonline.sk",
+    "emailLanguages": [
+      "sk"
+    ],
+    "formUrl": null,
+    "postal": "WeNet SK, s.r.o., Miletičova 21, 821 03 Bratislava, Slovakia",
+    "identifiers": [
+      "name",
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "WeNet SK is the Slovak arm of the Polish WeNet group that also runs Panorama Firm. Phone directory entries rest on the subscriber's consent, so withdrawing consent should remove the entry.",
+      "de": "WeNet SK gehört zur polnischen WeNet-Gruppe, die auch Panorama Firm betreibt. Telefonbucheinträge beruhen auf der Einwilligung der Teilnehmer, ein Widerruf sollte den Eintrag entfernen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.zlatestranky.sk/",
+      "evidence": "(c) 2026 WeNet SK, s.r.o.,",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.wenetonline.sk/zasady-ochrany-osobnych-udajov/",
+      "evidence": "Miletičova 21, 821 03 Bratislava gdpr@wenetonline.sk",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.wenetonline.sk/zasady-ochrany-osobnych-udajov/",
+      "evidence": "Adresa, URL, Telefónne číslo, E-mail",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.wenetonline.sk/zasady-ochrany-osobnych-udajov/",
+      "evidence": "Telefónni operátori nám na základe Vášho výslovného súhlasu poskytujú Vaše osobné údaje v zmysle ustanovenia § 59 ods. 5",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.wenetonline.sk/zasady-ochrany-osobnych-udajov/",
+      "evidence": "WeNet SK, s.r.o. sídlo: Miletičova 21, 821 08 Bratislava, Slovenská republika IČO: 35 859 415",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

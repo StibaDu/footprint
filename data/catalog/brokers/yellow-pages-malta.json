@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "yellow-pages-malta",
+  "name": "Yellow",
+  "legalName": "Yellow Pages (Malta) Ltd",
+  "website": "https://www.yellow.com.mt",
+  "categories": [
+    "professional-directory",
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "MT"
+  ],
+  "headquarters": "MT",
+  "summary": {
+    "en": "Yellow is the business and professional directory for Malta and Gozo run by Yellow Pages (Malta) Ltd. It processes names, business or professional details, addresses, email addresses and phone numbers, also receives professional information from publicly available sources, and shares listing details with search engines and other websites.",
+    "de": "Yellow ist das Branchen- und Berufsverzeichnis für Malta und Gozo, betrieben von Yellow Pages (Malta) Ltd. Es verarbeitet Namen, geschäftliche oder berufliche Angaben, Anschriften, E-Mail-Adressen und Telefonnummern, erhält berufliche Informationen auch aus öffentlich zugänglichen Quellen und gibt Eintragsdaten an Suchmaschinen und andere Websites weiter."
+  },
+  "dataCategories": [
+    "name",
+    "email",
+    "phone",
+    "address",
+    "jobTitle",
+    "employer"
+  ],
+  "removal": {
+    "email": "dpo@yellow.com.mt",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "The Data Protection Officer, Yellow Pages (Malta) Ltd, Directories Building, Triq Il-Pitkali, Marsa MRS2293, Malta",
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy (last updated 22.05.18) lists correction, deletion and objection and directs requests about the processing of personal data to the data protection officer by email, mail or phone. It sets no list of required identifiers and describes no identity check or rules for representatives.",
+      "de": "Die Datenschutzerklärung (Stand 22.05.18) nennt Berichtigung, Löschung und Widerspruch und verweist Anfragen zur Datenverarbeitung an den Datenschutzbeauftragten per E-Mail, Post oder Telefon. Sie nennt keine Pflichtangaben zur Zuordnung und beschreibt weder eine Identitätsprüfung noch Regeln für Vertretungen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.yellow.com.mt/corporate/legal/privacy-policy/",
+      "evidence": "requests regarding the processing of your data you may contact us through any of the following methods: ... By email: dpo@yellow.com.mt By mail: The Data Protection Officer Yellow Pages (Malta) Ltd, Directories Building, Triq Il-Pitkali, Marsa MRS2293 - Malta",
+      "supports": [
+        "exists",
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.yellow.com.mt/corporate/legal/privacy-policy/",
+      "evidence": "We may also receive professional information about you from other sources, including publicly available sources. ... share identity, address and contact details of your business listing with third party search engines (such as Google)",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.yellow.com.mt/corporate/legal/privacy-policy/",
+      "evidence": "your name or that of your representative; email and mailing address; phone number; business hours; your business or professional details.",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

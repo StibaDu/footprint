@@ -1,0 +1,99 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "pimeyes",
+  "name": "PimEyes",
+  "legalName": "EMEA Robotics LTD",
+  "website": "https://pimeyes.com",
+  "categories": [
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "other",
+  "summary": {
+    "en": "PimEyes is a face search engine that indexes fingerprints of faces found in openly available images on the internet together with their source details, so that users can find pages showing a given face.",
+    "de": "PimEyes ist eine Gesichtersuchmaschine, die Merkmale von Gesichtern aus frei im Internet verfügbaren Bildern zusammen mit den Quellangaben indexiert, sodass Nutzer Seiten finden können, die ein bestimmtes Gesicht zeigen."
+  },
+  "dataCategories": [
+    "photos"
+  ],
+  "removal": {
+    "email": "dpo@pimeyes.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://pimeyes.com/en/opt-out-request-form",
+    "postal": "EMEA Robotics LTD, Suite No.1906, City Tower 2, Sheikh Zayed Road, 94895 Dubai, Vereinigte Arabische Emirate",
+    "identifiers": [
+      "email",
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "The opt-out form asks for a photo of the person, an anonymised scan of an identification document, an email address and a phone number. Requests about personal data can also be sent to dpo@pimeyes.com.",
+      "de": "Das Opt-out-Formular verlangt ein Foto der Person, einen anonymisierten Scan eines Ausweisdokuments, eine E-Mail-Adresse und eine Telefonnummer. Anfragen zu personenbezogenen Daten können auch an dpo@pimeyes.com gehen."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://pimeyes.com/en/privacy-policy",
+      "evidence": "All requests pertaining to personal data may be forwarded to us via email at: [email protected]",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://pimeyes.com/en/privacy-policy",
+      "evidence": "necessitates that the User provide a photo of themselves, an anonymised scan of their identification document",
+      "supports": [
+        "identityCheck",
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://pimeyes.com/en/privacy-policy",
+      "evidence": "These images are stored for a temporary period not exceeding 30 calendar days.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://pimeyes.com/en/privacy-policy",
+      "evidence": "EMEA Robotics LTD,Suite No.1906, City Tower 2, Sheikh Zayed Road 94895 Dubai, United Arab Emirates",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://pimeyes.com/en/privacy-policy",
+      "evidence": "In accordance with the GDPR",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

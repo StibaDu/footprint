@@ -1,0 +1,114 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "bancomail-it",
+  "name": "Bancomail",
+  "legalName": "Bancomail S.p.A.",
+  "website": "https://www.bancomail.it",
+  "categories": [
+    "b2b-contacts",
+    "marketing-lists"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US"
+  ],
+  "headquarters": "IT",
+  "summary": {
+    "en": "Bancomail sells categorised B2B email lists of companies, associations and self-employed professionals worldwide. Most records hold generic company addresses, but some contain named contact addresses of natural persons.",
+    "de": "Bancomail verkauft kategorisierte B2B-E-Mail-Listen von Unternehmen, Verbänden und Freiberuflern weltweit. Die meisten Datensätze enthalten allgemeine Firmenadressen, manche aber namentliche Kontaktadressen natürlicher Personen."
+  },
+  "dataCategories": [
+    "name",
+    "workEmail"
+  ],
+  "removal": {
+    "email": "database@bancomail.it",
+    "emailLanguages": [
+      "it",
+      "en",
+      "fr",
+      "es",
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "Bancomail S.p.A., Via D'Andrade 34/106, 16154 Genova, Italy",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "The database policy asks for the email address concerned and the right exercised, sent to database@bancomail.it or the PEC address bancomail.spa@legalmail.it. According to the FAQ, people who object or ask for erasure are removed and entered in a permanent opposition register, so the contact does not reappear in any order even if it comes back from a new source. The data protection officer is reachable at dpo@bancomail.it.",
+      "de": "Die Database Policy verlangt die betroffene E-Mail-Adresse und das ausgeübte Recht, gesendet an database@bancomail.it oder an die PEC-Adresse bancomail.spa@legalmail.it. Laut FAQ werden Personen, die widersprechen oder die Löschung verlangen, entfernt und in ein dauerhaftes Widerspruchsregister eingetragen, sodass der Kontakt in keiner Bestellung mehr erscheint, auch wenn er aus einer neuen Quelle wieder auftaucht. Der Datenschutzbeauftragte ist unter dpo@bancomail.it erreichbar."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.bancomail.it/about/database-policy/",
+      "evidence": "è possibile richiedere accesso ai dati, opporsi al trattamento o chiedere la cancellazione, la modifica o l'aggiornamento di tutte le informazioni raccolte da Bancomail S.p.A. ... [email protected] o [email protected]",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bancomail.it/about/database-policy/",
+      "evidence": "comunicare l'indirizzo email ai quali si fa riferimento ed indicare quale diritto si vuole esercitare.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bancomail.it/about/database-policy/",
+      "evidence": "indirizzo nominativo su dominio aziendale ... questi dati consentono di identificare una persona fisica",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bancomail.it/database/faq/",
+      "evidence": "Chi si oppone o chiede la cancellazione viene rimosso dal database e inserito in un registro permanente delle opposizioni",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bancomail.com/docu/bancomail_en_supply_agreement.pdf",
+      "evidence": "Data exporter: Bancomail S.p.A., Via D'Andrade 34/106, 16154 Genoa, VAT no. 02727350999. DPO: Avv. Luca Mazzeo, dpo@bancomail.it. Role: controller.",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bancomail.com/en/",
+      "evidence": "B2B Database with a documented GDPR supply chain: over 11,000,000 companies worldwide.",
+      "supports": [
+        "jurisdictions",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

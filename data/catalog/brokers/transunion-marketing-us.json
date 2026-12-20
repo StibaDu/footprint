@@ -1,0 +1,84 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "transunion-marketing-us",
+  "name": "TransUnion Marketing Solutions",
+  "legalName": "Trans Union LLC",
+  "website": "https://www.transunion.com",
+  "categories": [
+    "marketing-lists",
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "US"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "TransUnion runs marketing solutions, including the former Neustar business, that use marketing data which TransUnion keeps separate from its consumer reporting information. Trans Union LLC and NeuStar, Inc. are registered data brokers.",
+    "de": "TransUnion betreibt Marketinglösungen, darunter das frühere Neustar-Geschäft, die Marketingdaten nutzen, welche TransUnion getrennt von seinen Kreditauskunftsdaten führt. Trans Union LLC und NeuStar, Inc. sind registrierte Datenhändler."
+  },
+  "dataCategories": [],
+  "removal": {
+    "email": "usprivacy@transunion.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://transunion.com/consumerprivacy",
+    "postal": null,
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "TransUnion takes US state privacy requests, including opt-outs of sale, sharing and targeted advertising, through its Consumer Privacy Rights page. The California data broker registry lists usprivacy@transunion.com for Trans Union LLC and NeuStar, Inc. Credit report data follows separate rules and is not covered by a marketing opt-out. TransUnion blocks automated reading of its pages, so identifiers and agent rules could not be checked.",
+      "de": "TransUnion nimmt Anträge nach US-Landesdatenschutzrecht, darunter Widersprüche gegen Verkauf, Weitergabe und zielgerichtete Werbung, über seine Seite Consumer Privacy Rights entgegen. Das kalifornische Datenhändlerregister nennt usprivacy@transunion.com für Trans Union LLC und NeuStar, Inc. Kreditauskunftsdaten unterliegen eigenen Regeln und sind von einem Marketing-Widerspruch nicht erfasst. TransUnion sperrt das automatische Lesen seiner Seiten, daher ließen sich Kennungen und Regeln für Bevollmächtigte nicht prüfen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry2025.csv",
+      "evidence": "Data broker name: Trans Union LLC ... https://www.transunion.com ... usprivacy@transunion.com ... https://www.transunion.com/consumer-privacy",
+      "supports": [
+        "exists",
+        "email",
+        "jurisdictions",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry2025.csv",
+      "evidence": "Data broker name: NeuStar, Inc. ... https://www.transunion.com/ ... usprivacy@transunion.com ... https://www.transunion.com/privacy/neustar",
+      "supports": [
+        "email",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.transunion.com/privacy/truaudience",
+      "evidence": "The information we collect and maintain (\"Marketing Data\") for our Marketing Solutions is separate from traditional consumer reporting agency information.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://transunion.com/consumerprivacy",
+      "evidence": "opt out of the sale/sharing of my personal information, opt out of cross-context behavioral advertising/targeted advertising",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

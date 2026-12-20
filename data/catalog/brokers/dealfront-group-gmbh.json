@@ -1,0 +1,133 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "dealfront-group-gmbh",
+  "name": "Leadfeeder",
+  "legalName": "Dealfront Group GmbH",
+  "website": "https://www.leadfeeder.com",
+  "categories": [
+    "b2b-contacts",
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "Leadfeeder, formerly Dealfront, is a B2B sales platform from Karlsruhe that provides prospect lists and a global company database. It processes business contact data such as names, business email addresses, phone numbers, job titles and employers, partly collected automatically from public websites and partly licensed from data providers.",
+    "de": "Leadfeeder, früher Dealfront, ist eine B2B-Vertriebsplattform aus Karlsruhe mit Interessentenlisten und einer globalen Unternehmensdatenbank. Sie verarbeitet geschäftliche Kontaktdaten wie Namen, geschäftliche E-Mail-Adressen, Telefonnummern, Berufsbezeichnungen und Arbeitgeber, teils automatisch von öffentlichen Websites erhoben, teils von Datenanbietern lizenziert."
+  },
+  "dataCategories": [
+    "name",
+    "workEmail",
+    "phone",
+    "jobTitle",
+    "employer"
+  ],
+  "removal": {
+    "email": "privacy@leadfeeder.com",
+    "emailLanguages": [
+      "en",
+      "de"
+    ],
+    "formUrl": "https://privacycockpit.leadfeeder.com/",
+    "postal": "Dealfront Group GmbH, Durlacher Allee 73, 76131 Karlsruhe, Germany",
+    "identifiers": [
+      "name",
+      "workEmail"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "accepted",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Dealfront has renamed itself Leadfeeder; the controller is still Dealfront Group GmbH. Section A6 of the privacy notice lets people exercise their rights and object by writing to privacy@leadfeeder.com, and the group DPO is reachable at dpo@leadfeeder.com. A separate Article 14 document, Privacy information for data subjects, covers people in the database. Authorised agents and identity checks are described in the section for US residents, where Leadfeeder also processes California DROP deletion requests.",
+      "de": "Dealfront hat sich in Leadfeeder umbenannt; Verantwortliche bleibt die Dealfront Group GmbH. Abschnitt A6 der Datenschutzerklärung erlaubt die Ausübung der Rechte und den Widerspruch per E-Mail an privacy@leadfeeder.com, der Konzern-Datenschutzbeauftragte ist unter dpo@leadfeeder.com erreichbar. Ein gesondertes Dokument nach Art. 14, die Privacy information for data subjects, informiert Personen in der Datenbank. Bevollmächtigte und Identitätsprüfung sind im Abschnitt für US-Einwohner beschrieben, wo Leadfeeder auch Löschanfragen über das kalifornische DROP bearbeitet."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.leadfeeder.com/privacy/privacy-notice/",
+      "evidence": "You may (i) exercise the rights referred to above … by contacting us under: privacy@leadfeeder.com.",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.leadfeeder.com/privacy/privacy-notice/",
+      "evidence": "is Dealfront Group GmbH, with registered office at Durlacher Allee 73, D-76131 Karlsruhe, Germany",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.leadfeeder.com/privacy/privacy-notice/",
+      "evidence": "Name, business email address, phone number, IP address, account identifiers ... Job title, employer, business contact details",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.leadfeeder.com/privacy/privacy-notice/",
+      "evidence": "Data and information that are publicly available on the Internet are thereby automatically collected.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.leadfeeder.com/privacy/privacy-notice/",
+      "evidence": "You may designate an authorized agent to make a request on your behalf where permitted by law. ... We may take reasonable steps to verify your identity",
+      "supports": [
+        "agents",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.leadfeeder.com/privacy/privacy-notice/",
+      "evidence": "Starting August 1, 2026, Dealfront accesses DROP at least every 45 days to process consumer deletion requests.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.leadfeeder.com/privacy/privacy-center/",
+      "evidence": "would like to exercise your data subject rights and send a request, please contact us at [privacy@leadfeeder.com] ... you are welcome to reach out to our data protection officer (DPO): [dpo@leadfeeder.com]",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.leadfeeder.com/dealfront/",
+      "evidence": "Dealfront is now Leadfeeder ... Same product, same team, new name.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

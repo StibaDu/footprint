@@ -1,0 +1,117 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "comscore-eu",
+  "name": "Comscore",
+  "legalName": "Comscore B.V.",
+  "website": "https://www.comscore.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Comscore measures web audiences with tagging technologies and cookies placed on third party websites. Through these tags it collects online identifiers such as cookie IDs, device IDs and IP addresses, together with IP based geolocation and browsing activity.",
+    "de": "Comscore misst Web-Reichweiten mit Tagging-Technologien und Cookies auf Websites Dritter. Über diese Tags erhebt Comscore Online-Kennungen wie Cookie-IDs, Geräte-IDs und IP-Adressen sowie aus der IP-Adresse abgeleitete Standorte und das Surfverhalten."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "location"
+  ],
+  "removal": {
+    "email": "gdpr@comscore.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.comscore.com/About/General-Data-Protection-Regulation-GDPR/Data-Subject-Rights",
+    "postal": "Comscore B.V., Hogehilweg 17, 1101 CB Amsterdam, Netherlands",
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [
+      "email"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Comscore B.V. in Amsterdam is the controller for people in the EEA. The GDPR page names a Data Protection Officer at gdpr@comscore.com, and privacy@comscore.com is the general privacy contact. Requests should include the cookie, machine or device identifier; no account is needed. Opt-outs are stored in a cookie and must be set on each browser and device.",
+      "de": "Comscore B.V. in Amsterdam ist für Personen im EWR verantwortlich. Die DSGVO-Seite nennt einen Datenschutzbeauftragten unter gdpr@comscore.com, privacy@comscore.com ist der allgemeine Datenschutzkontakt. Anfragen sollten die Cookie-, Rechner- oder Gerätekennung enthalten, ein Konto ist nicht nötig. Opt-outs werden in einem Cookie gespeichert und müssen in jedem Browser und auf jedem Gerät gesetzt werden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.comscore.com/About/Privacy-Policy",
+      "evidence": "Comscore B.V., Hogehilweg 17, 1101 CB Amsterdam, the Netherlands, is the controller for personal data",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.comscore.com/About/General-Data-Protection-Regulation-GDPR",
+      "evidence": "For persons located in the European Economic Area (\"EEA\") or those to whom GDPR applies by operation of law.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.comscore.com/About/General-Data-Protection-Regulation-GDPR",
+      "evidence": "gdpr@comscore.com ... collecting data from our tagging technologies ... cookies placed on third party websites for web audience measurement",
+      "supports": [
+        "email",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.comscore.com/About/Privacy-Policy",
+      "evidence": "online identifiers (e.g., cookie ID, device ID, IP address, etc.) ... geolocation (inferred from the IP address)",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.comscore.com/About/Privacy-Policy",
+      "evidence": "privacy@comscore.com ... please visit our Data Subject Rights Page",
+      "supports": [
+        "email",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.comscore.com/About/Privacy-Policy",
+      "evidence": "We may need to request additional information from you to verify your identity. ... you will not be required to create an account with us to submit a request.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.comscore.com/About/Privacy-Policy",
+      "evidence": "(e.g., your email address, cookie identifier, machine identifier, and/or device identifier)",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

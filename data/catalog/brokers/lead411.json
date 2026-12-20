@@ -1,0 +1,133 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "lead411",
+  "name": "Lead411",
+  "legalName": "Lead411 Corporation",
+  "website": "https://www.lead411.com",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Lead411 is a sales intelligence service that holds contact information about business professionals, such as name, phone number, company email address, title and LinkedIn profile URL, including data it receives from third party sources.",
+    "de": "Lead411 ist ein Vertriebsdatendienst, der Kontaktdaten von Berufstätigen speichert, etwa Name, Telefonnummer, geschäftliche E-Mail-Adresse, Position und LinkedIn-Profil-URL, darunter Daten, die er von Dritten erhält."
+  },
+  "dataCategories": [
+    "name",
+    "phone",
+    "workEmail",
+    "jobTitle",
+    "socialProfiles"
+  ],
+  "removal": {
+    "email": "support@lead411.io",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.lead411.com/your-privacy-choices",
+    "postal": "Lead411 Corporation, 1300 Walnut Street, Suite 20, Boulder, CO 80302, USA",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "name",
+      "phone",
+      "profileUrl"
+    ],
+    "agents": "accepted",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy names support@lead411.io and the privacy choices web form as the channels for access and erasure requests, including for people in the EEA and the UK.",
+      "de": "Die Datenschutzerklärung nennt support@lead411.io und das Webformular für Datenschutzeinstellungen als Kanäle für Auskunfts- und Löschanträge, auch für Personen im EWR und im Vereinigten Königreich."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.lead411.com/privacy-policy/",
+      "evidence": "You may submit these requests by visiting www.lead411.com/your-privacy-choices or contacting us at support@lead411.io",
+      "supports": [
+        "email",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lead411.com/privacy-policy/",
+      "evidence": "applies only to individuals in the European Economic Area (“EEA”) and the United Kingdom",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lead411.com/privacy-policy/",
+      "evidence": "Additional Notice to California Residents (Shine the Light)",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lead411.com/privacy-policy/",
+      "evidence": "Contact Information, such as name, phone number, company email address, company address, title, LinkedIn profile URL.",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lead411.com/privacy-policy/",
+      "evidence": "Company may receive personal information about User and Consumers from other third-party sources.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lead411.com/privacy-policy/",
+      "evidence": "you may designate an authorized agent to submit a request on your behalf using the method described above.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lead411.com/privacy-policy/",
+      "evidence": "may need to confirm your identity to process your requests",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lead411.com/privacy-policy/",
+      "evidence": "Lead411 Corporation, 1300 Walnut Street, Suite 20 Boulder, CO 80302.",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,200 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "meltwater",
+  "name": "Meltwater",
+  "legalName": "Meltwater Deutschland GmbH",
+  "website": "https://www.meltwater.com",
+  "categories": [
+    "professional-directory",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "CH",
+    "US-CA"
+  ],
+  "headquarters": null,
+  "summary": {
+    "en": "Meltwater runs a media database of journalists and content creators for public relations clients, with name, job title, work address, telephone number, work email, social media handles and links to published articles, obtained from publicly available sources. It also keeps an influencer database (Klear).",
+    "de": "Meltwater betreibt für PR-Kunden eine Mediendatenbank mit Journalisten und Content-Erstellern, darunter Name, Position, Arbeitsadresse, Telefonnummer, geschäftliche E-Mail-Adresse, Social-Media-Konten und Links zu veröffentlichten Artikeln aus öffentlich zugänglichen Quellen. Daneben führt es eine Influencer-Datenbank (Klear)."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "employer",
+    "address",
+    "phone",
+    "workEmail",
+    "socialProfiles"
+  ],
+  "removal": {
+    "email": "journalists@meltwater.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://journalists.meltwater.com/#profile-form",
+    "postal": "Meltwater Deutschland GmbH, Brückenstraße 6, 10179 Berlin, Germany",
+    "identifiers": [
+      "name",
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl"
+    ],
+    "agents": "accepted",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "Removal from the journalist database is requested at journalists@meltwater.com; other privacy requests go to privacy@meltwater.com, the contact of the EU main establishment Meltwater the Netherlands B.V. After removal Meltwater keeps the name, email address and publication details so that the person is not contacted again through its platform.",
+      "de": "Die Entfernung aus der Journalistendatenbank wird über journalists@meltwater.com beantragt; andere Datenschutzanfragen gehen an privacy@meltwater.com, die Adresse der EU-Hauptniederlassung Meltwater the Netherlands B.V. Nach der Löschung behält Meltwater Name, E-Mail-Adresse und Publikation, damit die Person über die Plattform nicht erneut kontaktiert wird."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://journalists.meltwater.com/privacy-notice",
+      "evidence": "please email us at journalists@meltwater.com and we will process this request promptly.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://journalists.meltwater.com/privacy-notice",
+      "evidence": "If you wish to exercise your rights please contact journalists@meltwater.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://journalists.meltwater.com/privacy-notice",
+      "evidence": "All personal data we hold about you is obtained from publicly available sources (including public social media profiles",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://journalists.meltwater.com/privacy-notice",
+      "evidence": "Prefix and name, Job title, Work address, Telephone number, Work email address, Twitter handle, Link to LinkedIn profile",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://journalists.meltwater.com/privacy-notice",
+      "evidence": "legitimate business interests (Art. 6 para. 1 f GDPR).",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://journalists.meltwater.com/privacy-notice",
+      "evidence": "Meltwater Deutschland GmbH Brückenstraße 6 10179 Berlin, Germany",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://journalists.meltwater.com/privacy-notice",
+      "evidence": "We will not delete your name, email address or publication details for the purposes of ensuring",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://journalists.meltwater.com/",
+      "evidence": "I understand that the information shared will be used to create, update or remove a contact profile.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.meltwater.com/en/privacy",
+      "evidence": "If you are a journalist and you believe your information is included in the Meltwater database, please refer to journalists.meltwater.com",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.meltwater.com/en/privacy",
+      "evidence": "If you are an influencer or creator and you believe your information is included in the Klear (Social Influencer) database",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.meltwater.com/en/privacy",
+      "evidence": "Both the main establishment, and the UK and EU representatives can be contacted at privacy@meltwater.com.",
+      "supports": [
+        "email",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.meltwater.com/en/privacy",
+      "evidence": "this tab is for people in the European Economic Area, Switzerland and the United Kingdom.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.meltwater.com/en/privacy",
+      "evidence": "You can designate an authorized agent to make a request on your behalf.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.meltwater.com/en/privacy",
+      "evidence": "we will need to verify your identity to determine you are the same person about whom we have the information",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.meltwater.com/en/privacy",
+      "evidence": "Under the California Consumer Privacy Act (“CCPA”), as amended by the California Privacy Rights Act",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

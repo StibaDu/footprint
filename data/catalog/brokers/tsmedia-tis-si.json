@@ -1,0 +1,117 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "tsmedia-tis-si",
+  "name": "Telefonski imenik Slovenije (TIS)",
+  "legalName": "TSmedia, d.o.o.",
+  "website": "https://itis.siol.net",
+  "categories": [
+    "phone-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "SI"
+  ],
+  "headquarters": "SI",
+  "summary": {
+    "en": "Telefonski imenik Slovenije (TIS) is the Slovenian telephone directory run by TSmedia. It publishes subscriber data supplied by telecom operators, such as names, phone numbers, email addresses and markings for call bans.",
+    "de": "Telefonski imenik Slovenije (TIS) ist das von TSmedia betriebene slowenische Telefonverzeichnis. Es veröffentlicht von Telekommunikationsanbietern übermittelte Teilnehmerdaten wie Namen, Telefonnummern, E-Mail-Adressen und Vermerke zu Anrufsperren."
+  },
+  "dataCategories": [
+    "name",
+    "phone",
+    "email"
+  ],
+  "removal": {
+    "email": "imenik@tsmedia.si",
+    "emailLanguages": [
+      "sl"
+    ],
+    "formUrl": null,
+    "postal": "TSmedia, d.o.o., Cigaletova ulica 15, SI-1000 Ljubljana, Slovenia",
+    "identifiers": [
+      "name",
+      "phone"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Refusing a listing and checking, changing or deleting subscriber data is free. Requests go to imenik@tsmedia.si or the web form in TIS on itis.siol.net; subscribers can also ask their own telecom operator to change or delete the data. The data protection officer is reachable at dpo@tsmedia.si, and a requester must identify themselves properly and state the request clearly.",
+      "de": "Die Ablehnung eines Eintrags sowie Prüfung, Änderung oder Löschung von Teilnehmerdaten sind kostenlos. Anfragen gehen an imenik@tsmedia.si oder über das Webformular im TIS auf itis.siol.net; Teilnehmende können ihre Daten auch beim eigenen Telefonanbieter ändern oder löschen lassen. Der Datenschutzbeauftragte ist unter dpo@tsmedia.si erreichbar, und Antragstellende müssen sich angemessen identifizieren und ihr Anliegen klar benennen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://itis.siol.net/Page_LegalNotices.aspx",
+      "evidence": "To lahko storite bodisi preko spletnega obrazca, objavljenega v TIS-u na, na spletnem naslovu itis.siol.net ... bodisi preko E-pošte na imenik@tsmedia.si.",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://itis.siol.net/Page_LegalNotices.aspx",
+      "evidence": "Zavrnitev vpisa v TIS, preverjanje, sprememba ali izbris podatkov o naročnikih so brezplačni.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://itis.siol.net/Page_LegalNotices.aspx",
+      "evidence": "Svoje podatke lahko preverijo, zahtevajo njihovo spremembo ali izbris pri svojem operaterju.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://itis.siol.net/Page_LegalNotices.aspx",
+      "evidence": "ime, priimek, telefon, e-naslov in prepoved klicev",
+      "supports": [
+        "dataCategories",
+        "identifiers",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://itis.siol.net/Page_LegalNotices.aspx",
+      "evidence": "TSmedia, d.o.o., Cigaletova ulica 15, SI-1000 Ljubljana",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://itis.siol.net/Page_LegalNotices.aspx",
+      "evidence": "Uporabnik se mora v vlogi, s katero uveljavlja svoje pravice, ustrezno identificirati in jasno opredeliti svojo zahtevo.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://itis.siol.net/Page_LegalNotices.aspx",
+      "evidence": "Pooblaščena oseba za varstvo osebnih podatkov nosilca je dosegljiva ... prek elektronske pošte dpo@tsmedia.si",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

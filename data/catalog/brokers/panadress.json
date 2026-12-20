@@ -1,0 +1,120 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "panadress",
+  "name": "panadress",
+  "legalName": "panadress marketing intelligence GmbH",
+  "website": "https://www.panadress.de",
+  "categories": [
+    "address-trading"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "panadress marketing intelligence is an address provider based in Munich. It supplies address data with names and postal addresses, taken from publicly accessible sources and from data and address service providers, to customers and their lettershops.",
+    "de": "panadress marketing intelligence ist ein Adressdienstleister aus München. Er liefert Adressdaten mit Namen und Postanschriften aus öffentlich zugänglichen Quellen und von Daten- und Adressdienstleistern an Kunden und deren Lettershops."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "employer"
+  ],
+  "removal": {
+    "email": "datenschutz@panadress.de",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "panadress marketing intelligence GmbH, Nymphenburger Str. 14, 80335 München",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "email"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "A short message to the data protection officer is enough to object to advertising. panadress then stores name, postal address and, where relevant, the email address permanently in its internal advertising block file, only for this purpose. Detailed information is given only in writing or by email, not by phone.",
+      "de": "Für einen Werbewiderspruch genügt eine kurze Nachricht an die Datenschutzbeauftragte. panadress speichert dann Name, Anschrift und gegebenenfalls die E-Mail-Adresse dauerhaft und nur für diesen Zweck in seiner internen Werbesperrdatei. Detaillierte Auskünfte erteilt der Anbieter nur schriftlich oder per E-Mail, nicht telefonisch."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.panadress.de/datenschutz/",
+      "evidence": "erreichen Sie unsere Datenschutzbeauftragte per E-Mail unter datenschutz@panadress.de oder per Post",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.panadress.de/datenschutz/",
+      "evidence": "panadress marketing intelligence GmbH, Nymphenburger Str. 14, 80335 München",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.panadress.de/datenschutz/",
+      "evidence": "Adressdaten (Firmenname, Vorname, Nachname, Titel (sofern vorhanden), Anrede, PLZ, Ort, Straße, Hausnummer",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.panadress.de/datenschutz/",
+      "evidence": "stammen aus öffentlich zugänglichen Quellen",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.panadress.de/datenschutz/",
+      "evidence": "Wir liefern an Kunden bzw. an deren Dienstleister (Lettershop)",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.panadress.de/datenschutz/",
+      "evidence": "in unsere interne Werbesperrdatei aufzunehmen und dauerhaft",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.panadress.de/datenschutz/",
+      "evidence": "(Name, Anschrift, ggf. E-Mail-Adresse)",
+      "supports": [
+        "identifiers",
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

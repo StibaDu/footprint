@@ -1,0 +1,95 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "zek-ch",
+  "name": "ZEK Zentralstelle für Kreditinformation",
+  "legalName": "Verein zur Führung einer Zentralstelle für Kreditinformation",
+  "website": "https://www.zek.ch",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "CH"
+  ],
+  "headquarters": "CH",
+  "summary": {
+    "en": "ZEK is a Swiss association that runs a central register of creditworthiness information from credit, leasing and credit card business for its member companies. It stores name, date of birth and address together with positive and negative reports on loans, leases, card defaults, bankruptcies and guardianships.",
+    "de": "Die ZEK ist ein Schweizer Verein, der für seine Mitgliedsfirmen eine Evidenzzentrale für Bonitätsinformationen aus Kredit-, Leasing- und Kartengeschäften führt. Sie speichert Name, Geburtsdatum und Adresse zusammen mit positiven und negativen Meldungen zu Krediten, Leasingverträgen, Kartenausfällen, Konkursen und Beistandschaften."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address",
+    "creditData"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "de",
+      "fr",
+      "it"
+    ],
+    "formUrl": "https://www.zek.ch/de-ch/kredit-leasingnehmer/eintrage-zu-meiner-person",
+    "postal": "ZEK, Postfach, 8048 Zürich, Schweiz",
+    "identifiers": [
+      "name",
+      "birthDate",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "A free database extract can be ordered online but is only sent by post to an address ZEK can verify. Orders with a foreign or third party address must be sent by post, handwritten and signed, with a copy of an official ID. Complaints about possibly wrong data go first to the reporting company and then to the ZEK office.",
+      "de": "Ein kostenloser Datenbankauszug kann online bestellt werden, wird aber nur per Post an eine von der ZEK überprüfbare Adresse geschickt. Bestellungen mit Auslands- oder Drittadresse müssen per Post, handschriftlich unterschrieben und mit Kopie eines amtlichen Ausweises erfolgen. Beanstandungen möglicherweise falscher Daten gehen zuerst an die meldende Firma und dann an die ZEK-Geschäftsstelle."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.zek.ch/",
+      "evidence": "schweizerische Evidenzzentrale für Bonitätsinformationen aus Kreditgeschäften natürlicher und juristischer Personen",
+      "supports": [
+        "exists",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zek.ch/de-ch/kredit-leasingnehmer/eintrage-zu-meiner-person",
+      "evidence": "Um zu erfahren, welche Daten über Sie bei uns allenfalls gespeichert sind, können Sie einen kostenlosen Datenbankauszug bestellen.",
+      "supports": [
+        "formUrl",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zek.ch/de-ch/kredit-leasingnehmer/datenschutz",
+      "evidence": "Verein zur Führung einer Zentralstelle für Kreditinformation ... Postfach, 8048 Zürich ... Beanstandungen betreffend möglicherweise falscher Daten",
+      "supports": [
+        "postal",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zek.ch/",
+      "evidence": "Personendaten ... Name, Vorname, Geburtsdatum, Adresse",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

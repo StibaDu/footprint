@@ -1,0 +1,163 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "equifax-asnef-es",
+  "name": "ASNEF-Equifax",
+  "legalName": "ASNEF-Equifax Servicios de Información sobre Solvencia y Crédito, S.L.",
+  "website": "https://www.equifax.es",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "ES"
+  ],
+  "headquarters": "ES",
+  "summary": {
+    "en": "ASNEF-Equifax Servicios de Información sobre Solvencia y Crédito owns the ASNEF file, a Spanish credit information system with unpaid debts reported by creditors.",
+    "de": "ASNEF-Equifax Servicios de Información sobre Solvencia y Crédito ist Inhaberin des ASNEF-Registers, eines spanischen Kreditinformationssystems mit von Gläubigern gemeldeten unbezahlten Schulden."
+  },
+  "dataCategories": [
+    "name",
+    "creditData"
+  ],
+  "removal": {
+    "email": "sac@equifax.es",
+    "emailLanguages": [
+      "es"
+    ],
+    "formUrl": "https://www2.equifax.es/consumidores",
+    "postal": "ASNEF-Equifax, Apartado de Correos 10546, 28080 Madrid",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "email"
+    ],
+    "agents": "not-accepted",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "The ASNEF file information says the rights are personal and can only be exercised by the data subject proving their identity, with a request signed personally, a copy of the DNI or an equivalent document and proof of payment or of an official claim; legal representatives may act only for minors or incapacitated persons. The Equifax rights portal lets a registered representative act for at most three persons per year after ID validation. Requests can go through the portal, by email to sac@equifax.es or by post; the data protection officer is reachable at dpo@equifax.es. Entries are deleted once the debt is paid and in any case five years after each due date.",
+      "de": "Laut den Informationen zum ASNEF-Register sind die Rechte höchstpersönlich und nur von der betroffenen Person mit Identitätsnachweis ausübbar, mit persönlich unterschriebenem Antrag, einer Kopie des DNI oder eines gleichwertigen Dokuments und einem Zahlungs- oder Reklamationsnachweis. Gesetzliche Vertreter dürfen nur für Minderjährige oder geschäftsunfähige Personen handeln. Im Rechteportal von Equifax kann ein registrierter Vertreter nach Prüfung seines Ausweises für höchstens drei Personen pro Jahr handeln. Anträge gehen über das Portal, per E-Mail an sac@equifax.es oder per Post, der Datenschutzbeauftragte ist unter dpo@equifax.es erreichbar. Einträge werden nach Zahlung der Schuld gelöscht, spätestens fünf Jahre nach der jeweiligen Fälligkeit."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.equifax.es/general/politica_de_privacidad_y_cookies.html",
+      "evidence": "A través del correo electrónico: sac@equifax.es",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.equifax.es/general/politica_de_privacidad_y_cookies.html",
+      "evidence": "ASNEF-Equifax cuenta con un Delegado de Protección de Datos con el cual podrá contactar",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.equifax.es/general/politica_de_privacidad_y_cookies.html",
+      "evidence": "Enviándonos una carta al Apdo. de Correos 10546, 28080 de Madrid",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.equifax.es/general/politica_de_privacidad_y_cookies.html",
+      "evidence": "ASNEF-Equifax Servicios de Información sobre Solvencia y Crédito, S.L. (en adelante, ASNEF-Equifax), con NIF B82064833",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.asnef.com/fichero-asnef/preguntas-frecuentes/",
+      "evidence": "titularidad de la compañía ASNEF-EQUIFAX Servicios de Información sobre Solvencia y Crédito, SL con CIF B82064833",
+      "supports": [
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.asnef.com/fichero-asnef/preguntas-frecuentes/",
+      "evidence": "serán suprimidos o dados de baja una vez que se haya realizado el pago de las deudas",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.asnef.com/fichero-asnef/preguntas-frecuentes/",
+      "evidence": "Domicilio para notificaciones o correo electrónico designado.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.asnef.com/fichero-asnef/preguntas-frecuentes/",
+      "evidence": "https://www2.equifax.es/consumidores",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.asnef.com/fichero-asnef/informaci%C3%B3n-legal-fichero-asnef/",
+      "evidence": "Estos derechos son personales y sólo podrán ser ejercidos por el afectado acreditando su identidad.",
+      "supports": [
+        "agents",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.asnef.com/fichero-asnef/informaci%C3%B3n-legal-fichero-asnef/",
+      "evidence": "Es imprescindible que la solicitud vaya firmada personalmente por el interesado",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.asnef.com/media/3813/gu%C3%ADa-usuario_derechos-arcol.pdf",
+      "evidence": "Es importante tener en cuenta que cada representante podrá ejercer derechos para un máximo de tres representados por año.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.asnef.com/media/3813/gu%C3%ADa-usuario_derechos-arcol.pdf",
+      "evidence": "Antes de proceder a la solicitud de ejercicios de derechos ARCOL, es necesario adjuntar la fotocopia de su NIF/NIE/Pasaporte/CIF.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,130 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "loudingads-es",
+  "name": "LoudingAds",
+  "legalName": "LoudingAds S.L.",
+  "website": "https://loudingads.com",
+  "categories": [
+    "marketing-lists",
+    "address-trading"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "ES"
+  ],
+  "headquarters": "ES",
+  "summary": {
+    "en": "LoudingAds S.L. is a Barcelona digital marketing agency offering email, display and social campaigns, lead generation and list management. Its privacy policy covers sending promotional messages from companies in sectors such as finance, insurance, travel and energy to people who accepted them.",
+    "de": "LoudingAds S.L. ist eine Agentur für digitales Marketing in Barcelona mit E-Mail-, Display- und Social-Media-Kampagnen, Leadgenerierung und Listenverwaltung. Laut Datenschutzerklärung verschickt sie an Personen, die zugestimmt haben, Werbung von Unternehmen etwa aus Finanzen, Versicherungen, Reisen und Energie."
+  },
+  "dataCategories": [
+    "name",
+    "email",
+    "phone",
+    "address",
+    "birthDate",
+    "interests"
+  ],
+  "removal": {
+    "email": "info@loudingads.com",
+    "emailLanguages": [
+      "es",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "LoudingAds S.L., Carrer del Roselló 59, 5-4, 08029 Barcelona, Spain",
+    "identifiers": [
+      "name",
+      "email"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Rights requests go to info@loudingads.com and need first name, surname and the email address of the account concerned. The policy also names a DPO address, Dpo@LoudingAds.com, and lets LoudingAds ask for an official identity document. Unsubscribing through the link in a promotional email is separate from erasure or objection. Representatives are not mentioned.",
+      "de": "Anträge auf Ausübung der Rechte gehen an info@loudingads.com und brauchen Vor- und Nachname sowie die E-Mail-Adresse des betroffenen Kontos. Die Erklärung nennt zusätzlich eine Adresse des Datenschutzbeauftragten, Dpo@LoudingAds.com, und erlaubt LoudingAds, ein amtliches Ausweisdokument zu verlangen. Die Abmeldung über den Link in einer Werbe-E-Mail ist von Löschung oder Widerspruch getrennt. Vertreter werden nicht erwähnt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://loudingads.com/pp.html",
+      "evidence": "(2) a través de un correo electrónico a la dirección info@loudingAds.com por LOUDINGADS SL.",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://loudingads.com/pp.html",
+      "evidence": "Nombre y apellidos, dirección de correo electrónico que utilizas para la cuenta objeto de tu solicitud.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://loudingads.com/pp.html",
+      "evidence": "requiriéndote un documento oficial acreditativo o procedimiento equivalente",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://loudingads.com/pp.html",
+      "evidence": "en el siguiente email: Dpo@LoudingAds.com o en la dirección postal Carrer de Roselló 59, 5-4, 08029 Barcelona.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://loudingads.com/pp.html",
+      "evidence": "describe como LoudingAds S.L (en adelante, \"LOUDINGADS\"), compañía española con domicilio social Carrer del Roselló 59, 5-4, 08029 Barcelona",
+      "supports": [
+        "jurisdictions",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://loudingads.com/pp.html",
+      "evidence": "para el envío de comunicaciones promocionales de entidades que desarrollen su actividad en los sectores: Financiero",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://loudingads.com/pp.html",
+      "evidence": "nombre, apellido, imagen del perfil ... la dirección y la fecha de nacimiento ... aspectos relativos a tus preferencias personales, intereses",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://loudingads.com/",
+      "evidence": "Monetize your database of contact with our powerful technology and accurate strategy.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

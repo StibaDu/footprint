@@ -1,0 +1,105 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "weborama-fr",
+  "name": "Weborama",
+  "legalName": "Weborama SAS",
+  "website": "https://www.weborama.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Weborama is a French advertising technology company that builds pseudonymous interest profiles from browsing data such as cookie IDs, visited URLs and ad interactions. It uses them to deliver targeted advertising for its clients and to build audiences.",
+    "de": "Weborama ist ein französisches Werbetechnologieunternehmen, das aus Nutzungsdaten wie Cookie-IDs, besuchten URLs und Werbeinteraktionen pseudonyme Interessenprofile bildet. Damit spielt es gezielte Werbung für seine Kunden aus und bildet Zielgruppen."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "interests"
+  ],
+  "removal": {
+    "email": "privacy@weborama.com",
+    "emailLanguages": [
+      "fr",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": null,
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Rights requests go to Weborama's DPO at privacy@weborama.com and must include the person's Weborama advertising identifiers, which are shown on cookie-info.weborama.fr or cookie-info.weborama.com in each browser. A request without these identifiers cannot be matched to a profile. The separate opt-out cookie stops Weborama cookies in the browser where it is set and lasts five years.",
+      "de": "Anträge gehen an den Datenschutzbeauftragten von Weborama unter privacy@weborama.com und müssen die Weborama-Werbekennungen der Person enthalten, die in jedem Browser auf cookie-info.weborama.fr oder cookie-info.weborama.com angezeigt werden. Ohne diese Kennungen lässt sich ein Antrag keinem Profil zuordnen. Das gesonderte Opt-out-Cookie stoppt Weborama-Cookies in dem Browser, in dem es gesetzt ist, und gilt fünf Jahre."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.weborama.com/privacy-fr",
+      "evidence": "Vous pouvez exercer vos droits auprès du délégué à la protection des données : privacy@weborama.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.weborama.com/privacy-fr",
+      "evidence": "il est nécessaire que vous nous fournissiez vos identifiants publicitaires Weborama",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.weborama.com/privacy-fr",
+      "evidence": "La durée de vie de l'opt-out cookie est de 5 ans.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.weborama.com/privacy-fr",
+      "evidence": "Les centres d'intérêts construits par Weborama prennent la forme de scores de 1 à 20",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.weborama.com/privacy-fr",
+      "evidence": "Diffuser de la publicité ciblée : les données collectées pour le compte de nos clients ainsi que les données Weborama",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.weborama.com/privacy-fr",
+      "evidence": "Weborama, Société par Actions Simplifiée, immatriculée au RCS de Nanterre sous le numéro 418663894",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

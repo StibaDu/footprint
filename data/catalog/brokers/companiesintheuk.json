@@ -1,0 +1,143 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "companiesintheuk",
+  "name": "CompaniesInTheUK",
+  "legalName": "Comdevelopment Limited",
+  "website": "https://www.companiesintheuk.co.uk",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "CompaniesInTheUK republishes information from public registers, mainly Companies House and The Gazette, including names, roles and appointment dates of company officers, their month and year of birth where the register publishes it, and registered office and service addresses.",
+    "de": "CompaniesInTheUK veröffentlicht Informationen aus öffentlichen Registern erneut, vor allem aus dem Companies House und der Gazette, darunter Namen, Funktionen und Bestellungsdaten von Organmitgliedern, ihren Geburtsmonat und ihr Geburtsjahr, soweit das Register sie veröffentlicht, sowie Sitz- und Zustellanschriften."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles",
+    "birthDate",
+    "address"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.companiesintheuk.co.uk/support/contact",
+    "postal": "Comdevelopment Limited, Unit 6301, PO Box 6945, London, W1A 6US, United Kingdom",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "The privacy policy names the contact form as the preferred route and asks people to say which page or company they mean; it gives no privacy email. Removal from the site does not change the Companies House record. When information is suppressed, the site keeps a minimal record of the suppression.",
+      "de": "Die Datenschutzerklärung nennt das Kontaktformular als bevorzugten Weg und bittet um Angabe der betroffenen Seite oder Firma; eine Datenschutz-E-Mail gibt es nicht. Eine Entfernung von der Website ändert den Eintrag im Companies House nicht. Bei einer Sperrung behält die Website einen minimalen Vermerk über die Sperrung."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.companiesintheuk.co.uk/support/privacy",
+      "evidence": "Names, roles and appointment dates of company officers",
+      "supports": [
+        "exists",
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companiesintheuk.co.uk/support/privacy",
+      "evidence": "the month and year of birth where the register publishes it",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companiesintheuk.co.uk/support/privacy",
+      "evidence": "Registered office and service addresses as they appear on the register.",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companiesintheuk.co.uk/support/privacy",
+      "evidence": "republished from public registers and other public sources",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companiesintheuk.co.uk/support/privacy",
+      "evidence": "Comdevelopment Limited (registered in England and Wales, company number 03498208",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companiesintheuk.co.uk/support/privacy",
+      "evidence": "Unit 6301, PO Box 6945, London, W1A 6US.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companiesintheuk.co.uk/support/privacy",
+      "evidence": "The fastest route is the contact form",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companiesintheuk.co.uk/support/privacy",
+      "evidence": "Tell us which page or company you mean.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companiesintheuk.co.uk/support/privacy",
+      "evidence": "Where we suppress information at someone's request we keep a minimal record of the suppression itself.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companiesintheuk.co.uk/support/faq/43000601342/how-do-i-request-removal-of-my-commercial-data-from-company-records",
+      "evidence": "CompaniesInTheUK is a trading name of Comdevelopment Limited",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

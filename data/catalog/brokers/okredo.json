@@ -1,0 +1,116 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "okredo",
+  "name": "Okredo",
+  "legalName": "UAB Okredo",
+  "website": "https://okredo.com",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "LT",
+    "LV",
+    "EE",
+    "PL",
+    "GB"
+  ],
+  "headquarters": "LT",
+  "summary": {
+    "en": "Okredo is a Lithuanian business information platform that collects and updates register data on companies in Lithuania, Latvia, Estonia, Poland and the United Kingdom, including names, positions and dates of birth of company representatives, for publication and credit risk products.",
+    "de": "Okredo ist eine litauische Plattform für Wirtschaftsinformationen, die Registerdaten über Unternehmen in Litauen, Lettland, Estland, Polen und dem Vereinigten Königreich sammelt und aktualisiert, darunter Namen, Funktionen und Geburtsdaten von Unternehmensvertretern, für Veröffentlichung und Kreditrisikoprodukte."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "info@okredo.com",
+    "emailLanguages": [
+      "lt",
+      "lv",
+      "ru",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "UAB Okredo, V. Gerulaičio g. 10, Vilnius, Lithuania",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "birthDate"
+    ],
+    "agents": "accepted",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests can be made in person, by mail, through a representative or by email to info@okredo.com. An email request must be authenticated by electronic means that identify the person, such as a mobile signature or a qualified electronic signature; a postal request needs a legally certified copy of an identity document. Erasure covers excessive or unlawfully processed data; public register data is kept as long as needed.",
+      "de": "Anträge sind persönlich, per Post, über einen Vertreter oder per E-Mail an info@okredo.com möglich. Ein E-Mail-Antrag muss mit einem elektronischen Mittel authentifiziert sein, das die Person identifiziert, etwa einer Mobilsignatur oder einer qualifizierten elektronischen Signatur; ein Postantrag braucht eine gesetzlich beglaubigte Ausweiskopie. Die Löschung betrifft überschießende oder unrechtmäßig verarbeitete Daten; Registerdaten werden so lange wie nötig gespeichert."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://okredo.com/en-lt/privacy-policy",
+      "evidence": "The data subject may exercise his/her rights by submitting a written request to the Company in person, by mail, through a representative or by email info@okredo.com",
+      "supports": [
+        "email",
+        "agents",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://okredo.com/en-lt/privacy-policy",
+      "evidence": "By submitting the application electronically, authenticated by electronic means of communication which allow proper identification of the person",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://okredo.com/en-lt/privacy-policy",
+      "evidence": "enclosing a copy of a valid identity document certified in accordance with the procedure established by law",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://okredo.com/en-lt/privacy-policy",
+      "evidence": "The Company publishes the following personal data of representatives of legal entities: name, surname, position.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://okredo.com/en-lt/privacy-policy",
+      "evidence": "legal entities registered in Lithuania, Latvia, Estonia, Poland, United Kingdom",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://okredo.com/en-lt/privacy-policy",
+      "evidence": "is UAB “Okredo”, legal entity code 304106783 ... V. Gerulaičio g. 10, Vilnius, Lithuania.",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

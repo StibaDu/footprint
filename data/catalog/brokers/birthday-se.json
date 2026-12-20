@@ -1,0 +1,113 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "birthday-se",
+  "name": "Birthday.se",
+  "legalName": "Birthday AB",
+  "website": "https://www.birthday.se",
+  "categories": [
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "SE"
+  ],
+  "headquarters": "SE",
+  "summary": {
+    "en": "Birthday.se is a Swedish birthday reminder and people-search service run by Birthday AB in Enköping. Its person pages show name, age and place of residence based on public records, as a rule from the population register, and part of the service is published under a publishing certificate; people with protected identity are never shown.",
+    "de": "Birthday.se ist ein schwedischer Geburtstagserinnerungs- und Personensuchdienst der Birthday AB in Enköping. Die Personenseiten zeigen Name, Alter und Wohnort auf Grundlage öffentlicher Daten, in der Regel aus dem Melderegister, und ein Teil des Dienstes erscheint mit einer Publikationsgenehmigung (utgivningsbevis); Personen mit geschützter Identität werden nie angezeigt."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address"
+  ],
+  "removal": {
+    "email": "info@birthday.se",
+    "emailLanguages": [
+      "sv"
+    ],
+    "formUrl": null,
+    "postal": "Birthday AB, Tullgatan 24, 745 30 Enköping, Sweden",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "birthDate",
+      "address",
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Birthday's personal data page says that on an emailed request it removes the data from both its public search and its internal systems; the address on that page is masked in search snippets, but the FAQ names info@birthday.se for deleting yourself and the contact page lists the same address. Incorrect data can be corrected and each request is assessed individually. Birthday publishes part of the service under the Fundamental Law on Freedom of Expression with a publishing certificate and says it processes personal data under GDPR. birthday.se blocks automated access, so its pages were read from search snippets.",
+      "de": "Die Seite zu Personendaten von Birthday sagt, dass auf Antrag per E-Mail die Daten sowohl aus der öffentlichen Suche als auch aus den internen Systemen entfernt werden; die Adresse auf dieser Seite ist in den Suchergebnis-Auszügen maskiert, aber die FAQ nennt info@birthday.se zum Löschen der eigenen Daten und die Kontaktseite nennt dieselbe Adresse. Falsche Angaben können berichtigt werden, und jeder Antrag wird einzeln geprüft. Birthday veröffentlicht einen Teil des Dienstes nach dem Grundgesetz über die Meinungsfreiheit mit einer Publikationsgenehmigung und gibt an, personenbezogene Daten nach der DSGVO zu verarbeiten. birthday.se sperrt automatisierte Zugriffe, daher wurden die Seiten über Suchergebnis-Auszüge gelesen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.birthday.se/faq",
+      "evidence": "Maila info@birthday.se så visar vi hur du enkelt raderar dig själv.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.birthday.se/personuppgifter",
+      "evidence": "Vi tar då bort uppgifterna både från vårt publika sök och våra interna system. [the email address in the preceding sentence is masked in the snippet]",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.birthday.se/personuppgifter",
+      "evidence": "Birthday.se publicerar vissa personuppgifter med stöd av Yttrandefrihetsgrundlagen (YGL) och vårt utgivningsbevis, utfärdat av Myndigheten för press, radio och tv.",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.birthday.se/personuppgifter",
+      "evidence": "Personer med skyddad identitet visas aldrig hos oss ... Vi gör alltid en individuell bedömning [the snippet also says the public search is based on public records, as a rule from the population register]",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.birthday.se/kontakt",
+      "evidence": "Birthday AB Tullgatan 24 745 30 Enköping [the contact page also lists info@birthday.se]",
+      "supports": [
+        "exists",
+        "postal",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.birthday.se/",
+      "evidence": "Vem fyller år idag? Personsök, namnsdagar & födelsedagar [page title; person page titles in search results show full name, age and town]",
+      "supports": [
+        "exists",
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

@@ -1,0 +1,79 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "truecaller-eu",
+  "name": "Truecaller",
+  "legalName": null,
+  "website": "https://www.truecaller.com",
+  "categories": [
+    "phone-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "CH"
+  ],
+  "headquarters": "SE",
+  "summary": {
+    "en": "Truecaller, which describes itself as a global platform for safe and trusted communication, runs a caller ID app backed by a database of phone numbers. People can unlist their number from Truecaller search.",
+    "de": "Truecaller, das sich als globale Plattform für sichere und vertrauenswürdige Kommunikation beschreibt, betreibt eine Anrufer-ID-App, die auf einer Datenbank von Telefonnummern beruht. Betroffene können ihre Nummer aus der Truecaller-Suche austragen lassen."
+  },
+  "dataCategories": [
+    "phone"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.truecaller.com/unlisting",
+    "postal": null,
+    "identifiers": [
+      "phone"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "According to the earlier check, the unlisting form takes one own phone number in international format and asks for a confirmation, and people with a Truecaller account should first deactivate it in the app. The earlier check also found that the European privacy notice applies to people without an account and names dpo.eu@truecaller.com for data subject rights. In December 2026 truecaller.com refused automated access, so neither could be re-checked. Unlisting removes the number from Truecaller search; the account and other processing have their own deletion routes.",
+      "de": "Laut der früheren Prüfung nimmt das Unlisting-Formular eine einzelne eigene Rufnummer im internationalen Format an und verlangt eine Bestätigung, und wer ein Truecaller-Konto hat, soll es zuerst in der App deaktivieren. Die frühere Prüfung ergab außerdem, dass die europäischen Datenschutzhinweise auch für Menschen ohne Konto gelten und dpo.eu@truecaller.com für Betroffenenrechte nennen. Im Dezember 2026 verweigerte truecaller.com den automatisierten Zugriff, daher ließ sich beides nicht erneut prüfen. Das Unlisting entfernt die Nummer aus der Truecaller-Suche; für das Konto und andere Verarbeitungen gelten eigene Löschwege."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://news.cision.com/truecaller-ab",
+      "evidence": "Return to growth following a successful strategic reset (Nov 3, 2026) ... Truecaller, the leading global platform for safe and trusted communication",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://meprism.com/opt-out-guides/blog/how-to-opt-out-of-truecaller-2026",
+      "evidence": "Open truecaller.com/unlisting in your browser. ... Type your phone number in the field provided, using the correct country code.",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://meprism.com/opt-out-guides/blog/how-to-opt-out-of-truecaller-2026",
+      "evidence": "If your account remains active, re-installing the app will re-add your number to the database.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "unverified"
+}

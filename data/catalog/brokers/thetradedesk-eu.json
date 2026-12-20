@@ -1,0 +1,111 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "thetradedesk-eu",
+  "name": "The Trade Desk",
+  "legalName": "The UK Trade Desk Ltd.",
+  "website": "https://www.thetradedesk.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "CH"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "The Trade Desk operates a demand side platform for buying digital advertising. It processes cookie and device advertising IDs, IP addresses, hashed email addresses, browsing history from ad impressions, IP based location and inferred interest and demographic data.",
+    "de": "The Trade Desk betreibt eine Demand Side Platform für den Einkauf digitaler Werbung. Dabei verarbeitet das Unternehmen Cookie- und Geräte-Werbe-IDs, IP-Adressen, gehashte E-Mail-Adressen, den Surfverlauf aus Werbeeinblendungen, IP-basierte Standortdaten sowie abgeleitete Interessen und demografische Merkmale."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "email",
+    "interests",
+    "location"
+  ],
+  "removal": {
+    "email": "dpo@thetradedesk.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://submit-irm.trustarc.com/services/validation/short/d9f1fb99/?brandId=9cbf55ca-6676-48dc-8e9f-ff1f056f80a5",
+    "postal": "The Trade Desk, Global Privacy Office, Attention: Global Data Protection Officer (DPO), 42 N. Chestnut St., Ventura, CA 93001, USA",
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [
+      "email"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The policy asks people to use a webform for access, correction and deletion and lists the DPO mailbox for general privacy questions. The European Unified ID (EUID) has its own privacy notice at transparentadvertising.eu. A browser opt-out is stored in a cookie.",
+      "de": "Die Richtlinie verweist für Auskunft, Berichtigung und Löschung auf ein Webformular und nennt das Postfach des Datenschutzbeauftragten für allgemeine Datenschutzfragen. Für die European Unified ID (EUID) gilt ein eigener Datenschutzhinweis auf transparentadvertising.eu. Ein Browser-Opt-out wird in einem Cookie gespeichert."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.thetradedesk.com/de/privacy",
+      "evidence": "The Trade Desk offers what is known in the industry as a Demand Side Platform (\"DSP\" or \"Platform\").",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.thetradedesk.com/de/privacy",
+      "evidence": "If you are based in the European Economic Area (EEA), the United Kingdom or Switzerland, ... The UK Trade Desk Ltd. is responsible for processing your personal data.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.thetradedesk.com/de/privacy",
+      "evidence": "For general questions regarding our privacy practices, you may contact us either by regular mail or email as follows: dpo ((at)) thetradedesk ((dot)) com",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.thetradedesk.com/de/privacy",
+      "evidence": "If you reside in a state, country or region that provides individuals with the rights to access, correct, or delete your personal data, please fill out this webform to exercise your rights.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.thetradedesk.com/de/privacy",
+      "evidence": "unique cookie identifiers ... device advertising identifiers ... IP addresses ... hashed email addresses and other identifying information ... web browsing history from advertising impressions we see ... location information based on IP address",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.thetradedesk.com/de/privacy",
+      "evidence": "We may take reasonable steps to confirm your identity.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

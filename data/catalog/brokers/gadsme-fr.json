@@ -1,0 +1,98 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "gadsme-fr",
+  "name": "Gadsme",
+  "legalName": null,
+  "website": "https://www.gadsme.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "CH",
+    "US-CA"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Gadsme, based in Paris, places advertising in games, apps and websites of publisher partners. It collects IP addresses, mobile advertising IDs and other device identifiers, information on installed apps and devices, and identifies browsers with cookies.",
+    "de": "Gadsme mit Sitz in Paris platziert Werbung in Spielen, Apps und auf Websites von Partnern. Gadsme erhebt IP-Adressen, mobile Werbe-IDs und andere Gerätekennungen, Angaben zu installierten Apps und Geräten und erkennt Browser über Cookies wieder."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "location"
+  ],
+  "removal": {
+    "email": "dpo@gadsme.com",
+    "emailLanguages": [
+      "en",
+      "fr"
+    ],
+    "formUrl": null,
+    "postal": null,
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Gadsme recognizes people by cookie, device identifiers and IP address, so a request needs the mobile advertising ID to find a record. Deletion requests go by e-mail to its data protection officer.",
+      "de": "Gadsme erkennt Personen über Cookies, Gerätekennungen und die IP-Adresse; eine Anfrage braucht daher die mobile Werbe-ID, um einen Datensatz zu finden. Löschanfragen gehen per E-Mail an den Datenschutzbeauftragten."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.gadsme.com/privacy-policy/",
+      "evidence": "Advertisers or their intermediaries (e.g. media agencies) display their advertising campaigns through Gadsme advertising solutions on the websites or apps or games of our publisher partners.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.gadsme.com/privacy-policy/",
+      "evidence": "IP address, IDFA, Google Advertising ID, UDID and other unique identifiers ... Geo-location: We may transmit the IP address of the user to companies such as digital elements which provide geo-location services.",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.gadsme.com/privacy-policy/",
+      "evidence": "How to Request Deletion of Personal Information: You may request that Gadsme delete the personal information it has collected and/or maintained about you. To do so, please email us at dpo@gadsme.com .",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.gadsme.com/privacy-policy/",
+      "evidence": "If you are located in the European Economic Area or Switzerland, you have certain rights and protections under the law regarding the processing of your personal data. ... Gadsme is based in Paris, France",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.gadsme.com/privacy-policy/",
+      "evidence": "If you are a California resident, you have the right to know what personal information we collect, disclose, and “sell” about you (as that term is used in the CCPA).",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-09",
+  "verification": "verified"
+}

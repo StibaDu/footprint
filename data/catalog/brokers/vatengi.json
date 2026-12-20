@@ -1,0 +1,155 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "vatengi",
+  "name": "Vatengi",
+  "legalName": "Vatengi Systems LLC",
+  "website": "https://vatengi.com",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "CH",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Vatengi is a B2B sales intelligence platform run by Vatengi Systems LLC in Chicago. Its directory holds professional contact and firmographic data about business people, such as names, job titles, employers, work and personal email addresses, phone numbers, social profiles, location and employment history, from public sources, licensed data providers and enrichment partners.",
+    "de": "Vatengi ist eine B2B-Plattform für Vertriebsinformationen, die von Vatengi Systems LLC in Chicago betrieben wird. Das Verzeichnis enthält berufliche Kontakt- und Firmendaten über Geschäftsleute, etwa Namen, Berufsbezeichnungen, Arbeitgeber, geschäftliche und private E-Mail-Adressen, Telefonnummern, Social-Media-Profile, Standort und beruflichen Werdegang, aus öffentlichen Quellen, von lizenzierten Datenanbietern und Anreicherungspartnern."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "employer",
+    "workEmail",
+    "email",
+    "phone",
+    "socialProfiles",
+    "location"
+  ],
+  "removal": {
+    "email": "privacy@vatengi.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://vatengi.com/privacy/request",
+    "postal": "Vatengi Systems LLC, 980 N Michigan Ave Ste 1090 PMB 705344, Chicago, Illinois 60611-4521, United States",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "Requests can go to privacy@vatengi.com or the privacy request form, which offers access, deletion, restriction (do not contact) and portability; name full deletion or the wanted suppression explicitly. For removal from the directory only there is a faster opt-out form at https://vatengi.com/privacy/opt-out that takes an email address and optionally a LinkedIn profile URL. When the submitted work email matches a profile, Vatengi suppresses it automatically. Vatengi may require written proof of authorization and direct identity verification for agents, unless a valid power of attorney is provided.",
+      "de": "Anträge können an privacy@vatengi.com oder über das Formular für Datenschutzanfragen gestellt werden, das Auskunft, Löschung, Einschränkung (keine Kontaktaufnahme) und Datenübertragbarkeit anbietet; vollständige Löschung oder die gewünschte Sperre ausdrücklich benennen. Nur für die Entfernung aus dem Verzeichnis gibt es ein schnelleres Opt-out-Formular unter https://vatengi.com/privacy/opt-out, das eine E-Mail-Adresse und optional eine LinkedIn-Profil-URL annimmt. Stimmt die übermittelte geschäftliche E-Mail-Adresse mit einem Profil überein, sperrt Vatengi es automatisch. Bei Bevollmächtigten kann Vatengi einen schriftlichen Vollmachtsnachweis und eine direkte Identitätsprüfung verlangen, außer es liegt eine gültige Vollmacht nach geltendem Recht vor."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://vatengi.com/privacy",
+      "evidence": "opt out of the directory (matching profiles are suppressed automatically), ... submit a privacy request, or email privacy@vatengi.com.",
+      "supports": [
+        "email",
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://vatengi.com/privacy",
+      "evidence": "a B2B sales-intelligence platform operated by Vatengi Systems LLC ... Last updated: 2026-06-15",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://vatengi.com/privacy",
+      "evidence": "names, job titles, employers, work and personal email addresses, phone numbers, professional social profiles, location information, employment history",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://vatengi.com/privacy",
+      "evidence": "public sources, licensed data providers, enrichment partners, and our own verification processes",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://vatengi.com/privacy",
+      "evidence": "980 N Michigan Ave Ste 1090 PMB 705344 Chicago, Illinois 60611-4521",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://vatengi.com/privacy",
+      "evidence": "We may require written proof of authorization and direct verification of your identity ... provides valid power of attorney under applicable law",
+      "supports": [
+        "agents",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://vatengi.com/privacy",
+      "evidence": "When your submitted work email matches a directory profile, we suppress it automatically.",
+      "supports": [
+        "identifiers",
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://vatengi.com/privacy",
+      "evidence": "Legal bases for processing (EEA, UK, and Switzerland) ... This section supplements our Policy for California residents and individuals covered by comprehensive U.S. state privacy laws.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://vatengi.com/privacy/request",
+      "evidence": "Access my data ... Delete my data ... Restrict processing / do not contact ... Data portability ... Restrict: stop outreach and suppress directory profiles.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://vatengi.com/privacy/opt-out",
+      "evidence": "Email address ... LinkedIn profile URL (optional if email provided) ... When your submission matches a profile, suppression is applied automatically.",
+      "supports": [
+        "identifiers",
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

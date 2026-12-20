@@ -1,0 +1,141 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "explorium",
+  "name": "Explorium",
+  "legalName": "Explorium Ltd.",
+  "website": "https://www.explorium.ai",
+  "categories": [
+    "data-enrichment",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "other",
+  "summary": {
+    "en": "Explorium provides data enrichment to businesses, including professional information such as job titles, professional network profiles, employment history and business contact details obtained from publicly available sources and third party data providers.",
+    "de": "Explorium liefert Unternehmen Datenanreicherung, darunter berufliche Informationen wie Positionen, Profile in beruflichen Netzwerken, Berufsverlauf und geschäftliche Kontaktdaten aus öffentlich verfügbaren Quellen und von Drittanbietern."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "employer",
+    "socialProfiles",
+    "workEmail",
+    "phone"
+  ],
+  "removal": {
+    "email": "privacy@explorium.ai",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.explorium.ai/do-not-sell-my-personal-info/",
+    "postal": "Explorium Ltd., 3 Daniel Frisch St., Tel-Aviv, Israel",
+    "identifiers": [
+      "name",
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The opt-out form covers enrichment of a person's data for Explorium's customers. Explorium's EU representative is RF Privacy Minders Ltd in Larnaca, Cyprus (explorium.eu@privacyminders.com). Data that a customer uploaded must be requested from that customer.",
+      "de": "Das Opt-out-Formular betrifft die Anreicherung der eigenen Daten für Kunden von Explorium. EU-Vertreter ist RF Privacy Minders Ltd in Larnaka, Zypern (explorium.eu@privacyminders.com). Daten, die ein Kunde hochgeladen hat, sind bei diesem Kunden anzufragen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.explorium.ai/privacy-policy/",
+      "evidence": "You have the right to access, update or remove your Personal Information.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.explorium.ai/privacy-policy/",
+      "evidence": "If you otherwise communicated with us and provided us with Personal Information you may contact us at:",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.explorium.ai/privacy-policy/",
+      "evidence": "professional information, job title, professional network profiles, employment history, business contact details",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.explorium.ai/privacy-policy/",
+      "evidence": "Data obtained from publicly available sources or third-party data providers",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.explorium.ai/privacy-policy/",
+      "evidence": "The authorized agent must have written permission to submit requests on your behalf.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.explorium.ai/privacy-policy/",
+      "evidence": "we may request additional information to verify your identity",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.explorium.ai/privacy-policy/",
+      "evidence": "Explorium has appointed an EU Representative established in Cyprus",
+      "supports": [
+        "jurisdictions",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.explorium.ai/do-not-sell-my-personal-info/",
+      "evidence": "please submit an opt-out request using the form below",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.explorium.ai/do-not-sell-my-personal-info/",
+      "evidence": "please contact us at privacy@explorium.ai",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

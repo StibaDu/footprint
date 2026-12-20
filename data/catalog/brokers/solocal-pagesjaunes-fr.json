@@ -1,0 +1,123 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "solocal-pagesjaunes-fr",
+  "name": "PagesJaunes / PagesBlanches",
+  "legalName": "Solocal SA",
+  "website": "https://www.pagesjaunes.fr",
+  "categories": [
+    "phone-directory",
+    "people-search",
+    "professional-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Solocal publishes the French directories PagesJaunes for professionals and PagesBlanches for private individuals. PagesBlanches lists names, postal addresses and landline or mobile numbers of private persons, and PagesJaunes lists professionals with their profession and contact details.",
+    "de": "Solocal gibt die französischen Verzeichnisse PagesJaunes für Gewerbetreibende und PagesBlanches für Privatpersonen heraus. PagesBlanches zeigt Namen, Postanschriften und Festnetz- oder Mobilnummern von Privatpersonen, PagesJaunes listet Gewerbetreibende mit Beruf und Kontaktdaten."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "email",
+    "jobTitle"
+  ],
+  "removal": {
+    "email": "dpo@solocal.com",
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": "https://www.pagesjaunes.fr/plusdeservices/nouscontacter/mescoordonnees",
+    "postal": "Solocal Group, DPO, 204 rond-point du Pont de Sèvres, 92649 Boulogne-Billancourt Cedex, France",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "phone",
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "Solocal's DPO mailbox dpo@solocal.com is reserved for data protection requests, which should state the need and the directory concerned (PagesJaunes or PagesBlanches). Solocal may ask for simple proof such as an invoice in the person's name. After a refusal to be listed, Solocal keeps the data to prevent a new listing, and removal takes 48 to 72 hours. According to the CNIL, keeping a private number out of directories in general requires the operator's liste rouge.",
+      "de": "Das Postfach des Datenschutzbeauftragten dpo@solocal.com ist ausschließlich für Datenschutzanträge bestimmt, die das Anliegen und das betroffene Verzeichnis (PagesJaunes oder PagesBlanches) nennen sollen. Solocal kann einen einfachen Nachweis wie eine Rechnung auf den eigenen Namen verlangen. Nach einer Ablehnung des Eintrags behält Solocal die Daten, um eine erneute Veröffentlichung zu verhindern, die Entfernung dauert 48 bis 72 Stunden. Laut CNIL braucht es für den Ausschluss einer privaten Nummer aus allen Verzeichnissen die liste rouge beim Telefonanbieter."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.pagesjaunes.fr/infoslegales/vieprivee-protection/",
+      "evidence": "Nous vous informons que cette boite email est destinée exclusivement à l’exercice des droits relatifs à vos données personnelles.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pagesjaunes.fr/infoslegales/vieprivee-protection/",
+      "evidence": "Nous pourrons vous demander de nous transmettre un justificatif simple tel une facture à votre nom, un k-bis…",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pagesjaunes.fr/infoslegales/vieprivee-protection/",
+      "evidence": "En cas de refus de paraître dans notre annuaire, vos données sont conservées afin d’éviter toute nouvelle parution",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pagesjaunes.fr/infoslegales/vieprivee-protection/",
+      "evidence": "Particuliers : pagesblanches : Nom, prénom, adresse postale, numéro de téléphone fixe et/ou mobile",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pagesjaunes.fr/infoslegales/vieprivee-protection/",
+      "evidence": "Les données personnelles sont collectées par : Solocal SA, 204, Rond-point du Pont de Sèvres, 92649 Boulogne Billancourt Cedex. ... Version du 30/09/2026.",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pagesjaunes.fr/infoslegales/vieprivee-protection/",
+      "evidence": "votre besoin ainsi que le support (pagesjaunes)",
+      "supports": [
+        "identifiers",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cnil.fr/fr/plainte/telephonie/supprimer-vos-coordonnees-des-annuaires-telephoniques-118712-pagesblanche",
+      "evidence": "Pour refuser cette inscription, il faut s'inscrire sur la liste rouge.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

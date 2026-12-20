@@ -1,0 +1,141 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "epsilon-us",
+  "name": "Epsilon",
+  "legalName": "Epsilon Data Management, LLC",
+  "website": "https://www.epsilon.com",
+  "categories": [
+    "marketing-lists",
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "US",
+    "CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Epsilon Data Management, LLC, also trading as Yieldify, CitrusAd and Lotame, provides marketing data, consumer analytics and marketing technology services in North America and helps companies serve personalised advertising. It obtains data from third party data partners, public sources and its own consumer surveys.",
+    "de": "Epsilon Data Management, LLC, auch unter den Namen Yieldify, CitrusAd und Lotame tätig, bietet in Nordamerika Marketingdaten, Verbraucheranalysen und Marketingtechnologie an und hilft Unternehmen, personalisierte Werbung auszuspielen. Die Daten stammen von externen Datenpartnern, aus öffentlichen Quellen und aus eigenen Verbraucherumfragen."
+  },
+  "dataCategories": [
+    "name",
+    "email",
+    "phone",
+    "deviceIds",
+    "interests",
+    "purchaseData"
+  ],
+  "removal": {
+    "email": "privacy@epsilon.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://legal.epsilon.com/dsr/",
+    "postal": "Epsilon, Attn: Privacy, P.O. Box 1478, Broomfield, CO 80038, USA",
+    "identifiers": [
+      "name",
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "phone",
+      "advertisingId"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "email-confirmation",
+    "suppressionList": null,
+    "notes": {
+      "en": "Epsilon prefers its privacy portal for rights requests and asks agents to use its agent form together with a copy of the authorisation. Deletion and correction requests are confirmed by clicking a link in an email, access requests through test questions. Deletion is open to residents of all US states and territories and Canada, and opt-outs to all US residents. Epsilon's European services and Lotame have their own records.",
+      "de": "Epsilon bevorzugt für Betroffenenanfragen sein Datenschutzportal und bittet Bevollmächtigte, das Formular für Vertreter mit einer Kopie der Vollmacht zu nutzen. Lösch- und Berichtigungsanträge werden über einen Link in einer E-Mail bestätigt, Auskunftsanträge über Testfragen. Löschen können Einwohner aller US-Bundesstaaten und -Territorien sowie Kanadas, Widersprüche stehen allen US-Einwohnern offen. Die europäischen Dienste von Epsilon und Lotame haben eigene Einträge."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://legal.epsilon.com/us/NA-products-privacy-policy",
+      "evidence": "Epsilon Data Management, LLC d/b/a Epsilon, Yieldify, CitrusAd, and Lotame ... provide a variety of marketing data, consumer analytics, and marketing technologies services",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.epsilon.com/us/NA-products-privacy-policy",
+      "evidence": "We help companies serve personalized advertising across the Internet ... through third party data partners, and from public sources",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.epsilon.com/us/NA-products-privacy-policy",
+      "evidence": "name, email address, telephone number, IP address, mobile ad identifier, device ID ... Behavior and lifestyle information ... Commercial or transactions information.",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.epsilon.com/us/NA-products-privacy-policy",
+      "evidence": "If you have any questions in relation to this Privacy Notice ... privacy@epsilon.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.epsilon.com/us/NA-products-privacy-policy",
+      "evidence": "Consumers may submit opt-out requests through our privacy portal at https://legal.epsilon.com/dsr/",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.epsilon.com/us/NA-products-privacy-policy",
+      "evidence": "Epsilon, P.O. Box 1478, Broomfield, CO 80038, Attn: Privacy",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.epsilon.com/us/NA-products-privacy-policy",
+      "evidence": "Residents of all U.S. states and territories and Canada may request that we delete any personal data",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.epsilon.com/us/NA-products-privacy-policy",
+      "evidence": "All requests submitted by an agent must be made by using our agent form ... by asking for a copy of your authorization to the agent",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.epsilon.com/us/NA-products-privacy-policy",
+      "evidence": "We will verify your identity through your confirmation of email where you click the link in the email.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

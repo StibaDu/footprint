@@ -1,0 +1,77 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "kib-lv",
+  "name": "Kredītinformācijas Birojs",
+  "legalName": "AS Kredītinformācijas Birojs",
+  "website": "https://www.kib.lv",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "LV"
+  ],
+  "headquarters": "LV",
+  "summary": {
+    "en": "Kredītinformācijas Birojs (KIB) is a Latvian credit information bureau that keeps credit history data for lenders. Private persons can view their own credit history free of charge on kib.lv and set a STOP kredīts flag that tells lenders they do not want new credit.",
+    "de": "Kredītinformācijas Birojs (KIB) ist eine lettische Kreditauskunftei, die Kredithistorien für Kreditgeber führt. Privatpersonen können ihre eigene Kredithistorie auf kib.lv kostenlos einsehen und einen STOP kredīts Vermerk setzen, der Kreditgebern zeigt, dass sie keinen neuen Kredit wünschen."
+  },
+  "dataCategories": [
+    "creditData"
+  ],
+  "removal": {
+    "email": "info@kib.lv",
+    "emailLanguages": [
+      "lv"
+    ],
+    "formUrl": null,
+    "postal": null,
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy notice could not be re-read on 2026-12-06: kib.lv now serves a JavaScript application and the former PDF link returns that application. According to the earlier research, KIB accepts data protection requests by email, recommends a secure electronic signature and may ask for additional proof of identity. Erasure depends on the legal requirements for the specific credit record.",
+      "de": "Die Datenschutzerklärung ließ sich am 2026-12-06 nicht erneut lesen: kib.lv liefert inzwischen eine JavaScript-Anwendung aus, und der frühere PDF-Link zeigt nur diese Anwendung. Nach der früheren Recherche nimmt KIB Datenschutzanträge per E-Mail entgegen, empfiehlt eine sichere elektronische Signatur und kann einen zusätzlichen Identitätsnachweis verlangen. Eine Löschung hängt von den gesetzlichen Voraussetzungen für den konkreten Krediteintrag ab."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://lvportals.lv/dienaskartiba/393486-kib-bridina-zinu-par-stop-kredits-nav-izplatijis-kreditinformacijas-birojs-2026",
+      "evidence": "Atzīmi var veikt vietnes kib.lv sadaļā “Mana kredītvēsture” ... Vietnē bez maksas iedzīvotāji var apskatīt arī informāciju par savu kredītvēsturi.",
+      "supports": [
+        "exists",
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.financelatvia.eu/?p=23785",
+      "evidence": "please contact AS Kredītinformācijas Birojs, Customer Service electronically info@kib.lv or per phone: +371 66934700.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.kib.lv/wp-content/uploads/Personas_datu_apstrades_pazinojums.pdf#page=5",
+      "evidence": "[not re-read: the URL now returns the 'KIB Business portal' JavaScript application instead of the PDF; prototype facts on email requests, e-signature and ID check kept]",
+      "supports": [
+        "email",
+        "agents",
+        "identityCheck",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "unverified"
+}

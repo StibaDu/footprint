@@ -1,0 +1,135 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "iberinform-es",
+  "name": "Iberinform",
+  "legalName": "IBERINFORM INTERNACIONAL S.A.U.",
+  "website": "https://www.iberinform.es",
+  "categories": [
+    "business-information",
+    "marketing-lists"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "ES"
+  ],
+  "headquarters": "ES",
+  "summary": {
+    "en": "Iberinform, the information subsidiary of Atradius Crédito y Caución, collects public information filed by companies and self-employed persons in the Commercial Registry and other Spanish public sources. It makes the data available to clients through Insight View, databases including marketing databases of companies, and APIs.",
+    "de": "Iberinform, die Informationstochter von Atradius Crédito y Caución, sammelt öffentliche Informationen, die Unternehmen und Selbstständige beim Handelsregister und in anderen spanischen öffentlichen Quellen hinterlegen. Die Daten stellt das Unternehmen Kunden über Insight View, Datenbanken einschließlich Marketingdatenbanken von Unternehmen und APIs bereit."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "dpo@atradius.com",
+    "emailLanguages": [
+      "es"
+    ],
+    "formUrl": "https://www.iberinform.es/gdpr-data-request-form",
+    "postal": null,
+    "identifiers": [
+      "name",
+      "email"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The online form covers access, rectification, erasure, objection, restriction and stopping commercial communications. It asks for first name, last name, email and country, and Iberinform sends further information to the email address given. Iberinform's general terms name dpo@atradius.com as the contact of its data protection officer.",
+      "de": "Das Online-Formular deckt Auskunft, Berichtigung, Löschung, Widerspruch, Einschränkung und die Abbestellung kommerzieller Mitteilungen ab. Es fragt Vorname, Nachname, E-Mail und Land ab, und Iberinform schickt weitere Informationen an die angegebene Adresse. Die allgemeinen Geschäftsbedingungen von Iberinform nennen dpo@atradius.com als Kontakt des Datenschutzbeauftragten."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.iberinform.es/PublicoWebII/cliente/alta/CondicionesGenerales_ES.jsp",
+      "evidence": "El dato de contacto del DPO de IBERINFORM es: dpo@atradius.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.iberinform.es/PublicoWebII/cliente/alta/CondicionesGenerales_ES.jsp",
+      "evidence": "IBERINFORM INTERNACIONAL S.A.u.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.iberinform.es/PublicoWebII/cliente/alta/CondicionesGenerales_ES.jsp",
+      "evidence": "el derecho de uso otorgado respecto de las bases de datos de marketing de empresas será de un año",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.iberinform.es/gdpr-data-request-form",
+      "evidence": "para iniciar la tramitación de cualquier petición o queja, puede cumplimentar este formulario online",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.iberinform.es/gdpr-data-request-form",
+      "evidence": "y dejar de recibir comunicaciones comerciales.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.iberinform.es/gdpr-data-request-form",
+      "evidence": "recibirá email con mayor información a la dirección de correo electrónico que señale en el mismo.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.iberinform.es/iberinform/informacion-publica",
+      "evidence": "Disponemos de la información pública presentada por empresas y autónomos en el Registro Mercantil",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.iberinform.es/iberinform/informacion-publica",
+      "evidence": "Es la filial de información de Atradius Crédito y Caución, compañía líder en el mundo en el seguro de crédito.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.iberinform.es/iberinform/informacion-publica",
+      "evidence": "Dicha información se recoge de las distintas fuentes públicas existentes en España",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

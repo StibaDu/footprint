@@ -1,0 +1,97 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "dnb-at",
+  "name": "Dun & Bradstreet Austria",
+  "legalName": "Dun & Bradstreet Austria GmbH",
+  "website": "https://www.dnb.com/de-at/",
+  "categories": [
+    "business-information",
+    "credit-bureau",
+    "marketing-lists"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "AT"
+  ],
+  "headquarters": "AT",
+  "summary": {
+    "en": "Dun & Bradstreet Austria GmbH provides credit reports and marketing solutions. According to its privacy pages the data ranges from names and addresses to more detailed information such as interests or family composition.",
+    "de": "Die Dun & Bradstreet Austria GmbH bietet Bonitätsauskünfte und Marketinglösungen an. Laut ihren Datenschutzseiten reichen die Daten von Namen und Adressen bis zu detaillierteren Informationen wie Interessen oder Familienzusammensetzungen."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "birthDate",
+    "creditData",
+    "interests"
+  ],
+  "removal": {
+    "email": "eigenauskunft.at@dnb.com",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": "https://www.dnb.com/de-at/warum-dnb/datenschutz/ihre-rechte-als-betroffener/selbstauskunft-widerspruch/selbstauskunft-privatperson.html",
+    "postal": "Dun & Bradstreet Austria GmbH, z.H. Abt. Eigenauskünfte, Jakov-Lind Straße 4/1, 1020 Wien, Österreich",
+    "identifiers": [
+      "name",
+      "birthDate",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "D&B Austria asks for full name, date of birth, current address and a copy of a photo ID (passport, ID card or driving licence) with every self disclosure request. Former names and addresses speed up matching.",
+      "de": "D&B Austria verlangt für jede Selbstauskunft vollständigen Namen, Geburtsdatum, aktuelle Adresse und eine Kopie eines Lichtbildausweises (Reisepass, Personalausweis oder Führerschein). Frühere Namen und Adressen beschleunigen die Zuordnung."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.dnb.com/de-at/warum-dnb/datenschutz/ihre-rechte-als-betroffener/selbstauskunft-widerspruch/selbstauskunft-privatperson.html",
+      "evidence": "per Mail an [email protected] oder [email protected] postalisch: an Dun & Bradstreet Austria GmbH, z.H. Abt. Eigenauskünfte, Jakov-Lind Straße 4/1, 1020 Wien oder",
+      "supports": [
+        "email",
+        "postal",
+        "formUrl",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/de-at/warum-dnb/datenschutz/ihre-rechte-als-betroffener/selbstauskunft-widerspruch/selbstauskunft-privatperson.html",
+      "evidence": "Vollständiger Vor- & Familienname (+ evtl. frühere Namen für eine raschere Zuordnung) Geburtsdatum Aktuelle Adresse (+ evtl. frühere Adressen für eine raschere Zuordnung) Identitätsnachweis (z.B. Kopie Ihres Reisepasses, Führerschein etc.)",
+      "supports": [
+        "identifiers",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/de-at/warum-dnb/datenschutz/ihre-rechte-als-betroffener/selbstauskunft-widerspruch/selbstauskunft-privatperson.html",
+      "evidence": "Aus datenschutzrechtlichen Gründen ist es notwendig, diesem Ansuchen einen Identitätsnachweis beizulegen.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/de-at/warum-dnb/datenschutz/ihre-rechte-als-betroffener.html",
+      "evidence": "Namen oder Adressen bis hin zu detaillierteren Informationen wie Interessen oder Familienzusammensetzungen",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

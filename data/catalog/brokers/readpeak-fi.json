@@ -1,0 +1,101 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "readpeak-fi",
+  "name": "Readpeak",
+  "legalName": null,
+  "website": "https://www.readpeak.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "US"
+  ],
+  "headquarters": "FI",
+  "summary": {
+    "en": "Readpeak is a Helsinki-based native advertising platform that collects device and network data and online identifiers such as cookie IDs and mobile advertising IDs through its tracking technology and bid requests, and says its services may be used to profile users to deliver advertising.",
+    "de": "Readpeak ist eine Native-Advertising-Plattform aus Helsinki, die über ihre Tracking-Technik und Gebotsanfragen Geräte- und Netzwerkdaten sowie Online-Kennungen wie Cookie-IDs und mobile Werbe-IDs erhebt und erklärt, dass ihre Dienste zur Profilbildung für Werbung genutzt werden können."
+  },
+  "dataCategories": [
+    "deviceIds"
+  ],
+  "removal": {
+    "email": "info@readpeak.com",
+    "emailLanguages": [
+      "en",
+      "fi"
+    ],
+    "formUrl": null,
+    "postal": "Readpeak, Tammasaarenlaituri 3, 00180 Helsinki, Finland",
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [
+      "email"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Readpeak names info@readpeak.com and its Helsinki postal address for privacy concerns. Profiles are tied to cookie or mobile advertising IDs, so the request should include the device's advertising ID. Data is stored for 13 months.",
+      "de": "Readpeak nennt info@readpeak.com und die Postanschrift in Helsinki für Datenschutzanliegen. Profile hängen an Cookie- oder mobilen Werbe-IDs, die Anfrage sollte daher die Werbe-ID des Geräts enthalten. Die Daten werden 13 Monate gespeichert."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.readpeak.com/readpeak-privacy-policy",
+      "evidence": "Should you have any privacy concerns, please contact Readpeak by post at Tammasaarenlaituri 3, 00180 Helsinki, Finland ... or via email at info@readpeak.com.",
+      "supports": [
+        "email",
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.readpeak.com/readpeak-privacy-policy",
+      "evidence": "Our services may be used to profile users in order to deliver advertising",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.readpeak.com/readpeak-privacy-policy",
+      "evidence": "We collect data through Readpeak's tracking technology ... We may also receive data through bid requests, ad requests, header bidding wrappers",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.readpeak.com/readpeak-privacy-policy",
+      "evidence": "you may contact Readpeak using the contact details set out below.",
+      "supports": [
+        "jurisdictions",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.readpeak.com/readpeak-privacy-policy",
+      "evidence": "The collected data is stored for 13 months.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

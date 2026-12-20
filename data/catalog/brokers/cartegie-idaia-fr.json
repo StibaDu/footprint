@@ -1,0 +1,133 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "cartegie-idaia-fr",
+  "name": "Cartegie",
+  "legalName": "IDAIA",
+  "website": "https://www.cartegie.com",
+  "categories": [
+    "marketing-lists",
+    "b2b-contacts",
+    "data-enrichment"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Cartegie, run by IDAIA, sells B2B and B2C prospecting files and data enrichment. Its B2B contact data comes from open data and online directories; consumer data comes from file owners such as contest, co-registration and vertical websites.",
+    "de": "Cartegie, betrieben von IDAIA, verkauft B2B und B2C Adressdateien für die Akquise sowie Datenanreicherung. Die B2B Kontaktdaten stammen aus Open Data und Online Verzeichnissen, Verbraucherdaten von Dateneigentümern wie Gewinnspiel, Co-Registrierungs und Fachwebsites."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "phone",
+    "workEmail"
+  ],
+  "removal": {
+    "email": "dpo@idaia.group",
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": null,
+    "postal": "IDAIA, DPO, 3 rue Christian Franceries, Parc Chavailles 2, BP 80011, 33522 Bruges, France",
+    "identifiers": [
+      "name",
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "phone",
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests by post must include a copy of an identity document; the policy also offers the DPO email. For consumer files IDAIA often acts as processor for the file owner, deletes the data in the bases its teams handle and informs the partner that supplied it.",
+      "de": "Anträge per Post müssen eine Ausweiskopie enthalten. Die Erklärung nennt zusätzlich die E-Mail des Datenschutzbeauftragten. Bei Verbraucherdateien handelt IDAIA oft als Auftragsverarbeiter des Dateneigentümers, löscht die Daten in den von seinen Teams bearbeiteten Beständen und informiert den liefernden Partner."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.cartegie.com/donnees-personnelles",
+      "evidence": "ou par email à l’adresse suivante : dpo@idaia.group",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cartegie.com/donnees-personnelles",
+      "evidence": "Vous pouvez exercer vos droits en adressant votre demande par courrier postal avec une copie de pièce d’identité",
+      "supports": [
+        "identityCheck",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cartegie.com/donnees-personnelles",
+      "evidence": "IDAIA, sise 3 rue Christian Franceries, Parc Chavailles 2, BP 80011, 33522 BRUGES",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cartegie.com/donnees-personnelles",
+      "evidence": "nom, prénom, fonction et coordonnées y compris le téléphone et l’adresse email du prospect professionnel",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cartegie.com/donnees-personnelles",
+      "evidence": "Les données librement accessibles sur internet sont issues de l’Open Data (INSEE, RCS, INPI, Bodacc, etc…)",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cartegie.com/donnees-personnelles",
+      "evidence": "Les données à caractère personnel qu‘IDAIA traite proviennent de propriétaires de fichiers",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cartegie.com/donnees-personnelles",
+      "evidence": "Jeux-concours / Co-registration / Sites verticaux",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cartegie.com/",
+      "evidence": "Experts en Bases de Données et Data Intelligence",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

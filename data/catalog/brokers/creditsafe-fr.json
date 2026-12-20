@@ -1,0 +1,117 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "creditsafe-fr",
+  "name": "Creditsafe France",
+  "legalName": "Creditsafe - Solvabilité Entreprise SASU",
+  "website": "https://www.creditsafe.com/fr/fr.html",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Creditsafe France collects data on companies and their payment history to sell business credit reports; the personal data it holds concerns people directly linked to a business, such as directors and sole traders.",
+    "de": "Creditsafe France sammelt Daten über Unternehmen und ihr Zahlungsverhalten und verkauft daraus Bonitätsauskünfte. Die gespeicherten personenbezogenen Daten betreffen Personen mit direktem Bezug zu einem Unternehmen, etwa Geschäftsführer und Einzelunternehmer."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "contact@creditsafe.fr",
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": null,
+    "postal": "Creditsafe France (Solvabilité Entreprise), DPO, 122 Rue de Tourcoing, 59100 Roubaix, France",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The GDPR page lists this email, a phone line and a letter to the DPO in Roubaix for rights requests. A separate DPO email is only offered behind a click link.",
+      "de": "Die DSGVO Seite nennt für Betroffenenanfragen diese E-Mail, eine Telefonnummer und einen Brief an den Datenschutzbeauftragten in Roubaix. Eine eigene DPO Adresse wird nur hinter einem Klicklink angeboten."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.creditsafe.com/fr/fr/en-savoir-plus/a-propos/gdpr.html",
+      "evidence": "nous vous donnons la possibilité de nous contacter à ce sujet :",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/fr/fr/en-savoir-plus/a-propos/gdpr.html",
+      "evidence": "Par courriel : contact@creditsafe.fr",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/fr/fr/en-savoir-plus/a-propos/gdpr.html",
+      "evidence": "concernent uniquement les personnes qui sont directement liées à une entité commerciale",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/fr/fr/en-savoir-plus/a-propos/gdpr.html",
+      "evidence": "Lorsque nous détenons les IPI de particuliers, soit en tant qu’administrateur ou en tant que commerçant unique",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/fr/fr/en-savoir-plus/a-propos/gdpr.html",
+      "evidence": "de recueillir des données sur les entreprises et leur comportement historique",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/fr/fr/en-savoir-plus/a-propos/gdpr.html",
+      "evidence": "Creditsafe France (Solvabilité Entreprise)",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/fr/fr/mentions-obligatoires/conditions-generales-de-ventes/mentions-legales.html",
+      "evidence": "122 rue de Tourcoing 59100 Roubaix",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

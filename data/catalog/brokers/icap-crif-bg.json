@@ -1,0 +1,102 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "icap-crif-bg",
+  "name": "ICAP CRIF Bulgaria",
+  "legalName": "ICAP CRIF EAD",
+  "website": "https://www.icapcrif.com/bg/",
+  "categories": [
+    "business-information",
+    "marketing-lists"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "BG"
+  ],
+  "headquarters": "BG",
+  "summary": {
+    "en": "ICAP CRIF EAD in Sofia provides business information services, including sector studies, marketing lists and D&B products; its data include business contact details of individuals, management and shareholding structures, and commercial behaviour information on companies and natural persons.",
+    "de": "Die ICAP CRIF EAD in Sofia bietet Wirtschaftsinformationsdienste an, darunter Branchenstudien, Marketinglisten und D&B-Produkte; ihre Daten umfassen berufliche Kontaktdaten von Personen, Geschäftsleitungs- und Beteiligungsstrukturen sowie Angaben zum Geschäftsverhalten von Unternehmen und natürlichen Personen."
+  },
+  "dataCategories": [
+    "name",
+    "employer",
+    "jobTitle",
+    "address",
+    "phone",
+    "workEmail",
+    "companyRoles",
+    "creditData"
+  ],
+  "removal": {
+    "email": "privacybulgaria@icapcrif.com",
+    "emailLanguages": [
+      "bg",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "ICAP CRIF EAD, 51B Bulgaria Blvd., fl. 5, office 14, 1404 Sofia, Bulgaria",
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests can go by letter, by email to privacybulgaria@icapcrif.com, through the Subject Access Request procedure or with the written form in Appendix 1 of the notice; ICAP CRIF answers within 30 days and free of charge unless requests are excessive.",
+      "de": "Anträge können per Brief, per E-Mail an privacybulgaria@icapcrif.com, über das Verfahren für Auskunftsersuchen oder mit dem schriftlichen Formular in Anhang 1 des Hinweises gestellt werden; ICAP CRIF antwortet innerhalb von 30 Tagen und kostenlos, sofern Anträge nicht exzessiv sind."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.icapcrif.com/bg/en/privacy-notice/",
+      "evidence": "ICAP CRIF EAD, 1404 Sofia, 51B Bulgaria Blvd. fl.5, office 14 UIN 175100720",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.icapcrif.com/bg/en/privacy-notice/",
+      "evidence": "sending the request to: privacybulgaria@icapcrif.com. ... These rights shall be exercised free of charge for you",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.icapcrif.com/bg/en/privacy-notice/",
+      "evidence": "Business Contact Details of Individuals & Companies ... name, surname, company (Media), position, address, phone number, fax, e-mail, gender",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.icapcrif.com/bg/en/privacy-notice/",
+      "evidence": "Companies’ Commercial Behaviour Information and natural persons ... shareholding/corporate structure, management, participations, associate enterprises",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.icapcrif.com/bg/en/privacy-notice/",
+      "evidence": "Sector Studies, Marketing Lists, D&B products ... within thirty (30) days following the receipt of the relevant request ... You can also submit your request in writing using the form in Appendix 1",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

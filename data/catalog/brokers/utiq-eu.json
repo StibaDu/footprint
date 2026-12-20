@@ -1,0 +1,112 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "utiq-eu",
+  "name": "Utiq",
+  "legalName": "Utiq SA/NV",
+  "website": "https://utiq.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "BE",
+  "summary": {
+    "en": "Utiq is a European ad tech company backed by Deutsche Telekom, Orange, Telefónica and Vodafone. It provides a telco powered first party identifier that publishers and advertisers use for consent based digital marketing.",
+    "de": "Utiq ist ein europäisches Ad-Tech-Unternehmen, hinter dem Deutsche Telekom, Orange, Telefónica und Vodafone stehen. Es stellt eine vom Telekommunikationsnetz abgeleitete First-Party-Kennung bereit, die Publisher und Werbetreibende für einwilligungsbasiertes digitales Marketing nutzen."
+  },
+  "dataCategories": [
+    "deviceIds"
+  ],
+  "removal": {
+    "email": "privacy@utiq.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://consenthub.utiq.com/",
+    "postal": "Utiq SA/NV, Rue aux Laines 70, 1000 Brussels, Belgium",
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The Utiq identifier is tied to an internet connection of a participating telecom operator. People on a supported mobile connection can manage consents and access requests in the consenthub portal, while for broadband connections Utiq asks people to email privacy@utiq.com. Telecom operators, publishers and advertisers that use Utiq answer requests sent to them separately. The consenthub freeze feature is temporary and has to be renewed.",
+      "de": "Die Utiq-Kennung hängt an einem Internetanschluss eines teilnehmenden Telekommunikationsanbieters. Wer über einen unterstützten Mobilfunkanschluss surft, kann Einwilligungen und Auskunftsanfragen im Portal consenthub verwalten, bei Festnetz-Breitbandanschlüssen bittet Utiq um eine E-Mail an privacy@utiq.com. Telekommunikationsanbieter, Publisher und Werbetreibende, die Utiq nutzen, beantworten an sie gerichtete Anfragen selbst. Die Freeze-Funktion in consenthub ist vorübergehend und muss erneuert werden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://utiq.com/this-is-utiq/",
+      "evidence": "Utiq is a European AdTech company with a unique Telco-powered first party identifier",
+      "supports": [
+        "exists",
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://utiq.com/this-is-utiq/",
+      "evidence": "backed by the telecommunications providers Deutsche Telekom AG, Orange SA, Telefónica S.A. and Vodafone Group plc",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://utiq.com/impressum/",
+      "evidence": "Utiq SA/NV ... Rue aux Laines 70 ... 1000 Brussels, Belgium ... privacy@utiq.com",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://utiq.com/contact/",
+      "evidence": "including how to exercise your rights, you want to contact our Data Protection Officer ... or you can email privacy@utiq.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://docs.utiq.com/docs/user-queries-and-exercise-of-data-protection-right",
+      "evidence": "A self-serve privacy portal (\"consenthub\") ... a supported internet connection provided by one of the participating telecom operators.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://docs.utiq.com/docs/user-queries-and-exercise-of-data-protection-right",
+      "evidence": "You can also make use of the Utiq freeze feature, though this is a temporary freeze that would have to be renewed.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://consenthub.utiq.com/pages/privacy-statement",
+      "evidence": "For broadband connections, please email us.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

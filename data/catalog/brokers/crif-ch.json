@@ -1,0 +1,103 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "crif-ch",
+  "name": "CRIF Schweiz",
+  "legalName": "CRIF AG",
+  "website": "https://www.crif.ch",
+  "categories": [
+    "credit-bureau",
+    "business-information"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "CH"
+  ],
+  "headquarters": "CH",
+  "summary": {
+    "en": "CRIF AG is a Swiss credit agency that keeps a database with identity data such as names, dates of birth and addresses, payment experience data and data for assessing creditworthiness.",
+    "de": "Die CRIF AG ist eine Schweizer Wirtschaftsauskunftei, die eine Datenbank mit Identitätsdaten wie Namen, Geburtsdaten und Adressen, Zahlungserfahrungen und Daten zur Bonitätsbeurteilung führt."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address",
+    "phone",
+    "email",
+    "jobTitle",
+    "companyRoles",
+    "relatives",
+    "creditData"
+  ],
+  "removal": {
+    "email": "info.ch@crif.com",
+    "emailLanguages": [
+      "de",
+      "fr",
+      "it",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "CRIF AG, Hagenholzstrasse 81, 8050 Zürich, Schweiz",
+    "identifiers": [
+      "name",
+      "birthDate",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "On a deletion request CRIF blocks the data for all queries but keeps the identification data so that the person is not entered again under a new record. Payment experiences are only corrected, not deleted. Self disclosure requests go to selbstauskunft.ch@crif.com with a scan of an official ID.",
+      "de": "Bei einem Löschbegehren sperrt CRIF die Daten für alle Abfragen, behält aber die Identifikationsdaten, damit die Person nicht unter einem neuen Datensatz erneut erfasst wird. Zahlungserfahrungen werden nur berichtigt, nicht gelöscht. Selbstauskünfte gehen an selbstauskunft.ch@crif.com mit einem Scan eines amtlichen Ausweises."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.crif.ch/en/privacy-policy",
+      "evidence": "Email: info.ch@crif.com ... should be sent to the aforementioned contact details of the controller",
+      "supports": [
+        "email",
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.ch/en/privacy-policy",
+      "evidence": "If you request deletion, CRIF AG will block all your data for any queries. However, the identification data are not deleted; this is to ensure that a data subject is not re-entered into the database with a new registration.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.ch/en/privacy-policy",
+      "evidence": "Identity data: This includes in particular, but is not limited to, first and last name(s), birth name(s), dates of birth and death, place or country of birth or residence, gender, title, academic degree, citizenship, marital status, spouse, occupations,",
+      "supports": [
+        "dataCategories",
+        "identifiers",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.ch/en/consumers/self-disclosure-for-consumers/how-to-submit",
+      "evidence": "selbstauskunft.ch@crif.com ... CRIF AG Selbstauskunft Postfach 6351 8050 Zürich ... Scan of an official identification card including name and date of birth",
+      "supports": [
+        "identityCheck",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

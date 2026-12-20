@@ -1,0 +1,105 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "dnb-no",
+  "name": "Dun & Bradstreet Norway",
+  "legalName": "Dun & Bradstreet Norway AS",
+  "website": "https://www.dnb.com/no",
+  "categories": [
+    "credit-bureau",
+    "address-trading",
+    "phone-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "NO"
+  ],
+  "headquarters": "NO",
+  "summary": {
+    "en": "Dun & Bradstreet Norway runs a credit information service on private persons and sole traders and a data brokerage service that supplies names, addresses, phone numbers, gender and birth dates of individuals to customers for marketing, plus directory data for data quality.",
+    "de": "Dun & Bradstreet Norway betreibt eine Kreditauskunft über Privatpersonen und Einzelunternehmer sowie einen Datenhandel, der Namen, Adressen, Telefonnummern, Geschlecht und Geburtsdaten von Personen für Marketingzwecke an Kunden liefert, dazu Verzeichnisdaten zur Datenqualität."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "birthDate",
+    "creditData"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "no"
+    ],
+    "formUrl": "https://soliditet.no/privatpersoner/auth",
+    "postal": "Dun & Bradstreet Norge AS, Postboks 1419 Vika, 0115 Oslo, Norway",
+    "identifiers": [
+      "name",
+      "birthDate"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": true,
+    "notes": {
+      "en": "Objection and erasure apply to the data brokerage and directory data; Dun & Bradstreet then puts the person on a reservation list. Erasure from credit reporting is refused, but a credit freeze can be set in the BankID portal. Without BankID a signed copy of an ID document is required. The customer service and DPO email addresses are hidden behind script obfuscation on the site.",
+      "de": "Widerspruch und Löschung gelten für die Datenhandels- und Verzeichnisdaten; Dun & Bradstreet setzt die Person dann auf eine Sperrliste. Eine Löschung aus der Kreditauskunft wird abgelehnt, im BankID-Portal kann aber eine Kreditsperre gesetzt werden. Ohne BankID ist eine unterschriebene Ausweiskopie nötig. Die E-Mail-Adressen von Kundenservice und Datenschutzbeauftragtem sind auf der Website per Skript verschleiert."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.dnb.com/no/hvorfor-dnb/data-transparens/personvern-privat.html",
+      "evidence": "Adresse: Dun & Bradstreet Norge AS, Postboks 1419 Vika, 0115 Oslo.",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/no/hvorfor-dnb/data-transparens/personvern-privat.html",
+      "evidence": "Enkeltpersoners navn, adresser, telefonnummer, kjønn og fødselsdato. ... å oppgi adresser som kan brukes i markedsføringsformål fra våre kunder.",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/no/hvorfor-dnb/data-transparens/personvern-privat.html",
+      "evidence": "vil vi sette deg på en reservasjonsliste",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/no/hvorfor-dnb/data-transparens/personvern-privat.html",
+      "evidence": "logge inn med BankID til vår innsynsportal ... sende oss en signert kopi av din legitimasjon (f.eks. pass eller førerkort).",
+      "supports": [
+        "identityCheck",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/no/hvorfor-dnb/data-transparens/dette-kan-du-gjore.html",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

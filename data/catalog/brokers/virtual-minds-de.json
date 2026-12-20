@@ -1,0 +1,91 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "virtual-minds-de",
+  "name": "Virtual Minds",
+  "legalName": "Virtual Minds GmbH",
+  "website": "https://virtualminds.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "Virtual Minds GmbH runs the advertising platforms The Adex (data management platform), Adition (ad server), Active Agent (DSP) and Yieldlab (SSP). They process cookie IDs and mobile advertising IDs, device information, IP addresses, approximate location and behavioural information for targeting advertising.",
+    "de": "Die Virtual Minds GmbH betreibt die Werbeplattformen The Adex (Data-Management-Plattform), Adition (Adserver), Active Agent (DSP) und Yieldlab (SSP). Diese verarbeiten Cookie-IDs und mobile Werbe-IDs, Geräteinformationen, IP-Adressen, ungefähre Standortdaten und Verhaltensinformationen für zielgerichtete Werbung."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "location",
+    "interests"
+  ],
+  "removal": {
+    "email": "data.privacy@virtualminds.com",
+    "emailLanguages": [
+      "en",
+      "de"
+    ],
+    "formUrl": "https://virtualminds.com/opt-in-opt-out/",
+    "postal": "Virtual Minds GmbH, Ellen-Gottlieb-Straße 16, 79106 Freiburg im Breisgau, Deutschland",
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Rights requests need the cookie ID or mobile advertising ID for the product concerned and a completed and signed proof of identity form from the right to information page, sent to data.privacy@virtualminds.com. The opt-out is a separate process.",
+      "de": "Anfragen benötigen die Cookie-ID oder mobile Werbe-ID für das jeweilige Produkt und ein ausgefülltes und unterschriebenes Formular zum Identitätsnachweis von der Seite zum Auskunftsrecht, gesendet an data.privacy@virtualminds.com. Der Opt-out ist ein separater Vorgang."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://virtualminds.com/platform-privacy-policy/",
+      "evidence": "you can use our contact address data.privacy@virtualminds.com",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://virtualminds.com/platform-privacy-policy/",
+      "evidence": "we need your respective identifier for the respective product for which you wish to assert your rights ... a completed form for proof of identity",
+      "supports": [
+        "identifiers",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://virtualminds.com/platform-privacy-policy/",
+      "evidence": "Data Management Platform (DMP) supports advertisers, digital service providers, and data partners",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://virtualminds.com/right-to-information/",
+      "supports": [
+        "identifiers",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

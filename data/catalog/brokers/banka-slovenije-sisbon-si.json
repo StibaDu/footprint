@@ -1,0 +1,120 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "banka-slovenije-sisbon-si",
+  "name": "SISBON",
+  "legalName": "Banka Slovenije",
+  "website": "https://www.bsi.si",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "SI"
+  ],
+  "headquarters": "SI",
+  "summary": {
+    "en": "SISBON is the Slovenian credit information system run by Banka Slovenije, through which banks, savings banks and other lenders exchange personal data on individuals' indebtedness, such as credit agreements, payment delays and enforcement orders. Data can only be corrected or deleted when it is shown to be inaccurate, incomplete, outdated or unlawfully processed.",
+    "de": "SISBON ist das von der Banka Slovenije betriebene slowenische Kreditinformationssystem, über das Banken, Sparkassen und andere Kreditgeber personenbezogene Daten zur Verschuldung von Privatpersonen austauschen, etwa Kreditverträge, Zahlungsverzüge und Vollstreckungen. Daten werden nur berichtigt oder gelöscht, wenn nachgewiesen ist, dass sie unrichtig, unvollständig, veraltet oder unrechtmäßig verarbeitet sind."
+  },
+  "dataCategories": [
+    "name",
+    "creditData"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "sl"
+    ],
+    "formUrl": "https://moj.sisbon.si/",
+    "postal": "Banka Slovenije, Slovenska cesta 35, 1505 Ljubljana, Slovenia",
+    "identifiers": [
+      "name",
+      "birthDate",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "SISBON is a central bank credit register, so a plain erasure request does not apply. A correction, completion, blocking or deletion request with evidence goes through the Moj SISBON app or, on the paper form, in person at the reporting lender or at Banka Slovenije's registry office; the form asks for name, date and place of birth, address, tax number, phone and an identity document. The lender must act within ten working days. Banka Slovenije accepts a certified authorisation for data extracts; representation for corrections is not described. info.sisbon@bsi.si is listed for general questions.",
+      "de": "SISBON ist ein Kreditregister der Zentralbank, ein einfacher Löschantrag greift daher nicht. Ein begründeter Antrag auf Berichtigung, Ergänzung, Sperrung oder Löschung läuft über die App Moj SISBON oder mit dem Papierformular persönlich beim meldenden Kreditgeber oder bei der Eingangsstelle der Banka Slovenije; das Formular fragt nach Name, Geburtsdatum und Geburtsort, Anschrift, Steuernummer, Telefon und einem Ausweisdokument. Der Kreditgeber muss innerhalb von zehn Arbeitstagen handeln. Für Datenauszüge akzeptiert die Banka Slovenije eine beglaubigte Vollmacht, für Berichtigungen ist die Vertretung nicht beschrieben. Für allgemeine Fragen ist info.sisbon@bsi.si angegeben."
+    }
+  },
+  "automation": "unsupported",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.bsi.si/sl/centralni-kreditni-register/sisbon/za-posameznike",
+      "evidence": "Sistem SISBON omogoča medsebojno izmenjavo in obdelavo osebnih podatkov o zadolženosti posameznikov",
+      "supports": [
+        "exists",
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bsi.si/sl/centralni-kreditni-register/sisbon/za-posameznike",
+      "evidence": "Kreditodajalci, ki so člani sistema SISBON, vanj redno posredujejo podatke o sklenjenih kreditnih poslih",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bsi.si/sl/centralni-kreditni-register/sisbon/za-posameznike",
+      "evidence": "oddajo zahtevka za popravek podatkov",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bsi.si/sl/centralni-kreditni-register/sisbon/za-posameznike",
+      "evidence": "Posameznik lahko pooblasti drugo fizično ali pravno osebo ... Pooblastiteljev podpis na pooblastilu mora biti overjen",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bsi.si/storage/uploads/630b606a-638c-47ba-944a-4b28162f33b2/Zahteva-za-popravek-osebnih-podatkov-v-SISBON_03-2025.pdf",
+      "evidence": "popravite, dopolnite, blokirate, izbrišete (ustrezno podčrtaj) osebne podatke, za katere dokazujem, da so nepopolni, netočni, neažurni (ustrezno podčrtaj) in da so bili tako zbrani in obdelani v nasprotju z zakonom",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bsi.si/storage/uploads/630b606a-638c-47ba-944a-4b28162f33b2/Zahteva-za-popravek-osebnih-podatkov-v-SISBON_03-2025.pdf",
+      "evidence": "rojen(a) dne ... stanujoč(a) ... davčna številka ... telefon ... identifikacija opravljena z dokumentom: tip ..., številka",
+      "supports": [
+        "identifiers",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bsi.si/storage/uploads/630b606a-638c-47ba-944a-4b28162f33b2/Zahteva-za-popravek-osebnih-podatkov-v-SISBON_03-2025.pdf",
+      "evidence": "Banka Slovenije, Slovenska 35, 1505 Ljubljana, Slovenija T: +386 (0)1 47 19 000, E: info.sisbon@bsi.si",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

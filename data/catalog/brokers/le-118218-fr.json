@@ -1,0 +1,102 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "le-118218-fr",
+  "name": "118 218",
+  "legalName": "118 218 Le Numéro",
+  "website": "https://www.118218.fr",
+  "categories": [
+    "phone-directory",
+    "company-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "118 218, run by 118 218 Le Numéro of the kgb group, is a French directory enquiry service and website for finding the contact details of professional phone subscribers who accepted or did not object to publication.",
+    "de": "118 218, betrieben von 118 218 Le Numéro aus der kgb Gruppe, ist ein französischer Auskunftsdienst mit Website, über den sich die Kontaktdaten gewerblicher Telefonkunden finden lassen, die der Veröffentlichung zugestimmt oder nicht widersprochen haben."
+  },
+  "dataCategories": [
+    "name",
+    "phone",
+    "address"
+  ],
+  "removal": {
+    "email": "dpo@118218.fr",
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": null,
+    "postal": "118 218 Le Numéro, Délégué à la Protection des Données, 25 rue du Maréchal Foch, 78000 Versailles, France",
+    "identifiers": [
+      "name",
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy writes the DPO address in obfuscated form (dpo /arobace/ 118218.fr) and asks requesters to identify themselves precisely with an element proving their identity. Listings come from the operators, so the person can also ask their phone operator to object to publication.",
+      "de": "Die Datenschutzerklärung schreibt die DPO Adresse verschleiert (dpo /arobace/ 118218.fr) und verlangt, dass sich Antragsteller genau identifizieren und ihre Identität belegen. Die Einträge stammen von den Telefonanbietern, daher kann die Person der Veröffentlichung auch bei ihrem Anbieter widersprechen."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://118218.fr/75-2/index.html",
+      "evidence": "par email à dpo /arobace/ 118218.fr",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://118218.fr/75-2/index.html",
+      "evidence": "Délégué à la Protection des Données, 25 rue du Maréchal Foch, 78000 Versailles",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://118218.fr/75-2/index.html",
+      "evidence": "en s’identifiant de manière précise avec un élément permettant de justifier son identité",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://118218.fr/75-2/index.html",
+      "evidence": "La Société fait partie du groupe de sociétés kgb (le « Groupe »).",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.118218.fr/",
+      "evidence": "118218 est le service de renseignements téléphoniques permettant la recherche des coordonnées des abonnés professionnels des Opérateurs ayant accepté ou ne s'étant pas opposé à la publication de leurs coordonnées.",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "jurisdictions",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

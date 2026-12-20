@@ -1,0 +1,120 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "findthatlead",
+  "name": "FindThatLead",
+  "legalName": "SERVICIOS DE PROGRAMACIÓN ESTRUCTURADA Y DISEÑO DE PÁGINAS WEB, S.L.",
+  "website": "https://findthatlead.com",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "ES",
+  "summary": {
+    "en": "FindThatLead is a Spanish B2B sales prospecting tool that claims more than 200 million professional profiles. It generates and verifies business email addresses from a person's name and company website and builds lead lists with phone numbers and email addresses.",
+    "de": "FindThatLead ist ein spanisches Werkzeug für die B2B-Vertriebsakquise, das nach eigener Angabe über 200 Millionen Berufsprofile umfasst. Es erzeugt und prüft geschäftliche E-Mail-Adressen aus Namen und Firmenwebsite einer Person und erstellt Leadlisten mit Telefonnummern und E-Mail-Adressen."
+  },
+  "dataCategories": [
+    "name",
+    "workEmail",
+    "phone",
+    "employer"
+  ],
+  "removal": {
+    "email": "dpo@findthatlead.com",
+    "emailLanguages": [
+      "en",
+      "es"
+    ],
+    "formUrl": null,
+    "postal": "Servicios de Programación Estructurada y Diseño de Páginas Web, S.L., Calle Padre Luque 1, 1º Iz., 04001 Almería, Spain",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "FindThatLead asks for the subject line \"Data Protection\". An agent must enclose a document proving the representation of the data subject.",
+      "de": "FindThatLead bittet um den Betreff \"Data Protection\". Ein Vertreter muss ein Dokument beilegen, das die Vertretung der betroffenen Person belegt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://findthatlead.com/en/privacy/",
+      "evidence": "You can submit the document to: dpo@findthatlead.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://findthatlead.com/en/privacy/",
+      "evidence": "a copy of the DNI, Passport, NIE, or equivalent identification document may be required.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://findthatlead.com/en/privacy/",
+      "evidence": "If acting on behalf of a third party, you must provide a document proving the representation of the data subject.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://findthatlead.com/en/privacy/",
+      "evidence": "Calle Padre Luque, número 1, 1º Iz. - 04001 - Almeria",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://findthatlead.com/en/ourdata/",
+      "evidence": "We create and verify emails with an algorithm that generates more than 15 permutations",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://findthatlead.com/en/ourdata/",
+      "evidence": "generate lists of potential clients with phone numbers and email addresses",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://findthatlead.com/en/ourdata/",
+      "evidence": "+200M Professional profiles",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

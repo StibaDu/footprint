@@ -1,0 +1,132 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "aeroleads",
+  "name": "AeroLeads",
+  "legalName": "WorkMonk LLC",
+  "website": "https://aeroleads.com",
+  "categories": [
+    "b2b-contacts",
+    "professional-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "AeroLeads helps sales teams, recruiters and marketers find business and personal email addresses and phone numbers, and publishes profile pages about people and companies.",
+    "de": "AeroLeads hilft Vertriebsteams, Recruitern und Marketern, geschäftliche und private E-Mail-Adressen sowie Telefonnummern zu finden, und veröffentlicht Profilseiten über Personen und Unternehmen."
+  },
+  "dataCategories": [
+    "name",
+    "email",
+    "workEmail",
+    "phone"
+  ],
+  "removal": {
+    "email": "removal@aeroleads.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://aeroleads.com/remove-my-data",
+    "postal": "WorkMonk LLC, 1043 Garland Ave, Unit C #839, San Jose, CA 95126, USA",
+    "identifiers": [
+      "profileUrl"
+    ],
+    "optionalIdentifiers": [
+      "name",
+      "email"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The request should contain the address of the AeroLeads page (aeroleads.com/in/ for a person). AeroLeads says removal takes up to 7 days and that deleted data may be collected again from public platforms.",
+      "de": "Der Antrag sollte die Adresse der AeroLeads-Seite enthalten (aeroleads.com/in/ für eine Person). AeroLeads nennt bis zu 7 Tage für die Entfernung und weist darauf hin, dass gelöschte Daten später erneut aus öffentlichen Plattformen erhoben werden können."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://aeroleads.com/remove-my-data",
+      "evidence": "Prefer email? Write to removal@aeroleads.com with the page address.",
+      "supports": [
+        "email",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://aeroleads.com/remove-my-data",
+      "evidence": "It starts with aeroleads.com/in/ for a person or aeroleads.com/c/ for a company.",
+      "supports": [
+        "identifiers",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://aeroleads.com/remove-my-data",
+      "evidence": "We remove the page from AeroLeads within 7 days.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://aeroleads.com/gdpr",
+      "evidence": "AeroLeads is a US company: WorkMonk LLC, 1043 Garland Ave, Unit C #839, San Jose, CA 95126, USA",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://aeroleads.com/gdpr",
+      "evidence": "You may at any time request the deletion of your personal information.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://aeroleads.com/gdpr",
+      "evidence": "AeroLeads helps sales teams, recruiters, and marketers find business and personal emails, phone numbers,",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://aeroleads.com/gdpr",
+      "evidence": "it may be obtained again in the future, if it is collected through public platforms",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://aeroleads.com/privacy",
+      "evidence": "If your profile or your company has a page on AeroLeads, you can ask us to remove it. No account needed.",
+      "supports": [
+        "summary",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,139 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "crifbuergel",
+  "name": "CRIF",
+  "legalName": "CRIF GmbH",
+  "website": "https://www.crif.de",
+  "categories": [
+    "address-trading",
+    "data-enrichment",
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "CRIF GmbH in Germany delivers address data on companies and private persons and enriches clients' address data with CRIF data. Its privacy notice also lists credit risk management, KYC checks, identity and age verification and address tracing as purposes.",
+    "de": "Die CRIF GmbH liefert in Deutschland Adressdaten von Unternehmen und Privatpersonen und reichert Adressdaten von Kunden mit CRIF-Daten an. Ihre Datenschutzhinweise nennen außerdem Risikosteuerung, KYC-Prüfungen, Identitäts- und Altersprüfung sowie Anschriftenermittlung als Zwecke."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "datenschutz.de@crif.com",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "CRIF GmbH, Datenschutz, Victor-Gollancz-Str. 5, 76137 Karlsruhe, Germany",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "birthDate"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "This entry concerns CRIF's address marketing (Data and Marketing Solutions). CRIF processes data for credit reports under separate purposes and legal bases, so deletion of credit data follows its own rules. Objections can be made informally to CRIF GmbH, Datenschutz, and the data protection officer is reachable at datenschutz.de@crif.com. A copy of one's data is requested by post from Team Selbstauskunft in Hamburg or online via selbstauskunft.deltavista.de. CRIF may pass data to EURO-PRO for address tracing.",
+      "de": "Dieser Eintrag betrifft die Adressvermarktung von CRIF (Data and Marketing Solutions). Für Bonitätsauskünfte verarbeitet CRIF Daten zu eigenen Zwecken und Rechtsgrundlagen, eine Löschung von Bonitätsdaten folgt daher eigenen Regeln. Widersprüche sind formfrei an CRIF GmbH, Datenschutz möglich, der Datenschutzbeauftragte ist unter datenschutz.de@crif.com erreichbar. Eine Datenkopie gibt es per Post beim Team Selbstauskunft in Hamburg oder online über selbstauskunft.deltavista.de. CRIF kann Daten zur Adressermittlung an EURO-PRO übermitteln."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.crif.de/datenschutz",
+      "evidence": "CRIF GmbH, Victor-Gollancz-Str. 5, 76137 Karlsruhe, Tel.: 0721/255-110",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.de/datenschutz",
+      "evidence": "Der betriebliche Datenschutzbeauftragte der CRIF GmbH ist unter der o.g. Anschrift, zu Hd. Abteilung Datenschutz ... datenschutz.de@crif.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.de/datenschutz",
+      "evidence": "Der Widerspruch kann formfrei erfolgen und ist zu richten an CRIF GmbH, Datenschutz",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.de/datenschutz",
+      "evidence": "Direktmarketing oder Risikosteuerung inklusive KYC-Prüfung ... Identitäts- und Altersprüfung, Anschriftenermittlung",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.de/datenschutz",
+      "evidence": "Informationen zu Funktionsträgereigenschaften inkl. des wirtschaftlich Berechtigten",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.de/datenschutz",
+      "evidence": "Ggfs. übermittelt die CRIF GmbH Ihre personenbezogenen Daten zum Zwecke der Adressermittlung an die EURO-PRO",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.de/agb-fuer-data-and-marketing-solutions/",
+      "evidence": "Lieferung von Adressdaten von Unternehmen und Privatpersonen (Adresslieferung)",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.de/agb-fuer-data-and-marketing-solutions/",
+      "evidence": "Vom Kunden zur Verfügung gestellte Adressdaten werden mit CRIF-Daten angereichert",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.de/fuer-privatpersonen/faqs-zu-meinen-daten-und-rechten/",
+      "evidence": "Sie können eine Datenkopie schriftlich anfordern an: ... CRIF GmbH, Team Selbstauskunft, Friesenweg 22, 22763 Hamburg",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,99 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "pappers-fr",
+  "name": "Pappers",
+  "legalName": "Pappers SAS",
+  "website": "https://www.pappers.fr",
+  "categories": [
+    "company-directory",
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Pappers republishes French company data from the INSEE Sirene register, the national business register (RNE) kept by INPI and BODACC. Its company pages show directors and other people linked to companies with names, birth dates and places, nationality and functions.",
+    "de": "Pappers veröffentlicht französische Unternehmensdaten aus dem Sirene-Register des INSEE, dem nationalen Unternehmensregister (RNE) des INPI und dem BODACC. Die Firmenseiten zeigen Geschäftsführer und andere mit Unternehmen verbundene Personen mit Namen, Geburtsdatum und Geburtsort, Staatsangehörigkeit und Funktionen."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": "https://www.pappers.fr/reclamation",
+    "postal": "Pappers SAS, 99 avenue Achille Peretti, 92200 Neuilly-sur-Seine, France",
+    "identifiers": [],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Pappers asks that complaints, including requests about personal information on company pages, go through its réclamation form. Its legal notice lists contact@pappers.fr for general contact but excludes complaints from that address, and the privacy policy names no DPO. For data taken from public registers Pappers says it is not legally able to grant rights requests unless the person shows legitimate grounds specific to their situation.",
+      "de": "Pappers verlangt, dass Beschwerden, auch zu persönlichen Angaben auf Firmenseiten, über das Reklamationsformular laufen. Das Impressum nennt contact@pappers.fr für allgemeine Anfragen, schließt Beschwerden aber ausdrücklich davon aus, und die Datenschutzerklärung nennt keinen Datenschutzbeauftragten. Bei Daten aus öffentlichen Registern sieht sich Pappers rechtlich nicht in der Lage, Anträgen stattzugeben, außer die Person macht berechtigte Gründe aus ihrer besonderen Situation geltend."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.pappers.fr/protection-des-donnees",
+      "evidence": "Si vous souhaitez faire une réclamation, merci d'utiliser ce formulaire.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pappers.fr/protection-des-donnees",
+      "evidence": "Dans ce cadre, Pappers n'est pas juridiquement et légalement habilité à répondre positivement à l'exercice de vos droits,",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pappers.fr/protection-des-donnees",
+      "evidence": "Nom et Prénom ... Date et lieu de naissance ... Nationalité ... Adresse postale ... Fonctions au sein de l'entreprise",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pappers.fr/mentions-legales",
+      "evidence": "Pappers, SAS immatriculée au R.C.S. de Nanterre sous le numéro 888 207 859, 99 avenue Achille Peretti, 92200 Neuilly-sur-Seine",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pappers.fr/mentions-legales",
+      "evidence": "Email : [email protected] (sauf pour les réclamations qui doivent être adressées à ce formulaire)",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

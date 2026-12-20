@@ -1,0 +1,85 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "cision-pt",
+  "name": "Cision",
+  "legalName": null,
+  "website": "https://www.cision.pt",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "PT"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Cision runs a media database with profiles of journalists, bloggers and other influencers for public relations clients. Profiles hold names, work addresses, work email addresses, phone numbers, career and beat details, and social media usernames, profile pictures and follower counts, drawn among others from published articles, blogs and vlogs.",
+    "de": "Cision betreibt eine Mediendatenbank mit Profilen von Journalisten, Bloggern und anderen Influencern für PR-Kunden. Die Profile enthalten Namen, Arbeitsanschriften, berufliche E-Mail-Adressen, Telefonnummern, Angaben zu Laufbahn und Themengebiet sowie Social-Media-Nutzernamen, Profilbilder und Followerzahlen, unter anderem aus veröffentlichten Artikeln, Blogs und Vlogs."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "workEmail",
+    "phone",
+    "jobTitle",
+    "socialProfiles",
+    "photos"
+  ],
+  "removal": {
+    "email": "privacy@cision.com",
+    "emailLanguages": [
+      "pt",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": null,
+    "identifiers": [],
+    "optionalIdentifiers": [
+      "name",
+      "workEmail"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Cision removes a media profile on request to privacy@cision.com as soon as possible, and the same address handles objections to profiling, profile changes and other rights. The notice describes no identity check and nothing about representatives. Some data may be kept for up to seven years after a request to stop receiving communications.",
+      "de": "Cision entfernt ein Medienprofil auf Anfrage an privacy@cision.com so bald wie möglich; dieselbe Adresse nimmt Widersprüche gegen das Profiling, Profiländerungen und andere Rechte entgegen. Die Erklärung beschreibt weder eine Identitätsprüfung noch Regeln für Vertretungen. Manche Daten können bis zu sieben Jahre nach einem Antrag auf Einstellung von Mitteilungen aufbewahrt werden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://privacy.cision.pt/index.php?s=20287",
+      "evidence": "envie-nos um e-mail para Privacy@cision.com e removê-lo-emos o mais brevemente possível ... Tem o direito de contestar a criação de perfil com os seus dados pessoais.",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy.cision.pt/index.php?s=20287",
+      "evidence": "Prefixo e nome ... Morada de trabalho ... Endereço de email de trabalho ... Número de telefone ... Nomes de utilizador de redes sociais ... Imagens de perfil de redes sociais",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy.cision.pt/index.php?s=20287",
+      "evidence": "A Cision é o controlador de dados ... não mais do que sete anos após a solicitação de cessamento da receção de comunicações",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,112 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "6sense",
+  "name": "6sense",
+  "legalName": "6sense Insights, Inc.",
+  "website": "https://6sense.com",
+  "categories": [
+    "b2b-contacts",
+    "data-enrichment"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "6sense provides B2B sales and marketing data, including a business contact database whose records customers can export, and relies on legitimate interest for business contact data under the GDPR.",
+    "de": "6sense liefert B2B-Vertriebs- und Marketingdaten, darunter eine Geschäftskontaktdatenbank, deren Einträge Kunden exportieren können, und stützt sich für Geschäftskontaktdaten unter der DSGVO auf berechtigtes Interesse."
+  },
+  "dataCategories": [
+    "name",
+    "workEmail",
+    "employer"
+  ],
+  "removal": {
+    "email": "privacy@6sense.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://6sense.com/privacy-center/",
+    "postal": null,
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "6sense passes an opt-out list with the name, work email and opt-out date of removed contacts to its customers, who must delete those contacts from their own systems.",
+      "de": "6sense gibt eine Opt-out-Liste mit Name, geschäftlicher E-Mail und Datum der entfernten Kontakte an seine Kunden weiter, die diese Kontakte aus ihren eigenen Systemen löschen müssen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry.csv",
+      "evidence": "privacy@6sense.com",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry.csv",
+      "evidence": "https://6sense.com/privacy-policy/; https://6sense.com/privacy-center/",
+      "supports": [
+        "formUrl",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://support.6sense.com/docs/contacts-and-compliance",
+      "evidence": "6sense relies on legitimate interest for the provision of business contact data under the GDPR",
+      "supports": [
+        "jurisdictions",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://support.6sense.com/docs/contacts-and-compliance",
+      "evidence": "The Opt-Out List contains the following fields for each opted-out Contact:",
+      "supports": [
+        "suppressionList",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://support.6sense.com/docs/contacts-and-compliance",
+      "evidence": "who have requested that their personal data be removed from the 6sense contact database",
+      "supports": [
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://support.6sense.com/docs/contacts-and-compliance",
+      "evidence": "any person whose contact information that your company exported or unlocked from a 6sense application",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,134 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "bde-cirbe-es",
+  "name": "Banco de España, CIRBE",
+  "legalName": "Banco de España",
+  "website": "https://www.bde.es",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "ES"
+  ],
+  "headquarters": "ES",
+  "summary": {
+    "en": "CIRBE, the Central Credit Register of Banco de España, is a database of loans, credits, guarantees and sureties that institutions report for persons whose accumulated risk exceeds 1,000 euros. It is not a register of defaulters, and holders can access their own data free of charge.",
+    "de": "CIRBE, die Zentrale Kreditinformationsstelle der Banco de España, ist eine Datenbank über Darlehen, Kredite, Bürgschaften und Garantien, die Institute für Personen mit einem kumulierten Risiko über 1.000 Euro melden. Sie ist kein Schuldnerregister, und Betroffene können ihre eigenen Daten kostenlos abrufen."
+  },
+  "dataCategories": [
+    "name",
+    "creditData"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "es"
+    ],
+    "formUrl": "https://sedeelectronica.bde.es/sede/es/tramites/reclamacion-entidad-disconformidad-cirbe-p60.html",
+    "postal": "Banco de España, Central de Información de Riesgos, C/ Alcalá, 48, 28014 Madrid",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "CIRBE data can only be rectified or deleted when they are inaccurate or incomplete: the holder asks the reporting institution or files a claim with Banco de España, which forwards it to the institution once accepted. The electronic route needs a digital certificate or Cl@ve; the paper route needs the signed form FDU-030, a copy of the ID document and supporting documents, and a representative needs a power of attorney or another public document. A general erasure request does not apply to this official register.",
+      "de": "CIRBE-Daten lassen sich nur berichtigen oder löschen, wenn sie unrichtig oder unvollständig sind: Betroffene wenden sich an das meldende Institut oder reichen bei der Banco de España eine Beschwerde ein, die nach Annahme an das Institut weitergeleitet wird. Der elektronische Weg erfordert ein digitales Zertifikat oder Cl@ve, der Papierweg das unterschriebene Formular FDU-030, eine Ausweiskopie und Belege, und eine Vertretung braucht eine Vollmacht oder eine andere öffentliche Urkunde. Ein allgemeiner Löschantrag greift bei diesem amtlichen Register nicht."
+    }
+  },
+  "automation": "unsupported",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://sedeelectronica.bde.es/sede/es/tramites/reclamacion-entidad-disconformidad-cirbe-p60.html",
+      "evidence": "Reclamación contra una entidad para la rectificación o supresión de los datos de los riesgos declarados en CIRBE",
+      "supports": [
+        "exists",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://sedeelectronica.bde.es/sede/es/tramites/reclamacion-entidad-disconformidad-cirbe-p60.html",
+      "evidence": "Original y copia del poder u otro documento público que acredite sus facultades de representación para este trámite.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://sedeelectronica.bde.es/sede/es/tramites/reclamacion-entidad-disconformidad-cirbe-p60.html",
+      "evidence": "Original y fotocopia de su DNI, NIE, pasaporte u otro documento válido que le identifique.",
+      "supports": [
+        "identityCheck",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://sedeelectronica.bde.es/sede/es/tramites/reclamacion-entidad-disconformidad-cirbe-p60.html",
+      "evidence": "Central de Información de Riesgos C/ Alcalá, 48 28014 MADRID",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://sedeelectronica.bde.es/sede/es/tramites/reclamacion-entidad-disconformidad-cirbe-p60.html",
+      "evidence": "Una vez aceptada, su reclamación será enviada a la entidad.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://clientebancario.bde.es/pcb/es/menu-horizontal/podemosayudarte/cirbe/",
+      "evidence": "es una base de datos que recoge la información de los préstamos, créditos (riesgo directo), avales y garantías",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://clientebancario.bde.es/pcb/es/menu-horizontal/podemosayudarte/cirbe/",
+      "evidence": "las personas cuyo riesgo acumulado supere los 1.000 euros",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://clientebancario.bde.es/pcb/es/menu-horizontal/podemosayudarte/cirbe/",
+      "evidence": "La CIRBE no es un registro de morosos.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://clientebancario.bde.es/pcb/es/menu-horizontal/podemosayudarte/cirbe/",
+      "evidence": "debes acudir a la entidad que ha facilitado la información para pedir su rectificación o cancelación",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,97 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "lbr-rbe-lu",
+  "name": "Luxembourg Business Registers · RBE",
+  "legalName": "Luxembourg Business Registers",
+  "website": "https://www.lbr.lu",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "LU"
+  ],
+  "headquarters": "LU",
+  "summary": {
+    "en": "Luxembourg Business Registers keeps the statutory register of beneficial owners (RBE) of entities registered in Luxembourg. Public access has been suspended since November 2022; registered entities and professionals subject to anti money laundering law can still consult it.",
+    "de": "Luxembourg Business Registers führt das gesetzliche Register der wirtschaftlich Berechtigten (RBE) der in Luxemburg eingetragenen Einheiten. Der öffentliche Zugang ist seit November 2022 ausgesetzt; eingetragene Einheiten und geldwäscherechtlich verpflichtete Berufsträger können es weiterhin einsehen."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "fr",
+      "de",
+      "lb",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Luxembourg Business Registers, 31, Avenue de la Gare, L-1611 Luxembourg",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Erasure does not apply to the statutory register. The entity or the beneficial owner can file a duly motivated, time limited request to restrict access because of a disproportionate risk of fraud, kidnapping, blackmail, extortion, harassment, violence or intimidation, or because the beneficial owner is a minor or incapacitated, with supporting documents in French, German, Luxembourgish or English. After acceptance only national authorities, credit and financial institutions, bailiffs and notaries see the data, and restricted data is left out of extracts for professionals. A refusal can be appealed in court within 15 days. Public access has been suspended since 22 November 2022 after the CJEU ruling in C-37/20 and C-601/20.",
+      "de": "Eine Löschung im gesetzlichen Register ist nicht vorgesehen. Die Einheit oder die wirtschaftlich berechtigte Person kann einen begründeten, zeitlich begrenzten Antrag auf Zugangsbeschränkung stellen, wenn ein unverhältnismäßiges Risiko von Betrug, Entführung, Erpressung, Belästigung, Gewalt oder Einschüchterung besteht oder die Person minderjährig oder geschäftsunfähig ist, mit Belegen auf Französisch, Deutsch, Luxemburgisch oder Englisch. Nach Annahme sehen nur nationale Behörden, Kredit- und Finanzinstitute, Gerichtsvollzieher und Notare die Daten, und beschränkte Angaben fehlen in Auszügen für Berufsträger. Gegen eine Ablehnung ist binnen 15 Tagen ein Rechtsbehelf möglich. Der öffentliche Zugang ist seit dem 22. November 2022 nach dem EuGH-Urteil in C-37/20 und C-601/20 ausgesetzt."
+    }
+  },
+  "automation": "unsupported",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://lbrcontent.public.lu/en/help/help-deposit/help-deposit-administrativeformalities/help-deposit-administrativeformalities-beneficalowners.html",
+      "evidence": "a duly motivated request for restriction of access to information ... is to remain non-public because of the risks to his or her person",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://lbrcontent.public.lu/en/help/help-deposit/help-deposit-administrativeformalities/help-deposit-administrativeformalities-beneficalowners.html",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://lbrcontent.public.lu/en/help/help-deposit/help-deposit-administrativeformalities/help-deposit-administrativeformalities-beneficalowners.html",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://guichet.public.lu/fr/entreprises/gestion-juridique-comptabilite/gestion-financiere-comptabilite/beneficiaire-effectif/declaration-beneficiaires-rbe.html",
+      "evidence": "L’entreprise ou le bénéficiaire effectif peuvent en effet demander une limitation de l’accès à l’information ... un risque disproportionné de fraude, d’enlèvement, de chantage, d’extorsion de harcèlement de violence ou d’intimidation",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://guichet.public.lu/fr/entreprises/gestion-juridique-comptabilite/gestion-financiere-comptabilite/beneficiaire-effectif/declaration-beneficiaires-rbe.html",
+      "evidence": "Luxembourg Business Registers (LBR): 31, Avenue de la Gare, L-1611 Luxembourg",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

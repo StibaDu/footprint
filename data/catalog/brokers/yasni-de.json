@@ -1,0 +1,88 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "yasni-de",
+  "name": "Yasni",
+  "legalName": "yasni GmbH",
+  "website": "https://www.yasni.de",
+  "categories": [
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "yasni GmbH runs internet search engines that automatically collect publicly available information about people and traders, compile it and publish it on its websites.",
+    "de": "Die yasni GmbH betreibt Internetsuchmaschinen, die allgemein zugängliche Informationen zu Personen und Gewerbetreibenden automatisiert erfassen, zusammenstellen und auf ihren Websites veröffentlichen."
+  },
+  "dataCategories": [
+    "name"
+  ],
+  "removal": {
+    "email": "datenschutz@yasni.de",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "yasni GmbH, Lyoner Str. 15, 60528 Frankfurt a.M., Germany",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy says that affected people can ask at any time for content to be deleted or blocked, and that such requests are checked without delay before content is deleted or blocked.",
+      "de": "Laut Datenschutzerklärung können Betroffene jederzeit die Löschung oder Sperrung von Inhalten verlangen; solche Eingaben werden unverzüglich geprüft, dann werden Inhalte gelöscht oder gesperrt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.yasni.de/datenschutz",
+      "evidence": "Wir betreiben Internetsuchmaschinen, mit denen allgemein zugängliche Informationen zu Personen und/oder Gewerbetreibenden automatisiert erfasst, zusammengestellt und dann auf unseren Internetseiten veröffentlicht werden.",
+      "supports": [
+        "exists",
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.yasni.de/datenschutz",
+      "evidence": "Betroffene können jederzeit die Löschung bzw. Sperrung von Inhalten verlangen. Entsprechende Eingaben werden unverzüglich geprüft und dann Löschungen oder Sperrungen vorgenommen.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.yasni.de/datenschutz",
+      "evidence": "E-Mail: datenschutz@yasni.de",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.yasni.de/datenschutz",
+      "evidence": "Verantwortlicher für diese Internetseiten ist die yasni GmbH (Lyoner Str. 15, 60528 Frankfurt a.M.).",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-09",
+  "verification": "verified"
+}

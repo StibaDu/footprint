@@ -1,0 +1,134 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "informa-es",
+  "name": "INFORMA D&B",
+  "legalName": "INFORMA D&B, S.A.U. (S.M.E.)",
+  "website": "https://www.informa.es",
+  "categories": [
+    "business-information",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "ES"
+  ],
+  "headquarters": "ES",
+  "summary": {
+    "en": "INFORMA D&B runs a business information database fed by many public and private sources, with names and positions of administrators, attorneys, directors, managers, shareholders and beneficial owners and company contact data. It provides the information to clients, distributors and its international partner network and passes company contact information to authorized vendors and third parties for commercial purposes.",
+    "de": "INFORMA D&B betreibt eine Wirtschaftsdatenbank aus zahlreichen öffentlichen und privaten Quellen mit Namen und Funktionen von Verwaltungsratsmitgliedern, Bevollmächtigten, Direktoren, Führungskräften, Gesellschaftern und wirtschaftlich Berechtigten sowie Kontaktdaten von Unternehmen. Die Informationen gehen an Kunden, Vertriebspartner und das internationale Partnernetz, und Kontaktdaten von Unternehmen gibt INFORMA für kommerzielle Zwecke an autorisierte Händler und Dritte weiter."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "clientes@informa.es",
+    "emailLanguages": [
+      "es"
+    ],
+    "formUrl": null,
+    "postal": "INFORMA D&B, S.A.U., Avenida de Europa 19, 28108 Alcobendas (Madrid)",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests about the business database go by email to clientes@informa.es with the subject \"Protección de Datos\". INFORMA may ask for additional information to confirm identity only in case of reasonable doubts. Persons can object to their contact data being passed to third parties for direct marketing. Self-employed persons use clientes@einforma.com, and complaints can go to the data protection officer at dpo@informa.es.",
+      "de": "Anträge zur Wirtschaftsdatenbank gehen per E-Mail an clientes@informa.es mit dem Betreff \"Protección de Datos\". INFORMA kann nur bei begründeten Zweifeln zusätzliche Angaben zur Bestätigung der Identität verlangen. Betroffene können der Weitergabe ihrer Kontaktdaten an Dritte für Direktmarketing widersprechen. Selbstständige nutzen clientes@einforma.com, und Beschwerden können an den Datenschutzbeauftragten unter dpo@informa.es gehen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.informa.es/textos-legales",
+      "evidence": "Correo electrónico: clientes@informa.es indicando en el asunto “Protección de Datos”",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.informa.es/textos-legales",
+      "evidence": "puede contactar con el Delegado de Protección de Datos en la dirección dpo@informa.es",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.informa.es/textos-legales",
+      "evidence": "INFORMA D&B, S.A.U. (S.M.E.), con NIF A80192727",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.informa.es/textos-legales",
+      "evidence": "Avenida de Europa 19, 28108 Alcobendas (Madrid), España",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.informa.es/textos-legales",
+      "evidence": "administradores, apoderados, consejeros y directivos (cargo y nombre y apellidos)",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.informa.es/textos-legales",
+      "evidence": "Información sobre la gestión de las compañías: como el titular real, los accionistas",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.informa.es/textos-legales",
+      "evidence": "se ha alimentado de múltiples fuentes de información, públicas y privadas",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.informa.es/textos-legales",
+      "evidence": "cedemos la información de contacto de empresas a vendedores autorizados",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.informa.es/textos-legales",
+      "evidence": "en el caso de tener dudas razonables al respecto",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

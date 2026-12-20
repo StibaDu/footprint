@@ -1,0 +1,153 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "vainu-fi",
+  "name": "Vainu",
+  "legalName": "Vainu.io Software Oy",
+  "website": "https://www.vainu.com",
+  "categories": [
+    "b2b-contacts",
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "FI",
+    "SE",
+    "NO",
+    "DK"
+  ],
+  "headquarters": "FI",
+  "summary": {
+    "en": "Vainu runs a Nordic company database built from the business registers of Finland, Sweden, Norway and Denmark, with verified decision-makers. Its customers search and export companies together with the work contact details of people in professional roles.",
+    "de": "Vainu betreibt eine nordische Unternehmensdatenbank auf Basis der Handelsregister Finnlands, Schwedens, Norwegens und Dänemarks mit geprüften Entscheidern. Kunden durchsuchen und exportieren Unternehmen zusammen mit den beruflichen Kontaktdaten von Personen in beruflichen Rollen."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "employer",
+    "workEmail",
+    "phone",
+    "birthDate",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "privacy@vainu.io",
+    "emailLanguages": [
+      "en",
+      "fi",
+      "sv"
+    ],
+    "formUrl": null,
+    "postal": "Vainu.io Software Oy, Siltasaarenkatu 8-10, 00530 Helsinki, Finland",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "workEmail",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Vainu asks that all data protection requests go primarily to privacy@vainu.io, and its data privacy officer is reachable at dpo@vainu.io. Vainu says it deletes personal data automatically once the data is removed from its original public source. Work email addresses may be inferred from public information, and customers may already have exported data. The database privacy statement was last updated on 3 November 2026.",
+      "de": "Vainu bittet darum, alle Datenschutzanfragen vorrangig an privacy@vainu.io zu richten, der Datenschutzbeauftragte ist unter dpo@vainu.io erreichbar. Laut Vainu werden personenbezogene Daten automatisch gelöscht, sobald sie aus der ursprünglichen öffentlichen Quelle entfernt sind. Berufliche E-Mail-Adressen können aus öffentlichen Angaben abgeleitet werden, und Kunden können Daten bereits exportiert haben. Die Datenschutzerklärung zur Datenbank wurde zuletzt am 3. November 2026 aktualisiert."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.vainu.com/legal-stuff/database-privacy-statement/",
+      "evidence": "please submit all requests and inquiries on data protection primarily to the following address privacy@vainu.io.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.vainu.com/legal-stuff/database-privacy-statement/",
+      "evidence": "Vainu. io Software Oy. Siltasaarenkatu 8-10 00530 Helsinki Finland",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.vainu.com/legal-stuff/database-privacy-statement/",
+      "evidence": "Basic information, name, title, position, company department, country ... Contact information, work phone, work email address",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.vainu.com/legal-stuff/database-privacy-statement/",
+      "evidence": "Vainu may also infer a company decision-maker's work email address from information obtained from public sources,",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.vainu.com/legal-stuff/database-privacy-statement/",
+      "evidence": "birth records from board members, CEOs and other officially registered representatives",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.vainu.com/legal-stuff/database-privacy-statement/",
+      "evidence": "Service users and Vainu's customers have access to the personal data in relation to the companies they search for.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.vainu.com/legal-stuff/database-privacy-statement/",
+      "evidence": "We will automatically delete the personal data we gather about you after the data is removed from its original public source.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.vainu.com/legal-stuff/database-privacy-statement/",
+      "evidence": "Latest update: 3rd of November, 2026",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.vainu.com/our-data/",
+      "evidence": "Bolagsverket in Sweden, Brønnøysundregistrene in Norway and Erhvervsstyrelsen (CVR) in Denmark",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.vainu.com/our-data/",
+      "evidence": "Contact data covers people in a professional role.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,152 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "techtarget",
+  "name": "Informa TechTarget",
+  "legalName": "TechTarget, Inc.",
+  "website": "https://www.informatechtarget.com",
+  "categories": [
+    "b2b-contacts",
+    "ad-tech"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "CH",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Informa TechTarget collects business card data and content usage details about business professionals, combines them with data from third parties and provides or sells this data to technology vendors as partners.",
+    "de": "Informa TechTarget erfasst Visitenkartendaten und Angaben zur Nutzung von Inhalten über Berufstätige, verknüpft sie mit Daten von Dritten und gibt diese Daten an Technologieanbieter als Partner weiter oder verkauft sie."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "employer",
+    "workEmail",
+    "phone",
+    "interests"
+  ],
+  "removal": {
+    "email": "privacy@techtarget.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://techtarget.zendesk.com/hc/en-us/requests/new?ticket_form_id=360004608853",
+    "postal": "TechTarget, Inc., Attn: Data Protection Officer, 275 Grove Street, Newton, MA 02466, USA",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "TechTarget has a separate request form for the EU, UK and Switzerland and one for authorized agents, who must attest to their legal authority. Its EU representative is E-Magine Medias SAS in Paris.",
+      "de": "TechTarget hat ein eigenes Antragsformular für EU, Vereinigtes Königreich und Schweiz sowie eines für Bevollmächtigte, die ihre Vertretungsbefugnis bestätigen müssen. EU-Vertreter ist E-Magine Medias SAS in Paris."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.techtarget.com/privacy-policy/",
+      "evidence": "by emailing us at: privacy@techtarget.com, or by writing to us at: TechTarget",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry.csv",
+      "evidence": "privacy@techtarget.com",
+      "supports": [
+        "email",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.informatechtarget.com/privacy-policy/",
+      "evidence": "Individuals in the EU, UK, and Switzerland have specific rights regarding their Personal Data",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.informatechtarget.com/privacy-policy/",
+      "evidence": "This typically includes information commonly found on a business card",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.informatechtarget.com/privacy-policy/",
+      "evidence": "We also collect personal and professional information from third parties which we combine with your data",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.informatechtarget.com/privacy-policy/",
+      "evidence": "TechTarget may share or sell your Personal Data with Third Parties, including TechTarget's Partners.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.informatechtarget.com/privacy-policy/",
+      "evidence": "Authorized Agents must also attest to their legal authority to submit information on behalf of each individual",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.informatechtarget.com/privacy-policy/",
+      "evidence": "we will take reasonable steps to verify your identity and the authenticity of your request",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.informatechtarget.com/privacy-policy/",
+      "evidence": "TechTarget, Inc., 275 Grove Street, Newton, MA 02466, USA",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.informatechtarget.com/privacy-policy/",
+      "evidence": "E-Magine Medias SAS, 29 rue du Colisée, 7th Floor, 750008 Paris",
+      "supports": [
+        "jurisdictions",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

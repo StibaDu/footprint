@@ -1,0 +1,140 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "biq-dk",
+  "name": "BiQ",
+  "legalName": "BiQ A/S",
+  "website": "https://biq.dk",
+  "categories": [
+    "business-information",
+    "phone-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "DK"
+  ],
+  "headquarters": "DK",
+  "summary": {
+    "en": "BiQ A/S provides data from Danish registers through its BiQ Search tool and API: names and addresses of persons with company roles from the CVR register, property owners with name, address, birth date and ownership share, and subscriber data with name, address and phone number from more than 100 telecom companies.",
+    "de": "BiQ A/S stellt über das Suchwerkzeug BiQ Search und eine API Daten aus dänischen Registern bereit: Namen und Adressen von Personen mit Rollen in Unternehmen aus dem CVR-Register, Immobilieneigentümer mit Name, Adresse, Geburtsdatum und Eigentumsanteil sowie Teilnehmerdaten mit Name, Adresse und Telefonnummer von mehr als 100 Telefongesellschaften."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "birthDate",
+    "phone",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "persondata@biq.dk",
+    "emailLanguages": [
+      "da"
+    ],
+    "formUrl": null,
+    "postal": "BiQ A/S, Borgergade 24B, 4. sal, 1300 København K",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests for access, correction, deletion, restriction or objection go to persondata@biq.dk or to BiQ by phone. For subscriber data BiQ says that correction and deletion requests go directly to the source, the telephone company that holds the subscription. Persons with name and address protection in the CPR register and subscribers with secret numbers are not processed.",
+      "de": "Anträge auf Auskunft, Berichtigung, Löschung, Einschränkung oder Widerspruch gehen an persondata@biq.dk oder telefonisch an BiQ. Bei Teilnehmerdaten verweist BiQ für Berichtigung und Löschung direkt an die Quelle, also die Telefongesellschaft mit dem Abonnement. Personen mit Namens- und Adressschutz im CPR-Register und Teilnehmer mit Geheimnummer werden nicht verarbeitet."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://biq.dk/om-biq/persondatapolitik/",
+      "evidence": "skal du rette henvendelse til os på [email protected]",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://biq.dk/om-biq/persondatapolitik/",
+      "evidence": "BiQ A/S er dataansvarlig for behandling af dine personoplysninger, hvis du har en erhvervsmæssig relation til BiQ.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://biq.dk/om-biq/persondatapolitik/",
+      "evidence": "Borgergade 24B, 4. sal, 1300 København K",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://biq.dk/om-biq/persondatapolitik/",
+      "evidence": "For personer med roller i virksomheder behandles stamoplysninger om navn og adresse.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://biq.dk/om-biq/persondatapolitik/",
+      "evidence": "Der behandles navn, adresse, fødselsdato og ejerandel.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://biq.dk/om-biq/persondatapolitik/",
+      "evidence": "Der behandles alene oplysninger om navn, adresse, telefonnummer, telefontype (fastnet eller mobil)",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://biq.dk/om-biq/persondatapolitik/",
+      "evidence": "Kilden til teledata er mere end 100 teleselskaber",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://biq.dk/om-biq/persondatapolitik/",
+      "evidence": "al henvendelse vedrørende berigtigelse og sletning af personoplysninger sker direkte til kilden",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://biq.dk/om-biq/persondatapolitik/",
+      "evidence": "Navn og adresse på ejendomsejere som har navne- og adressebeskyttelse i CPR-registret behandles ikke.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

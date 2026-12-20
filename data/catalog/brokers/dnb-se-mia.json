@@ -1,0 +1,111 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "dnb-se-mia",
+  "name": "Dun & Bradstreet Sweden · MIA",
+  "legalName": "Marknadsinformation Analys MIA AB",
+  "website": "https://www.dnb.com/sv-se",
+  "categories": [
+    "address-trading",
+    "marketing-lists",
+    "phone-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "SE"
+  ],
+  "headquarters": "SE",
+  "summary": {
+    "en": "MIA is a Dun & Bradstreet database on private persons in Sweden with names, addresses, phone numbers, personal identity numbers, household membership and company roles, disclosed to Dun & Bradstreet customers for subscriber information and direct marketing.",
+    "de": "MIA ist eine Datenbank von Dun & Bradstreet über Privatpersonen in Schweden mit Namen, Adressen, Telefonnummern, Personennummern, Haushaltszugehörigkeit und Unternehmensfunktionen, die an Kunden von Dun & Bradstreet für Teilnehmerauskünfte und Direktmarketing weitergegeben wird."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "dininfo.se@dnb.com",
+    "emailLanguages": [
+      "sv"
+    ],
+    "formUrl": null,
+    "postal": null,
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "An email request must state its purpose (register extract and/or marketing block) and include the Swedish personal identity number, full name and registered address. People who block themselves are kept in the MIA database as blocked.",
+      "de": "Eine E-Mail-Anfrage muss den Zweck nennen (Registerauszug und/oder Werbesperre) und die schwedische Personennummer, den vollständigen Namen und die Meldeadresse enthalten. Gesperrte Personen werden in der MIA-Datenbank als gesperrt vermerkt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.dnb.com/sv-se/dataskydd/gdpr/det-har-kan-du-gora.html",
+      "evidence": "Skicka din begäran till dininfo.se@dnb.com eller ring på telefon: 08-519 013 60",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/sv-se/varfor-dnb/dataskydd/personuppgifter/personuppgifter-mia.html",
+      "evidence": "Marknadsinformation Analys MIA AB (nedan ”Dun & Bradstreet”) är ansvarig för den information som finns i databasen MIA.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/sv-se/varfor-dnb/dataskydd/personuppgifter/personuppgifter-mia.html",
+      "evidence": "I MIA-databasen finns information om namn, adress, telefonnummer, personnummer, hushållstillhörighet, engagemang",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/sv-se/varfor-dnb/dataskydd/personuppgifter/personuppgifter-mia.html",
+      "evidence": "Personuppgifterna lämnas ut till Dun & Bradstreets kunder, dvs företag och andra organisationer som har behov av tjänster ... Uppgifterna används för abonnentupplysning, direktmarknadsföring,",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/sv-se/varfor-dnb/dataskydd/personuppgifter/personuppgifter-mia.html",
+      "evidence": "Du har möjlighet att dels få ett registerutdrag och dels kunna spärra dig för marknadsföring. ... Om du väljer att skicka e-post, ange då följande;",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/sv-se/varfor-dnb/dataskydd/personuppgifter/personuppgifter-mia.html",
+      "evidence": "Här finns också information om personer som spärrat sig i MIA-databasen.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

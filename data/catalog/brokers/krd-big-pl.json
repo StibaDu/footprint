@@ -1,0 +1,93 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "krd-big-pl",
+  "name": "Krajowy Rejestr Długów",
+  "legalName": "Krajowy Rejestr Długów Biuro Informacji Gospodarczej S.A.",
+  "website": "https://krd.pl",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "PL"
+  ],
+  "headquarters": "PL",
+  "summary": {
+    "en": "Krajowy Rejestr Długów (KRD) is a Polish economic information bureau and debt register that keeps debt information reported by creditors about consumers and companies and discloses it to its users.",
+    "de": "Krajowy Rejestr Długów (KRD) ist ein polnisches Büro für Wirtschaftsinformationen und Schuldnerregister, das von Gläubigern gemeldete Schuldeninformationen über Verbraucher und Unternehmen führt und an seine Nutzer weitergibt."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "creditData"
+  ],
+  "removal": {
+    "email": "sprzeciwy@krd.pl",
+    "emailLanguages": [
+      "pl"
+    ],
+    "formUrl": "https://konsument.krd.pl/dokumenty/wniosek-o-usuniecie-lub-aktualizacje-informacji-gospodarczej-26-05-2020v2",
+    "postal": "Krajowy Rejestr Długów Biuro Informacji Gospodarczej S.A., ul. Danuty Siedzikówny 12, 51-214 Wrocław, Poland",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "To delete or update a specific debt entry, the request form asks for name and PESEL, the reporting creditor, amount and legal title of the debt, the requested change, a detailed reason, supporting documents and a signature; a power of attorney is attached when a representative acts. KRD answers in the same form in which it received the objection. After repayment the creditor must report it within 14 days and KRD then updates or deletes the entry within 7 days. Other data protection matters go to the DPO at iod@krd.pl.",
+      "de": "Um einen konkreten Schuldeneintrag löschen oder aktualisieren zu lassen, verlangt das Antragsformular Name und PESEL, den meldenden Gläubiger, Betrag und Rechtsgrund der Forderung, die gewünschte Änderung, eine ausführliche Begründung, Belege und eine Unterschrift; handelt eine Vertretung, wird eine Vollmacht beigefügt. KRD antwortet in derselben Form, in der der Widerspruch eingegangen ist. Nach der Tilgung muss der Gläubiger dies innerhalb von 14 Tagen melden, KRD aktualisiert oder löscht den Eintrag dann innerhalb von 7 Tagen. Andere Datenschutzanliegen gehen an den Datenschutzbeauftragten unter iod@krd.pl."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://konsument.krd.pl/dokumenty/wniosek-o-usuniecie-lub-aktualizacje-informacji-gospodarczej-26-05-2020v2",
+      "evidence": "Krajowy Rejestr Długów Biuro Informacji Gospodarczej S.A. ul. Danuty Siedzikówny 12, 51-214 Wrocław, www.krd.pl, sprzeciwy@krd.pl ... (dane kontaktowe do inspektora ochrony danych: iod@krd.pl)",
+      "supports": [
+        "exists",
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://konsument.krd.pl/dokumenty/wniosek-o-usuniecie-lub-aktualizacje-informacji-gospodarczej-26-05-2020v2",
+      "evidence": "Nazwa podmiotu / imię i nazwisko (jeśli wnioskującym jest konsument) NIP / PESEL ... Do wniosku należy dołączyć ewentualnie pełnomocnictwo do działania w imieniu wnioskodawcy.",
+      "supports": [
+        "formUrl",
+        "identifiers",
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://krd.pl/polityka-prywatnosci",
+      "evidence": "We wszelkich sprawach dotyczących ochrony danych osobowych można kontaktować się z inspektorem ochrony danych.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://krd.pl/blog/wykreslenie-i-usuniecie-z-rejestru-krd-po-splacie",
+      "evidence": "w ciągu 14 dni od spłaty zobowiązania ... Jeśli wierzyciel nie reaguje, możesz zgłosić do KRD sprzeciw",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,147 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "zoominfo",
+  "name": "ZoomInfo",
+  "legalName": "ZoomInfo Ireland Limited",
+  "website": "https://www.zoominfo.com",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "CH",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "ZoomInfo keeps professional profiles of business people that may include name, email address, job title, phone numbers, company, employment and education history and links to social media, compiled from public online sources, licensed third party sources, customer contributions and its own research, and makes them available in its products.",
+    "de": "ZoomInfo führt berufliche Profile von Geschäftsleuten, die Name, E-Mail-Adresse, Berufsbezeichnung, Telefonnummern, Firma, beruflichen und schulischen Werdegang sowie Links zu sozialen Medien enthalten können. Die Daten stammen aus öffentlichen Onlinequellen, lizenzierten Drittquellen, Beiträgen von Kunden und eigener Recherche und werden in den Produkten des Unternehmens bereitgestellt."
+  },
+  "dataCategories": [
+    "name",
+    "email",
+    "jobTitle",
+    "phone",
+    "employer",
+    "socialProfiles"
+  ],
+  "removal": {
+    "email": "privacy@zoominfo.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.zoominfo.com/trust-center/your-privacy/",
+    "postal": "ZoomInfo Ireland Limited, 70 Sir John Rogerson's Quay, Grand Canal Dock, Dublin 2, D02 R296, Ireland",
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "ZoomInfo calls its Trust Center the quickest and easiest way to manage your information; its Request Removal link takes the professional profile out of ZoomInfo products. The privacy policy for the EEA, UK and Switzerland publishes privacy@zoominfo.com, and the statement for residents of specified US states names privacy@zoominfo.com and the phone number 833-901-0859 for requests. ZoomInfo may keep limited information to honor the request and to keep the profile from being re-added. Agents need signed permission or a power of attorney. Company profiles have their own process.",
+      "de": "ZoomInfo bezeichnet sein Trust Center als schnellsten und einfachsten Weg, die eigenen Daten zu verwalten; über den Link Request Removal wird das berufliche Profil aus den ZoomInfo-Produkten entfernt. Die Datenschutzerklärung für EWR, Vereinigtes Königreich und Schweiz veröffentlicht privacy@zoominfo.com, und die Erklärung für Einwohner bestimmter US-Bundesstaaten nennt privacy@zoominfo.com und die Telefonnummer 833-901-0859 für Anträge. ZoomInfo kann begrenzte Angaben behalten, um den Antrag umzusetzen und eine erneute Aufnahme des Profils zu verhindern. Bevollmächtigte brauchen eine unterschriebene Erlaubnis oder eine Vollmacht. Für Unternehmensprofile gilt ein eigenes Verfahren."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.zoominfo.com/legal/privacy-policy",
+      "evidence": "from someone under 16 should contact us at privacy@zoominfo.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zoominfo.com/legal/privacy-policy",
+      "evidence": "For the personal information covered by this Policy, ZoomInfo Ireland Limited is the controller ... 70 Sir John Rogerson's Quay, Grand Canal Dock, Dublin 2, D02 R296, Ireland ... Updated: November 18, 2026",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zoominfo.com/legal/privacy-policy",
+      "evidence": "individuals in the European Economic Area (“EEA”), the United Kingdom (“UK”), and Switzerland",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zoominfo.com/legal/privacy-policy",
+      "evidence": "Using the Trust Center is the quickest and easiest way to manage your information.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zoominfo.com/legal/privacy-policy",
+      "evidence": "Information that may be included in a Professional Profile includes: ... name, email address, job title and department, phone numbers, company name, employment and education history ... links to social media",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zoominfo.com/legal/privacy-policy",
+      "evidence": "publicly available online sources, including company websites ... license or otherwise obtain personal information from third-party sources",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zoominfo.com/legal/privacy-policy",
+      "evidence": "For identity verification purposes, we may require you to provide information before granting access",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zoominfo.com/trust-center/your-privacy/",
+      "evidence": "Once processed, your profile will no longer be available in our products. ... We may retain limited information as needed to process and honor your request. ... help prevent your information from being re-added",
+      "supports": [
+        "formUrl",
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zoominfo.com/legal/ccpa-privacy-statement",
+      "evidence": "Contacting us at privacy@zoominfo.com. ... 833-901-0859 ... This Privacy Statement was last updated on June 29, 2026.",
+      "supports": [
+        "email",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zoominfo.com/legal/ccpa-privacy-statement",
+      "evidence": "signed permission or a power of attorney",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

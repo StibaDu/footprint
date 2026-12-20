@@ -1,0 +1,138 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "merinfo-se",
+  "name": "Merinfo",
+  "legalName": "Merinfo Sverige AB",
+  "website": "https://www.merinfo.se",
+  "categories": [
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "SE"
+  ],
+  "headquarters": "SE",
+  "summary": {
+    "en": "Merinfo is a Swedish search service run by Merinfo Sverige AB that shows private persons with addresses and phone numbers, together with company information taken from public sources such as the Swedish Companies Registration Office. Merinfo states that its database is protected by the Fundamental Law on Freedom of Expression and that GDPR does not apply where it would conflict with that law.",
+    "de": "Merinfo ist ein schwedischer Suchdienst der Merinfo Sverige AB, der Privatpersonen mit Anschriften und Telefonnummern sowie Firmeninformationen aus öffentlichen Quellen wie dem schwedischen Handelsregisteramt zeigt. Merinfo gibt an, dass seine Datenbank durch das Grundgesetz über die Meinungsfreiheit geschützt ist und die DSGVO nicht gilt, soweit sie diesem Gesetz widerspräche."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone"
+  ],
+  "removal": {
+    "email": "info@merinfo.se",
+    "emailLanguages": [
+      "sv"
+    ],
+    "formUrl": "https://www.merinfo.se/ta-bort-mina-uppgifter",
+    "postal": null,
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Removing a person's listing is self-service with Mobile BankID on the Ta bort mina uppgifter page, as listed by the Swedish digital rights association DFRI. Merinfo's about page and privacy policy name info@merinfo.se for removal requests; merinfo.se and its blog block automated access, so these pages were read from older search snippets. Company information is not removed because it comes from public sources such as Bolagsverket, and incorrect name or address data should first be corrected at the authority. The privacy policy snippet gives Lona Knapes gata 5, Västra Frölunda as the address, which could not be confirmed as current.",
+      "de": "Das Entfernen eines Personeneintrags erfolgt selbst mit Mobile BankID auf der Seite Ta bort mina uppgifter, wie die schwedische Bürgerrechtsorganisation DFRI angibt. Die Über-uns-Seite und die Datenschutzerklärung von Merinfo nennen info@merinfo.se für Löschanfragen; merinfo.se und der Blog sperren automatisierte Zugriffe, daher wurden diese Seiten über ältere Suchergebnis-Auszüge gelesen. Firmeninformationen werden nicht entfernt, weil sie aus öffentlichen Quellen wie Bolagsverket stammen, und falsche Namens- oder Adressangaben sollen zuerst bei der Behörde berichtigt werden. Der Auszug der Datenschutzerklärung nennt Lona Knapes gata 5, Västra Frölunda als Anschrift; ob sie aktuell ist, ließ sich nicht bestätigen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.dfri.se/sv/engagera-dig/hur-tar-jag-bort/",
+      "evidence": "Merinfo.se Via Mobilt BankID https://www.merinfo.se/ta-bort-mina-uppgifter",
+      "supports": [
+        "exists",
+        "formUrl",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.merinfo.se/om",
+      "evidence": "vänligen kontakta oss via e-post på info@merinfo.se, så hjälper vi dig vidare.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.merinfo.se/om",
+      "evidence": "Observera att företagsuppgifter inte kan tas bort, eftersom dessa baseras på offentliga källor och omfattas av Tryckfrihetsförordningen (TF) och Yttrandefrihetsgrundlagen (YGL).",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.merinfo.se/integritetspolicy",
+      "evidence": "Merinfo Sverige AB, org. nr. 556825-8601 ... e-post till info@merinfo.se [search snippet; the policy names the company as controller under GDPR]",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.merinfo.se/utgivaransvar",
+      "evidence": "Dataskyddsförordningen (GDPR) gäller inte om dess tillämpning skulle strida mot YGL",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://blog.merinfo.se/integritet/",
+      "evidence": "Databasen hos Merinfo skyddas av yttrandefrihetsgrundlagen (1991:1469) vilket betyder att databasen har ett grundlagsskydd. [search snippet; WebFetch got HTTP 403]",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://blog.merinfo.se/ratta-eller-ta-bort-foretagsuppgifter/",
+      "evidence": "Källan till all företagsinformation är alltid Bolagsverket. ... Om en uppgift gällande namn eller adress är felaktig bör rättning först ske hos myndigheterna. [search snippets]",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://blog.merinfo.se/personal-information-address-or-phone-number/",
+      "evidence": "Address or phone number - Personal information - Merinfo.se-bloggen [page title in search results]",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.merinfo.se/",
+      "evidence": "[search results list current person pages on merinfo.se titled with name, town and age, for example a person born in 1978 shown as 48 år]",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

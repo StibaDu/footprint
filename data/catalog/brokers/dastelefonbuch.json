@@ -1,0 +1,139 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "dastelefonbuch",
+  "name": "DTM Deutsche Tele Medien (Das Telefonbuch, Das Örtliche)",
+  "legalName": "DTM Deutsche Tele Medien GmbH",
+  "website": "https://www.dtme.de",
+  "categories": [
+    "phone-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "DTM Deutsche Tele Medien manages entries in the German directories Das Telefonbuch, Das Örtliche and Gelbe Seiten. A published private entry contains details of the telephone connection, the name and the address.",
+    "de": "DTM Deutsche Tele Medien betreut Einträge in den deutschen Verzeichnissen Das Telefonbuch, Das Örtliche und Gelbe Seiten. Ein veröffentlichter Privateintrag enthält Angaben zum Telefonanschluss, Namen und Anschrift."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone"
+  ],
+  "removal": {
+    "email": "eintragsservice@dtme.de",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": "https://www.dtme.de/ihr-eintrag/privat-eintrag-loeschen/",
+    "postal": "DTM Deutsche Tele Medien GmbH, Wiesenhüttenstr. 18, 60329 Frankfurt am Main, Germany",
+    "identifiers": [
+      "name",
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy pages of Das Telefonbuch and Das Örtliche name the DTM entry service (eintragsservice@dtme.de, also by phone, fax or post) for objecting to publication of an entry and to reverse search by phone number. Alternatively the person can contact their telephone provider. The online deletion form asks for surname, phone number and an email for questions, and the service team may ask for an ID copy or birth certificate to verify a private entry. General data protection questions go to datenschutz@dtme.de.",
+      "de": "Die Datenschutzhinweise von Das Telefonbuch und Das Örtliche nennen den DTM-Eintragsservice (eintragsservice@dtme.de, auch per Telefon, Fax oder Post) für den Widerspruch gegen die Veröffentlichung eines Eintrags und gegen die Rückwärtssuche über die Rufnummer. Alternativ kann sich die Person an ihren Telefonanbieter wenden. Das Online-Löschformular verlangt Nachname, Rufnummer und eine E-Mail-Adresse für Rückfragen, und das Serviceteam kann zur Verifizierung eines Privateintrags eine Ausweiskopie oder Geburtsurkunde anfordern. Allgemeine Datenschutzfragen gehen an datenschutz@dtme.de."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.telefonbuch.de/Datenschutz",
+      "evidence": "per E-Mail unter: eintragsservice@dtme.de",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.telefonbuch.de/Datenschutz",
+      "evidence": "Verzeichniseinträge mit Angaben zu Ihrem Telefonanschluss, Ihrem Namen, Ihrer Anschrift",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dasoertliche.de/?cmd=cmd_nav_privacy",
+      "evidence": "per E-Mail unter: eintragsservice@dtme.de",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dasoertliche.de/?cmd=cmd_nav_privacy",
+      "evidence": "Sie haben jederzeit die Möglichkeit, einer Freigabe Ihrer veröffentlichten Daten in Das Örtliche zu widersprechen.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dtme.de/ihr-eintrag/privat-eintrag-loeschen/",
+      "evidence": "Für die Verifizierung von privaten Einträgen kann es sein, dass unser Serviceteam zusätzlich z.B. eine Kopie des Personalausweises oder eine Geburtsurkunde benötigt.",
+      "supports": [
+        "identityCheck",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dtme.de/ihr-eintrag/privat-eintrag-loeschen/",
+      "evidence": "Welcher Eintrag soll gelöscht werden? ... Felder mit * sind Pflichtfelder.",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dtme.de/datenschutz-ihr-eintrag/",
+      "evidence": "DTM Deutsche Tele Medien GmbH, Wiesenhüttenstr. 18, 60329 Frankfurt am Main",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dtme.de/datenschutz-ihr-eintrag/",
+      "evidence": "Verzeichnisse von Das Örtliche, Das Telefonbuch und Gelbe Seiten",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dtme.de/datenschutz-ihr-eintrag/",
+      "evidence": "wenden Sie sich bitte an datenschutz@dtme.de.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

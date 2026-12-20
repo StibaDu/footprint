@@ -1,0 +1,60 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "golden-guide-xo-gr",
+  "name": "Golden Guide (xo.gr)",
+  "legalName": null,
+  "website": "https://www.xo.gr",
+  "categories": [
+    "professional-directory",
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "GR"
+  ],
+  "headquarters": "GR",
+  "summary": {
+    "en": "Golden Guide (Χρυσός Οδηγός) publishes Greek business and professional listings with names and contact details on xo.gr. This description repeats the earlier check, because the site could not be read again.",
+    "de": "Golden Guide (Χρυσός Οδηγός) veröffentlicht auf xo.gr griechische Berufs- und Unternehmenseinträge mit Namen und Kontaktdaten. Diese Beschreibung übernimmt die frühere Prüfung, weil die Website nicht erneut gelesen werden konnte."
+  },
+  "dataCategories": [
+    "name"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "el"
+    ],
+    "formUrl": "https://www.xo.gr/oroi-chrisis-kai-politiki-prostasias-dedomenon/",
+    "postal": null,
+    "identifiers": [],
+    "optionalIdentifiers": [
+      "name",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "According to the earlier check, section 15 of the xo.gr terms and data protection policy offers request forms for deleting or correcting an entry and for stopping the disclosure of data from the database; the completed form goes to the address given there. Deleting an xo.gr user account is a separate process that covers the account and its reviews. In December 2026 all xo.gr hosts refused automated access (HTTP 403), so these points could not be confirmed again.",
+      "de": "Laut der früheren Prüfung bietet Abschnitt 15 der Nutzungsbedingungen und Datenschutzerklärung von xo.gr Antragsformulare für Löschung oder Berichtigung eines Eintrags und für die Nichtweitergabe von Daten aus der Datenbank; das ausgefüllte Formular geht an die dort genannte Adresse. Die Löschung eines xo.gr-Nutzerkontos ist ein getrenntes Verfahren für das Konto und seine Bewertungen. Im Dezember 2026 verweigerten alle xo.gr-Hosts den automatisierten Zugriff (HTTP 403), daher ließen sich diese Punkte nicht erneut bestätigen."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.xo.gr/oroi-chrisis-kai-politiki-prostasias-dedomenon/",
+      "evidence": "robots.txt request to www.xo.gr answered with HTTP 403 (xo.gr redirects there, corporate.xo.gr also 403), page not fetched",
+      "supports": [
+        "exists",
+        "formUrl",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "unverified"
+}

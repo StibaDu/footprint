@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "creditreform-lu",
+  "name": "Creditreform Luxembourg",
+  "legalName": null,
+  "website": "https://www.creditreform.lu",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "LU"
+  ],
+  "headquarters": "LU",
+  "summary": {
+    "en": "Creditreform Luxembourg is the Luxembourg member of the Creditreform business information group. According to the earlier research its privacy notice describes a business information database and a possible use of certain data for address enrichment and direct marketing.",
+    "de": "Creditreform Luxembourg ist das luxemburgische Mitglied der Creditreform-Gruppe für Wirtschaftsauskünfte. Laut der früheren Recherche beschreibt die Datenschutzerklärung einen Wirtschaftsdatenbestand und eine mögliche Nutzung bestimmter Angaben zur Adressanreicherung und Direktwerbung."
+  },
+  "dataCategories": [
+    "name",
+    "address"
+  ],
+  "removal": {
+    "email": "protectiondesdonnees@luxembourg.creditreform.lu",
+    "emailLanguages": [
+      "fr",
+      "de"
+    ],
+    "formUrl": null,
+    "postal": null,
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Not re-verified on 2026-12-06: the robots.txt request to www.creditreform.lu returned HTTP 403, which counts as disallowed, and the shared web search budget was exhausted before a snippet check. The data protection contact from the earlier research is kept. Erasure depends on whether a legal ground for deletion applies; an objection to address enrichment and direct marketing can be part of the request.",
+      "de": "Am 2026-12-06 nicht erneut geprüft: Die Abfrage der robots.txt von www.creditreform.lu lieferte HTTP 403, was als Sperre gilt, und das gemeinsame Suchbudget war vor einer Prüfung über Suchausschnitte aufgebraucht. Der Datenschutzkontakt aus der früheren Recherche bleibt. Eine Löschung hängt davon ab, ob ein Löschgrund vorliegt; ein Widerspruch gegen Adressanreicherung und Direktwerbung kann Teil des Antrags sein."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.creditreform.lu/datenschutz",
+      "evidence": "Not re-read: robots.txt returned HTTP 403 (treated as disallowed) and the web search budget was exhausted; prototype email and notes kept",
+      "supports": [
+        "email",
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "unverified"
+}

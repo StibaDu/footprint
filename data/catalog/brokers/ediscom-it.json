@@ -1,0 +1,101 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "ediscom-it",
+  "name": "Ediscom",
+  "legalName": "Ediscom S.p.A.",
+  "website": "https://www.ediscom.it",
+  "categories": [
+    "marketing-lists"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "IT"
+  ],
+  "headquarters": "IT",
+  "summary": {
+    "en": "Ediscom is an Italian lead generation company that runs multichannel campaigns from what it calls the largest proprietary marketing database in Italy. With consent, it passes personal data collected through its portals to affiliates, commercial partners and client companies, which then act as independent controllers.",
+    "de": "Ediscom ist ein italienisches Leadgenerierungsunternehmen, das Kampagnen über mehrere Kanäle aus nach eigener Aussage der größten eigenen Marketingdatenbank Italiens fährt. Mit Einwilligung gibt es über seine Portale erhobene personenbezogene Daten an verbundene Unternehmen, Geschäftspartner und Kunden weiter, die dann als eigenständige Verantwortliche handeln."
+  },
+  "dataCategories": [
+    "email",
+    "phone",
+    "interests"
+  ],
+  "removal": {
+    "email": "responsabileprivacy@ediscom.com",
+    "emailLanguages": [
+      "it"
+    ],
+    "formUrl": null,
+    "postal": "Ediscom S.p.A., Via Confienza 10, 10121 Torino, Italy",
+    "identifiers": [
+      "email",
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Partners that already received the data act as independent controllers, so a separate request to them may be needed. The data protection officer can be reached at dpo@ediscom.com.",
+      "de": "Partner, die die Daten bereits erhalten haben, handeln als eigenständige Verantwortliche, daher kann ein eigener Antrag an sie nötig sein. Der Datenschutzbeauftragte ist unter dpo@ediscom.com erreichbar."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.ediscom.it/privacy.htm",
+      "evidence": "oppure inviando un’apposita e-mail all’indirizzo: responsabileprivacy@ediscom.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.ediscom.it/privacy.htm",
+      "evidence": "scrivendo ad Ediscom S.p.A., presso la sede legale sita in Via Confienza 10, Torino - 10121.",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.ediscom.it/privacy.htm",
+      "evidence": "Tali soggetti opereranno in qualità di “titolari autonomi”.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.ediscom.it/",
+      "evidence": "Ediscom è la digital company leader nella lead generation",
+      "supports": [
+        "summary",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.ediscom.it/",
+      "evidence": "il database marketing proprietario più grande e segmentato d'Italia",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

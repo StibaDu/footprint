@@ -1,0 +1,135 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "trombinoscope-fr",
+  "name": "Le Trombinoscope",
+  "legalName": "TROMBIMEDIA SAS",
+  "website": "https://www.trombinoscope.com",
+  "categories": [
+    "professional-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Le Trombinoscope, published by TROMBIMEDIA SAS, sells subscriptions to a database of about 21,500 French public figures with photos, mandates, responsibilities, biographies and contact details; subscribers can export the addresses of selected people, and single biographies are sold as well.",
+    "de": "Le Trombinoscope der TROMBIMEDIA SAS verkauft Abonnements für eine Datenbank mit rund 21.500 französischen Persönlichkeiten des öffentlichen Lebens mit Fotos, Mandaten, Zuständigkeiten, Biografien und Kontaktdaten. Abonnenten können die Adressen ausgewählter Personen exportieren, einzelne Biografien werden auch verkauft."
+  },
+  "dataCategories": [
+    "name",
+    "photos",
+    "jobTitle",
+    "address"
+  ],
+  "removal": {
+    "email": "fxdaillieres@trombinoscope.com",
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": null,
+    "postal": "TROMBIMEDIA, 5 rue d'Amboise, 75002 Paris, France",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "The legal notice names a staff member's email and the Paris office address for access, rectification and deletion requests, and requires proof of identity.",
+      "de": "Das Impressum nennt für Auskunft, Berichtigung und Löschung die E-Mail-Adresse eines Mitarbeiters und die Pariser Büroadresse und verlangt einen Identitätsnachweis."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.trombinoscope.com/mentions-legales/",
+      "evidence": "par courriel : fxdaillieres@trombinoscope.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.trombinoscope.com/mentions-legales/",
+      "evidence": "par courrier : TROMBIMEDIA, 5 rue d’Amboise",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.trombinoscope.com/mentions-legales/",
+      "evidence": "les personnes présentées sur ce site disposent d’un droit d’accès, de rectification et de suppression",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.trombinoscope.com/mentions-legales/",
+      "evidence": "Ces droits s’exercent en justifiant de votre identité",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.trombinoscope.com/mentions-legales/",
+      "evidence": "922 389 929 RCS Nanterre",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.trombinoscope.com/base-de-donnees-du-trombinoscope/",
+      "evidence": "21 500 personnalités présentées",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.trombinoscope.com/base-de-donnees-du-trombinoscope/",
+      "evidence": "(photos, mandats, attributions, texte biographique, coordonnées)",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.trombinoscope.com/base-de-donnees-du-trombinoscope/",
+      "evidence": "vous pouvez visionner l’ensemble des informations personnelles concernant ces personnes",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.trombinoscope.com/base-de-donnees-du-trombinoscope/",
+      "evidence": "Vous pouvez aussi exporter les adresses des personnes que vous avez sélectionnées.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

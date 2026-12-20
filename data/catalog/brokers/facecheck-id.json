@@ -1,0 +1,77 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "facecheck-id",
+  "name": "FaceCheck.ID",
+  "legalName": null,
+  "website": "https://facecheck.id",
+  "categories": [
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "other",
+  "summary": {
+    "en": "FaceCheck.ID is a face recognition search engine that indexes and caches small cropped thumbnails of faces and URL links from public web pages.",
+    "de": "FaceCheck.ID ist eine Gesichtserkennungs-Suchmaschine, die kleine zugeschnittene Vorschaubilder von Gesichtern und URL-Links von öffentlichen Webseiten indexiert und zwischenspeichert."
+  },
+  "dataCategories": [
+    "photos"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://facecheck.id/en/RemoveMyPhotos",
+    "postal": null,
+    "identifiers": [
+      "profileUrl"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Specific images or results can be removed with the takedown request form. The privacy policy names no readable email address and no postal address.",
+      "de": "Einzelne Bilder oder Treffer lassen sich über das Takedown-Formular entfernen. Die Datenschutzerklärung nennt keine lesbare E-Mail-Adresse und keine Postanschrift."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://facecheck.id/Face-Search/Privacy",
+      "evidence": "FaceCheck.ID indexes and caches small low-resolution cropped thumbnails and URL links",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://facecheck.id/Face-Search/Privacy",
+      "evidence": "Users can request an instant removal of specific images or results from our database at any time through our takedown request form",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://facecheck.id/Face-Search/Privacy",
+      "evidence": "© 2026 FaceCheck.ID by Tech Solutions - Belize",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

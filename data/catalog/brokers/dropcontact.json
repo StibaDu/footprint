@@ -1,0 +1,145 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "dropcontact",
+  "name": "Dropcontact",
+  "legalName": "Dropcontact SAS",
+  "website": "https://www.dropcontact.com",
+  "categories": [
+    "data-enrichment"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Dropcontact is a French B2B email address search and data enrichment service that finds and updates contact details in its customers' files and CRM systems. It says it may collect data indirectly from publicly accessible information and does not store or resell personal information.",
+    "de": "Dropcontact ist ein französischer Dienst zur Suche geschäftlicher E-Mail-Adressen und zur Datenanreicherung, der Kontaktdaten in den Dateien und CRM-Systemen seiner Kunden ermittelt und aktualisiert. Nach eigenen Angaben kann er Daten indirekt aus öffentlich zugänglichen Informationen erheben und speichert oder verkauft keine personenbezogenen Daten."
+  },
+  "dataCategories": [
+    "workEmail"
+  ],
+  "removal": {
+    "email": "data@dropcontact.io",
+    "emailLanguages": [
+      "en",
+      "fr"
+    ],
+    "formUrl": "https://www.dropcontact.com/email-opt-out",
+    "postal": "DROPCONTACT, 7 place de l'Hotel de Ville, 93600 Aulnay-sous-Bois, France",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "email-confirmation",
+    "suppressionList": true,
+    "notes": {
+      "en": "After an opt-out Dropcontact stops enriching data associated with the address and keeps only a cryptographic hash of the address and the time the request was confirmed.",
+      "de": "Nach einem Widerspruch reichert Dropcontact keine Daten zu der Adresse mehr an und speichert nur noch einen kryptografischen Hash der Adresse und den Zeitpunkt der Bestätigung."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.dropcontact.com/personal-data-charter",
+      "evidence": "data@dropcontact.io - postal address: DROPCONTACT - 7 place de l'Hotel de Ville - 93600 Aulnay-sous-Bois - France",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dropcontact.com/personal-data-charter",
+      "evidence": "We also inform you that we are likely to collect your data indirectly from publicly accessible information.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dropcontact.com/personal-data-charter",
+      "evidence": "Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dropcontact.com/personal-data-charter",
+      "evidence": "registered with the Registry of Trade and Companies of Versailles under No. 823 752 647",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dropcontact.com/",
+      "evidence": "Dropcontact finds emails, enriches, deduplicates, and updates your contacts automatically",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dropcontact.com/",
+      "evidence": "The most reliable B2B email address search and data enrichment (files or CRM) on the market.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dropcontact.com/",
+      "evidence": "validate all data. No personal information is stored or resold.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dropcontact.com/email-opt-out",
+      "evidence": "We will then stop enriching data associated with that address.",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dropcontact.com/email-opt-out",
+      "evidence": "Dropcontact does not store any of your contact details.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dropcontact.com/email-opt-out",
+      "evidence": "a cryptographic hash of your address and the timestamp when you confirmed your request",
+      "supports": [
+        "suppressionList",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

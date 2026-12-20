@@ -1,0 +1,112 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "infoscore-de",
+  "name": "infoscore Consumer Data (Experian)",
+  "legalName": "infoscore Consumer Data GmbH",
+  "website": "https://www.experian.de",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "infoscore Consumer Data (ICD) in Baden-Baden provides companies with information to assess the creditworthiness of persons and to check their postal reachability, for example before delivering goods on account, granting a loan or concluding a contract.",
+    "de": "Die infoscore Consumer Data GmbH (ICD) in Baden-Baden stellt Unternehmen Informationen bereit, mit denen sie die Bonität von Personen einschätzen und deren postalische Erreichbarkeit prüfen, etwa vor einer Lieferung auf Rechnung, einer Kreditvergabe oder einem Vertragsschluss."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address",
+    "creditData"
+  ],
+  "removal": {
+    "email": "icd-datenschutz@experian.com",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "infoscore Consumer Data GmbH, Abteilung Datenschutz, Rheinstraße 99, 76532 Baden-Baden, Germany",
+    "identifiers": [
+      "name",
+      "birthDate",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "After a contract has been settled, the person can ask ICD at any time for early deletion of the related positive data. An objection under Art. 21(1) GDPR needs reasons from the person's particular situation, which ICD weighs against compelling grounds. Incorrect, incomplete or outdated data should be reported with details to the data protection department (ICD-Datenschutz@experian.com or by post). The free self-disclosure is requested online at experian.de/selbstauskunft with surname and birth name, first names, date of birth, current address (no PO box) and addresses of the last 5 years. An ID copy is voluntary and helps identification.",
+      "de": "Nach Erledigung eines Vertrags kann die Person bei der ICD jederzeit die vorzeitige Löschung der zugehörigen Positivdaten beantragen. Ein Widerspruch nach Art. 21 Abs. 1 DSGVO braucht Gründe aus der besonderen Situation der Person, die die ICD gegen zwingende Gründe abwägt. Unvollständige, unrichtige oder veraltete Daten mit näheren Angaben an die Abteilung Datenschutz melden (ICD-Datenschutz@experian.com oder per Post). Die kostenlose Selbstauskunft gibt es online unter experian.de/selbstauskunft mit Nachname und Geburtsname, Vornamen, Geburtsdatum, aktueller Anschrift (kein Postfach) und Voranschriften der letzten 5 Jahre. Eine Ausweiskopie ist freiwillig und erleichtert die Identifizierung."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.experian.de/selbstauskunft/selbstauskunft-faqs",
+      "evidence": "Verantwortliche Stelle im Sinne der DSGVO ist die infoscore Consumer Data GmbH, Rheinstraße 99, 76532 Baden-Baden; den Datenschutzbeauftragten erreichen Sie unter ICD-Datenschutz@experian.com",
+      "supports": [
+        "email",
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.de/selbstauskunft/selbstauskunft-faqs",
+      "evidence": "Sollten Ihre Daten unvollständig, unrichtig oder veraltet sein, wenden Sie sich bitte mit näheren Angaben an die infoscore Consumer Data GmbH, Abteilung Datenschutz, Rheinstraße 99, 76532 Baden-Baden, oder an ICD-Datenschutz@experian.com",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.de/selbstauskunft/selbstauskunft-faqs",
+      "evidence": "Nach Erledigung eines Vertrags können Sie bei der ICD jederzeit die vorzeitige Löschung der dazugehörigen Positivdaten beantragen.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.de/selbstauskunft/selbstauskunft-faqs",
+      "evidence": "Die ICD stellt Unternehmen Informationen zur Verfügung, mit denen diese die Kreditwürdigkeit (Bonität) von Personen einschätzen und deren postalische Erreichbarkeit prüfen können",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.de/selbstauskunft",
+      "evidence": "Nachname und ggf. Geburtsname ... Vorname(n) ... Geburtsdatum ... Aktuelle Anschrift (keine Postfachanschrift) ... Voranschriften der letzten 5 Jahre",
+      "supports": [
+        "identifiers",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.de/selbstauskunft",
+      "evidence": "dient der sicheren Identifizierung Ihrer Person in unserem Datenbestand",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,78 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "cribis-cz",
+  "name": "CRIBIS",
+  "legalName": "CRIF - Czech Credit Bureau, a.s.",
+  "website": "https://www3.cribis.cz",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "CZ"
+  ],
+  "headquarters": "CZ",
+  "summary": {
+    "en": "CRIBIS is a business information service of CRIF - Czech Credit Bureau, a.s. in Prague with data on companies, self-employed persons and persons linked to companies, drawn from public registers and customer data.",
+    "de": "CRIBIS ist ein Wirtschaftsinformationsdienst der CRIF - Czech Credit Bureau, a.s. in Prag mit Daten zu Unternehmen, Selbstständigen und mit Unternehmen verbundenen Personen aus öffentlichen Registern und Kundendaten."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "cs",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "CRIF - Czech Credit Bureau, a.s., Štětkova 1638/18, Nusle, 140 00 Praha 4, Czech Republic",
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Prototype facts kept: the CRIBIS personal data rights page names the helpdesk mailbox helpdesk.cz@crif.com for data subject rights, and CRIF may ask for further details to verify identity. The www3.cribis.cz robots.txt disallows ClaudeBot and anthropic-ai and the web search budget was exhausted, so that page could not be re-read; a CRIF CZ contract appendix confirms that the helpdesk mailbox exists. The crif.cz privacy page covers only website visitors.",
+      "de": "Prototyp-Angaben übernommen: Die CRIBIS-Seite zu Betroffenenrechten nennt das Helpdesk-Postfach helpdesk.cz@crif.com für Betroffenenrechte, und CRIF kann weitere Angaben zur Identitätsprüfung anfordern. Die robots.txt von www3.cribis.cz sperrt ClaudeBot und anthropic-ai und das Websuche-Kontingent war erschöpft, daher konnte die Seite nicht erneut gelesen werden; ein Vertragsanhang von CRIF CZ belegt, dass das Helpdesk-Postfach existiert. Die Datenschutzseite von crif.cz betrifft nur Website-Besucher."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.crif.cz/ochrana-osobnich-udaju/",
+      "evidence": "CRIF ... Czech Credit Bureau, a.s., IČO: 262 12 242, se sídlem Štětkova 1638/18, Nusle, 140 00 Praha 4",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://smlouvy.gov.cz/smlouva/soubor/34960563/Priloha.pdf",
+      "evidence": "e-mailu helpdesk.cz©crif.com [search snippet of an OCR scanned CRIF CZ contract appendix; © is the OCR reading of @]",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "unknown"
+    },
+    {
+      "url": "https://www3.cribis.cz/personal-data-rights",
+      "evidence": "[not read: robots.txt of www3.cribis.cz disallows ClaudeBot and anthropic-ai, and no search snippet of this page was available]",
+      "supports": [
+        "email",
+        "identityCheck",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "unverified"
+}

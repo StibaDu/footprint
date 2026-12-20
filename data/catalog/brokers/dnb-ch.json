@@ -1,0 +1,109 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "dnb-ch",
+  "name": "Dun & Bradstreet Schweiz",
+  "legalName": "Dun & Bradstreet Schweiz AG",
+  "website": "https://www.dnb.com/de-ch/",
+  "categories": [
+    "business-information",
+    "credit-bureau"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "CH"
+  ],
+  "headquarters": "CH",
+  "summary": {
+    "en": "Dun & Bradstreet Schweiz AG provides business and credit information. According to its privacy pages it holds names, dates of birth or age, postal addresses, phone numbers, email addresses, debt enforcement information, consumer interests and purchasing behaviour, and occupation.",
+    "de": "Die Dun & Bradstreet Schweiz AG bietet Wirtschafts- und Bonitätsinformationen an. Laut ihren Datenschutzseiten verarbeitet sie Namen, Geburtstag oder Alter, Postanschriften, Telefonnummern, E-Mail-Adressen, Betreibungsauskünfte, Verbraucherinteressen und Kaufverhalten sowie Beruf."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address",
+    "phone",
+    "email",
+    "creditData",
+    "interests",
+    "purchaseData",
+    "jobTitle",
+    "location"
+  ],
+  "removal": {
+    "email": "customerservice.ch@dnb.com",
+    "emailLanguages": [
+      "de",
+      "fr"
+    ],
+    "formUrl": null,
+    "postal": "Dun & Bradstreet Schweiz AG, Grossmattstrasse 9, Postfach, 8902 Urdorf, Schweiz",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "birthDate"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "D&B Switzerland says that a copy of the personal information it holds can be requested from its customer service. Further data protection questions go to its data protection officer at dpo.ch@bisnode.com.",
+      "de": "D&B Schweiz gibt an, dass eine Kopie der gespeicherten Personendaten beim Kundendienst beantragt werden kann. Weitere Datenschutzfragen gehen an den Datenschutzbeauftragten unter dpo.ch@bisnode.com."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.dnb.com/de-ch/warum-dnb/datenschutz/ihre-rechte-als-betroffener.html",
+      "evidence": "In Übereinstimmung mit der Datenschutz-Grundverordnung können Sie bei unserem Kundendienst eine Kopie der personenbezogenen Informationen, die wir über Sie halten, beantragen.",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/de-ch/warum-dnb/datenschutz/ihre-rechte-als-betroffener.html",
+      "evidence": "Sollten Sie weitere Fragen zum Datenschutz haben, wenden Sie sich bitte per E-Mail an unseren Datenschutzbeauftragten (DPO) [email protected]",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/de-ch/warum-dnb/datenschutz/ihre-rechte-als-betroffener.html",
+      "evidence": "Bei den Informationen, die wir haben, handelt es sich z.B. um Ihren Namen und Ihre Adresse.",
+      "supports": [
+        "identifiers",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/de-ch/warum-dnb/datenschutz/ihre-rechte-als-betroffener/welche-daten-sammeln-wir-ueber-sie.html",
+      "evidence": "Name, Vorname, Geschlecht, Geburtstag (oder Alter oder Altersspanne) ... Postanschrift, Telefonnummer, Handynummer, E-Mail Adresse ... Verbraucherinteresse und Kaufverhalten. Statistische Variablen ... Betreibungsauskünfte ... Elektronische Lokalisierungsdaten. GPS-Ortung",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/de-ch/warum-dnb/datenschutz/ihre-rechte-als-betroffener/welche-daten-sammeln-wir-ueber-sie.html",
+      "evidence": "Beruf / Ausbildung / Weiterbildung. Zum Beispiel CEO, juristische Ausbildung",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

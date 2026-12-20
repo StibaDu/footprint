@@ -1,0 +1,109 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "doktor-ch",
+  "name": "doktor.ch",
+  "legalName": "doktor.ch AG",
+  "website": "https://www.doktor.ch",
+  "categories": [
+    "professional-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "CH"
+  ],
+  "headquarters": "CH",
+  "summary": {
+    "en": "doktor.ch is a Swiss search portal for doctors and dentists. It publishes names, titles, specialties, training, practice addresses, phone numbers and websites, taken from the persons themselves or from publicly available professional and practice information.",
+    "de": "doktor.ch ist ein Schweizer Suchportal für Ärztinnen, Ärzte, Zahnärztinnen und Zahnärzte. Es veröffentlicht Namen, Titel, Fachgebiete, Ausbildung, Praxisadressen, Telefonnummern und Websites, die von den Personen selbst oder aus öffentlich zugänglichen Berufs- und Praxisangaben stammen."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "jobTitle"
+  ],
+  "removal": {
+    "email": "healthswitzerland@gmail.com",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "doktor.ch AG, Höhestrasse 28, 8702 Zollikon, Schweiz",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "email-confirmation",
+    "suppressionList": null,
+    "notes": {
+      "en": "Listed persons can correct their entry or ask for single details to be removed with the form Änderung beantragen. doktor.ch confirms identity with confirmation links sent by email. Data protection requests go to healthswitzerland@gmail.com.",
+      "de": "Verzeichnete Personen können ihren Eintrag über das Formular «Änderung beantragen» berichtigen oder die Entfernung einzelner Angaben verlangen. doktor.ch bestätigt die Identität mit Bestätigungs-Links per E-Mail. Datenschutzanfragen gehen an healthswitzerland@gmail.com."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.doktor.ch/datenschutz",
+      "evidence": "Anfragen zum Datenschutz richten Sie bitte per E-Mail an healthswitzerland@gmail.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.doktor.ch/datenschutz",
+      "evidence": "ist die doktor.ch AG, Höhestrasse 28, CH-8702 Zollikon (UID CHE-110.306.429).",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.doktor.ch/datenschutz",
+      "evidence": "betroffenen Personen selbst oder aus öffentlich zugänglichen Berufs- und Praxisangaben",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.doktor.ch/datenschutz",
+      "evidence": "über das Formular «Änderung beantragen» berichtigen, ergänzen oder die Entfernung einzelner Angaben verlangen.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.doktor.ch/datenschutz",
+      "evidence": "Zur Bestätigung Ihrer Identität versenden wir Bestätigungs-Links per E-Mail.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.doktor.ch/",
+      "evidence": "Ärztinnen, Ärzte und Zahnärztinnen, Zahnärzte in der ganzen Schweiz",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,100 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "cleverdialer-de",
+  "name": "Clever Dialer",
+  "legalName": "Sellwerk GmbH & Co. KG",
+  "website": "https://www.cleverdialer.de",
+  "categories": [
+    "phone-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "Clever Dialer is a German reverse phone lookup and caller ID app that shows names of companies, authorities and private individuals for a phone number. For German numbers it queries the directories Das Telefonbuch, Das Örtliche and Gelbe Seiten in real time and adds community ratings, comments and a spam score.",
+    "de": "Clever Dialer ist eine deutsche Rückwärtssuche und Anruferkennungs-App, die zu einer Telefonnummer Namen von Unternehmen, Behörden und Privatpersonen anzeigt. Für deutsche Nummern fragt sie die Verzeichnisse Das Telefonbuch, Das Örtliche und Gelbe Seiten in Echtzeit ab und ergänzt Bewertungen, Kommentare und einen Spam-Score der Community."
+  },
+  "dataCategories": [
+    "name",
+    "phone",
+    "address"
+  ],
+  "removal": {
+    "email": "support@cleverdialer.de",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "Sellwerk GmbH & Co. KG, Pretzfelder Straße 7-11, 90425 Nürnberg, Deutschland",
+    "identifiers": [
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests about community ratings, comments and the spam score go to support@cleverdialer.de. Name and address data is not stored by Clever Dialer but fetched live from the directories, so it has to be removed at the directory provider. The data protection officer is reachable at privacy@cleverdialer.com.",
+      "de": "Anfragen zu Bewertungen, Kommentaren und Spam-Score gehen an support@cleverdialer.de. Name und Anschrift speichert Clever Dialer nicht, sondern ruft sie live aus den Verzeichnissen ab, daher müssen sie beim Verzeichnisanbieter entfernt werden. Der Datenschutzbeauftragte ist unter privacy@cleverdialer.com erreichbar."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.cleverdialer.de/datenschutzerklaerung-website",
+      "evidence": "Zur Ausübung Ihrer Rechte wenden Sie sich bitte an: support@cleverdialer.de",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cleverdialer.de/datenschutzerklaerung-website",
+      "evidence": "unter folgender E-Mail-Adresse erreichen: privacy@cleverdialer.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cleverdialer.de/datenschutzerklaerung-website",
+      "evidence": "werden von uns nicht dauerhaft gespeichert ... Stattdessen werden diese Daten bei Durchführung einer Suchanfrage in Echtzeit",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cleverdialer.de/datenschutzerklaerung-website",
+      "evidence": "wenden Sie sich bitte direkt an den jeweiligen Verzeichnisanbieter",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cleverdialer.de/",
+      "evidence": "© 2026 Sellwerk GmbH & Co. KG. Alle Rechte vorbehalten.",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

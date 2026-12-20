@@ -1,0 +1,97 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "gjeldsregisteret-no",
+  "name": "Gjeldsregisteret",
+  "legalName": "Gjeldsregisteret AS",
+  "website": "https://www.gjeldsregisteret.com",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "NO"
+  ],
+  "headquarters": "NO",
+  "summary": {
+    "en": "Gjeldsregisteret is a licensed Norwegian debt information company that registers the national identity number and unsecured consumer debt, such as credit cards and consumer loans, reported by financial institutions, and discloses it to financial institutions, municipalities and others under the Debt Information Act.",
+    "de": "Gjeldsregisteret ist ein lizenziertes norwegisches Schuldeninformationsunternehmen, das die Personennummer und von Finanzinstituten gemeldete unbesicherte Verbraucherschulden wie Kreditkarten und Konsumkredite registriert und sie nach dem Schuldeninformationsgesetz an Finanzinstitute, Kommunen und andere weitergibt."
+  },
+  "dataCategories": [
+    "creditData",
+    "birthDate"
+  ],
+  "removal": {
+    "email": "post@gjeldsregisteret.com",
+    "emailLanguages": [
+      "no"
+    ],
+    "formUrl": null,
+    "postal": "Gjeldsregisteret AS, Postboks 4, 1330 Fornebu, Norway",
+    "identifiers": [
+      "name",
+      "birthDate"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Rights requests go to post@gjeldsregisteret.com stating which rights are exercised, together with a copy of a valid passport or national ID card; one's own data can also be viewed online with BankID. Data is deleted from the register when the person no longer has unsecured debt. The data protection officer is reachable at dpo@tietoevry.com.",
+      "de": "Anträge gehen an post@gjeldsregisteret.com mit Angabe der ausgeübten Rechte und einer Kopie eines gültigen Passes oder nationalen Ausweises; die eigenen Daten lassen sich auch online mit BankID einsehen. Die Daten werden gelöscht, sobald die Person keine unbesicherten Schulden mehr hat. Der Datenschutzbeauftragte ist unter dpo@tietoevry.com erreichbar."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.gjeldsregisteret.com/personvernerklaering-for-privatpersoner-med-usikret-gjeld",
+      "evidence": "Send din forespørsel til post@gjeldsregisteret.com med informasjon om hvilke(n) rettighet(er) du ønsker å utøve, samt kopi av gyldig legitimasjon (pass eller nasjonalt ID kort).",
+      "supports": [
+        "email",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.gjeldsregisteret.com/personvernerklaering-for-privatpersoner-med-usikret-gjeld",
+      "evidence": "ditt fødselsnummer eller D-nummer og tre typer gjeldsopplysninger",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.gjeldsregisteret.com/personvernerklaering-for-privatpersoner-med-usikret-gjeld",
+      "evidence": "Utlevering av gjeldsinformasjon til finansforetak, kommuner med flere jf. Gjeldsinformasjonsloven §12",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.gjeldsregisteret.com/personvernerklaering-for-privatpersoner-med-usikret-gjeld",
+      "evidence": "Gjeldsregisteret AS er behandlingsansvarlig",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.gjeldsregisteret.com/personvernerklaering-for-privatpersoner-med-usikret-gjeld",
+      "evidence": "Postboks 4 ... NO-1330 Fornebu",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

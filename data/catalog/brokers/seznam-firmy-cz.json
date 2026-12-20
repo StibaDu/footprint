@@ -1,0 +1,119 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "seznam-firmy-cz",
+  "name": "Firmy.cz",
+  "legalName": "Seznam.cz, a.s.",
+  "website": "https://www.firmy.cz",
+  "categories": [
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "CZ"
+  ],
+  "headquarters": "CZ",
+  "summary": {
+    "en": "Firmy.cz is a Czech directory of company and branch profiles operated by Seznam.cz, and the profiles also appear in Seznam search and Mapy.com. Profiles show branch addresses, phone numbers, email addresses, websites and opening hours.",
+    "de": "Firmy.cz ist ein tschechisches Verzeichnis von Firmen- und Niederlassungsprofilen der Seznam.cz, a.s., die Profile erscheinen auch in der Seznam-Suche und bei Mapy.com. Sie zeigen Anschriften, Telefonnummern, E-Mail-Adressen, Websites und Öffnungszeiten der Niederlassungen."
+  },
+  "dataCategories": [
+    "address",
+    "phone",
+    "email"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "cs"
+    ],
+    "formUrl": "https://o-seznam.cz/pravni-informace/ochrana-udaju/kontakt/",
+    "postal": "Seznam.cz, a.s., Radlická 3294/10, 150 00 Praha 5, Czech Republic",
+    "identifiers": [
+      "profileUrl"
+    ],
+    "optionalIdentifiers": [
+      "name",
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The Firmy.cz help names info@firmy.cz for removing a branch profile. The email must name the branch, the Czech business ID (IČ) and the reason, for example that the business was closed. If the business still operates, the profile is anonymized instead: personal and contact details are hidden, other data including reviews stays visible. The change also reaches Seznam search and Mapy.com. General privacy questions go through the Seznam privacy contact form.",
+      "de": "Die Firmy.cz-Hilfe nennt info@firmy.cz für die Entfernung eines Niederlassungsprofils. Die E-Mail muss die Niederlassung, die tschechische Unternehmensnummer IČ und den Grund nennen, etwa die Aufgabe des Betriebs. Läuft der Betrieb weiter, wird das Profil stattdessen anonymisiert: persönliche und Kontaktdaten werden ausgeblendet, andere Angaben einschließlich Bewertungen bleiben sichtbar. Die Änderung erreicht auch die Seznam-Suche und Mapy.com. Allgemeine Datenschutzfragen laufen über das Datenschutz-Kontaktformular von Seznam."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://napoveda.firmy.cz/firemni-profil/uprava-profilu/zruseni-pobocky/",
+      "evidence": "napište e-mail na info@firmy.cz.",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://napoveda.firmy.cz/firemni-profil/uprava-profilu/zruseni-pobocky/",
+      "evidence": "vaše IČ, ... důvod zrušení, např. pobočka zanikla, podnikání bylo zrušeno, podnikáme pod jiným IČ.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://napoveda.firmy.cz/firemni-profil/uprava-profilu/zruseni-pobocky/",
+      "evidence": "Pokud činnost stále provozujete, bude profil anonymizován (osobní a kontaktní údaje budou skryty). ... Ostatní údaje včetně recenzí se budou nadále zobrazovat.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://napoveda.firmy.cz/firemni-profil/uprava-profilu/zruseni-pobocky/",
+      "evidence": "vaše pobočka se zobrazuje v hledání Seznam.cz, Mapy.com, aplikace Mapy.com, Firmy.cz;",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://napoveda.firmy.cz/",
+      "evidence": "V administraci Firmy.cz můžete upravovat všechny položky o firmě ... adresu pobočky včetně poznámky k adrese ... kontakty (telefonní číslo, e-mail) ... web ... otevírací dobu a svátky",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://napoveda.firmy.cz/obecna-pravidla-pro-profily/zpracovani-osobnich-udaju/",
+      "evidence": "je společnost Seznam.cz, a.s., IČO 261 68 685, se sídlem Radlická 3294/10, 150 00 Praha 5, provozovatel Služby",
+      "supports": [
+        "postal",
+        "jurisdictions",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://o-seznam.cz/pravni-informace/ochrana-udaju/kontakt/",
+      "evidence": "Odstranění účtu nebo přenos dat",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

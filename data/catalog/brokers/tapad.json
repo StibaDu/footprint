@@ -1,0 +1,125 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "tapad",
+  "name": "Tapad",
+  "legalName": "Tapad, Inc.",
+  "website": "https://www.tapad.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "US"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Tapad, an Experian company, creates and distributes a device graph that maps likely connections between digital identifiers across devices. It processes IP addresses, browser cookies, mobile advertising IDs, hashed emails and generalized location data.",
+    "de": "Tapad, ein Unternehmen von Experian, erstellt und vertreibt einen Gerätegraphen, der wahrscheinliche Verbindungen zwischen digitalen Kennungen verschiedener Geräte abbildet. Dafür verarbeitet Tapad IP-Adressen, Browser-Cookies, mobile Werbe-IDs, gehashte E-Mail-Adressen und grobe Standortdaten."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "email",
+    "location"
+  ],
+  "removal": {
+    "email": "privacy@experian.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://crportal.tapad.com/",
+    "postal": null,
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [
+      "email"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "Tapad states that its notice does not cover the UK, the EU, the EEA or Switzerland and that it does not collect personal information there. Rights requests go through the Consumer Rights Request Portal or by phone; the email address is given for inquiries. Opt-outs need no identity check, while access, correction and deletion requests use a certification step. An opted out identifier stays opted out permanently.",
+      "de": "Tapad erklärt, dass sein Hinweis nicht für das Vereinigte Königreich, die EU, den EWR und die Schweiz gilt und dort keine personenbezogenen Daten erhoben werden. Betroffenenanfragen laufen über das Consumer Rights Request Portal oder telefonisch, die E-Mail-Adresse ist für Rückfragen angegeben. Für ein Opt-out ist keine Identitätsprüfung nötig, Auskunft, Berichtigung und Löschung laufen über eine Bestätigung. Eine widersprochene Kennung bleibt dauerhaft gesperrt."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://tapad.com/global-privacy-notice",
+      "evidence": "Tapad, Inc., (\"Tapad\"), an Experian company. ... Our services include the creation and distribution of the Graph, which maps likely connections between",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://tapad.com/global-privacy-notice",
+      "evidence": "IP address; Web browser cookies; Mobile advertising identifiers (\"MAIDs\") provided by device operating systems; Hashed emails; Geolocation Data: Generalized geographic data derived from IP addresses",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://tapad.com/global-privacy-notice",
+      "evidence": "For inquiries you may email privacy@experian.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://tapad.com/global-privacy-notice",
+      "evidence": "This Privacy Notice relates to our processing globally, with the exception of the United Kingdom (\"UK\") ... Tapad does not collect personal information from individuals located in these jurisdictions.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://tapad.com/global-privacy-notice",
+      "evidence": "Click the \"Your Privacy Choices\" button displayed on this page to access Tapad's Consumer Rights Request Portal.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://tapad.com/global-privacy-notice",
+      "evidence": "For requests to know/access, requests to delete, and requests to correct, Tapad must receive:",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://tapad.com/global-privacy-notice",
+      "evidence": "Consumers are not required to verify their identity to submit an opt-out request.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://tapad.com/global-privacy-notice",
+      "evidence": "that identifier will be opted out in perpetuity",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

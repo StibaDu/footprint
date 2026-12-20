@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "companyinfo-nl",
+  "name": "Company.info",
+  "legalName": "Company.info B.V.",
+  "website": "https://companyinfo.nl",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "NL"
+  ],
+  "headquarters": "NL",
+  "summary": {
+    "en": "Company.info is an Amsterdam provider of Dutch company profiles and a recognised service provider of the Dutch Chamber of Commerce, with access to Trade Register data. Its profiles include persons linked to companies, identified by name, company and function.",
+    "de": "Company.info ist ein Amsterdamer Anbieter niederländischer Firmenprofile und anerkannter Dienstleister der niederländischen Handelskammer mit Zugang zu Daten des Handelsregisters. Die Profile enthalten Personen mit Unternehmensbezug, erkennbar an Name, Firma und Funktion."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "service@company.info",
+    "emailLanguages": [
+      "nl",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": null,
+    "identifiers": [],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests for access, correction and permanent deletion go by email to the service department, stating full name, company and function; Company.info may ask for extra information to verify identity. Deletion can be requested when the privacy interest is disproportionately harmed or processing appears unlawful. Removal from Company.info does not remove the data from the public registers it draws on, such as the Trade Register.",
+      "de": "Anträge auf Auskunft, Berichtigung und dauerhafte Löschung gehen per E-Mail an den Kundenservice, mit vollständigem Namen, Firma und Funktion; Company.info kann zur Identitätsprüfung zusätzliche Angaben verlangen. Eine Löschung kann beantragt werden, wenn das Datenschutzinteresse unverhältnismäßig beeinträchtigt wird oder die Verarbeitung rechtswidrig erscheint. Die Entfernung bei Company.info löscht die Daten nicht aus den öffentlichen Registern, aus denen sie stammen, etwa dem Handelsregister."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://companyinfo.nl/veelgestelde-vragen/hoe-kan-ik-mijn-persoonsgegevens-rectificeren-of-verwijderen/",
+      "evidence": "[web search result, page not fetched] Send a request to service@company.info ... Include your full name, company name, and function in the email. They may ask for extra information to verify your identity.",
+      "supports": [
+        "exists",
+        "email",
+        "identityCheck",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://companyinfo.nl/privacy/privacy-statement/",
+      "evidence": "[web search result, page not fetched] deletion can be requested when a person's privacy interest is disproportionately harmed or when the company appears to act unlawfully ... removal from their systems does not mean the person is removed from the public registers",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.emerce.nl/wire/companyinfo-officieel-erkend-serviceprovider-kamer-koophandel",
+      "evidence": "[web search result, page not fetched] Company.info is a service provider of the Kamer van Koophandel, and as a service provider it gets access to the most complete and current Handelsregister data.",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "unknown"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

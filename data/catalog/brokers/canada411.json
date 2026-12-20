@@ -1,0 +1,120 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "canada411",
+  "name": "Canada411",
+  "legalName": "Yellow Pages Digital & Media Solutions Limited",
+  "website": "https://www.canada411.ca",
+  "categories": [
+    "phone-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "CA"
+  ],
+  "headquarters": "CA",
+  "summary": {
+    "en": "Canada411 is an online telephone directory with a Find a Person search, run by Yellow Pages Digital & Media Solutions Limited. It shows the names, addresses and telephone numbers that appear in telephone directories.",
+    "de": "Canada411 ist ein Online-Telefonverzeichnis mit Personensuche, das von Yellow Pages Digital & Media Solutions Limited betrieben wird. Es zeigt Namen, Anschriften und Telefonnummern, die in Telefonverzeichnissen stehen."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone"
+  ],
+  "removal": {
+    "email": "privacy@yp.ca",
+    "emailLanguages": [
+      "en",
+      "fr"
+    ],
+    "formUrl": "https://www.canada411.ca/help.html?key=faq",
+    "postal": "Yellow Pages Digital & Media Solutions Limited, 1751 Richardson St., Suite 8.300, Montreal, Quebec H3K 1G6, Canada",
+    "identifiers": [
+      "name",
+      "phone"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy statement of Yellow Pages Digital & Media Solutions Limited, which lists Canada411.ca among its websites, asks for deletion or de-indexation requests at privacy@yp.ca. The Canada411 help page also links a form that removes the listing from the Canada411.ca website only, within two working days according to its FAQ; the form asks for the full name, the listed phone number, a reason and a CAPTCHA. Print directories and directory assistance are not covered: for those the phone provider has to switch the number to unlisted, which may cost a monthly fee.",
+      "de": "Die Datenschutzerklärung von Yellow Pages Digital & Media Solutions Limited, die Canada411.ca unter ihren Websites führt, nennt privacy@yp.ca für Lösch- und Deindexierungsanträge. Die Hilfeseite von Canada411 verweist zusätzlich auf ein Formular, das den Eintrag nur von der Website Canada411.ca entfernt, laut FAQ innerhalb von zwei Werktagen; das Formular fragt nach vollständigem Namen, eingetragener Telefonnummer, einem Grund und einem CAPTCHA. Gedruckte Verzeichnisse und die Telefonauskunft sind davon nicht erfasst: Dafür muss der Telefonanbieter die Nummer als nicht eingetragen führen, was monatliche Gebühren kosten kann."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://corporate.yp.ca/privacy-statement",
+      "evidence": "Should you wish to reach out to us with a deletion or de-indexation request, please contact us at privacy@yp.ca.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://corporate.yp.ca/privacy-statement",
+      "evidence": "Yellow Pages Digital & Media Solutions Limited is a corporation organized under the laws of British Colombia. ... Amended: September 2025",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://corporate.yp.ca/privacy-statement",
+      "evidence": "Yellow Pages Digital & Media Solutions Limited ... 1751 Richardson St., Suite 8.300 ... Montreal, Quebec H3K 1G6 ... privacy@yp.ca",
+      "supports": [
+        "postal",
+        "email",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://corporate.yp.ca/privacy-statement",
+      "evidence": "Websites ... Canada411.ca",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://corporate.yp.ca/privacy-statement",
+      "evidence": "The name, address and telephone number of an individual that appears in a telephone directory",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.canada411.ca/help.html?key=faq",
+      "evidence": "To have your listing removed from the Canada411.ca™ Web site only (you preserve your listing in the print directory and Directory Assistance), please click on this link to submit your request.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://crabclear.com/blog/canada411-opt-out-guide",
+      "evidence": "full-name and listed-phone fields, reason selector, CAPTCHA ... the request removes the listing from Canada411.ca only. ... Updated 03 Aug 2026",
+      "supports": [
+        "identifiers",
+        "formUrl",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

@@ -1,0 +1,104 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "proff-no",
+  "name": "Proff.no · Proff Forvalt",
+  "legalName": "Proff AS",
+  "website": "https://www.proff.no",
+  "categories": [
+    "business-information",
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "NO"
+  ],
+  "headquarters": "NO",
+  "summary": {
+    "en": "Proff AS, part of Enento Group, publishes company information and data on Norwegian role holders such as managers, board members and owners on proff.no and in Proff Forvalt, drawing on the Brønnøysund Register Centre, the Tax Administration and Eniro.",
+    "de": "Proff AS, Teil der Enento Group, veröffentlicht Unternehmensinformationen und Daten über norwegische Funktionsträger wie Geschäftsführer, Vorstandsmitglieder und Eigentümer auf proff.no und in Proff Forvalt, gestützt auf das Brønnøysund-Register, die Steuerverwaltung und Eniro."
+  },
+  "dataCategories": [
+    "name",
+    "email",
+    "address",
+    "birthDate",
+    "phone",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "support@proff.no",
+    "emailLanguages": [
+      "no",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Proff AS, Fredrik Selmers vei 6, 0663 Oslo, Norway",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "birthDate",
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Access, rectification, erasure, restriction and objection requests go to support@proff.no. Published data on role holders include name, email address, postal address, birth year, phone number, gender and role title. The data protection officer is reachable at dpo@enento.com.",
+      "de": "Anträge auf Auskunft, Berichtigung, Löschung, Einschränkung und Widerspruch gehen an support@proff.no. Veröffentlicht werden zu Funktionsträgern Name, E-Mail-Adresse, Postanschrift, Geburtsjahr, Telefonnummer, Geschlecht und Funktion. Der Datenschutzbeauftragte ist unter dpo@enento.com erreichbar."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://forvalt.no/Om/Personvern/Selskaper",
+      "evidence": "If you want to request erasure of personal data concerning you, please send an email to support@proff.no.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://forvalt.no/Om/Personvern/Selskaper",
+      "evidence": "Controller: Proff AS, Fredrik Selmers vei 6, 0663 Oslo",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://forvalt.no/Om/Personvern/Selskaper",
+      "evidence": "Your name, email address ... Forvalt.no publishes postal addresses for all data subjects included in the register. ... Your birth year ... Your phone number",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://forvalt.no/Om/Personvern/Selskaper",
+      "evidence": "Your name: Brønnøysund Registrene NO, Skatteetaten, Eniro",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://forvalt.no/Om/Personvern/Selskaper",
+      "evidence": "You can contact the DPO by sending email to dpo@enento.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

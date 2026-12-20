@@ -1,0 +1,134 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "nymeria",
+  "name": "Nymeria",
+  "legalName": "Nymeria, LLC",
+  "website": "https://www.nymeria.io",
+  "categories": [
+    "b2b-contacts",
+    "data-enrichment"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Nymeria provides contact data for prospecting, including names, job titles, employers, work and personal email addresses, phone numbers and public social profile URLs obtained from public sources and licensed data suppliers.",
+    "de": "Nymeria liefert Kontaktdaten für die Akquise, darunter Namen, Positionen, Arbeitgeber, geschäftliche und private E-Mail-Adressen, Telefonnummern und öffentliche Social-Media-Profile aus öffentlichen Quellen und von lizenzierten Datenlieferanten."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "employer",
+    "workEmail",
+    "email",
+    "phone",
+    "socialProfiles"
+  ],
+  "removal": {
+    "email": "privacy@nymeria.io",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.nymeria.io/do-not-sell",
+    "postal": null,
+    "identifiers": [
+      "name",
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "phone"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "email-confirmation",
+    "suppressionList": true,
+    "notes": {
+      "en": "Nymeria says it honors valid requests regardless of jurisdiction, verifies identity by confirming the email address or phone number on file, and suppresses excluded records from all future API responses.",
+      "de": "Nymeria gibt an, gültige Anträge unabhängig vom Wohnort zu bearbeiten, die Identität über die hinterlegte E-Mail-Adresse oder Telefonnummer zu prüfen und gesperrte Einträge aus allen künftigen API-Antworten herauszuhalten."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.nymeria.io/privacy",
+      "evidence": "Submit requests via our Do Not Sell page or privacy@nymeria.io.",
+      "supports": [
+        "email",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nymeria.io/privacy",
+      "evidence": "Professional data: name, job title, employer, work email, professional skills, and public social profile URLs.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nymeria.io/privacy",
+      "evidence": "Contact data: business and personal email addresses and phone numbers, obtained from public sources and licensed data suppliers, and verified where possible.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nymeria.io/do-not-sell",
+      "evidence": "We honor all valid data requests regardless of jurisdiction.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nymeria.io/do-not-sell",
+      "evidence": "Include your principal's name and contact details in the message, along with proof of authorization",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nymeria.io/do-not-sell",
+      "evidence": "typically by confirming the email address or phone number on file.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nymeria.io/do-not-sell",
+      "evidence": "excluded records are flagged internally and suppressed from all future API responses — not merely hidden from one customer.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nymeria.io/privacy",
+      "evidence": "Nymeria, LLC",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

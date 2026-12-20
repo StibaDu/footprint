@@ -1,0 +1,148 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "spokeo",
+  "name": "Spokeo",
+  "legalName": "Spokeo, Inc.",
+  "website": "https://www.spokeo.com",
+  "categories": [
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "US"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Spokeo operates a people search website that aggregates public information from third party sources such as consumer indexes, phone directories, email databases, property and court records and social networks.",
+    "de": "Spokeo betreibt eine Personensuchmaschine, die öffentlich verfügbare Informationen aus Drittquellen zusammenführt, etwa Verbraucherverzeichnisse, Telefonbücher, E-Mail-Datenbanken, Grundbuch- und Gerichtsunterlagen sowie soziale Netzwerke."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "email",
+    "socialProfiles"
+  ],
+  "removal": {
+    "email": "privacy@spokeo.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.spokeo.com/optout",
+    "postal": "Spokeo, Inc., 556 S. Fair Oaks Ave., Suite #101-179, Pasadena, CA 91105, USA",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl",
+      "phone",
+      "email"
+    ],
+    "agents": "accepted",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The Remove A Public Listing tool limits the display of the specific listing the person identifies, so the listing URL helps. Spokeo says information may show up again in a different or new listing because its records are updated regularly. ThatsThem.com is excluded from this tool and has its own opt-out.",
+      "de": "Das Tool Remove A Public Listing schränkt die Anzeige des konkret angegebenen Eintrags ein, die URL des Eintrags hilft daher. Laut Spokeo können Informationen in einem anderen oder neuen Eintrag wieder erscheinen, weil die Datensätze regelmäßig aktualisiert werden. ThatsThem.com ist von diesem Tool ausgenommen und hat ein eigenes Opt-out."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.spokeo.com/privacy-policy",
+      "evidence": "Spokeo, Inc. (“Spokeo”) provides the website Spokeo.com",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.spokeo.com/privacy-policy",
+      "evidence": "Records of consumer profiles detailing age, name, address and other demographic details; Phone numbers drawn from white pages telephone directories; Public social profiles drawn from social networks;",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.spokeo.com/privacy-policy",
+      "evidence": "Email addresses disclosed by consumers to third-party survey companies",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.spokeo.com/privacy-policy",
+      "evidence": "contacting Spokeo at privacy@spokeo.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.spokeo.com/privacy-policy",
+      "evidence": "Spokeo Remove A Public Listing tool at https://www.spokeo.com/optout ... It limits the display of the specific listing You identify.",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.spokeo.com/privacy-policy",
+      "evidence": "Your search must sufficiently match the Public Information in Spokeo’s database",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.spokeo.com/privacy-policy",
+      "evidence": "556 S. Fair Oaks Ave., Suite #101-179, Pasadena, CA 91105.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.spokeo.com/privacy-policy",
+      "evidence": "These voluntary processes are available to all users regardless of state of origin",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.spokeo.com/privacy-policy",
+      "evidence": "An authorized agent may make a request on Your behalf. No additional proof will be required from an authorized agent, except that, for Your protection,",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.spokeo.com/privacy-policy",
+      "evidence": "information about You may appear in a different or new listing or search results in the future.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

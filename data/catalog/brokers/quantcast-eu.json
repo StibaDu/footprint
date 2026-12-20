@@ -1,0 +1,101 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "quantcast-eu",
+  "name": "Quantcast",
+  "legalName": "Quantcast International Limited",
+  "website": "https://www.quantcast.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "CH"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Quantcast provides advertising and audience measurement services. It processes pseudonymous identifiers, approximate location, browsing event data, bid request data, imported client and third party segment data and inferences.",
+    "de": "Quantcast bietet Werbe- und Reichweitenmessdienste an. Dafür verarbeitet Quantcast pseudonyme Kennungen, ungefähre Standortdaten, Ereignisdaten zum Surfverhalten, Gebotsanfragedaten, importierte Kunden- und Segmentdaten Dritter sowie daraus abgeleitete Merkmale."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "location",
+    "interests"
+  ],
+  "removal": {
+    "email": "privacy.qil@quantcast.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.quantcast.com/privacy/data-subject-rights/",
+    "postal": null,
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [
+      "email"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Quantcast International Limited in Dublin is the controller for people outside the United States, including the EEA, the UK and Switzerland. The policy also names an external Data Protection Officer (HelloDPO). Quantcast mainly holds pseudonymous identifiers, so a request should include the cookie or device ID where possible.",
+      "de": "Quantcast International Limited in Dublin ist für Personen außerhalb der USA, darunter EWR, Vereinigtes Königreich und Schweiz, verantwortlich. Die Richtlinie nennt außerdem einen externen Datenschutzbeauftragten (HelloDPO). Quantcast speichert vor allem pseudonyme Kennungen, daher sollte eine Anfrage nach Möglichkeit die Cookie- oder Geräte-ID enthalten."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://legal.quantcast.com/#products-and-services-privacy-policy",
+      "evidence": "Quantcast International Limited is the controller of your Personal Information",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.quantcast.com/",
+      "evidence": "Products and Services Privacy Policy EEA/UK/CH",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.quantcast.com/#products-and-services-privacy-policy",
+      "evidence": "Email: privacy.qil [at] quantcast [dot] com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.quantcast.com/#products-and-services-privacy-policy",
+      "evidence": "Pseudonymous Identifiers; Imprecise/Approximate Location Information; Event Data; Bid Request Data; Imported Data (Client); Imported Data (Third Party/Segment); Inferences/Inferred Data",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.quantcast.com/privacy/data-subject-rights/",
+      "evidence": "Data Subject Rights Form",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

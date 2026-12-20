@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "biroul-de-credit-ro",
+  "name": "Biroul de Credit",
+  "legalName": "Biroul de Credit S.A.",
+  "website": "https://www.birouldecredit.ro",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "RO"
+  ],
+  "headquarters": "RO",
+  "summary": {
+    "en": "Biroul de Credit is the Romanian credit bureau that combines information on credit applications and current or past credit relationships with participating institutions.",
+    "de": "Biroul de Credit ist die rumänische Kreditauskunftei, die Angaben über Kreditanträge und laufende oder frühere Kreditbeziehungen mit teilnehmenden Instituten zusammenführt."
+  },
+  "dataCategories": [
+    "creditData"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "ro"
+    ],
+    "formUrl": "https://www.birouldecredit.ro/",
+    "postal": null,
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Not re-verified on 2026-12-06. According to the earlier research, erasure, restriction and objection can be requested through the personal account in the portal, whose setup needs a confirmed personal email, a password, a registration code by SMS or on paper, the personal numeric code CNP, name, address, town, county and phone number. The institution that reported the disputed data decides on erasure or objection for that data.",
+      "de": "Am 2026-12-06 nicht erneut geprüft. Nach der früheren Recherche können Löschung, Einschränkung und Widerspruch über das persönliche Konto im Portal beantragt werden; die Einrichtung verlangt eine bestätigte persönliche E-Mail-Adresse, ein Passwort, einen Registrierungscode per SMS oder auf Papier, die Personenkennzahl CNP, Name, Anschrift, Ort, Kreis und Telefonnummer. Über Löschung oder Widerspruch zu gemeldeten Daten entscheidet das Institut, das die beanstandeten Angaben eingetragen hat."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.birouldecredit.ro/",
+      "evidence": "[not read: robots.txt on www.birouldecredit.ro answers with a 301 redirect to itself (redirect loop, robots status unknown, host not fetched) and the shared web search budget was exhausted; prototype portal route kept]",
+      "supports": [
+        "formUrl",
+        "identifiers",
+        "summary",
+        "jurisdictions",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "unknown"
+    },
+    {
+      "url": "https://www.birouldecredit.ro/wps/portal/landing/bdc_termeni_si_conditii/%21ut/p/z0/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zijQ0tDAwMgw1MPUyMXQzM3AyMzAKNXIzdDQz1C7IdFQGpk38M/",
+      "evidence": "[not read: same robots.txt redirect loop; prototype facts on account setup data and the reporting institution deciding on erasure kept]",
+      "supports": [
+        "agents",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "unknown"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "unverified"
+}

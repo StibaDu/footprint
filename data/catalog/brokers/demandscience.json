@@ -1,0 +1,150 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "demandscience",
+  "name": "DemandScience",
+  "legalName": "Demand Science Group, LLC",
+  "website": "https://demandscience.com",
+  "categories": [
+    "b2b-contacts",
+    "marketing-lists"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "DemandScience collects business contact information such as name, business email, business phone number, job title and location from public databases and partners and shares it with clients for B2B marketing and sales. The Leadiro website uses the same privacy policy.",
+    "de": "DemandScience sammelt geschäftliche Kontaktdaten wie Name, geschäftliche E-Mail-Adresse, geschäftliche Telefonnummer, Position und Standort aus öffentlichen Datenbanken und von Partnern und gibt sie an Kunden für B2B-Marketing und Vertrieb weiter. Die Website von Leadiro verwendet dieselbe Datenschutzerklärung."
+  },
+  "dataCategories": [
+    "name",
+    "workEmail",
+    "phone",
+    "jobTitle",
+    "location"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://portal.privacyengine.io/app/0CEB4BAE-BBE7-4DD9-BD70-4E2DBB01D64D/4F5BED3F-8BFB-4BF4-A1F8-8A2261BDE0CE",
+    "postal": "Demand Science Group, LLC, 230 Independence Way STE 1 #1030, Danvers, MA 01923, USA",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "name",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy statement lists contact email addresses, but they are hidden by an email protection script and could not be read, so requests go through the PrivacyEngine request portal. The EU representative is Matheson LLP in Dublin and the UK contact is Demand Science UK Limited in Altrincham.",
+      "de": "Die Datenschutzerklärung nennt Kontakt-E-Mail-Adressen, die jedoch durch ein Schutzskript verborgen sind und nicht gelesen werden konnten. Anträge laufen daher über das PrivacyEngine-Portal. EU-Vertreter ist Matheson LLP in Dublin, Ansprechpartner im Vereinigten Königreich ist die Demand Science UK Limited in Altrincham."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://demandscience.com/privacy-policy/",
+      "evidence": "We collect Business Contact Information (BCI) from third-party sources, including public databases and our partners.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.leadiro.com/privacy-policy",
+      "evidence": "Name, contact information (business email, business phone number), job titles, and location",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.leadiro.com/privacy-policy",
+      "evidence": "We may share Business Contact Information with our clients for their B2B marketing and sales purposes.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.leadiro.com/privacy-policy",
+      "evidence": "Demand Science Group, LLC (“Demand Science,” “we,” “us,” or “our”)",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.leadiro.com/privacy-policy",
+      "evidence": "230 Independence Way STE 1 #1030 Danvers, MA 01923 United States",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://demandscience.com/privacy-policy/",
+      "evidence": "Matheson LLP, 70 Sir John Rogerson's Quay, Dublin 2, Ireland, D02 R296 or [email protected]",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://demandscience.com/privacy-policy/",
+      "evidence": "Demand Science UK Limited, 3rd Floor 1 Ashley Road, Altrincham, Cheshire, United Kingdom, WA14 2DT or [email protected]",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.leadiro.com/privacy-policy",
+      "evidence": "we process your personal data in accordance with applicable data protection laws, including the GDPR",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.leadiro.com/privacy-policy",
+      "evidence": "The California Consumer Privacy Act (CCPA)",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://demandscience.com/privacy-rights/",
+      "evidence": "Click here to submit a Data Subject Rights Request.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

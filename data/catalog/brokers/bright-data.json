@@ -1,0 +1,141 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "bright-data",
+  "name": "Bright Data",
+  "legalName": null,
+  "website": "https://brightdata.com",
+  "categories": [
+    "data-enrichment",
+    "professional-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "other",
+  "summary": {
+    "en": "Bright Data is a web data company that collects publicly posted personal data from online sources and sells datasets, including a LinkedIn people profiles dataset with over 675 million public profile records.",
+    "de": "Bright Data ist ein Webdaten-Unternehmen, das öffentlich gepostete personenbezogene Daten aus Online-Quellen sammelt und Datensätze verkauft, darunter einen Datensatz mit über 675 Millionen öffentlichen LinkedIn-Personenprofilen."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "employer",
+    "location",
+    "socialProfiles"
+  ],
+  "removal": {
+    "email": "privacy@brightdata.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://edpo.com/brightdata-gdpr-data-request/",
+    "postal": null,
+    "identifiers": [
+      "name",
+      "profileUrl"
+    ],
+    "optionalIdentifiers": [
+      "email"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Bright Data processes public data on the basis of legitimate interest. Its EU representative is EDPO, which runs the linked request form; UK residents can use EDPO UK's form at https://edpo.com/uk-gdpr-data-request/.",
+      "de": "Bright Data verarbeitet öffentliche Daten auf Grundlage berechtigter Interessen. EU-Vertreter ist EDPO, das das verlinkte Antragsformular betreibt; Personen im Vereinigten Königreich können das Formular von EDPO UK unter https://edpo.com/uk-gdpr-data-request/ nutzen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://brightdata.com/privacy",
+      "evidence": "To exercise such right, you may contact us at: privacy@brightdata.com",
+      "supports": [
+        "email",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://brightdata.com/privacy",
+      "evidence": "We may also collect publicly posted personal data from various online sources.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://brightdata.com/privacy",
+      "evidence": "Processing of Public Data is done in accordance with our legitimate interest",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://brightdata.com/privacy",
+      "evidence": "by using EDPO’s online request form: https://edpo.com/brightdata-gdpr-data-request/",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://brightdata.com/privacy",
+      "evidence": "Bright Data has appointed EDPO UK Ltd as its UK GDPR representative in the UK",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://brightdata.com/privacy",
+      "evidence": "please mail a certified copy of your written declaration authorizing the authorized agent",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://brightdata.com/privacy",
+      "evidence": "When updating your personal information, we may ask you to verify your identity before we can act on your request.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://brightdata.com/products/datasets/linkedin",
+      "evidence": "LinkedIn People Profiles Dataset: over 675 million public profile records with 42 data fields",
+      "supports": [
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://brightdata.com/products/datasets/linkedin",
+      "evidence": "including name, position, about, city, country, current company, full work experience, education",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

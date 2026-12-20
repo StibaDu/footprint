@@ -1,0 +1,109 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "azerion-eu",
+  "name": "Azerion · Improve Digital",
+  "legalName": "Azerion Group N.V.",
+  "website": "https://www.azerion.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "US-CA"
+  ],
+  "headquarters": "NL",
+  "summary": {
+    "en": "Azerion is a Dutch digital advertising group whose platforms, including the Improve Digital sell side platform, collect data such as IP addresses, advertising IDs, cookie data, geolocation and usage data when they deliver ads on websites and apps.",
+    "de": "Azerion ist ein niederländischer Digitalwerbekonzern, dessen Plattformen, darunter die Sell-Side-Plattform Improve Digital, beim Ausliefern von Anzeigen auf Websites und in Apps Daten wie IP-Adressen, Werbe-IDs, Cookie-Daten, Standort und Nutzungsdaten erheben."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "location"
+  ],
+  "removal": {
+    "email": "dpo@azerion.com",
+    "emailLanguages": [
+      "en",
+      "nl"
+    ],
+    "formUrl": null,
+    "postal": "Azerion, Boeing Avenue 30, 1119 PE Schiphol-Rijk, Netherlands",
+    "identifiers": [
+      "name",
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "advertisingId"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Azerion asks for name, email address and a description of the request. Ad profiles are tied to cookie or advertising IDs, so including the device's advertising ID helps to find the data. California residents may opt out of any sale via the same address.",
+      "de": "Azerion verlangt Name, E-Mail-Adresse und eine Beschreibung des Anliegens. Werbeprofile hängen an Cookie- oder Werbe-IDs, daher hilft die Angabe der Werbe-ID des Geräts beim Auffinden der Daten. Einwohner Kaliforniens können über dieselbe Adresse dem Verkauf widersprechen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.azerion.com/azerion-global-corporate-privacy-notice/",
+      "evidence": "please contact our Data Protection Officer via e-mail at dpo@azerion.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.azerion.com/azerion-global-corporate-privacy-notice/",
+      "evidence": "Azerion Group N.V and its affiliates and subsidiaries are responsible for the processing of your personal data.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.azerion.com/azerion-global-corporate-privacy-notice/",
+      "evidence": "Azerion collects data when you receive an ad delivered by us to a website or mobile application.",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.azerion.com/azerion-global-corporate-privacy-notice/",
+      "evidence": "your name, your email address as well as a description of your request",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.azerion.com/azerion-global-corporate-privacy-notice/",
+      "evidence": "You have the right to opt out of any sale of your personal data by us to third parties.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.azerion.com/azerion-global-corporate-privacy-notice/",
+      "evidence": "Boeing Avenue 30",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

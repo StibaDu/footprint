@@ -1,0 +1,150 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "seekout",
+  "name": "SeekOut",
+  "legalName": "ZipStorm, Inc.",
+  "website": "https://www.seekout.com",
+  "categories": [
+    "professional-directory",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "CH",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "SeekOut runs a candidate database for recruiters built from publicly available and licensed vocational information about job candidates, including employment and education history, qualifications, email addresses and phone numbers.",
+    "de": "SeekOut betreibt für Recruiter eine Kandidatendatenbank aus öffentlich verfügbaren und lizenzierten beruflichen Informationen über Kandidaten, darunter Berufs- und Ausbildungsverlauf, Qualifikationen, E-Mail-Adressen und Telefonnummern."
+  },
+  "dataCategories": [
+    "name",
+    "employer",
+    "jobTitle",
+    "email",
+    "workEmail",
+    "phone"
+  ],
+  "removal": {
+    "email": "privacy@seekout.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://seekout.com/privacy/choices",
+    "postal": "SeekOut, Attn: Legal Department, 1100 112th Ave NE, Suite 150, Bellevue, WA 98004, USA",
+    "identifiers": [
+      "name",
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "SeekOut points people to its Privacy Choices Portal. Agents must upload proof of written permission.",
+      "de": "SeekOut verweist auf sein Privacy Choices Portal. Bevollmächtigte müssen einen Nachweis der schriftlichen Vollmacht hochladen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://seekout.com/privacy",
+      "evidence": "If you find information on SeekOut about anyone under the age of 16, please contact us at privacy@seekout.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://seekout.com/privacy",
+      "evidence": "For the purposes of European data protection law, SeekOut is the data controller of your personal information",
+      "supports": [
+        "jurisdictions",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://seekout.com/privacy",
+      "evidence": "publicly available and licensed vocational information about job candidates",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://seekout.com/privacy",
+      "evidence": "SeekOut licenses this information from third-party data providers",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://seekout.com/privacy",
+      "evidence": "Email address, including business and/or other email addresses",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://seekout.com/privacy",
+      "evidence": "Phone number, including direct business numbers and/or mobile numbers",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://seekout.com/privacy",
+      "evidence": "the authorized agent will be required to upload documentation showing proof of written permission",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://seekout.com/privacy",
+      "evidence": "we may require you to verify your identity before we can process a privacy request",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://seekout.com/privacy",
+      "evidence": "SeekOut Attn: Legal Department 1100 112th Ave NE Suite 150 Bellevue, WA 98004",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://seekout.com/privacy",
+      "evidence": "Privacy Choices Portal",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

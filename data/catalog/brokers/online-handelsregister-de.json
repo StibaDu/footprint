@@ -1,0 +1,99 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "online-handelsregister-de",
+  "name": "Online-Handelsregister.de",
+  "legalName": "Die Regit GmbH",
+  "website": "https://www.online-handelsregister.de",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "Online-Handelsregister.de sells German commercial register documents such as register extracts and shareholder lists and shows company and person pages with about 3.5 million person entries, such as managing directors, authorised officers and shareholders, compiled from public sources such as the commercial and association registers, press and the internet.",
+    "de": "Online-Handelsregister.de verkauft Handelsregisterdokumente wie Registerauszüge und Gesellschafterlisten und zeigt Firmen- und Personenseiten mit rund 3,5 Millionen Personeneinträgen, etwa Geschäftsführern, Prokuristen und Gesellschaftern, aus öffentlichen Quellen wie Handels- und Vereinsregister, Presse und Internet."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles",
+    "employer"
+  ],
+  "removal": {
+    "email": "rechtliches@online-handelsregister.de",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "Die Regit GmbH, Alfons-Auer-Straße 8F, 93053 Regensburg, Deutschland",
+    "identifiers": [
+      "name",
+      "profileUrl"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "email-confirmation",
+    "suppressionList": null,
+    "notes": {
+      "en": "Each company and person page has a button to request deletion. After the person clicks the confirmation link sent by email, the deletion runs automatically. Questions go to rechtliches@online-handelsregister.de.",
+      "de": "Jede Firmen- und Personenseite hat eine Schaltfläche zum Beantragen der Löschung. Nach dem Klick auf den per E-Mail gesendeten Bestätigungslink wird die Löschung automatisch ausgeführt. Fragen gehen an rechtliches@online-handelsregister.de."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.online-handelsregister.de/datenschutz",
+      "evidence": "Bei Fragen können Sie sich an rechtliches@online-handelsregister.de wenden.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.online-handelsregister.de/datenschutz",
+      "evidence": "Nach dem Klick auf den Bestätigungslink, den wir Ihnen zusenden, wird die Löschung automatisch ausgeführt",
+      "supports": [
+        "identityCheck",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.online-handelsregister.de/datenschutz",
+      "evidence": "aus öffentlich zugänglichen Quellen (z.B. Handels- und Vereinsregister, Presse, Medien, Internet)",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.online-handelsregister.de/datenschutz",
+      "evidence": "Die Regit GmbH, Alfons-Auer-Straße 8F, 93053 Regensburg, Deutschland",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.online-handelsregister.de/",
+      "evidence": "vertretungsberechtigte Personen (z. B. Geschäftsführer und Prokuristen) ... 3,5 Mio. Personeneinträge",
+      "supports": [
+        "exists",
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

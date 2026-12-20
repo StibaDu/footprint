@@ -1,0 +1,95 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "apis-europe-bg",
+  "name": "APIS",
+  "legalName": "АПИС Европа АД (APIS Europe AD)",
+  "website": "https://www.apis.bg",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "BG"
+  ],
+  "headquarters": "BG",
+  "summary": {
+    "en": "APIS Europe AD in Sofia offers Bulgarian legal information systems and a Register API that provides identification data on Bulgarian entities together with their managing directors, authorised representatives and owners.",
+    "de": "Die APIS Europe AD in Sofia bietet bulgarische Rechtsinformationssysteme und eine Register-API, die Identifikationsdaten bulgarischer Rechtsträger samt Geschäftsführern, Bevollmächtigten und Eigentümern liefert."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "dpo@apis.bg",
+    "emailLanguages": [
+      "bg",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "„АПИС Европа“ АД, гр. София 1111, район „Слатина“, кв. „Гео Милев“, ул. „Постоянство“ № 67Б, вх. Б, България",
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests can be sent as free text to the data protection officer by email or post; APIS may ask for specific information to confirm identity. APIS does not correct personal data collected from a public source that fully matches that source, and does not delete data it is legally required to keep.",
+      "de": "Anträge können formlos per E-Mail oder Post an den Datenschutzbeauftragten gehen; APIS kann konkrete Angaben zur Bestätigung der Identität verlangen. APIS berichtigt keine aus einer öffentlichen Quelle stammenden Daten, die vollständig mit dieser Quelle übereinstimmen, und löscht keine Daten, die es gesetzlich aufbewahren muss."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://apis.bg/assets/files/Privacy_Policy-PP.pdf",
+      "evidence": "Наименование: \"АПИС Европа\" АД ЕИК: 175142993 Седалище и адрес на управление: гр. София 1111, район „Слатина\", кв. „Гео Милев\", ул. „Постоянство\" № 67Б, вх. Б",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://apis.bg/assets/files/Privacy_Policy-PP.pdf",
+      "evidence": "За да упражните някое от изброените по-горе Ваши права, моля, изпратете искане или уведомление в свободен текст до нашия служител по защита на данните по пощата или на e-mail: dpo@apis.bg",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://apis.bg/assets/files/Privacy_Policy-PP.pdf",
+      "evidence": "Имайте предвид, че е възможно да поискаме от Вас конкретна информация, която да ни помогне да потвърдим самоличността Ви",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://apis.bg/assets/files/Privacy_Policy-PP.pdf",
+      "evidence": "АПИС не коригира лични данни, когато те са събрани от публичен източник и съответстват напълно на публикуваните в този източник данни",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.apis.bg/en/product/register-api-en",
+      "evidence": "Managing Director(s) and authorized representative(s) ... Owners ... UIC/BULSTAT/PIN",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

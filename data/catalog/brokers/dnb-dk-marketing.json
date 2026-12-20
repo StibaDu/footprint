@@ -1,0 +1,114 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "dnb-dk-marketing",
+  "name": "Dun & Bradstreet Denmark · Markedsføringsdata",
+  "legalName": "Dun & Bradstreet Denmark A/S",
+  "website": "https://www.dnb.com/da-dk",
+  "categories": [
+    "marketing-lists",
+    "phone-directory",
+    "address-trading"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DK"
+  ],
+  "headquarters": "DK",
+  "summary": {
+    "en": "Dun & Bradstreet Denmark processes contact data on private persons received from telecom operators, together with property and owner data and household segments, for market analysis, marketing and updating customer records, and also covers people in their roles as owners or managers of companies.",
+    "de": "Dun & Bradstreet Dänemark verarbeitet Kontaktdaten von Privatpersonen, die es von Telekommunikationsanbietern erhält, zusammen mit Immobilien- und Eigentümerdaten und Haushaltssegmenten für Marktanalyse, Marketing und Aktualisierung von Kundendaten und erfasst auch Personen in ihrer Rolle als Eigentümer oder Leiter von Unternehmen."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "email",
+    "jobTitle",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "da"
+    ],
+    "formUrl": "https://www.dnb.com/da-dk/hvorfor-dnb/data-gennemsigtighed/privatpersoner.html#form",
+    "postal": "Dun & Bradstreet Denmark, Gyngemose Parkvej 50, 2860 Søborg, Denmark",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Private persons can stop the use of their data for direct marketing and ask for deletion via the form on the privacy page; the rights email shown there is hidden by script obfuscation. Debt register entries (Debitor Registret) are handled separately via DNBEU-debitor@dnb.com.",
+      "de": "Privatpersonen können die Nutzung ihrer Daten für Direktmarketing stoppen und die Löschung über das Formular auf der Datenschutzseite verlangen; die dort angezeigte E-Mail-Adresse ist per Skript verschleiert. Einträge im Schuldnerregister (Debitor Registret) laufen separat über DNBEU-debitor@dnb.com."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.dnb.com/da-dk/hvorfor-dnb/data-gennemsigtighed/privatpersoner.html",
+      "evidence": "Almindelige kontaktoplysninger som vi modtager fra teleoperatørerne.",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/da-dk/hvorfor-dnb/data-gennemsigtighed/privatpersoner.html",
+      "evidence": "Vi behandler dine personoplysninger til brug for markedsanalyse, marketing og ajourføring.",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/da-dk/hvorfor-dnb/data-gennemsigtighed/privatpersoner.html",
+      "evidence": "i din egenskab af ejer, bestyrelsesmedlem, direktionsmedlem, funktionschef eller revisor i en virksomhed",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/da-dk/hvorfor-dnb/data-gennemsigtighed/privatpersoner.html",
+      "evidence": "Du har ret til at forhindre os i at anvende dine personoplysninger til direkte marketing ... Du kan også bede os slette dine personoplysninger fra vores systemer.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/da-dk/hvorfor-dnb/data-gennemsigtighed/privatpersoner.html",
+      "evidence": "Ønsker du indblik i de oplysninger vi behandler - udfyld denne formular.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/da-dk/produkter/debitorregistret/debitorregistret-privatpersoner.html",
+      "evidence": "Dun & Bradstreet Denmark. Gyngemose Parkvej 50. 8 sal. 2860 Søborg",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,103 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "compass-at",
+  "name": "Compass-Verlag",
+  "legalName": "Compass-Verlag GmbH",
+  "website": "https://compass.at",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "AT"
+  ],
+  "headquarters": "AT",
+  "summary": {
+    "en": "Compass-Verlag is a Vienna publisher of company data that compiles information on persons such as name, title, sex and date of birth almost entirely from public registers and lists, and provides it to users of its services, for example to monitor customer relationships and prevent fraud.",
+    "de": "Der Compass-Verlag ist ein Wiener Verlag für Firmendaten, der Angaben zu Personen wie Name, Titel, Geschlecht und Geburtsdatum fast vollständig aus öffentlichen Registern und Verzeichnissen zusammenführt und Nutzern seiner Dienste bereitstellt, etwa zur Überwachung von Kundenbeziehungen und zur Betrugsprävention."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate"
+  ],
+  "removal": {
+    "email": "datenschutz@compass.at",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "Compass-Verlag GmbH, Schönbrunner Straße 231, 1120 Wien, Österreich",
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Compass keeps historical data permanently and cites the archiving exception to the right to erasure, so a request may end in an objection review rather than a full deletion. Objections and withdrawals go to the data protection officer's mailbox.",
+      "de": "Compass speichert historische Daten dauerhaft und beruft sich auf die Archivausnahme vom Recht auf Löschung, daher kann ein Antrag eher zu einer Prüfung des Widerspruchs als zu einer vollständigen Löschung führen. Widerspruch und Widerruf gehen an das Postfach des Datenschutzbeauftragten."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://compass.at/de/datenschutzerklaerung",
+      "evidence": "Ein Widerruf der Einwilligung und der ein Widerspruch der Speicherung kann jederzeit über datenschutz@compass.at erfolgen.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://compass.at/de/datenschutzerklaerung",
+      "evidence": "Compass-Verlag GmbH ... Schönbrunner Straße 231 ... 1120 Wien ... Österreich",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://compass.at/de/datenschutzerklaerung",
+      "evidence": "Folgende Daten können enthalten sein: Interne ID, Name, Titel, Geschlecht, Geburtsdatum, Kontaktdaten, öffentliche ID (z.B. ZVR-Zahl).",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://compass.at/de/datenschutzerklaerung",
+      "evidence": "fast zur Gänze aus öffentlich zugänglichen Quellen. ... Die Empfänger der Daten sind Nutzer der Compass-Dienste.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://compass.at/de/datenschutzerklaerung",
+      "evidence": "Wir speichern die Daten dauerhaft, da auch historische Daten von großem Wert für uns und unsere Kunden sind.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://compass.at/de/impressum-agb",
+      "evidence": "FN 124277k, HG Wien ... Firmendaten, Datenbanken, Internet-Informations-Provider, Internet-Services, Kalender-Cards",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

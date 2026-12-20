@@ -1,0 +1,114 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "talentwunder-de",
+  "name": "Talentwunder",
+  "legalName": "Talentwunder GmbH",
+  "website": "https://www.talentwunder.com",
+  "categories": [
+    "b2b-contacts",
+    "professional-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "DE",
+    "AT",
+    "CH"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "Talentwunder is a Berlin based active sourcing platform for recruiters in the DACH region. It combines public profiles from about 30 networks such as LinkedIn, XING and GitHub into candidate profiles with name, job title, career, education, skills, public contact data and public professional activity.",
+    "de": "Talentwunder ist eine Active-Sourcing-Plattform für Recruiter im DACH-Raum mit Sitz in Berlin. Sie führt öffentliche Profile aus rund 30 Netzwerken wie LinkedIn, XING und GitHub zu Kandidatenprofilen mit Name, Berufsbezeichnung, Werdegang, Ausbildung, Fähigkeiten, öffentlichen Kontaktdaten und öffentlicher beruflicher Aktivität zusammen."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "employer",
+    "workEmail",
+    "socialProfiles"
+  ],
+  "removal": {
+    "email": "datenschutz@talentwunder.com",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "Talentwunder GmbH, Reinhardtstraße 58, 10117 Berlin, Deutschland",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl",
+      "email"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "After an objection Talentwunder deletes the profile and blocks it against being collected again. No reasons are needed. The request should allow unambiguous identification, for example with links to the public profiles.",
+      "de": "Nach einem Widerspruch löscht Talentwunder das Profil und sperrt es für eine erneute Erfassung. Eine Begründung ist nicht nötig. Die Anfrage sollte eine eindeutige Identifizierung ermöglichen, etwa mit Links zu den öffentlichen Profilen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.talentwunder.com/datenschutz/",
+      "evidence": "Zur Ausübung Ihrer Rechte, einschließlich Auskunft, Löschung und Widerspruch, wenden Sie sich bitte an datenschutz@talentwunder.com",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.talentwunder.com/datenschutz/",
+      "evidence": "Sobald wir einen Widerspruch erhalten, löschen wir das betreffende Profil und sperren es für eine erneute Erfassung.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.talentwunder.com/datenschutz/",
+      "evidence": "Wir verarbeiten folgende Kategorien von Daten: Name, Berufsbezeichnung, beruflicher Werdegang und Ausbildung, Fähigkeiten, öffentlich verfügbare Kontaktdaten sowie öffentlich sichtbare Beiträge oder Aktivitäten mit Bezug zum beruflichen Profil.",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.talentwunder.com/datenschutz/",
+      "evidence": "unter Nutzung öffentlich zugänglicher Quellen wie Suchmaschinen, sozialer Netzwerke, Unternehmenswebseiten sowie Entwickler- und Kreativ-Community-Plattformen.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.talentwunder.com/datenschutz/",
+      "evidence": "Talentwunder GmbH Reinhardtstraße 58 10117 Berlin ... Für diese Erhebungs- und Datenbankpflegetätigkeit ist Talentwunder Verantwortlicher im Sinne von Art. 4 Nr. 7 DSGVO.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.talentwunder.com/",
+      "evidence": "über 200 Millionen Profile aus 30 Netzwerken",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

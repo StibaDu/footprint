@@ -1,0 +1,114 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "atoka-it",
+  "name": "Atoka",
+  "legalName": "SpazioDati S.r.l.",
+  "website": "https://atoka.io",
+  "categories": [
+    "b2b-contacts",
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "IT"
+  ],
+  "headquarters": "IT",
+  "summary": {
+    "en": "Atoka, run by SpazioDati, a Cerved Group company, provides information on Italian companies and their organisational structure from the company register licensed through Cerved, enriched with websites, social accounts, email addresses and phone numbers from public sources.",
+    "de": "Atoka, betrieben von SpazioDati, einem Unternehmen der Cerved-Gruppe, liefert Informationen über italienische Unternehmen und ihre Organisationsstruktur aus dem über Cerved lizenzierten Handelsregister, ergänzt um Websites, Social-Media-Konten, E-Mail-Adressen und Telefonnummern aus öffentlichen Quellen."
+  },
+  "dataCategories": [
+    "name",
+    "workEmail",
+    "phone",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "privacy@atoka.io",
+    "emailLanguages": [
+      "it",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "SpazioDati S.r.l., Via Adriano Olivetti 13, 38122 Trento, Italy",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "workEmail",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Rights requests go to privacy@atoka.io and must state the date, first and last name, the details of the request and the rights exercised, and an address for notification. SpazioDati may ask for a copy of an identity document. The data protection officer is reachable at dpo@spaziodati.eu.",
+      "de": "Anträge gehen an privacy@atoka.io und müssen Datum, Vor- und Nachnamen, die Einzelheiten des Anliegens und der ausgeübten Rechte sowie eine Zustelladresse enthalten. SpazioDati kann eine Ausweiskopie verlangen. Der Datenschutzbeauftragte ist unter dpo@spaziodati.eu erreichbar."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://atoka.io/pages/it/data-privacy/",
+      "evidence": "L’utente può inviare un’e-mail all’indirizzo privacy@atoka.io per esercitare i diritti previsti dagli artt. 15 e ss.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://atoka.io/pages/it/data-privacy/",
+      "evidence": "La richiesta dovrà indicare data, nome e cognome, i dettagli della richiesta e dei diritti che si desidera esercitare",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://atoka.io/pages/it/data-privacy/",
+      "evidence": "il Titolare si riserva di chiedere copia del documento di identità.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://atoka.io/pages/it/data-privacy/",
+      "evidence": "che si può contattare all’indirizzo dpo@spaziodati.eu",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://atoka.io/pages/it/data-privacy/",
+      "evidence": "I dati relativi ad indirizzi email forniti da Atoka, di regola sono dati provenienti da fonti pubbliche.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://atoka.io/pages/it/data-privacy/",
+      "evidence": "SpazioDati, nel suo ruolo di Titolare del trattamento ... Via Adriano Olivetti 13, 38122 Trento (Trento) ... Società soggetta a direzione e controllo da parte di Cerved Group S.p.A.",
+      "supports": [
+        "exists",
+        "postal",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

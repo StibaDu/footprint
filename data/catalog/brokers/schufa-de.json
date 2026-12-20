@@ -1,0 +1,94 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "schufa-de",
+  "name": "SCHUFA",
+  "legalName": "SCHUFA Holding AG",
+  "website": "https://www.schufa.de",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "SCHUFA Holding AG is a German credit agency that stores personal details, current and previous addresses, payment information and scores about consumers.",
+    "de": "Die SCHUFA Holding AG ist eine deutsche Auskunftei, die Personendaten, aktuelle und frühere Anschriften, Zahlungsinformationen und Scorewerte zu Verbrauchern speichert."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address",
+    "creditData"
+  ],
+  "removal": {
+    "email": "datenschutz@schufa.de",
+    "emailLanguages": [
+      "de",
+      "en"
+    ],
+    "formUrl": "https://www.schufa.de/rueckfrageformular",
+    "postal": "SCHUFA Holding AG, Privatkunden ServiceCenter, Postfach 10 34 41, 50474 Köln, Deutschland",
+    "identifiers": [
+      "name",
+      "birthDate",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "SCHUFA runs a Privatkunden ServiceCenter for data subject requests and also points to the contact details of its data protection officer for exercising rights.",
+      "de": "Die SCHUFA betreibt ein Privatkunden ServiceCenter für Betroffenenanfragen und verweist zur Geltendmachung der Rechte auch auf die Kontaktdaten ihres Datenschutzbeauftragten."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.schufa.de/en/global/data-protection-gdpr/",
+      "evidence": "The company data protection officer can be reached at the above address, with the addition ‘zu Hd. Abteilung Datenschutz’ [FAO Data Protection Department], or by e-mail at datenschutz@schufa.de.",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.schufa.de/en/global/data-protection-gdpr/",
+      "evidence": "It can be reached in writing at SCHUFA Holding AG, Privatkunden ServiceCenter, Postfach 10 34 41, 50474 Cologne, Germany, by telephone at +49 (0)611-92 78 0 and via an enquiry form at www.schufa.de/rueckfrageformular.",
+      "supports": [
+        "postal",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.schufa.de/en/global/data-protection-gdpr/",
+      "evidence": "You can also contact us using the contact details provided in Section 1 if you wish to assert your rights.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.schufa.de/en/global/data-protection-gdpr/",
+      "evidence": "Personal data, e.g., surname (if applicable, also previous surnames, which are provided upon a separate request), first name, date of birth, place of birth",
+      "supports": [
+        "dataCategories",
+        "identifiers",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

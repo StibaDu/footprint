@@ -1,0 +1,92 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "getcontact",
+  "name": "Getcontact",
+  "legalName": "Getverify LDA",
+  "website": "https://getcontact.com",
+  "categories": [
+    "phone-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "PT",
+  "summary": {
+    "en": "Getcontact is a caller ID and spam blocking app. Its caller, contact, recipient and searched number data may relate to people who do not use Getcontact, and users can add tags for phone numbers that are shown to others.",
+    "de": "Getcontact ist eine App zur Anruferkennung und Spam-Blockierung. Ihre Anrufer-, Kontakt-, Empfänger- und Suchnummerndaten können Personen betreffen, die Getcontact nicht nutzen, und Nutzer können Telefonnummern mit Tags versehen, die anderen angezeigt werden."
+  },
+  "dataCategories": [
+    "name",
+    "phone"
+  ],
+  "removal": {
+    "email": "support@getcontact.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://getcontact.com/en/manage",
+    "postal": "Getverify LDA, Avenida do Infante, no. 50, 9004-521 Funchal, Madeira, Portugal",
+    "identifiers": [
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Privacy requests can be made in the Privacy Management Centre or by email to support@getcontact.com. Getcontact may verify the requester's identity, phone number, email address or authority to act for another person before responding.",
+      "de": "Datenschutzanfragen sind über das Privacy Management Centre oder per E-Mail an support@getcontact.com möglich. Getcontact kann vor einer Antwort Identität, Telefonnummer, E-Mail-Adresse oder die Vertretungsbefugnis des Anfragenden prüfen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://getcontact.com/en/privacy",
+      "evidence": "Privacy requests may be submitted through the in-app Privacy Management Centre, where available, or by contacting support@getcontact.com.",
+      "supports": [
+        "email",
+        "formUrl",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://getcontact.com/en/privacy",
+      "evidence": "Caller, contact, recipient and searched-number data may relate to persons who are not Getcontact users.",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://getcontact.com/en/privacy",
+      "evidence": "Before responding to a request, we may require reasonable verification of the requester’s identity, account, phone number, email address or authority to act for another person.",
+      "supports": [
+        "identityCheck",
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://getcontact.com/en/privacy",
+      "evidence": "Getverify LDA, located at Avenida do Infante, no. 50, 9004-521 Funchal, Madeira, Portugal, is the controller of personal data processed in connection with Getcontact unless a separate notice states otherwise.",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

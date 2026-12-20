@@ -1,0 +1,113 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "creditsafe-se",
+  "name": "Creditsafe Sverige",
+  "legalName": "Creditsafe i Sverige AB",
+  "website": "https://www.creditsafe.com/se/sv.html",
+  "categories": [
+    "business-information",
+    "credit-bureau",
+    "marketing-lists"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "SE"
+  ],
+  "headquarters": "SE",
+  "summary": {
+    "en": "Creditsafe Sweden compiles data on sole traders and company representatives from public sources such as Bolagsverket, Statistics Sweden and the Tax Agency and provides it to customers for credit assessment and marketing.",
+    "de": "Creditsafe Schweden sammelt Daten über Einzelunternehmer und Unternehmensvertreter aus öffentlichen Quellen wie Bolagsverket, Statistics Sweden und der Steuerbehörde und stellt sie Kunden für Bonitätsprüfung und Marketing bereit."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address",
+    "workEmail",
+    "phone",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "dataskyddsombud@creditsafe.se",
+    "emailLanguages": [
+      "sv"
+    ],
+    "formUrl": null,
+    "postal": "Creditsafe i Sverige AB, Att: Dataskyddsombud, Box 320, 401 25 Göteborg, Sweden",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "birthDate",
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Creditsafe states that an objection to the processing for market services needs no special form. Data is passed to third parties for marketing unless the person has objected.",
+      "de": "Creditsafe erklärt, dass ein Widerspruch gegen die Verarbeitung für Marktdienste keine besondere Form braucht. Daten gehen zu Marketingzwecken an Dritte, sofern die Person nicht widersprochen hat."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.creditsafe.com/se/sv/product/information-till-registrerade/marknadstjanster.html",
+      "evidence": "E-post: dataskyddsombud@creditsafe.se",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/se/sv/product/information-till-registrerade/marknadstjanster.html",
+      "evidence": "Creditsafe i Sverige AB, organisationsnummer 556514-4408, vill med denna information visa",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/se/sv/product/information-till-registrerade/marknadstjanster.html",
+      "evidence": "Vi behandlar följande kategorier av personuppgifter på enskilda firmor och företrädare för företag:",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/se/sv/product/information-till-registrerade/marknadstjanster.html",
+      "evidence": "Informationen kommer från publika källor såsom Bolagsverket, Statistiska Centralbyrån och Skatteverket.",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/se/sv/product/information-till-registrerade/marknadstjanster.html",
+      "evidence": "En invändning kräver ingen särskild form och ska skickas direkt till adressen nedan.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/se/sv/product/information-till-registrerade/marknadstjanster.html",
+      "evidence": "Att: Dataskyddsombud Box 320 401 25 Göteborg",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

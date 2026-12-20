@@ -1,0 +1,86 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "creditreform-at-kubicki",
+  "name": "Creditreform Wien",
+  "legalName": "Creditreform Wirtschaftsauskunftei Kubicki KG",
+  "website": "https://www.creditreform.at",
+  "categories": [
+    "business-information",
+    "credit-bureau"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "AT"
+  ],
+  "headquarters": "AT",
+  "summary": {
+    "en": "Creditreform Wirtschaftsauskunftei Kubicki KG is the Vienna Creditreform business information and credit agency. Its database holds company related information such as economic activity, financial standing and notes on payment behaviour, which can concern sole traders and other natural persons.",
+    "de": "Die Creditreform Wirtschaftsauskunftei Kubicki KG ist die Wiener Creditreform-Wirtschaftsauskunftei. Ihr Datenbestand enthält unternehmensbezogene Angaben wie wirtschaftliche Tätigkeit, finanzielle Verhältnisse und Hinweise zum Zahlungsverhalten, die auch Einzelunternehmer und andere natürliche Personen betreffen können."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "creditData"
+  ],
+  "removal": {
+    "email": "creditreform@dataprotect.at",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "Creditreform Wirtschaftsauskunftei Kubicki KG, Muthgasse 36-40 (Bauteil 4), 1190 Wien, Österreich",
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests can go to the external data protection officer (dp dataprotect gmbh, Linz) named in Creditreform's data subject notices. The notices name rights to correct, block and delete incorrect data or data subject to a justified objection. The creditreform.at site refuses automated access, so this record relies on search result snippets of the published notices and on the company register.",
+      "de": "Anträge können an den in den Creditreform-Hinweisen für Betroffene genannten externen Datenschutzbeauftragten (dp dataprotect gmbh, Linz) gehen. Die Hinweise nennen Rechte auf Berichtigung, Sperre und Löschung unrichtiger Daten oder von Daten, gegen die ein berechtigter Widerspruch vorliegt. Die Website creditreform.at verweigert automatisierte Zugriffe, daher stützt sich dieser Eintrag auf Suchergebnis-Auszüge der veröffentlichten Hinweise und auf das Firmenbuch."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://creditreform.at/fileadmin/user_upload/1-114-2407_NEU-Info_fuer_Betroffene_Art_14_Betroffene_Wirtschaftsauskunftei.pdf",
+      "evidence": "DATENSCHUTZBEAUFTRAGTER dp dataprotect gmbh Rechtsanwalt Dr. Thomas Schweiger, LL.M. Huemerstraße 1 / Kaplanhofstraße 2 4020 Linz creditreform@dataprotect.at",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://creditreform.at/fileadmin/user_upload/1-114-2407_NEU-Info_fuer_Betroffene_Art_14_Betroffene_Wirtschaftsauskunftei.pdf",
+      "evidence": "Creditreform Wirtschaftsauskunftei Kubicki KG (in der Folge „Creditreform“) Muthgasse 36-40 (Bauteil 4) 1190 Wien",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://creditreform.at/fileadmin/user_upload/1-114-2407_NEU-Info_fuer_Betroffene_Art_14_Betroffene_Wirtschaftsauskunftei.pdf",
+      "evidence": "Hinweise zum Zahlungsverhalten",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.evi.gv.at/f/9948f",
+      "evidence": "Creditreform Wirtschaftsauskunftei Kubicki KG ... Muthgasse 36-40, Bauteil 4, 1190 Wien ... Eingetragen",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

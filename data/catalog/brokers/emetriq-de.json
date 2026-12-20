@@ -1,0 +1,97 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "emetriq-de",
+  "name": "emetriq",
+  "legalName": "emetriq GmbH",
+  "website": "https://www.emetriq.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "emetriq GmbH, a Deutsche Telekom subsidiary, runs a data platform for online advertising that builds interest segments from browsing data on partner sites and apps, linked to cookie IDs, advertising IDs and mobile or CTV device IDs.",
+    "de": "Die emetriq GmbH, eine Tochtergesellschaft der Telekom, betreibt eine Datenplattform für Online-Werbung, die aus Nutzungsdaten auf Partnerseiten und Apps Interessensegmente bildet, verknüpft mit Cookie-IDs, Werbe-IDs und mobilen oder CTV-Geräte-IDs."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "interests"
+  ],
+  "removal": {
+    "email": "datenschutz@emetriq.com",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": "https://www.emetriq.com/opt-out/",
+    "postal": "emetriq GmbH, Vorsetzen 35, 20459 Hamburg, Deutschland",
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "emetriq says it does not collect names, addresses or dates of birth, so a request should include the cookie or advertising ID. The opt-out page sets a cookie in the current browser and has to be repeated on every browser and device. The Deutsche Telekom group data protection officer (datenschutz@telekom.de) is named as an alternative contact.",
+      "de": "emetriq erhebt nach eigenen Angaben keine Namen, Adressen oder Geburtsdaten, daher sollte eine Anfrage die Cookie- oder Werbe-ID enthalten. Die Opt-out-Seite setzt ein Cookie im aktuellen Browser und muss auf jedem Browser und Gerät wiederholt werden. Als weiterer Kontakt wird der Konzerndatenschutzbeauftragte der Telekom (datenschutz@telekom.de) genannt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.emetriq.com/datenschutz/",
+      "evidence": "wende dich hierfür entweder direkt an unser Postfach unter datenschutz@emetriq.com oder an unseren Datenschutzbeauftragten unter datenschutz@telekom.de",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.emetriq.com/datenschutz/",
+      "evidence": "emetriq Cookie-ID, gängige Werbe-IDs im Webkontext (bspw. netID, sharedID, utiqID etc.)",
+      "supports": [
+        "dataCategories",
+        "identifiers",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.emetriq.com/datenschutz/",
+      "evidence": "Mobile IDs und CTV IDs (bspw. IDFA, ADID, tifa ID, lgudid)",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.emetriq.com/datenschutz/",
+      "evidence": "Hierfür wird ein Cookie in deinem Browser hinterlegt.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.emetriq.com/impressum/",
+      "evidence": "emetriq GmbH Vorsetzen 35 D-20459 Hamburg",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

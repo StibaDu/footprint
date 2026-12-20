@@ -1,0 +1,107 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "debitor-registret-dk",
+  "name": "Debitor Registret",
+  "legalName": "Dun & Bradstreet Denmark A/S",
+  "website": "https://www.dnb.com/da-dk/produkter/debitorregistret/debitorregistret-privatpersoner.html",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DK"
+  ],
+  "headquarters": "DK",
+  "summary": {
+    "en": "Debitor Registret is a Danish debtor register run by Dun & Bradstreet Denmark, in which lawyers and debt collectors report unpaid debts; Dun & Bradstreet customers can see the registrations and may refuse credit on that basis.",
+    "de": "Debitor Registret ist ein dänisches Schuldnerregister von Dun & Bradstreet Denmark, in das Anwälte und Inkassobüros unbezahlte Forderungen melden; Kunden von Dun & Bradstreet sehen die Einträge und können deshalb Kredit verweigern."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "creditData"
+  ],
+  "removal": {
+    "email": "dnbeu-debitor@dnb.com",
+    "emailLanguages": [
+      "da"
+    ],
+    "formUrl": "https://www.mindbroplysning.dk/",
+    "postal": "Dun & Bradstreet Denmark, Gyngemose Parkvej 50, 8. sal, 2860 Søborg, Denmark",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Registrations stay for up to five years or until the debt is paid. Wrongful registrations are disputed via DNBEU-debitor@dnb.com; access to one's own data is via MinDBRoplysning with MitID. The old address debitor@registret.dk is no longer active.",
+      "de": "Einträge bleiben bis zu fünf Jahre oder bis zur vollständigen Tilgung bestehen. Unberechtigte Einträge werden über DNBEU-debitor@dnb.com bestritten; Auskunft über die eigenen Daten gibt es über MinDBRoplysning mit MitID. Die alte Adresse debitor@registret.dk ist nicht mehr aktiv."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.dnb.com/da-dk/produkter/debitorregistret/debitorregistret-privatpersoner.html",
+      "evidence": "Oplever du at være uberettiget indberettet i Debitor Registret bedes du kontakte os på DNBEU-debitor@dnb.com",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/da-dk/produkter/debitorregistret/debitorregistret-privatpersoner.html",
+      "evidence": "Debitor Registret er et skyldnerregister hvor advokater og inkassobureauer ... Alle vores kunder vil i samme periode have adgang til oplysninger om dit skyldforhold",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/da-dk/produkter/debitorregistret/debitorregistret-privatpersoner.html",
+      "evidence": "Dun & Bradstreet Denmark. Gyngemose Parkvej 50. 8 sal. 2860 Søborg",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/da-dk/hvorfor-dnb/data-gennemsigtighed/privatpersoner.html",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/da-dk/om-os/kontakt/faq-privatpersoner.html",
+      "evidence": "Du er også velkommen til at skrive til os på DNBEU-debitor@dnb.com og som minimum oplyse dit navn samt adresse.",
+      "supports": [
+        "email",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/da-dk/hvorfor-dnb/data-gennemsigtighed/kunder-og-virksomheder.html",
+      "evidence": "Virksomheden, som er ansvarlig for indsamling, behandling og brug af dine personoplysninger som defineret i databeskyttelseslovgivningen er Dun & Bradstreet Denmark A/S CVR.nr 24205215.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

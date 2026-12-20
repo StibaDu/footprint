@@ -1,0 +1,110 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "creditsafe-ie",
+  "name": "Creditsafe Ireland",
+  "legalName": "Creditsafe Ireland Limited",
+  "website": "https://www.creditsafe.com/ie/en.html",
+  "categories": [
+    "business-information",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "IE"
+  ],
+  "headquarters": "IE",
+  "summary": {
+    "en": "Creditsafe Ireland describes itself as a credit reference agency that collects personal data and company information and passes it to third parties. It also uses company information, including data on company representatives, for marketing purposes.",
+    "de": "Creditsafe Ireland beschreibt sich als Wirtschaftsauskunftei, die personenbezogene Daten und Unternehmensinformationen erhebt und an Dritte übermittelt. Unternehmensinformationen einschließlich Angaben zu Unternehmensvertretern nutzt sie auch für Marketingzwecke."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "ukinfo@creditsafeuk.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Creditsafe Ireland Limited, Unit 1 H, Block 71, The Plaza, Parkwest Facilities Complex, Nangor Road, Dublin 12, Ireland",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The policy requires access, rectification and erasure requests in writing to the contact address in its Section 6, which lists the postal address and ukinfo@creditsafeuk.com. Erasure is possible unless Creditsafe has a statutory obligation or an overriding legitimate interest to keep the data. The marketing use of data on company representatives can be objected to in the same request.",
+      "de": "Die Richtlinie verlangt Anträge auf Auskunft, Berichtigung und Löschung schriftlich an die Kontaktadresse in Abschnitt 6, die die Postanschrift und ukinfo@creditsafeuk.com nennt. Eine Löschung ist möglich, sofern Creditsafe keine gesetzliche Pflicht oder kein überwiegendes berechtigtes Interesse an der Aufbewahrung hat. Der Marketingnutzung von Daten über Unternehmensvertreter kann im selben Antrag widersprochen werden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.creditsafe.com/ie/en/product/terms/privacy-policy.html",
+      "evidence": "Any request for access, rectification or erasure must be made in writing to the contact address set out in Section 6 below.",
+      "supports": [
+        "email",
+        "postal",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/ie/en/product/terms/privacy-policy.html",
+      "evidence": "E-Mail: ukinfo@creditsafeuk.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/ie/en/product/terms/privacy-policy.html",
+      "evidence": "Creditsafe Ireland Limited Unit 1 H, Block 71 The Plaza; Parkwest Facilities Complex Nangor Road Dublin 12",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/ie/en/product/terms/privacy-policy.html",
+      "evidence": "Creditsafe Ireland Limited is a credit reference agency which collects, records and uses personal data and company information and transfers such data to third parties.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/ie/en/product/terms/privacy-policy.html",
+      "evidence": "In addition, Creditsafe collects, records, transfers and uses company information including information on the representatives of the companies for marketing purposes.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/ie/en/product/terms/privacy-policy.html",
+      "evidence": "You may also have a right to request the erasure of personal data we hold about you provided that we do not have a statutory obligation or an outweighing legitimate interest to keep such data.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

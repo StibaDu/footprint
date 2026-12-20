@@ -1,0 +1,98 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "mesec-rejstrik-firem-cz",
+  "name": "Měšec.cz · Rejstřík firem",
+  "legalName": null,
+  "website": "https://www.mesec.cz/rejstrik-firem/",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "CZ"
+  ],
+  "headquarters": "CZ",
+  "summary": {
+    "en": "The company register on the Czech finance portal Měšec.cz republishes data on companies and sole traders taken from publicly available registers, namely the commercial register, the trade licence register and the statistical office's register of economic entities.",
+    "de": "Das Firmenregister des tschechischen Finanzportals Měšec.cz veröffentlicht Daten über Firmen und Einzelunternehmer aus öffentlich zugänglichen Registern, nämlich dem Handelsregister, dem Gewerberegister und dem Register der wirtschaftlichen Subjekte des Statistikamts."
+  },
+  "dataCategories": [
+    "name"
+  ],
+  "removal": {
+    "email": "info@iinfo.cz",
+    "emailLanguages": [
+      "cs"
+    ],
+    "formUrl": null,
+    "postal": null,
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The register page names info@iinfo.cz for objections to the processing of personal data in the register and for corrections. No separate privacy policy or legal entity name was found on the pages read.",
+      "de": "Die Registerseite nennt info@iinfo.cz für Einwände gegen die Verarbeitung personenbezogener Daten im Register und für Korrekturen. Eine eigene Datenschutzerklärung oder ein Firmenname war auf den gelesenen Seiten nicht zu finden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.mesec.cz/rejstrik-firem/",
+      "evidence": "Všechny údaje, které v našem rejstříku o firmách a živnostnících zobrazujeme, pocházejí z veřejně dostupných rejstříků.",
+      "supports": [
+        "exists",
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mesec.cz/rejstrik-firem/",
+      "evidence": "Kam patří obchodní rejstřík, Živnostenský rejstřík a Registr ekonomických subjektů",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mesec.cz/rejstrik-firem/",
+      "evidence": "Pokud máte výhrady ke zpracování vašich osobních údajů v našem rejstříku,",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mesec.cz/rejstrik-firem/",
+      "evidence": "kontaktujte nás prostřednictvím e-mailu info@iinfo.cz.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mesec.cz/rejstrik-firem/",
+      "evidence": "dejte nám prosím tuto informaci k dispozici na e-mailu info@iinfo.cz",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

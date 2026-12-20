@@ -1,0 +1,166 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "schober",
+  "name": "Capaneo (ehemals Schober)",
+  "legalName": "Capaneo GmbH",
+  "website": "https://capaneo.de",
+  "categories": [
+    "address-trading",
+    "b2b-contacts",
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "Capaneo, formerly Schober Information Group Deutschland, processes contact, job and sociodemographic data as well as digital user IDs and device location data for marketing. Recipients include advertisers from many industries and media and agency partners.",
+    "de": "Capaneo, früher Schober Information Group Deutschland, verarbeitet Kontakt-, Berufs- und soziodemografische Daten sowie digitale Nutzerkennungen und Standortdaten von Endgeräten für Marketingzwecke. Empfänger sind unter anderem werbende Unternehmen vieler Branchen sowie Medien- und Agenturpartner."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "email",
+    "phone",
+    "jobTitle",
+    "employer",
+    "deviceIds",
+    "location"
+  ],
+  "removal": {
+    "email": "datenschutz@capaneo.de",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "Capaneo GmbH, Meisenweg 37, 70771 Leinfelden-Echterdingen",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "email",
+      "phone",
+      "advertisingId"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy says the data protection officer can be reached at datenschutz[at]capaneo.de and that objections to direct marketing are possible at any time; after an objection the data are no longer processed for these purposes. It also lists the creation and matching of block and negative lists as a purpose. Schober Information Group Deutschland GmbH was renamed Capaneo GmbH.",
+      "de": "Laut Datenschutzerklärung ist der Datenschutzbeauftragte unter datenschutz[at]capaneo.de erreichbar, und der Verarbeitung für Direktmarketing kann jederzeit widersprochen werden. Nach einem Widerspruch werden die Daten nicht mehr zu diesen Zwecken verarbeitet. Als Zweck nennt die Erklärung auch die Erstellung und den Abgleich von Sperr- und Negativlisten. Die Schober Information Group Deutschland GmbH wurde in Capaneo GmbH umfirmiert."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://capaneo.de/datenschutz/",
+      "evidence": "per E-Mail unter datenschutz[at]capaneo.de erreichbar",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://capaneo.de/datenschutz/",
+      "evidence": "Capaneo GmbH Meisenweg 37 D-70771 Leinfelden-Echterdingen",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://capaneo.de/datenschutz/",
+      "evidence": "Mehr zur Umfirmierung der Schober Information Group Deutschland GmbH zur Capaneo GmbH erfährst Du",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://capaneo.de/datenschutz/",
+      "evidence": "Anrede, Name, Vorname, akademischer Titel",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://capaneo.de/datenschutz/",
+      "evidence": "Kontaktinformationen (z. B. E-Mail, Telefonnummer)",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://capaneo.de/datenschutz/",
+      "evidence": "Berufsbezeichnung und Unternehmenszugehörigkeit",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://capaneo.de/datenschutz/",
+      "evidence": "Digitale Nutzerkennungen (z. B. Cookies, Werbe-IDs, MAIDs)",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://capaneo.de/datenschutz/",
+      "evidence": "Standortbezogene Informationen von Endgeräten",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://capaneo.de/datenschutz/",
+      "evidence": "Firmenanschrift",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://capaneo.de/datenschutz/",
+      "evidence": "Nach einem Widerspruch werden die betreffenden Daten nicht mehr zu diesen Zwecken verarbeitet.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://capaneo.de/datenschutz/",
+      "evidence": "Erstellung und Abgleich von Sperr- und Negativlisten",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

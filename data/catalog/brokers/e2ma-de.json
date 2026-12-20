@@ -1,0 +1,122 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "e2ma-de",
+  "name": "E2Ma",
+  "legalName": "E2Ma GmbH",
+  "website": "https://e2ma.de",
+  "categories": [
+    "marketing-lists"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "E2Ma works in new customer acquisition and passes on only double opt-in contact data with advertising consent, confirmed by the recipient, to its partners and sponsors. Before each delivery it cleans the records, including address analysis and correction and salutation generation by name analysis.",
+    "de": "E2Ma ist in der Neukundengewinnung tätig und gibt nur vom Empfänger bestätigte Double-Opt-In-Daten mit Werbeeinverständnis an Partner und Sponsoren weiter. Vor jeder Auslieferung bereinigt E2Ma die Datensätze, einschließlich Anschriftenanalyse und Korrektur sowie Anredegenerierung durch Namensanalyse."
+  },
+  "dataCategories": [
+    "name",
+    "address"
+  ],
+  "removal": {
+    "email": "datenschutz@e2ma.de",
+    "emailLanguages": [
+      "de"
+    ],
+    "replyDomains": [
+      "e2ma.biz"
+    ],
+    "formUrl": null,
+    "postal": "E2Ma GmbH, Gredinger Straße 24 A, 90453 Nürnberg, Germany",
+    "identifiers": [
+      "name",
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy invites an informal email to datenschutz@e2ma.de for erasure, restriction, correction, portability or access and says E2Ma complies promptly, the stated context being contact form data. The external data protection officer is attorney Martin Erlewein (datenschutz@oliro.com). Name the sign-up or sweepstake and the email or postal address concerned.",
+      "de": "Die Datenschutzerklärung lädt zu einer formlosen E-Mail an datenschutz@e2ma.de für Löschung, Einschränkung, Berichtigung, Datenübertragung oder Auskunft ein und sagt eine umgehende Umsetzung zu, genannt im Zusammenhang mit Daten aus dem Kontaktformular. Externer Datenschutzbeauftragter ist Rechtsanwalt Martin Erlewein (datenschutz@oliro.com). Im Antrag die Anmeldung oder das Gewinnspiel und die betroffene E-Mail- oder Postanschrift nennen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://e2ma.de/datenschutz-2/",
+      "evidence": "Sie können jederzeit eine formlose Email mit dem Wunsch auf Datenlöschung, Einschränkung der Datenverarbeitung, Berichtigung, Datenübertragung oder Auskunft an datenschutz@e2ma.de senden, dem wir umgehend entsprechen.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://e2ma.de/datenschutz-2/",
+      "evidence": "Der Datenschutzbeauftragte des Verantwortlichen ist: ... Rechtsanwalt Martin Erlewein ... Email: datenschutz@oliro.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://e2ma.de/datenschutz-2/",
+      "evidence": "E2Ma GmbH ... Gredinger Straße 24 A ... 90453 Nürnberg ... eMail: info@e2ma.biz",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://e2ma.de/home/datenschutz/",
+      "evidence": "Aus diesem Grund geben wir nur explizit vom Empfänger bestätigte Double Opt-In-Daten inklusive Werbeeinverständnis an unsere Partner und Sponsoren weiter.",
+      "supports": [
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://e2ma.de/home/datenschutz/",
+      "evidence": "Zusätzlich führen wir vor jeder Auslieferung von Datensätzen eine Datenbereinigung durch.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://e2ma.de/home/datenschutz/",
+      "evidence": "Anschriftenanalyse und -korrektur ... Anredegenerierung durch Namensanalyse",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://e2ma.de/impressum/",
+      "evidence": "E2Ma GmbH, Gredinger Straße 24 A, 90453 Nürnberg ... eMail: info@e2ma.biz",
+      "supports": [
+        "replyDomains"
+      ],
+      "checkedAt": "2026-12-08",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

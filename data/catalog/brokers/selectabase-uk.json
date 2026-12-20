@@ -1,0 +1,134 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "selectabase-uk",
+  "name": "Selectabase",
+  "legalName": "Selectabase Limited",
+  "website": "https://www.selectabase.co.uk",
+  "categories": [
+    "marketing-lists",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Selectabase Limited is a UK mailing list supplier that sells personal data to client organisations. Its business data includes name, business name, address, telephone number and email address, and its consumer data includes name, address and profiling information for postal marketing.",
+    "de": "Selectabase Limited ist ein britischer Anbieter von Adresslisten, der personenbezogene Daten an Kundenunternehmen verkauft. Die Firmendaten umfassen Name, Firmenname, Adresse, Telefonnummer und E-Mail-Adresse, die Verbraucherdaten Name, Adresse und Profilinformationen für Briefwerbung."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "workEmail",
+    "employer",
+    "interests"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.selectabase.co.uk/data-optout/",
+    "postal": "Selectabase Limited, The Archive Centre, Honeywood Road, Dover, Kent, CT16 3EH, United Kingdom",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "email",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "The opt-out form suppresses records that exactly match the details given, so the details should match those used on mailings. Selectabase processes opt-outs within one month and verifies identity before answering access requests. Its contact emails are shown only in obfuscated form, so no email route is listed here.",
+      "de": "Das Widerspruchsformular sperrt Datensätze, die genau mit den angegebenen Daten übereinstimmen, die Angaben sollten also denen auf Werbesendungen entsprechen. Selectabase bearbeitet Widersprüche innerhalb eines Monats und prüft vor Auskünften die Identität. Kontakt-E-Mails werden nur verschleiert angezeigt, daher ist hier kein E-Mail-Weg angegeben."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.selectabase.co.uk/privacy-policy/",
+      "evidence": "The data controller is Selectabase Limited, a limited company registered in England and Wales",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.selectabase.co.uk/privacy-policy/",
+      "evidence": "Our registered address is The Archive Centre, Honeywood Road, Dover, Kent, CT16 3EH.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.selectabase.co.uk/privacy-policy/",
+      "evidence": "this involves the sale of personal information to third parties",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.selectabase.co.uk/privacy-policy/",
+      "evidence": "such as name, business name, address, telephone number, email address (for incorporated companies only)",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.selectabase.co.uk/privacy-policy/",
+      "evidence": "such as name, address, and consumer profiling information.",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.selectabase.co.uk/privacy-policy/",
+      "evidence": "Where you request access to your information, we use all reasonable measures to verify your identity before doing so.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.selectabase.co.uk/data-optout/",
+      "evidence": "Enter your contact details below to request removal from our marketing databases.",
+      "supports": [
+        "formUrl",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.selectabase.co.uk/data-optout/",
+      "evidence": "Records that exactly match the details you provide will be suppressed.",
+      "supports": [
+        "suppressionList",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

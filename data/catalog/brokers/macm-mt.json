@@ -1,0 +1,98 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "macm-mt",
+  "name": "Malta Association of Credit Management",
+  "legalName": "Malta Association of Credit Management",
+  "website": "https://www.macm.org.mt",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "MT"
+  ],
+  "headquarters": "MT",
+  "summary": {
+    "en": "The Malta Association of Credit Management (MACM) runs a credit information system on defaulting debtors, including people acting in their personal capacity, which its member companies use and feed. It compiles names, identification numbers, addresses, overdue history, dishonoured cheques and court judgments from public databases, court registries and members.",
+    "de": "Die Malta Association of Credit Management (MACM) betreibt ein Kreditinformationssystem über säumige Schuldner, auch über Personen, die privat handeln, das ihre Mitgliedsunternehmen nutzen und befüllen. Es führt Namen, Identifikationsnummern, Anschriften, Zahlungsrückstände, geplatzte Schecks und Gerichtsurteile aus öffentlichen Datenbanken, Gerichtsregistern und Mitgliedermeldungen zusammen."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "creditData",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "privacy@macm.org.mt",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": null,
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "MACM asks for proof of identity before it answers an access request. Erasure is not an absolute right: unsettled defaults are kept for up to six years from registration, and settled debts are deleted within eighteen months after they are no longer due. A Data Protection Lead can also be reached at dataprotectionofficer@macm.org.mt.",
+      "de": "MACM verlangt vor der Beantwortung eines Auskunftsantrags einen Identitätsnachweis. Die Löschung ist kein absolutes Recht: Offene Zahlungsausfälle werden bis zu sechs Jahre ab Eintragung gespeichert, beglichene Forderungen werden innerhalb von achtzehn Monaten nach Wegfall der Fälligkeit gelöscht. Eine Ansprechperson für den Datenschutz (Data Protection Lead) ist zusätzlich unter dataprotectionofficer@macm.org.mt erreichbar."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.macm.org.mt/dataprotection",
+      "evidence": "You can access the personal data we hold on you by contacting us on privacy@macm.org.mt ... To process your request, we will ask you to send us proof of identity",
+      "supports": [
+        "exists",
+        "email",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.macm.org.mt/dataprotection",
+      "evidence": "MACM is also the controller of the processing of personal data recorded in a credit information system ... personal data relating to data subjects acting in their own personal capacity ... Name & Surname; Identification Number; Registered Address;",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.macm.org.mt/dataprotection",
+      "evidence": "You can ask us to delete your personal data; however, this is not an absolute right. ... shall be retained by MACM for a maximum period of six (6) years from the data of registration in the system",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.macm.org.mt/dataprotection",
+      "evidence": "We have appointed a Data Protection Lead who may be contacted via email on dataprotectionofficer@macm.org.mt",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.macm.org.mt/ourservices",
+      "evidence": "Credit information regarding defaulting debtors is lawfully exchanged between the members",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

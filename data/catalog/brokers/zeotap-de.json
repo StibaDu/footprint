@@ -1,0 +1,105 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "zeotap-de",
+  "name": "Zeotap",
+  "legalName": "zeotap GmbH",
+  "website": "https://zeotap.com",
+  "categories": [
+    "ad-tech",
+    "data-enrichment"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "Zeotap is a Berlin based data company. Besides its customer data platform it runs data products that use user data from data partners, such as hashed email addresses and phone numbers, mobile advertising IDs, cookie IDs, demographic, browsing, purchase and geolocation data, to build advertising segments for clients.",
+    "de": "Zeotap ist ein Datenunternehmen mit Sitz in Berlin. Neben seiner Customer Data Platform betreibt es Datenprodukte, die Nutzerdaten von Datenpartnern wie gehashte E-Mail-Adressen und Telefonnummern, mobile Werbe-IDs, Cookie-IDs sowie demografische, Surf-, Kauf- und Standortdaten nutzen, um Werbesegmente für Kunden zu bilden."
+  },
+  "dataCategories": [
+    "email",
+    "phone",
+    "deviceIds",
+    "interests",
+    "purchaseData",
+    "location"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://privacy.zeotap.com/optout/authentication",
+    "postal": "zeotap GmbH, Privacy Team, Stresemannstraße 123, 10963 Berlin, Deutschland",
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [
+      "email",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Zeotap needs the Ad ID or cookie ID to find all data. Cookie based data is handled in the privacy portal, Ad ID based data in its Data Protection Rights App. With an email address or phone number Zeotap can only check whether that hashed value is stored. The contact section shows no readable email address.",
+      "de": "Zeotap braucht die Werbe-ID oder Cookie-ID, um alle Daten zu finden. Cookie-basierte Daten werden im Privacy-Portal bearbeitet, Daten zur Werbe-ID über die Data Protection Rights App. Mit E-Mail-Adresse oder Telefonnummer kann Zeotap nur prüfen, ob der gehashte Wert gespeichert ist. Der Kontaktbereich zeigt keine lesbare E-Mail-Adresse."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://zeotap.com/privacy-policy/",
+      "evidence": "By post to Zeotap: zeotap GmbH, Privacy Team, Stresemannstraße 123, 10963 Berlin, Germany",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://zeotap.com/privacy-policy/",
+      "evidence": "You can ask for access and/or deletion of your data stored against a Cookie ID, through our website portal",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://zeotap.com/privacy-policy/",
+      "evidence": "This means that we need your Ad ID and/or Cookie ID in order to find all your data that are present in our system.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://zeotap.com/privacy-policy/",
+      "evidence": "hashed email addresses and hashed telephone numbers ... mobile advertising device IDs such as Apple’s Identifier For Advertisers (IDFA) and Google Android Advertising ID (“Ad IDs”)",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://zeotap.com/privacy-policy/",
+      "evidence": "We enhance User Data to create de-identified data segments",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,129 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "zecible-note-bleue-fr",
+  "name": "Zecible",
+  "legalName": "Note Bleue SAS",
+  "website": "https://www.zecible.fr",
+  "categories": [
+    "address-trading",
+    "marketing-lists"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Zecible, a brand of the French company Note Bleue, rents, sells and enriches B2B and B2C data files for advertising. Its MyData portal lets people search the Zecible database by email address or mobile number and request deletion.",
+    "de": "Zecible, eine Marke der französischen Note Bleue SAS, vermietet, verkauft und ergänzt B2B- und B2C-Dateien für Werbung. Über das Portal MyData können Personen die Zecible-Datenbank per E-Mail-Adresse oder Mobilnummer durchsuchen und die Löschung beantragen."
+  },
+  "dataCategories": [
+    "email",
+    "phone"
+  ],
+  "removal": {
+    "email": "confidentialite@zecible.fr",
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": "https://mydata.zecible.fr/",
+    "postal": "Note Bleue, Service Protection des Données, BP 90004, 31370 Rieumes, France",
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "phone",
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The MyData FAQ names confidentialite@zecible.fr for exercising rights, and the main Zecible privacy policy (last updated 30 June 2023) names confidentialite@notebleue.com for its data protection service. On mydata.zecible.fr a person searches by email address or mobile number, confirms their identity and can request deletion. Objection to direct marketing and erasure are separate rights, and marketing emails also carry an unsubscribe link. Representatives are not mentioned.",
+      "de": "Die FAQ von MyData nennt confidentialite@zecible.fr für die Ausübung der Rechte, die allgemeine Datenschutzerklärung von Zecible (Stand 30. Juni 2023) nennt confidentialite@notebleue.com für den Datenschutzservice. Auf mydata.zecible.fr sucht man per E-Mail-Adresse oder Mobilnummer, bestätigt seine Identität und kann die Löschung beantragen. Widerspruch gegen Direktwerbung und Löschung sind getrennte Rechte, Werbe-E-Mails enthalten zudem einen Abmeldelink. Vertreter werden nicht erwähnt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://mydata.zecible.fr/faq",
+      "evidence": "Pour exercer vos droits, vous devez contacter l'entreprise ou l'organisation qui traite vos données à caractère personnel ... Par Email : confidentialite[@]zecible.fr",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://mydata.zecible.fr/faq",
+      "evidence": "2026 | ZECIBLE © - Boite Postale 90004, 31370 RIEUMES",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://mydata.zecible.fr/",
+      "evidence": "Mydata vous permet de consulter les informations dont nous disposons vous concernant, et d'en demander leur suppression.",
+      "supports": [
+        "formUrl",
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://mydata.zecible.fr/",
+      "evidence": "Confirmer mon identité et accéder à mes données",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zecible.fr/politique-de-confidentialite/",
+      "evidence": "Le responsable du traitement est la société Note BLEUE, société par actions simplifiée (SAS) au capital de 15 000 euros,",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zecible.fr/politique-de-confidentialite/",
+      "evidence": "Par Email : confidentialite[ @ ]notebleue.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zecible.fr/politique-de-confidentialite/",
+      "evidence": "Location, Achat & Enrichissement de fichiers en données B2B et B2C.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zecible.fr/politique-de-confidentialite/",
+      "evidence": "Dernière mise à jour le 30 Juin 2023",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,90 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "dnb-pl",
+  "name": "Dun & Bradstreet Poland",
+  "legalName": "Dun & Bradstreet Poland sp. z o.o.",
+  "website": "https://www.dnb.com/pl-pl/",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "PL"
+  ],
+  "headquarters": "PL",
+  "summary": {
+    "en": "Dun & Bradstreet Poland compiles business information on Polish sole traders and farms, such as names, business names, addresses, tax and statistical numbers, proxies, legal events, debts and business scoring, from official registers like CEIDG and other sources, and sells it to clients and the D&B Worldwide Network.",
+    "de": "Dun & Bradstreet Poland stellt Wirtschaftsinformationen über polnische Einzelunternehmer und landwirtschaftliche Betriebe zusammen, etwa Namen, Firmennamen, Anschriften, Steuer- und Statistiknummern, Bevollmächtigte, Rechtsereignisse, Schulden und Business Scoring, aus amtlichen Registern wie CEIDG und weiteren Quellen, und verkauft sie an Kunden und das D&B Worldwide Network."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "companyRoles",
+    "creditData"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "pl"
+    ],
+    "formUrl": "https://www.dnb.com/pl-pl/kontakt-i-pomoc.html?q=formularz-i-dane-firmy.html",
+    "postal": "Dun & Bradstreet Poland sp. z o.o., Plac Europejski 2, 00-844 Warszawa, Poland",
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "D&B Poland asks people to use one of two TrustArc online forms: one for people who received its notice by letter, which asks for the DUNS number and the verification code from that letter, and one for people notified by email. The privacy notice also names a data protection officer, but the email address on the page is hidden behind link obfuscation and could not be read.",
+      "de": "D&B Poland bittet, eines von zwei TrustArc-Onlineformularen zu nutzen: eines für Personen, die die Mitteilung per Brief erhalten haben, das die DUNS-Nummer und den Prüfcode aus diesem Brief verlangt, und eines für per E-Mail benachrichtigte Personen. Die Datenschutzerklärung nennt auch einen Datenschutzbeauftragten, doch die E-Mail-Adresse auf der Seite ist durch Link-Verschleierung verborgen und ließ sich nicht lesen."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.dnb.com/pl-pl/dane-osobowe-przedsiebiorcy-gospodarstwa-rolne.html",
+      "evidence": "Zachęcamy do skorzystania z przysługujących Państwu praw za pomocą dedykowanego formularza on-line dostępnego tutaj: ... numeru DUNS oraz kodu weryfikacyjnego, które otrzymaliście Państwo w przesłanej wiadomości listowej",
+      "supports": [
+        "exists",
+        "formUrl",
+        "identifiers",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/pl-pl/dane-osobowe-przedsiebiorcy-gospodarstwa-rolne.html",
+      "evidence": "Dun & Bradstreet Poland sp. z o.o. z siedzibą w Warszawie przy Placu Europejskim 2, 00 - 844 Warszawa, KRS: 0000228478 ... Centralnej Ewidencji i Informacji o Działalności Gospodarczej",
+      "supports": [
+        "postal",
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/pl-pl/dane-osobowe-przedsiebiorcy-gospodarstwa-rolne.html",
+      "evidence": "Wyznaczyliśmy Inspektora Ochrony Danych (p. Paulinę Furman), z którym można się skontaktować ... [email protected]",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/pl-pl/kontakt-i-pomoc.html?q=formularz-i-dane-firmy.html",
+      "evidence": "dla osób, które otrzymały nasze powiadomienie listowne ... dla osób, które otrzymały powiadomienie e-mail ... Wypełnienie formularza spowoduje przyspieszenie rozpatrzenia i zaadresowania Państwa wniosku.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

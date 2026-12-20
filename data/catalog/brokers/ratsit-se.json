@@ -1,0 +1,150 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "ratsit-se",
+  "name": "Ratsit",
+  "legalName": "Ratsit AB",
+  "website": "https://www.ratsit.se",
+  "categories": [
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "SE"
+  ],
+  "headquarters": "SE",
+  "summary": {
+    "en": "Ratsit is a Swedish search service run by Ratsit AB with information on private persons and companies. Members can search for and see personal identity numbers, and Ratsit sells credit reports, annual reports and tax catalogues that show what people earn according to their latest approved tax return, together with any payment remarks.",
+    "de": "Ratsit ist ein schwedischer Suchdienst der Ratsit AB mit Informationen über Privatpersonen und Unternehmen. Mitglieder können Personennummern suchen und sehen, und Ratsit verkauft Kreditauskünfte, Jahresabschlüsse und Steuerkataloge, die das Einkommen laut der zuletzt genehmigten Steuererklärung sowie etwaige Zahlungsanmerkungen zeigen."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "birthDate",
+    "creditData"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "sv"
+    ],
+    "formUrl": "https://www.ratsit.se/redigera/dolj",
+    "postal": "Ratsit AB, Att: Kundservice, Box 42, 431 21 Mölndal, Sweden",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "birthDate"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Removal is self-service with BankID: the FAQ says anyone can be removed with BankID and that customer service helps people without BankID; removal can take up to 24 hours and can be undone via ratsit.se/laggtillperson. Customer service is reached through the contact form at ratsit.se/kontakt or by post. The privacy policy gives an email address for data protection questions and the DPO, but it is masked and ratsit.se blocks automated access, so it could not be read; Ratsit staff point to kundservice@ratsit.se in public review replies. IMY said in November 2026 that for services such as Ratsit it must be assessed case by case whether GDPR erasure applies.",
+      "de": "Die Entfernung erfolgt selbst mit BankID: Die FAQ sagt, dass man sich mit BankID entfernen lassen kann und der Kundenservice Personen ohne BankID hilft; die Entfernung kann bis zu 24 Stunden dauern und lässt sich über ratsit.se/laggtillperson rückgängig machen. Der Kundenservice ist über das Kontaktformular auf ratsit.se/kontakt oder per Post erreichbar. Die Datenschutzerklärung nennt eine E-Mail-Adresse für Datenschutzfragen und den Datenschutzbeauftragten, die aber maskiert ist; da ratsit.se automatisierte Zugriffe sperrt, war sie nicht lesbar. Mitarbeiter von Ratsit verweisen in öffentlichen Antworten auf Bewertungen auf kundservice@ratsit.se. IMY erklärte im November 2026, dass für Dienste wie Ratsit im Einzelfall zu prüfen ist, ob das DSGVO-Löschrecht gilt."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.ratsit.se/faq",
+      "evidence": "Önskar du bli borttagen från Ratsit kan du enkelt göra det med hjälp av BankID här ... kontakta Kundservice så hjälper vi dig",
+      "supports": [
+        "exists",
+        "formUrl",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.ratsit.se/tabort/bekraftelse",
+      "evidence": "det kan dröja upp till 24 timmar innan dina uppgifter är borttagna",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.dfri.se/sv/engagera-dig/hur-tar-jag-bort/",
+      "evidence": "Ratsit.se Via Mobilt BankID https://www.ratsit.se/redigera/dolj",
+      "supports": [
+        "formUrl",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.ratsit.se/kontakt",
+      "evidence": "Adress: Ratsit AB, Att: Kundservice, Box 42, 431 21 Mölndal",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.ratsit.se/info/personuppgiftspolicy",
+      "evidence": "Om du har frågor om vad som gäller för dina personuppgifter, ett klagomål eller en fråga till vårt dataskyddsombud, kontaktar du oss genom att använda följande kontaktinformation. [address shown as Ratsit AB, Box 42, 431 21 Mölndal; the email is masked in the snippet]",
+      "supports": [
+        "email",
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.ratsit.se/info",
+      "evidence": "medlemmar får längre träfflistor och kan söka på/se personnummer ... Via tjänsten kan man också köpa kreditupplysningar, årsredovisningar, taxeringskataloger m.m.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.ratsit.se/ratsitkatalogen",
+      "evidence": "ser du svart på vitt vad folk tjänar, eventuella betalningsanmärkningar och annan intressant information ... Deklarationsuppgifterna är hämtade från varje persons senast godkända deklaration.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://lawline.se/answers/hur-raderar-man-sin-adress-pa-ratsit",
+      "evidence": "Hur raderar man sin adress på Ratsit?",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://ca.trustpilot.com/review/ratsit.se",
+      "evidence": "Hi, please contact kundservice@ratsit.se so that we can help you out.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.imy.se/privatperson/dataskydd/imys-granskningar-av-soktjanster-ar-avslutade/",
+      "evidence": "Gäller besluten även andra söktjänster, till exempel Ratsit, Hitta och Eniro? ... En bedömning behöver göras utifrån hur varje enskild tjänst fungerar",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

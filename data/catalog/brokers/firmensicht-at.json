@@ -1,0 +1,79 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "firmensicht-at",
+  "name": "Firmensicht",
+  "legalName": null,
+  "website": "https://firmensicht.at",
+  "categories": [
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "AT"
+  ],
+  "headquarters": null,
+  "summary": {
+    "en": "Firmensicht publishes pages on Austrian companies and the persons linked to them, built from register data such as company register documents and trade register (GISA) extracts.",
+    "de": "Firmensicht veröffentlicht Seiten zu österreichischen Unternehmen und den mit ihnen verbundenen Personen, aufgebaut aus Registerdaten wie Firmenbuchurkunden und Auszügen aus dem Gewerberegister (GISA)."
+  },
+  "dataCategories": [
+    "name"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": "https://firmensicht.at/datenschutz/betroffenenrechte",
+    "postal": null,
+    "identifiers": [
+      "name",
+      "profileUrl"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Prototype facts kept because the site could not be read: the request page asks for the name, the specific profile page, the contested detail and the desired action, and accepts representatives with suitable proof of authority. The request page links an email contact that could not be read. A change at Firmensicht leaves the Austrian source registers unchanged.",
+      "de": "Prototyp-Angaben übernommen, weil die Website nicht gelesen werden konnte: Die Antragsseite fragt nach Name, konkreter Profilseite, beanstandeter Angabe und gewünschter Maßnahme und akzeptiert Vertreter mit geeignetem Vollmachtsnachweis. Die Antragsseite verlinkt einen E-Mail-Kontakt, der nicht gelesen werden konnte. Eine Änderung bei Firmensicht lässt die österreichischen Ausgangsregister unverändert."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://firmensicht.at/robots.txt",
+      "evidence": "# Person pages hold personenbezogene Registerdaten and are not indexed ... # Document streaming triggers a live URKUNDE fetch per document ... # GISA-Auszüge (live fetch on a shared quota; personal data verbatim).",
+      "supports": [
+        "exists",
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://firmensicht.at/datenschutz/betroffenenrechte",
+      "evidence": "[not read: robots.txt disallows ClaudeBot and anthropic-ai on this host, and web search returned no snippet of this page]",
+      "supports": [
+        "formUrl",
+        "identifiers",
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://firmensicht.at/datenschutz",
+      "evidence": "[not read: robots.txt disallows ClaudeBot and anthropic-ai on this host, and web search returned no snippet of this page]",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "unverified"
+}

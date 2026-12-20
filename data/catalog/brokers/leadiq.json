@@ -1,0 +1,102 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "leadiq",
+  "name": "LeadIQ",
+  "legalName": "LeadIQ, Inc.",
+  "website": "https://leadiq.com",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "US"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "LeadIQ collects business contact information and maintains a database of professional profiles, with names, professional email addresses, phone numbers, city, job title and department, for business-to-business sales prospecting and recruitment.",
+    "de": "LeadIQ sammelt geschäftliche Kontaktdaten und führt eine Datenbank mit Berufsprofilen, mit Namen, beruflichen E-Mail-Adressen, Telefonnummern, Wohnort, Funktion und Abteilung, für die B2B-Vertriebsakquise und die Personalgewinnung."
+  },
+  "dataCategories": [
+    "name",
+    "workEmail",
+    "phone",
+    "location",
+    "jobTitle",
+    "employer",
+    "socialProfiles"
+  ],
+  "removal": {
+    "email": "privacy@leadiq.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://leadiq.com/request-removal",
+    "postal": "LeadIQ, Inc., 548 Market Street, PMB 20317, San Francisco, CA 94104, USA",
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "People whose profile is in the directory can ask for removal through the Privacy Center at privacy.leadiq.com, the removal form or privacy@leadiq.com. LeadIQ adds removed people to its suppression list and may ask them to verify their identity before acting. The policy does not mention agents or name the identifiers needed.",
+      "de": "Personen mit einem Profil im Verzeichnis können die Entfernung über das Privacy Center unter privacy.leadiq.com, das Entfernungsformular oder privacy@leadiq.com beantragen. LeadIQ setzt entfernte Personen auf seine Sperrliste und kann vor der Bearbeitung eine Identitätsprüfung verlangen. Die Richtlinie erwähnt keine Vertreter und nennt keine benötigten Kennungen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://leadiq.com/legal/privacy-policy",
+      "evidence": "To make a request in relation to your personal data, please contact us through our Privacy Center or at privacy@leadiq.com.",
+      "supports": [
+        "exists",
+        "email",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://leadiq.com/legal/privacy-policy",
+      "evidence": "and we will add you to our suppression list. ... may ask you to verify your identity before we can act on your requests",
+      "supports": [
+        "suppressionList",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://leadiq.com/legal/privacy-policy",
+      "evidence": "LeadIQ collects and processes business contact information and maintains a database of professional profiles ... full name, professional email addresses and phone numbers, city location, job title and department,",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://leadiq.com/legal/privacy-policy",
+      "evidence": "Our address is: 548 Market Street, PMB 20317, San Francisco, CA 94104, USA ... For US residents, please see our US State Supplemental Privacy Notice.",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://leadiq.com/request-removal",
+      "evidence": "It only takes a few clicks to have your data removed from LeadIQ ... Use the form below to ensure your personal data will be removed from our systems.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

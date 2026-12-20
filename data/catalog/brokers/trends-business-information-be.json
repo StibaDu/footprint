@@ -1,0 +1,125 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "trends-business-information-be",
+  "name": "Trends Business Information",
+  "legalName": "Roularta Media Group",
+  "website": "https://trends-business-information.be",
+  "categories": [
+    "business-information",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "BE"
+  ],
+  "headquarters": "BE",
+  "summary": {
+    "en": "Trends Business Information, part of Roularta Media Group, supplies B2B commercial information to contracted clients. Its company data can include data on sole traders and self-employed persons and the names and functions of directors, managers and other professional contacts.",
+    "de": "Trends Business Information, Teil der Roularta Media Group, liefert B2B-Handelsinformationen an Vertragskunden. Die Unternehmensdaten können Angaben zu Einzelunternehmen und Selbstständigen sowie Namen und Funktionen von Verwaltungsratsmitgliedern, Geschäftsführern und anderen beruflichen Ansprechpartnern enthalten."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "privacy@roularta.be",
+    "emailLanguages": [
+      "nl",
+      "fr",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Roularta Media Group, Meiboomlaan 33, 8800 Roeselare, Belgium",
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "email-confirmation",
+    "suppressionList": null,
+    "notes": {
+      "en": "Trends Business Information refers rights requests to the contact channels in Roularta's privacy statement, including privacy@roularta.be, or to its own contact person. Roularta may ask the person to confirm identity through a verification email or an SMS code sent to a known mobile number. For a correction TBI asks for the company concerned, the data considered wrong, the desired correction and any supporting document or official source.",
+      "de": "Trends Business Information verweist für Betroffenenrechte auf die Kontaktkanäle der Roularta-Datenschutzerklärung, darunter privacy@roularta.be, oder auf die eigene Kontaktperson. Roularta kann eine Bestätigung der Identität per Verifizierungs-E-Mail oder per SMS-Code an eine bekannte Mobilnummer verlangen. Für eine Berichtigung fragt TBI nach dem betroffenen Unternehmen, den als falsch angesehenen Daten, der gewünschten Korrektur und gegebenenfalls einem Beleg oder einer amtlichen Quelle."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://trends-business-information.be/faq-knowledge-base",
+      "evidence": "Wij zijn onderdeel van Roularta ... Bedrijfsinformatie kan echter ook persoonsgegevens bevatten",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://trends-business-information.be/faq-knowledge-base",
+      "evidence": "gegevens over een eenmanszaak of zelfstandige ... de naam en functie van een bestuurder, zaakvoerder of andere professionele contactpersoon;",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://trends-business-information.be/faq-knowledge-base",
+      "evidence": "via de contactkanalen die worden vermeld in de privacyverklaring van Roularta Media Group ... of via de contactpersoon van Trends Business Information.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://trends-business-information.be/faq-knowledge-base",
+      "evidence": "het recht op inzage, bezwaar, beperking van de verwerking of verwijdering. ... de betrokken onderneming; ... de gewenste correctie;",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.roularta.com/privacybeleid/",
+      "evidence": "Meiboomlaan 33, 8800 Roeselare of op privacy@roularta.be",
+      "supports": [
+        "email",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.roularta.com/privacybeleid/",
+      "evidence": "te vragen jouw identiteit te bevestigen via een verificatiemail ... een code die we je per SMS sturen (op het bij ons bekende mobiele nummer)",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.roularta.com/privacybeleid/",
+      "evidence": "Uw persoonsgegevens worden verwerkt voor het leveren van B2B-handelsinformatie ... aan klanten met wie wij contractueel verbonden zijn",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://trendstop.knack.be/nl/algemene-voorwaarden-copyright-1052-6.aspx",
+      "evidence": "[not read: trendstop.knack.be returns HTTP 403 for robots.txt, host treated as disallowed]",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

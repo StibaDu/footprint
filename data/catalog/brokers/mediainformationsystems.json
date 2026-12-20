@@ -1,0 +1,252 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "mediainformationsystems",
+  "name": "Media Information Systems",
+  "legalName": "Media Information Systems Deutschland GmbH",
+  "website": "https://www.mediainformationsystems.de",
+  "categories": [
+    "address-trading",
+    "marketing-lists"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "Media Information Systems Deutschland keeps a marketing database of postal addresses for direct marketing, with data it generally received from its Swiss parent Media Information Systems AG, which collected them from public sources. It also passes names, postal addresses and selected interests to companies that consumers choose so that these can contact them by mail.",
+    "de": "Media Information Systems Deutschland führt eine Marketingdatenbank mit Postanschriften für Direktwerbung, deren Daten in der Regel von der Schweizer Muttergesellschaft Media Information Systems AG stammen, die sie aus öffentlich zugänglichen Quellen erhoben hat. Außerdem gibt das Unternehmen Namen, Postanschriften und ausgewählte Interessen an von Verbrauchern ausgewählte Unternehmen weiter, damit diese sie per Post ansprechen können."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "interests"
+  ],
+  "removal": {
+    "email": "datenschutz@mismail.de",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": "https://www.mediainformationsystems.de/#kontakt",
+    "postal": "Media Information Systems Deutschland GmbH, Fritz-Kneidl-Str. 5a, 82031 Grünwald, Germany",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "none",
+    "suppressionList": true,
+    "notes": {
+      "en": "An objection removes the record from the marketing database and adds it to the advertising block list, which stops MIS from passing the data on even if it acquires them again. An erasure request deletes the data without adding them to the block list, so they could return later. The request needs the name and full postal address, because the name alone does not identify a record. On request MIS confirms by post within one month instead of asking for proof of identity. The privacy policy names the external data protection officer (mismail.de@extdsb.org) and datenschutz@mismail.de as company contact, the Swiss parent uses datenschutz@mis-online.ch.",
+      "de": "Ein Widerspruch löscht den Datensatz aus der Marketingdatenbank und nimmt ihn in die Werbesperrliste auf, die eine Weitergabe auch bei erneutem Erwerb der Daten verhindert. Ein Löschantrag löscht die Daten ohne Aufnahme in die Werbesperrliste, sie könnten also später wieder auftauchen. Der Antrag braucht Namen und vollständige Postanschrift, weil der Name allein einen Datensatz nicht identifiziert. Auf Wunsch bestätigt MIS innerhalb eines Monats per Post und verzichtet dafür auf einen Identitätsnachweis. Die Datenschutzerklärung nennt den externen Datenschutzbeauftragten (mismail.de@extdsb.org) und datenschutz@mismail.de als Unternehmenskontakt, die Schweizer Muttergesellschaft nutzt datenschutz@mis-online.ch."
+    },
+    "formRecipe": {
+      "url": "https://www.mediainformationsystems.de/#kontakt",
+      "hosts": [
+        "mediainformationsystems.de"
+      ],
+      "replies": "us",
+      "steps": [
+        {
+          "action": "ask",
+          "selector": "form.fusion-form-617 select[name=\"cfsalutation\"]",
+          "question": "salutation",
+          "options": [
+            {
+              "value": "Frau",
+              "label": {
+                "de": "Frau",
+                "en": "Ms"
+              }
+            },
+            {
+              "value": "Herr",
+              "label": {
+                "de": "Herr",
+                "en": "Mr"
+              }
+            },
+            {
+              "value": "Divers",
+              "label": {
+                "de": "Divers",
+                "en": "Diverse"
+              }
+            }
+          ]
+        },
+        {
+          "action": "fill",
+          "selector": "form.fusion-form-617 input[name=\"cfsurname\"]",
+          "value": "name.given"
+        },
+        {
+          "action": "fill",
+          "selector": "form.fusion-form-617 input[name=\"cflastname\"]",
+          "value": "name.family"
+        },
+        {
+          "action": "fill",
+          "selector": "form.fusion-form-617 input[name=\"cfaddress\"]",
+          "value": "address.street"
+        },
+        {
+          "action": "fill",
+          "selector": "form.fusion-form-617 input[name=\"cfplz\"]",
+          "value": "address.postalCode"
+        },
+        {
+          "action": "fill",
+          "selector": "form.fusion-form-617 input[name=\"cfplace\"]",
+          "value": "address.city"
+        },
+        {
+          "action": "choose",
+          "selector": "form.fusion-form-617 input[name=\"cfcontradiction[]\"]"
+        },
+        {
+          "action": "choose",
+          "selector": "form.fusion-form-617 input[name=\"cfmessage[]\"]"
+        },
+        {
+          "action": "fill",
+          "selector": "form.fusion-form-617 textarea[name=\"cfcomment\"]",
+          "value": "request.text"
+        },
+        {
+          "action": "fill",
+          "selector": "form.fusion-form-617 input[name=\"cfemail\"]",
+          "value": "agent.email"
+        },
+        {
+          "action": "declare",
+          "selector": "form.fusion-form-617 input[name=\"cfdataprotection\"]",
+          "declaration": "privacy-notice-read"
+        },
+        {
+          "action": "submit",
+          "selector": "form.fusion-form-617 button[type=\"submit\"]"
+        }
+      ],
+      "success": {
+        "response": "csv-export/v1/submit",
+        "text": []
+      },
+      "checkedAt": "2026-12-08"
+    },
+    "replyDomains": [
+      "extdsb.org"
+    ]
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.mediainformationsystems.de/datenschutzerklaerung/",
+      "evidence": "Name und Anschrift des Datenschutzbeauftragten ... E-Mail: mismail.de@extdsb.org",
+      "supports": [
+        "replyDomains"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mediainformationsystems.de/datenschutzerklaerung/",
+      "evidence": "Media Information Systems Deutschland GmbH ... Fritz-Kneidl-Str. 5a ... 82031 Grünwald",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mediainformationsystems.de/datenschutzerklaerung/",
+      "evidence": "verarbeitet die Informationen über Ihre Auswahl der Interessen sowie Ihren Namen nebst Anrede und postalische Anschrift ... E-Mail: datenschutz@mismail.de",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "email"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mediainformationsystems.de/",
+      "evidence": "Im Allgemeinen haben wir Ihre Daten von unserem Mutterunternehmen, der Media Information Systems AG, Bitzighoferstr. 9, CH-6060 Sarnen (E-Mail: datenschutz@mis-online.ch), erhalten.",
+      "supports": [
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mediainformationsystems.de/",
+      "evidence": "Durch die Aufnahme der Daten in unsere Werbesperrliste wird sichergestellt, dass durch uns auch dann keine Weitergabe Ihrer Daten an Dritte erfolgt, selbst wenn wir Ihre Daten im Rahmen der gesetzlichen Möglichkeiten erneut erwerben oder erheben sollten.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mediainformationsystems.de/",
+      "evidence": "Wenn Sie von Ihrem Recht auf Löschung Gebrauch machen, löschen wir Ihre Daten aus unserer Marketingdatenbank und nehmen sie nicht in unsere Werbesperrliste auf.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mediainformationsystems.de/",
+      "evidence": "Auch der Name allein genügt nicht zur Identifizierung Ihres Datensatzes.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mediainformationsystems.de/",
+      "evidence": "So können wir auf die Zusendung eines Identitätsnachweises durch Sie verzichten.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mediainformationsystems.de/",
+      "evidence": "Verwenden Sie dazu einfach das Kontaktformular.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mediainformationsystems.de/Datenschutz",
+      "evidence": "aus öffentlich zugänglichen Quellen",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mediainformationsystems.de/impressum/",
+      "evidence": "Media Information Systems Deutschland GmbH ... Amtsgericht München ... HRB 165638",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-09",
+  "verification": "verified"
+}

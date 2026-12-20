@@ -1,0 +1,152 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "salesql",
+  "name": "SalesQL",
+  "legalName": "SALESQL LTD",
+  "website": "https://salesql.com",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "SalesQL runs a business-to-business sales intelligence platform with a browser extension, web application and API, built on a B2B database of professional contact information. Profiles can include full name, work email, in some cases a personal email, phone numbers, job title, employer and public professional profile URLs.",
+    "de": "SalesQL betreibt eine B2B-Plattform für Vertriebsinformationen mit Browser-Erweiterung, Web-Anwendung und API auf Grundlage einer B2B-Datenbank mit beruflichen Kontaktdaten. Profile können vollständigen Namen, berufliche E-Mail-Adresse, in manchen Fällen eine private E-Mail-Adresse, Telefonnummern, Funktion, Arbeitgeber und öffentliche Berufsprofil-URLs enthalten."
+  },
+  "dataCategories": [
+    "name",
+    "workEmail",
+    "email",
+    "phone",
+    "jobTitle",
+    "employer",
+    "socialProfiles"
+  ],
+  "removal": {
+    "email": "privacy@salesql.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://salesql.com/privacy-center/remove",
+    "postal": "SALESQL LTD, 71-75 Shelton Street, London, WC2H 9JQ, United Kingdom",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "email-confirmation",
+    "suppressionList": true,
+    "notes": {
+      "en": "Business contacts can object on the Privacy Center removal page, which needs no account, or by emailing privacy@salesql.com. SalesQL usually verifies a request by sending a confirmation link to the email address associated with it. After a valid objection it removes the active entry and keeps a minimal suppression identifier, typically a salted hash of the professional email address, without time limit. It notifies customers who received the data unless this is impossible or disproportionate. A broader erasure under Article 17 is a separate request. Authorised agents are described only for U.S. state privacy rights. The EU representative is GDPR Local, and UK residents contact SalesQL directly.",
+      "de": "Geschäftskontakte können auf der Entfernungsseite des Privacy Centers ohne Konto oder per E-Mail an privacy@salesql.com widersprechen. SalesQL prüft eine Anfrage in der Regel mit einem Bestätigungslink an die zugehörige E-Mail-Adresse. Nach einem gültigen Widerspruch entfernt SalesQL den aktiven Eintrag und speichert unbefristet eine minimale Sperrkennung, meist einen gesalzenen Hash der beruflichen E-Mail-Adresse. Kunden, die die Daten erhalten haben, werden informiert, sofern das nicht unmöglich oder unverhältnismäßig ist. Eine weitergehende Löschung nach Artikel 17 ist ein eigener Antrag. Bevollmächtigte Vertreter beschreibt die Richtlinie nur für Rechte nach US-Bundesstaatenrecht. Vertreter in der EU ist GDPR Local, Betroffene im Vereinigten Königreich wenden sich direkt an SalesQL."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://salesql.com/legal/privacy",
+      "evidence": "You can exercise this right at https://salesql.com/privacy-center/remove or by emailing privacy@salesql.com.",
+      "supports": [
+        "exists",
+        "email",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://salesql.com/legal/privacy",
+      "evidence": "SalesQL is a private limited company registered in England and Wales under company number 11982774 ... with registered office at 71-75 Shelton Street, London, WC2H 9JQ, United Kingdom.",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://salesql.com/legal/privacy",
+      "evidence": "typically by sending a confirmation link to the email address associated with the request",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://salesql.com/legal/privacy",
+      "evidence": "typically a salted hash of your professional email address",
+      "supports": [
+        "suppressionList",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://salesql.com/legal/privacy",
+      "evidence": "An individual whose professional contact information is included in the SalesQL B2B database ... its business-to-business sales intelligence platform, browser extension, web application, REST API",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://salesql.com/legal/privacy",
+      "evidence": "Where we have a reasonable basis to associate an email address hosted on a consumer-grade provider ... This includes switchboard, work-line and direct numbers (which may be mobile). ... Public professional profile URL (e.g., LinkedIn, GitHub, X/Twitter business profile).",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://salesql.com/legal/privacy",
+      "evidence": "US state privacy rights ... You may use an authorised agent to submit requests on your behalf, in accordance with applicable state law.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://salesql.com/legal/privacy",
+      "evidence": "We have appointed GDPR Local as our Representative in the European Union under Article 27 EU GDPR ... we are not required to appoint a separate UK Representative under Article 27 UK GDPR",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://salesql.com/privacy-center/remove",
+      "evidence": "The email associated with the profile to be removed. ... Helps us locate the right profile faster. ... I understand SalesQL will send a verification link to this address before processing my request.",
+      "supports": [
+        "formUrl",
+        "identifiers",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://salesql.com/privacy-center/remove",
+      "evidence": "We add you to our suppression list so the data does not return.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

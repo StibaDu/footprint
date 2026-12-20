@@ -1,0 +1,158 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "preqin",
+  "name": "Preqin",
+  "legalName": "Preqin Ltd",
+  "website": "https://www.preqin.com",
+  "categories": [
+    "business-information",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Preqin, part of BlackRock, sells identification, contact and professional data about individuals in the alternative assets industry, collected from public sources such as company websites and LinkedIn, from BlackRock entities and from third parties including data brokers.",
+    "de": "Preqin, Teil von BlackRock, verkauft Identifikations-, Kontakt- und Berufsdaten über Personen aus der Branche alternativer Anlagen, die aus öffentlichen Quellen wie Firmenwebsites und LinkedIn, von BlackRock-Gesellschaften und von Dritten einschließlich Datenhändlern stammen."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "employer",
+    "address",
+    "phone"
+  ],
+  "removal": {
+    "email": "groupprivacy@blackrock.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.preqin.com/policies/data-rights",
+    "postal": "12 Throgmorton Avenue, London, EC2N 2DL, United Kingdom",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "workEmail"
+    ],
+    "agents": "accepted",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Preqin's privacy policy names BlackRock, Inc., BlackRock Group functions and the contracting entity as controllers. Rights requests go to the BlackRock group privacy address.",
+      "de": "Die Datenschutzerklärung von Preqin nennt BlackRock, Inc., die BlackRock-Konzernfunktionen und die vertragschließende Gesellschaft als Verantwortliche. Anträge gehen an die Datenschutzadresse der BlackRock-Gruppe."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.preqin.com/policies/privacy-policy",
+      "evidence": "You may exercise your rights at any time by emailing GroupPrivacy@BlackRock.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.preqin.com/policies/privacy-policy",
+      "evidence": "Preqin sells Identification data; Contact data; and Professional Information data to its customers",
+      "supports": [
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.preqin.com/policies/privacy-policy",
+      "evidence": "Firm name, position/job title, work and education history, business address, business telephone number",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.preqin.com/policies/privacy-policy",
+      "evidence": "From public sources such as company corporate websites or social media (in particular LinkedIn)",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.preqin.com/policies/privacy-policy",
+      "evidence": "From other BlackRock Group entities or third parties such as credit reference agencies and data brokers.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.preqin.com/policies/privacy-policy",
+      "evidence": "To ask that we delete PI that we process in relation to you where we do not have a legal or regulatory obligation",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.preqin.com/policies/privacy-policy",
+      "evidence": "To opt out of all other sales, please email us at GroupPrivacy@BlackRock.com.",
+      "supports": [
+        "email",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.preqin.com/policies/privacy-policy",
+      "evidence": "you may designate an authorized agent to submit a request on your behalf",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.preqin.com/policies/privacy-policy",
+      "evidence": "We may need to request specific information from you to help us confirm your identity",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.preqin.com/policies/privacy-policy",
+      "evidence": "BlackRock, Inc., BlackRock Group functions and the entity you contract with are the controllers of your PI.",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.preqin.com/policies/privacy-policy",
+      "evidence": "submitting a request through our Contact Us page.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

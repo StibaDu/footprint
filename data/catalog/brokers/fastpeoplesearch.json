@@ -1,0 +1,130 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "fastpeoplesearch",
+  "name": "FastPeopleSearch",
+  "legalName": "Mississippi Tornado Alley LLC",
+  "website": "https://www.fastpeoplesearch.com",
+  "categories": [
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "US"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Mississippi Tornado Alley LLC is a registered data broker that runs FastPeopleSearch and further people search sites such as USPhoneBook, SearchPeopleFree, PeopleSearchNow, CyberBackgroundChecks, SmartBackgroundChecks and Advanced Background Checks. The sites compile publicly available personal information and make it publicly accessible.",
+    "de": "Mississippi Tornado Alley LLC ist ein registrierter Datenhändler, der FastPeopleSearch und weitere Personensuchseiten wie USPhoneBook, SearchPeopleFree, PeopleSearchNow, CyberBackgroundChecks, SmartBackgroundChecks und Advanced Background Checks betreibt. Die Seiten stellen öffentlich verfügbare personenbezogene Daten zusammen und machen sie öffentlich abrufbar."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "email",
+    "relatives"
+  ],
+  "removal": {
+    "email": "privacy@mtalley.zendesk.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.fastpeoplesearch.com/removal",
+    "postal": "Mississippi Tornado Alley LLC, 1915 21st St., Sacramento, CA 95811, USA",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "email-confirmation",
+    "suppressionList": null,
+    "notes": {
+      "en": "The operator registered privacy@mtalley.zendesk.com in the California data broker registry for all of its sites, so one request can name every site. The removal form on FastPeopleSearch asks for an email address, a search for the own listing and a confirmation that the person is the subject of the record, followed by a confirmation email. According to DuckDuckGo's guide, a removal there also reaches related sites such as SmartBackgroundChecks, and information may reappear later.",
+      "de": "Der Betreiber hat im kalifornischen Datenhändlerregister privacy@mtalley.zendesk.com für alle seine Seiten eingetragen, eine Anfrage kann daher alle Seiten nennen. Das Entfernungsformular von FastPeopleSearch fragt nach einer E-Mail-Adresse, einer Suche nach dem eigenen Eintrag und der Bestätigung, dass man die betroffene Person ist, danach folgt eine Bestätigungs-E-Mail. Laut der Anleitung von DuckDuckGo wirkt eine Entfernung dort auch auf verbundene Seiten wie SmartBackgroundChecks, und Daten können später wieder erscheinen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry2025.csv",
+      "evidence": "Data broker name: Mississippi Tornado Alley LLC ... https://www.fastpeoplesearch.com ... https://www.usphonebook.com ... https://www.searchpeoplefree.com ... privacy@mtalley.zendesk.com",
+      "supports": [
+        "exists",
+        "email",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry2025.csv",
+      "evidence": "https://www.advancedbackgroundchecks.com ... https://www.peoplesearchnow.com ... https://www.smartbackgroundchecks.com ... https://www.cyberbackgroundchecks.com",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry2025.csv",
+      "evidence": "1915 21st St. ... Sacramento ... CA ... 95811 ... https://www.fastpeoplesearch.com/privacy",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://safe.duckduckgo.com/duckduckgo-help-pages/fastpeoplesearch-removal",
+      "evidence": "FastPeopleSearch is a data broker, compiling publicly available personal information and making it publicly accessible.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://safe.duckduckgo.com/duckduckgo-help-pages/fastpeoplesearch-removal",
+      "evidence": "Names, addresses, phone numbers, email addresses, relatives, associates, and more",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://safe.duckduckgo.com/duckduckgo-help-pages/fastpeoplesearch-removal",
+      "evidence": "https://www.fastpeoplesearch.com/removal ... I agree that I am the subject of the record I am requesting to be removed",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://safe.duckduckgo.com/duckduckgo-help-pages/fastpeoplesearch-removal",
+      "evidence": "Opt out request for FastPeopleSearch.com.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://safe.duckduckgo.com/duckduckgo-help-pages/fastpeoplesearch-removal",
+      "evidence": "will simultaneously remove it from other sites such as PeopleFinders, SmartBackgroundChecks",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,97 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "cribis-it",
+  "name": "CRIBIS",
+  "legalName": "CRIBIS S.r.l.",
+  "website": "https://www.cribis.com/it/",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "IT"
+  ],
+  "headquarters": "IT",
+  "summary": {
+    "en": "CRIBIS, a CRIF company, compiles business information reports for clients, covering sole traders, small and family businesses, professionals and relevant company officers, from public registers, publicly accessible sources and private sources on payment habits.",
+    "de": "CRIBIS, ein Unternehmen der CRIF-Gruppe, erstellt Wirtschaftsauskünfte für Kunden über Einzelunternehmen, kleine und Familienbetriebe, Freiberufler und relevante Unternehmensvertreter aus öffentlichen Registern, allgemein zugänglichen Quellen und privaten Quellen zum Zahlungsverhalten."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles",
+    "creditData"
+  ],
+  "removal": {
+    "email": "direzionegenerale@cribis.com",
+    "emailLanguages": [
+      "it"
+    ],
+    "formUrl": "https://www.informativaprivacyancic.org",
+    "postal": "CRIBIS S.r.l., Via dei Valtorta 48, Milano (MI), Italy",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The notice points first to the ANCIC portal to check whether data exists and accepts the same request by email to direzionegenerale@cribis.com. Erasure applies under art. 17 GDPR; an objection to business information processing succeeds only if the person shows that their interests prevail over the legitimate interest. The data protection officer is reachable at dirprivacy@cribis.com, PEC cribis@pec.crif.com.",
+      "de": "Die Information verweist zuerst auf das ANCIC-Portal, um zu prüfen, ob Daten vorhanden sind, und nimmt denselben Antrag per E-Mail an direzionegenerale@cribis.com entgegen. Eine Löschung richtet sich nach Art. 17 DSGVO; ein Widerspruch gegen die Verarbeitung von Wirtschaftsinformationen hat nur Erfolg, wenn die Person überwiegende eigene Interessen darlegt. Der Datenschutzbeauftragte ist unter dirprivacy@cribis.com erreichbar, PEC cribis@pec.crif.com."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.cribis.com/it/informativa-privacy/",
+      "evidence": "l'interessato potrà inoltrare analoga richiesta scrivendo all'indirizzo e-mail direzionegenerale@cribis.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cribis.com/it/informativa-privacy/",
+      "evidence": "e-mail: dirprivacy@cribis.com - PEC: cribis@pec.crif.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cribis.com/it/informativa-privacy/",
+      "evidence": "Tramite il portale www.informativaprivacyancic.org e l'apposita sezione a ciò dedicata",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cribis.com/it/informativa-privacy/",
+      "evidence": "(quali ad es. imprese individuali o familiari, piccoli imprenditori, professionisti, esponenti aziendali rilevanti, ecc.)",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cribis.com/it/informativa-privacy/",
+      "evidence": "CRIBIS SRL, con sede in Milano (MI), Via dei Valtorta, 48.",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

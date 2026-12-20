@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "informa-pt",
+  "name": "Informa D&B",
+  "legalName": "Informa D&B (Serviços de Gestão de Empresas) Sociedade Unipessoal, Lda.",
+  "website": "https://www.informadb.pt",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "PT"
+  ],
+  "headquarters": "PT",
+  "summary": {
+    "en": "Informa D&B runs a Portuguese business information database that includes officers, partners and shareholders of companies, executives and sole traders, with names, tax numbers, titles, roles and professional contact details taken from official public databases, the press, company websites and other sources.",
+    "de": "Informa D&B betreibt eine portugiesische Wirtschaftsdatenbank, die Organmitglieder, Gesellschafter und Aktionäre von Unternehmen, Führungskräfte und Einzelunternehmer enthält, mit Namen, Steuernummern, Titeln, Funktionen und beruflichen Kontaktdaten aus amtlichen öffentlichen Datenbanken, der Presse, Unternehmenswebsites und weiteren Quellen."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "companyRoles",
+    "workEmail",
+    "phone"
+  ],
+  "removal": {
+    "email": "protecaodedados@informadb.pt",
+    "emailLanguages": [
+      "pt"
+    ],
+    "formUrl": null,
+    "postal": null,
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Rights requests (access, rectification, erasure, objection, portability, restriction) go by email to the data protection officer at protecaodedados@informadb.pt. The notice for people linked to companies asks requesters to attach their civil identification number or an equivalent document proving identity; the separate notice for sole traders names the same address and asks only for an email.",
+      "de": "Betroffenenanträge (Auskunft, Berichtigung, Löschung, Widerspruch, Datenübertragbarkeit, Einschränkung) gehen per E-Mail an den Datenschutzbeauftragten unter protecaodedados@informadb.pt. Der Hinweis für Personen mit Unternehmensbezug bittet darum, die Bürgerausweisnummer oder ein gleichwertiges Dokument zum Identitätsnachweis beizufügen; der eigene Hinweis für Einzelunternehmer nennt dieselbe Adresse und verlangt nur eine E-Mail."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.informadb.pt/pt/quem-somos/governance/privacidade/informacao-aos-titulares-de-dados-pessoais-que-constam-na-base-de-dados-informa-db/",
+      "evidence": "enviando um email para o Encarregado da Proteção de Dados da Informa D&B: ... anexando o seu número de identificação civil ou um documento equivalente que comprove a sua identidade",
+      "supports": [
+        "exists",
+        "email",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.informadb.pt/pt/quem-somos/governance/privacidade/informacao-aos-titulares-de-dados-pessoais-que-constam-na-base-de-dados-informa-db/",
+      "evidence": "Titulares dos órgãos sociais, sócios ou acionistas ... Nome, NIF, título, cargo e função desempenhados ... Consulta em base de dados públicas ou em publicações similares divulgadas por entidades oficiais.",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.informadb.pt/pt/quem-somos/governance/privacidade/informacao-aos-empresarios-em-nome-individual/",
+      "evidence": "A Informa D&B trata dados pessoais de Empresários em Nome Individual (ENI) ... Para isso, devem enviar um email para protecaodedados@informadb.pt.",
+      "supports": [
+        "email",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

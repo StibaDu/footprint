@@ -1,0 +1,130 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "voila-norbert",
+  "name": "Voila Norbert",
+  "legalName": "VoilaNorbert, LLC",
+  "website": "https://www.voilanorbert.com",
+  "categories": [
+    "b2b-contacts",
+    "data-enrichment"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Voila Norbert is an email finder that holds names, business email addresses and employment data on professionals, collected from publicly available information, its own research, customer submissions and third party data vendors.",
+    "de": "Voila Norbert ist ein E-Mail-Finder, der Namen, geschäftliche E-Mail-Adressen und Beschäftigungsdaten von Berufstätigen aus öffentlich verfügbaren Informationen, eigener Recherche, Kundeneingaben und von Drittanbietern vorhält."
+  },
+  "dataCategories": [
+    "name",
+    "workEmail",
+    "jobTitle",
+    "employer"
+  ],
+  "removal": {
+    "email": "support@voilanorbert.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "VoilaNorbert, LLC, 1920 E. Riverside Drive, Suite A120-116, Austin, TX 78741, USA",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy names support@voilanorbert.com for access, deletion and opt-out requests. An authorized agent must show the authorization to act for the person.",
+      "de": "Die Datenschutzerklärung nennt support@voilanorbert.com für Auskunfts-, Lösch- und Widerspruchsanträge. Bevollmächtigte müssen ihre Vollmacht nachweisen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.voilanorbert.com/privacy-policy",
+      "evidence": "such as the right to access or delete your personal information, or opt-out of the sale of personal information",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.voilanorbert.com/privacy-policy",
+      "evidence": "1920 E. Riverside Drive, Suite A120-116, Austin, TX 78741",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.voilanorbert.com/privacy-policy/california",
+      "evidence": "please email support@voilanorbert.com, or standard mail to the address found below.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.voilanorbert.com/privacy-policy/california",
+      "evidence": "by submitting a request to remove the consumer's profile or delete the consumer's data",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.voilanorbert.com/privacy-policy/california",
+      "evidence": "In order to submit a request, a consumer or an authorized agent will be required to demonstrate",
+      "supports": [
+        "agents",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.voilanorbert.com/privacy-policy/california",
+      "evidence": "Third-party data vendors.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.voilanorbert.com/privacy-policy/california",
+      "evidence": "Business email",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.voilanorbert.com/privacy-policy",
+      "evidence": "first and last name, email address, phone number, occupation, and employment information",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

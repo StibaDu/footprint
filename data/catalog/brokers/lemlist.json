@@ -1,0 +1,119 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "lemlist",
+  "name": "lemlist",
+  "legalName": "lempire SAS",
+  "website": "https://www.lemlist.com",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "US-CA"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "lemlist is a sales outreach platform whose publisher lempire SAS compiles and maintains a People Database of professional and company profiles with names, job titles, employers, business email addresses and business phone numbers that customers can search, enrich and export.",
+    "de": "lemlist ist eine Plattform für Vertriebsansprache, deren Betreiber lempire SAS eine People Database mit Berufs- und Firmenprofilen führt, mit Namen, Funktionen, Arbeitgebern, geschäftlichen E-Mail-Adressen und Telefonnummern, die Kunden durchsuchen, anreichern und exportieren können."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "employer",
+    "location",
+    "socialProfiles",
+    "workEmail",
+    "phone"
+  ],
+  "removal": {
+    "email": "privacy@lempire.co",
+    "emailLanguages": [
+      "en",
+      "fr",
+      "de",
+      "es"
+    ],
+    "formUrl": "https://app.lemlist.com/api/unsubscriptions/v1/self-service",
+    "postal": "lempire SAS, 128 rue La Boétie, 75008 Paris, France",
+    "identifiers": [
+      "profileUrl"
+    ],
+    "optionalIdentifiers": [
+      "name",
+      "workEmail"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "A person can object to inclusion in the People Database without giving reasons, through the opt-out page with the LinkedIn profile URL or by email to privacy@lempire.co. lemlist then deletes the profile, keeps the identifier in a suppression list and notifies customers who received the data in recent months. Unsubscribing from emails sent by lemlist customers is a separate global suppression and does not remove the People Database entry. With reasonable doubts lemlist may ask for a copy of an ID; agents are mentioned only in the California section.",
+      "de": "Eine Person kann der Aufnahme in die People Database ohne Begründung widersprechen, über die Opt-out-Seite mit der LinkedIn-Profiladresse oder per E-Mail an privacy@lempire.co. lemlist löscht dann das Profil, behält die Kennung in einer Sperrliste und informiert Kunden, die die Daten in den letzten Monaten erhalten haben. Die Abmeldung von E-Mails der lemlist-Kunden ist eine separate globale Sperre und entfernt den Eintrag in der People Database nicht. Bei begründeten Zweifeln kann lemlist eine Ausweiskopie verlangen; Vertreter werden nur im kalifornischen Abschnitt erwähnt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.lemlist.com/legal/privacy-policy",
+      "evidence": "If you have any questions, please contact our Data Protection Officer: privacy@lempire.co.",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lemlist.com/legal/privacy-policy",
+      "evidence": "you may object at any time, without having to give reasons, to the inclusion of your data in the People Database, ... by entering your LinkedIn profile URL on our opt-out page",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lemlist.com/legal/privacy-policy",
+      "evidence": "We will then delete your profile, add your identifier to our suppression list,",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lemlist.com/legal/privacy-policy",
+      "evidence": "lempire SAS compiles and maintains a database of professional and company profiles ... first name, last name, job title, seniority, department, ... business email address, business phone number, and their validity status.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lemlist.com/legal/privacy-policy",
+      "evidence": "We may require that your request be accompanied by a photocopy of proof of identity",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lemlist.com/legal/privacy-policy",
+      "evidence": "having its registered office at 128 rue La Boétie, 75008 Paris, France ... You may also designate an authorized agent.",
+      "supports": [
+        "postal",
+        "agents",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

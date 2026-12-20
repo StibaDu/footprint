@@ -1,0 +1,123 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "lead-forensics",
+  "name": "Lead Forensics",
+  "legalName": null,
+  "website": "https://www.leadforensics.com",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "GB",
+    "EU"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Lead Forensics identifies B2B website visitors and collects, processes and stores data about businesses and decision makers. The personal data it lists includes names, email addresses, phone numbers and LinkedIn profiles, partly purchased from third party data suppliers.",
+    "de": "Lead Forensics identifiziert B2B-Websitebesucher und erhebt, verarbeitet und speichert Daten über Unternehmen und Entscheider. Zu den genannten personenbezogenen Daten gehören Namen, E-Mail-Adressen, Telefonnummern und LinkedIn-Profile, teils von Drittanbietern für Daten gekauft."
+  },
+  "dataCategories": [
+    "name",
+    "workEmail",
+    "phone",
+    "socialProfiles",
+    "jobTitle",
+    "employer"
+  ],
+  "removal": {
+    "email": "data-compliance@leadforensics.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Data Compliance, Lead Forensics, Building 3000, Lakeside, North Harbour, Portsmouth, PO6 3EN, United Kingdom",
+    "identifiers": [
+      "name",
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "phone",
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "After an erasure request Lead Forensics keeps a minimal amount of data in its suppression files so the person is not contacted again. It may ask for proof of identification before disclosing data in reply to an access request.",
+      "de": "Nach einem Löschantrag behält Lead Forensics eine minimale Datenmenge in seinen Sperrdateien, damit die Person nicht erneut kontaktiert wird. Vor der Herausgabe von Daten bei einem Auskunftsantrag kann ein Identitätsnachweis verlangt werden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.leadforensics.com/privacy-policy/",
+      "evidence": "For questions relating to this policy, please get in touch with: [email protected]",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.leadforensics.com/privacy-policy/",
+      "evidence": "Lead Forensics collects, processes and stores data relating to businesses and decision-makers.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.leadforensics.com/privacy-policy/",
+      "evidence": "The personal data we collect is limited to: First name, Last name, Email address, Social profiles (limited to LinkedIn), Phone number, The business IP address",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.leadforensics.com/privacy-policy/",
+      "evidence": "If you make an erasure request, a minimal amount of your personal data will be kept in our suppression files.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.leadforensics.com/privacy-policy/",
+      "evidence": "Additional proof of identification may be requested to verify your identity before disclosing personal data.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.leadforensics.com/privacy-policy/",
+      "evidence": "Data Compliance, Lead Forensics, Building 3000, Lakeside, North Harbour, Portsmouth, PO6 3EN.",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.leadforensics.com/compliance/do-not-sell-my-data/",
+      "evidence": "Please contact [data-compliance@leadforensics.com], and they will be happy to assist you with your request.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

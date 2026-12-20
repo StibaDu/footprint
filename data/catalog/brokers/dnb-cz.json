@@ -1,0 +1,126 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "dnb-cz",
+  "name": "Dun & Bradstreet Czech Republic",
+  "legalName": "Dun & Bradstreet Czech Republic, a.s.",
+  "website": "https://www.dnb.com/cs-cz/",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "CZ"
+  ],
+  "headquarters": "CZ",
+  "summary": {
+    "en": "Dun & Bradstreet Czech Republic runs a database of business entities and of persons directly connected to them, compiled mainly from publicly available sources. It uses the data in products such as MagnusWeb, among other things for credit risk management.",
+    "de": "Dun & Bradstreet Czech Republic betreibt eine Datenbank über Unternehmen und mit ihnen direkt verbundene Personen, überwiegend aus öffentlich zugänglichen Quellen. Die Daten fließen in Produkte wie MagnusWeb, unter anderem für das Kreditrisikomanagement."
+  },
+  "dataCategories": [
+    "companyRoles"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "cs"
+    ],
+    "formUrl": "https://www.dnb.com/cs-cz/proc-dnb/privacy/form.html",
+    "postal": "Dun & Bradstreet Czech Republic, a.s., Siemensova 2717/4, 155 00 Praha 5, Czech Republic",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "email"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy pages hide the general and data protection officer e-mail addresses behind an obfuscation script, so the confirmed routes are the online request form and the correspondence address. D&B says it must sufficiently verify the requester's identity.",
+      "de": "Die Datenschutzseiten verbergen die allgemeine Adresse und die des Datenschutzbeauftragten hinter einem Verschleierungsskript, bestätigt sind daher das Online-Antragsformular und die Korrespondenzadresse. D&B muss nach eigenen Angaben die Identität des Antragstellers ausreichend prüfen."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.dnb.com/cs-cz/proc-dnb/privacy/database.html",
+      "evidence": "Shromažďujeme a zpracováváme primárně údaje z veřejně dostupných zdrojů.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/cs-cz/proc-dnb/privacy/database.html",
+      "evidence": "subjekty v přímém vztahu k podnikatelským subjektům",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/cs-cz/proc-dnb/privacy/database.html",
+      "evidence": "pro účely řízení úvěrového rizika",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/cs-cz/proc-dnb/privacy/database.html",
+      "evidence": "MagnusWeb",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/cs-cz/proc-dnb/privacy/co-muzete-udelat-vy.html",
+      "evidence": "Korespondenční adresa: Dun & Bradstreet Czech Republic, a.s., Siemensova 2717/4, 155 00 Praha 5",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/cs-cz/proc-dnb/privacy/co-muzete-udelat-vy.html",
+      "evidence": "Máte právo se domáhat úplného odstranění vašich údajů z naší databáze v případech vymezených zákonem.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/cs-cz/proc-dnb/privacy/form.html",
+      "evidence": "Formulář žádosti o uplatnění práv subjektu údajů",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/cs-cz/proc-dnb/privacy/form.html",
+      "evidence": "je povinna dostatečně ověřit totožnost žadatele",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

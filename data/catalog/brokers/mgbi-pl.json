@@ -1,0 +1,136 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "mgbi-pl",
+  "name": "MGBI",
+  "legalName": "MGBI sp. z o.o.",
+  "website": "https://www.mgbi.pl",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "PL"
+  ],
+  "headquarters": "PL",
+  "summary": {
+    "en": "MGBI is a Polish analytics company that supplies information for marketing, sales and debt collection teams and helps assess the risk of doing business with a partner. It processes data on the business and professional activity of natural persons and on court proceedings against them, such as bankruptcies, from REGON, CEIDG, KRS and the court gazette, which it also republishes on imsig.pl.",
+    "de": "MGBI ist ein polnisches Analyseunternehmen, das Informationen für Marketing-, Vertriebs- und Inkassoabteilungen liefert und bei der Risikobewertung von Geschäftspartnern hilft. Es verarbeitet Daten zur geschäftlichen und beruflichen Tätigkeit natürlicher Personen und zu Gerichtsverfahren gegen sie, etwa Insolvenzen, aus REGON, CEIDG, KRS und dem Gerichtsanzeiger, den es auch auf imsig.pl veröffentlicht."
+  },
+  "dataCategories": [
+    "companyRoles",
+    "creditData"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "pl"
+    ],
+    "formUrl": null,
+    "postal": "MGBI sp. z o.o., ul. Marszałkowska 58/15, 00-545 Warszawa, Poland",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "MGBI names only two channels for rights requests: a letter to its registered office or its contact form. No e-mail address is published for data protection.",
+      "de": "MGBI nennt nur zwei Wege für Betroffenenanträge: einen Brief an den Firmensitz oder das Kontaktformular. Eine E-Mail-Adresse für den Datenschutz ist nicht veröffentlicht."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.mgbi.pl/",
+      "evidence": "Dostarczamy informacje ułatwiające pracę działom marketingu, sprzedaży i windykacji.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mgbi.pl/",
+      "evidence": "Jesteśmy firmą analityczną, która pomaga w ocenie ryzyka współpracy",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mgbi.pl/ochrona-danych-osobowych/",
+      "evidence": "dotyczą działalności gospodarczej i zawodowej prowadzonej przez osoby fizyczne",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mgbi.pl/ochrona-danych-osobowych/",
+      "evidence": "prowadzonych wobec nich postępowań sądowych (np. upadłościowych, restrukturyzacyjnych)",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mgbi.pl/ochrona-danych-osobowych/",
+      "evidence": "Centralna Ewidencja i Informacja o Działalności Gospodarczej (CEIDG)",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mgbi.pl/ochrona-danych-osobowych/",
+      "evidence": "wysyłając list pocztowy na podany w pkt 1 adres siedziby Administratora",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.imsig.pl/inne/ochrona-danych-osobowych",
+      "evidence": "MGBI sp. z o.o. ul. Marszałkowska 58/15 00-545 Warszawa",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.imsig.pl/inne/ochrona-danych-osobowych",
+      "evidence": "wysyłając list pocztowy na podany w pkt 1 adres siedziby Administratora lub za pośrednictwem formularza kontaktowego",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.imsig.pl/",
+      "evidence": "© 2026 MGBI sp. z o.o.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

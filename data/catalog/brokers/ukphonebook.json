@@ -1,0 +1,128 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "ukphonebook",
+  "name": "UKPhoneBook",
+  "legalName": "Simunix Ltd",
+  "website": "https://www.ukphonebook.com",
+  "categories": [
+    "phone-directory",
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "ukphonebook.com, run by Simunix Ltd in York, is a UK telephone directory and people finder that publishes names, addresses and phone numbers of residents and businesses taken from publicly available databases.",
+    "de": "ukphonebook.com, betrieben von Simunix Ltd in York, ist ein britisches Telefonverzeichnis und eine Personensuche, die Namen, Adressen und Telefonnummern von Privatpersonen und Unternehmen aus öffentlich zugänglichen Datenbanken veröffentlicht."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.ukphonebook.com/remove-me",
+    "postal": "Data Protection Officer, Simunix Ltd, Middleham House 2-3, St. Marys Court, York, YO24 1AH, United Kingdom",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "accepted",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Removal runs through the online form, one form per individual at an address. Privacy and removal services may use the form for their clients, but automated tools and AI agents are blocked, so the form has to be filled in manually. Online forms take up to two working days, posted forms longer. Removal only covers ukphonebook.com; upstream sources such as BT, the electoral register, Companies House, Sagacity Solutions or Creditsafe have their own procedures. Requests to exercise legal rights go to the Data Protection Officer, whose email is masked in the readable copies; the postal address is in York.",
+      "de": "Die Entfernung läuft über das Onlineformular, ein Formular pro Person an einer Adresse. Datenschutz- und Löschdienste dürfen das Formular für ihre Kunden nutzen, automatisierte Werkzeuge und KI-Agenten werden jedoch blockiert, daher muss das Formular von Hand ausgefüllt werden. Onlineformulare werden innerhalb von zwei Werktagen bearbeitet, per Post gesandte länger. Die Entfernung gilt nur für ukphonebook.com; vorgelagerte Quellen wie BT, das Wählerverzeichnis, Companies House, Sagacity Solutions oder Creditsafe haben eigene Verfahren. Anträge zur Ausübung der Rechte gehen an den Datenschutzbeauftragten, dessen E-Mail-Adresse in den lesbaren Fassungen maskiert ist; die Postanschrift liegt in York."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.ukphonebook.com/privacy",
+      "evidence": "Simunix is the controller and responsible for your personal data",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.ukphonebook.com/privacy",
+      "evidence": "if you have any questions about this privacy notice, including any requests to exercise your legal rights, please contact the Data Protection Officer using the details set out below.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.ukphonebook.com/privacy",
+      "evidence": "Middleham House 2-3, St. Marys Court, York, YO24 1AH",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.ukphonebook.com/privacy",
+      "evidence": "Privacy and removal services may use this form on behalf of their clients.",
+      "supports": [
+        "agents",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.ukphonebook.com/help",
+      "evidence": "to have information about you removed, you should complete the Record Removal Request Form ... this will only remove your information from our sites.",
+      "supports": [
+        "formUrl",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.ukphonebook.com/help",
+      "evidence": "automated tools and AI agents are blocked, so the form must be completed manually",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.ukphonebook.com/assets/downloads/ukphonebookoptout.pdf",
+      "evidence": "Details to be removed: Surname House name/number Postcode Forename",
+      "supports": [
+        "identifiers",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.ukphonebook.com/",
+      "evidence": "UK Telephone Directory, Person Search & Company Information",
+      "supports": [
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

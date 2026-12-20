@@ -1,0 +1,137 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "webrivage-fr",
+  "name": "WebRivage",
+  "legalName": "WebRivage SAS",
+  "website": "https://webrivage.com",
+  "categories": [
+    "marketing-lists"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "WebRivage is a French digital acquisition company that collects consumer leads through contests, runs opt-in databases for email, SMS and affiliate campaigns, and transfers data to third party companies for advertising.",
+    "de": "WebRivage ist ein französisches Unternehmen für digitale Kundengewinnung, das über Gewinnspiele Verbraucherkontakte sammelt, Opt-in Datenbanken für E-Mail, SMS und Affiliate Kampagnen betreibt und Daten zu Werbezwecken an Drittunternehmen übermittelt."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "email"
+  ],
+  "removal": {
+    "email": "dpo@webrivage.com",
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": "https://webrivage.com/protection-des-donnees/",
+    "postal": "DPO Consulting Sud-Est, 2 rue David Girin, 69002 Lyon, France",
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "name",
+      "phone",
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests to the DPO must include a copy of a signed identity document such as an ID card or passport.",
+      "de": "Anträge an den Datenschutzbeauftragten müssen eine Kopie eines unterschriebenen Ausweisdokuments wie Personalausweis oder Reisepass enthalten."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://webrivage.com/policy",
+      "evidence": "Par courrier électronique à l’adresse suivante : dpo@webrivage.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://webrivage.com/policy",
+      "evidence": "vous pouvez contacter notre Délégué à la protection des données (DPO) en accompagnant votre demande d’une copie d’un titre d’identité comportant votre signature (carte d’identité, passeport) :",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://webrivage.com/policy",
+      "evidence": "Transmission des données à des entreprises tierces dans le but de réaliser des actions publicitaires",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://webrivage.com/policy",
+      "evidence": "dont le responsable du traitement est la société WebRivage, SAS au capital de 123 520 euros,",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://webrivage.com/policy",
+      "evidence": "Identité : civilité, nom, prénom, adresse, numéro de téléphone, adresse électronique",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://webrivage.com/policy",
+      "evidence": "DPO Consulting Sud-Est",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://webrivage.com/policy",
+      "evidence": "le formulaire de contact",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://webrivage.com/",
+      "evidence": "Expert français de l'acquisition digitale depuis 2009",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://webrivage.com/",
+      "evidence": "30 000 leads collectés chaque mois",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

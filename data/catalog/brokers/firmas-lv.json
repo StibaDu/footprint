@@ -1,0 +1,109 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "firmas-lv",
+  "name": "Firmas.lv",
+  "legalName": "SIA Firmas.lv",
+  "website": "https://www.firmas.lv",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "LV"
+  ],
+  "headquarters": "LV",
+  "summary": {
+    "en": "Firmas.lv re-uses data from the Latvian Enterprise Register, the Commercial Register and the Insolvency Register and offers company information including officials, shareholders, beneficial owners and historical records. Data on natural persons from the registers is shown only to registered users.",
+    "de": "Firmas.lv nutzt Daten des lettischen Unternehmensregisters, des Handelsregisters und des Insolvenzregisters weiter und bietet Unternehmensinformationen einschließlich Amtsträgern, Gesellschaftern, wirtschaftlich Berechtigten und historischen Einträgen. Daten über natürliche Personen aus den Registern sehen nur registrierte Nutzer."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "serviss@firmas.lv",
+    "emailLanguages": [
+      "lv",
+      "en",
+      "ru"
+    ],
+    "formUrl": null,
+    "postal": "SIA Firmas.lv, Pērses iela 9/11, Rīga, LV-1011, Latvia",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests by email to serviss@firmas.lv must be signed with a secure electronic signature; a written request must be signed by hand and submitted with an identity document. The reply goes to the postal or email address given in the request. Rights apply only insofar as processing does not follow from legal obligations, and register data must be shown unaltered, so correction of register data is excluded.",
+      "de": "Anträge per E-Mail an serviss@firmas.lv müssen mit einer sicheren elektronischen Signatur unterschrieben sein; ein schriftlicher Antrag muss eigenhändig unterschrieben und mit einem Ausweisdokument eingereicht werden. Die Antwort geht an die im Antrag genannte Post- oder E-Mail-Adresse. Die Rechte gelten nur, soweit die Verarbeitung nicht aus gesetzlichen Pflichten folgt, und Registerdaten müssen unverändert gezeigt werden, eine Berichtigung von Registerdaten ist daher ausgeschlossen."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.firmas.lv/lv/gdpr",
+      "evidence": "elektroniskā pasta veidā, parakstot iesniegumu ar drošu elektronisko parakstu",
+      "supports": [
+        "email",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.firmas.lv/lv/gdpr",
+      "evidence": "rakstveida formā pašrocīgi parakstītu iesniegumu, iesniedzot to Pārzinim un uzrādot personu apliecinošu dokumentu",
+      "supports": [
+        "identityCheck",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.firmas.lv/lv/gdpr",
+      "evidence": "e-pasts: serviss@firmas.lv",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.firmas.lv/lv/gdpr",
+      "evidence": "juridiskā adrese: Pērses iela 9/11, Rīga, LV-1011",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.firmas.lv/lv/gdpr",
+      "evidence": "amatpersonām, dalībniekiem, patiesā labuma guvējiem, vēsturiskajiem datiem",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.firmas.lv/lv/gdpr",
+      "evidence": "Dati par no Reģistriem saņemtajām fiziskajām personām pieejami tikai reģistrētiem sistēmas lietotājiem.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

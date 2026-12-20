@@ -1,0 +1,201 @@
+{% extends "base.html" %}
+{% block title %}Decision inbox{% endblock %}
+{% block heading %}Your decision inbox{% endblock %}
+{% block subheading %}<p class="subheading">Nothing is removed automatically. For every finding, choose whether to keep it online, request removal, or say it is not you. Kept items are remembered and never queued for removal.</p>{% endblock %}
+{% block actions %}
+<a class="btn" href="/discover">Add URL or scan</a>
+<a class="btn btn-primary" href="/catalog">Find brokers</a>
+{% endblock %}
+
+{% block content %}
+{% set auto_active = profile.auto_send_removal and has_mailbox %}
+{% set qs = ('&q=' ~ filters.q|urlencode) if filters.q else '' %}
+{% set ts = ('&type=' ~ filters.type) if filters.type else '' %}
+<div class="tabs" aria-label="Filter by status">
+  <a class="tab {% if filters.status == 'open' %}active{% endif %}" href="/inbox?status=open{{ ts }}{{ qs }}">Open <span class="count">{{ counts.get('new', 0) + counts.get('remove', 0) }}</span></a>
+  <a class="tab {% if filters.status == 'new' %}active{% endif %}" href="/inbox?status=new{{ ts }}{{ qs }}">Needs decision <span class="count">{{ counts.get('new', 0) }}</span></a>
+  <a class="tab {% if filters.status == 'keep' %}active{% endif %}" href="/inbox?status=keep{{ ts }}{{ qs }}">Kept online <span class="count">{{ counts.get('keep', 0) }}</span></a>
+  <a class="tab {% if filters.status == 'requested' %}active{% endif %}" href="/inbox?status=requested{{ ts }}{{ qs }}">Request active <span class="count">{{ counts.get('requested', 0) }}</span></a>
+  <a class="tab {% if filters.status == 'removed' %}active{% endif %}" href="/inbox?status=removed{{ ts }}{{ qs }}">Removed <span class="count">{{ counts.get('removed', 0) }}</span></a>
+  <a class="tab {% if filters.status == 'not_mine' %}active{% endif %}" href="/inbox?status=not_mine{{ ts }}{{ qs }}">Not mine <span class="count">{{ counts.get('not_mine', 0) }}</span></a>
+  <a class="tab {% if filters.status == 'all' %}active{% endif %}" href="/inbox?status=all{{ ts }}{{ qs }}">All <span class="count">{{ total }}</span></a>
+</div>
+
+<div class="card card-pad card-soft mb-16">
+  <div class="row-between gap-16">
+    <div class="row">
+      <span class="small muted">Source:</span>
+      <a class="tab {% if not filters.type %}active{% endif %}" href="/inbox?status={{ filters.status }}{{ qs }}">All</a>
+      <a class="tab {% if filters.type == 'broker' %}active{% endif %}" href="/inbox?status={{ filters.status }}&type=broker{{ qs }}">Data brokers <span class="count">{{ by_source.get('broker', 0) }}</span></a>
+      <a class="tab {% if filters.type == 'custom' %}active{% endif %}" href="/inbox?status={{ filters.status }}&type=custom{{ qs }}">Websites <span class="count">{{ by_source.get('custom', 0) }}</span></a>
+      <a class="tab {% if filters.type == 'account' %}active{% endif %}" href="/inbox?status={{ filters.status }}&type=account{{ qs }}">Accounts <span class="count">{{ by_source.get('account', 0) }}</span></a>
+      <a class="tab {% if filters.type == 'breach' %}active{% endif %}" href="/inbox?status={{ filters.status }}&type=breach{{ qs }}">Breaches <span class="count">{{ by_source.get('breach', 0) }}</span></a>
+    </div>
+    <form class="inline-form" method="get" action="/inbox">
+      <input type="hidden" name="status" value="{{ filters.status }}">
+      {% if filters.type %}<input type="hidden" name="type" value="{{ filters.type }}">{% endif %}
+      <label class="sr-only" for="inbox-q" style="position:absolute;left:-9999px;">Search inbox</label>
+      <input id="inbox-q" name="q" type="text" value="{{ filters.q }}" placeholder="Search findings…" style="min-width:190px;">
+      <button class="btn btn-sm" type="submit">Search</button>
+    </form>
+  </div>
+</div>
+
+{% if not exposures %}
+<div class="card empty">
+  <h3>{% if total == 0 %}Your inbox is empty{% else %}No findings match this filter{% endif %}</h3>
+  <p>{% if total == 0 %}Start by adding a public URL, scanning your mailbox for the services that hold your email, or queueing brokers from the catalog. New findings will appear here for your decision.{% else %}Try another tab or clear the search.{% endif %}</p>
+  <a class="btn btn-primary" href="/discover">Discover exposures</a>
+  <a class="btn" href="/catalog">Open catalog</a>
+</div>
+{% else %}
+<div class="exposure-list">
+  {% for e in exposures %}
+  {% set d = e.details or {} %}
+  {% set linked = linked_requests.get(e.id) %}
+  <article class="card exposure">
+    <div class="exposure-top">
+      <div class="grow">
+        <div class="row" style="gap:7px; margin-bottom:5px;">
+          <span class="pill {% if e.source_type == 'broker' %}pill-violet{% elif e.source_type == 'custom' %}pill-blue{% elif e.source_type == 'account' %}pill-green{% else %}pill-red{% endif %}">{{ e.source_type|source_label }}</span>
+          {% if e.status == 'new' %}<span class="pill pill-amber">Needs decision</span>
+          {% elif e.status == 'keep' %}<span class="pill pill-green">Kept online</span>
+          {% elif e.status == 'remove' %}<span class="pill pill-red">Removal wanted</span>
+          {% elif e.status == 'requested' %}<span class="pill pill-blue">Request active</span>
+          {% elif e.status == 'removed' %}<span class="pill pill-green">Verified removed</span>
+          {% elif e.status == 'not_mine' %}<span class="pill pill-gray">Not mine</span>
+          {% elif e.status == 'snoozed' %}<span class="pill pill-amber">Snoozed</span>{% endif %}
+        </div>
+        <h2 class="exposure-title">{{ e.title }}</h2>
+        <p class="exposure-sub">
+          {{ e.source_name }}
+          {% if e.url %}, <a href="{{ e.url }}" target="_blank" rel="noopener noreferrer nofollow">open page</a>{% endif %}
+          , found {{ e.found_at|fmt_date }}{% if e.last_seen_at != e.found_at %}, last seen {{ e.last_seen_at|fmt_date }}{% endif %}
+        </p>
+      </div>
+      {% if linked %}
+      <a class="btn btn-sm" href="/requests/{{ linked.id }}">Open request #{{ linked.id }}</a>
+      {% endif %}
+    </div>
+
+    <div class="exposure-body">
+      {% if e.source_type == 'account' %}
+        <div class="matched">
+          {% if d.message_count %}<span class="pill pill-gray">{{ d.message_count }} email(s) found</span>{% endif %}
+          {% if d.category %}<span class="pill pill-gray">{{ d.category }}</span>{% endif %}
+          {% if d.first_seen %}<span class="small muted">Mail dated {{ d.first_seen[:10] }} to {{ (d.last_seen or '')[:10] }}</span>{% endif %}
+        </div>
+        <p class="exposure-snippet">An account or service provider that emails this mailbox. Keeping it leaves it alone; deleting drafts a GDPR account-closure and erasure email.</p>
+        {% if d.sample_subjects %}
+        <details class="disclosure">
+          <summary>Sample email subjects</summary>
+          <div class="details-box">
+            <ul class="small muted" style="margin:0; padding-left:18px;">
+              {% for subject in d.sample_subjects %}<li>{{ subject }}</li>{% endfor %}
+            </ul>
+          </div>
+        </details>
+        {% endif %}
+      {% elif e.source_type == 'breach' %}
+        <div class="matched">
+          {% if d.email %}<span class="pill pill-red">Email: {{ d.email }}</span>{% endif %}
+          {% if d.breach_date %}<span class="pill pill-gray">Breach date: {{ d.breach_date }}</span>{% endif %}
+          {% if d.pwn_count %}<span class="pill pill-gray">{{ d.pwn_count }} accounts exposed</span>{% endif %}
+        </div>
+        {% if d.data_classes %}
+        <div class="matched">
+          {% for item in d.data_classes[:10] %}<span class="pill pill-amber">{{ item }}</span>{% endfor %}
+        </div>
+        {% endif %}
+        <p class="exposure-snippet">A breach cannot be “removed” by email. Change the password on that service, enable two-factor authentication, and mark it handled here.</p>
+      {% else %}
+        {% if e.source_type == 'custom' and d.fetch_error %}
+        <div class="callout callout-warn"><div><strong>Page could not be read automatically:</strong> {{ d.fetch_error }}. You can still draft a manual removal email or task and fill in the recipient yourself.</div></div>
+        {% endif %}
+        {% if d.matched %}
+        <div class="matched">
+          <span class="small muted">Matched:</span>
+          {% for m in d.matched %}<span class="pill pill-red">{{ m }}</span>{% endfor %}
+        </div>
+        {% endif %}
+        {% if d.snippet %}<p class="exposure-snippet">“{{ d.snippet[:300] }}{% if d.snippet|length > 300 %}…{% endif %}”</p>{% endif %}
+        {% if e.source_type == 'custom' %}
+          {% if d.contact_email %}
+          <div class="small"><span class="muted">Suggested privacy contact:</span> <a href="mailto:{{ d.contact_email }}">{{ d.contact_email }}</a></div>
+          {% elif not d.fetch_error %}
+          <div class="small muted">No privacy email found automatically. Choosing Remove will create a manual task; you can add a recipient on the request page.</div>
+          {% endif %}
+        {% endif %}
+        {% if e.source_type == 'broker' and d.snippet %}
+        <div class="small muted">Listing link from {{ d.search_url or 'the broker’s public search' }}. Open it and check that it is really you before requesting removal.</div>
+        {% endif %}
+      {% endif %}
+    </div>
+
+    {% if d.matched or d.contact_email or d.sample_subjects or d.search_url %}
+    <details class="disclosure">
+      <summary>Technical details</summary>
+      <div class="details-box">
+        <dl class="kv">
+          <dt>Source</dt><dd>{{ e.source_type|source_label }}, {{ e.source_name }}</dd>
+          {% if e.url %}<dt>URL</dt><dd><a href="{{ e.url }}" target="_blank" rel="noopener noreferrer nofollow">{{ e.url }}</a></dd>{% endif %}
+          {% if d.final_url and d.final_url != e.url %}<dt>Final URL</dt><dd>{{ d.final_url }}</dd>{% endif %}
+          {% if d.contact_page %}<dt>Privacy / contact page</dt><dd><a href="{{ d.contact_page }}" target="_blank" rel="noopener noreferrer nofollow">{{ d.contact_page }}</a></dd>{% endif %}
+          {% if d.contact_candidates %}<dt>Other emails seen</dt><dd>{{ d.contact_candidates|join(', ') }}</dd>{% endif %}
+          {% if d.search_url %}<dt>Search URL</dt><dd>{{ d.search_url }}</dd>{% endif %}
+          {% if d.breach_name %}<dt>Breach</dt><dd>{{ d.breach_name }}</dd>{% endif %}
+        </dl>
+      </div>
+    </details>
+    {% endif %}
+
+    {% if e.status in ('new', 'remove', 'snoozed') %}
+    <div class="decision-row">
+      {% if e.source_type == 'breach' %}
+        <form method="post" action="/exposures/{{ e.id }}/decision">
+          <input type="hidden" name="return_to" value="/inbox?status={{ filters.status }}{% if filters.type %}&type={{ filters.type }}{% endif %}">
+          <input type="hidden" name="action" value="keep">
+          <button class="btn btn-green btn-sm" type="submit">Mark password changed / handled</button>
+        </form>
+        <form method="post" action="/exposures/{{ e.id }}/decision">
+          <input type="hidden" name="return_to" value="/inbox?status={{ filters.status }}{% if filters.type %}&type={{ filters.type }}{% endif %}">
+          <input type="hidden" name="action" value="not_mine">
+          <button class="btn btn-ghost btn-sm" type="submit">Not my email</button>
+        </form>
+      {% else %}
+        <form method="post" action="/exposures/{{ e.id }}/decision">
+          <input type="hidden" name="return_to" value="/inbox?status={{ filters.status }}{% if filters.type %}&type={{ filters.type }}{% endif %}">
+          <input type="hidden" name="action" value="keep">
+          <button class="btn btn-green btn-sm" type="submit">{% if e.source_type == 'account' %}Keep account{% else %}Keep online{% endif %}</button>
+        </form>
+        <form method="post" action="/exposures/{{ e.id }}/decision">
+          <input type="hidden" name="return_to" value="/inbox?status={{ filters.status }}{% if filters.type %}&type={{ filters.type }}{% endif %}">
+          <input type="hidden" name="action" value="remove">
+          <button class="btn btn-danger btn-sm" type="submit">{% if auto_active %}{% if e.source_type == 'account' %}Delete &amp; send{% else %}Remove &amp; send{% endif %}{% else %}{% if e.source_type == 'account' %}Delete account{% else %}Draft removal request{% endif %}{% endif %}</button>
+        </form>
+        <form method="post" action="/exposures/{{ e.id }}/decision">
+          <input type="hidden" name="return_to" value="/inbox?status={{ filters.status }}{% if filters.type %}&type={{ filters.type }}{% endif %}">
+          <input type="hidden" name="action" value="not_mine">
+          <button class="btn btn-ghost btn-sm" type="submit">Not mine</button>
+        </form>
+        {% if e.status != 'snoozed' %}
+        <form method="post" action="/exposures/{{ e.id }}/decision">
+          <input type="hidden" name="return_to" value="/inbox?status={{ filters.status }}{% if filters.type %}&type={{ filters.type }}{% endif %}">
+          <input type="hidden" name="action" value="snooze">
+          <button class="btn btn-ghost btn-sm" type="submit">Snooze 30 days</button>
+        </form>
+        {% endif %}
+        <span class="hint">{% if auto_active %}Auto-send is on: email-ready removals send when you click. Manual tasks still become drafts.{% else %}Remove only creates a draft. You approve the final email.{% endif %}</span>
+      {% endif %}
+    </div>
+    {% elif e.status == 'requested' and linked %}
+    <div class="decision-row">
+      <span class="small muted">Removal case is active. You can still change your mind on the request page.</span>
+      <a class="btn btn-sm" href="/requests/{{ linked.id }}">Open case #{{ linked.id }}</a>
+    </div>
+    {% endif %}
+  </article>
+  {% endfor %}
+</div>
+{% endif %}
+{% endblock %}

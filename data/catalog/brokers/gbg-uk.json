@@ -1,0 +1,124 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "gbg-uk",
+  "name": "GBG",
+  "legalName": "GB Group Plc",
+  "website": "https://www.gbg.com",
+  "categories": [
+    "data-enrichment",
+    "background-check"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "GB Group Plc (GBG) provides identity verification, address capture and fraud prevention products. Its customers use them to verify the information people give about themselves by matching it against data such as names, addresses, dates of birth and UK electoral roll records from third party sources.",
+    "de": "GB Group Plc (GBG) bietet Produkte zur Identitätsprüfung, Adresserfassung und Betrugsprävention. Kunden nutzen sie, um Angaben von Personen mit Daten wie Namen, Anschriften, Geburtsdaten und Einträgen aus dem britischen Wählerverzeichnis aus Drittquellen abzugleichen."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "email",
+    "birthDate",
+    "creditData"
+  ],
+  "removal": {
+    "email": "privacy.rights@gbg.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.gbg.com/en/contact/general-enquiry/individual-data-enquiry/",
+    "postal": "GBG, The Foundation, Herons Way, Chester Business Park, Chester, CH4 9GB, United Kingdom",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "birthDate",
+      "email",
+      "phone"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "GBG says it typically acts as a processor for its customers and as a controller only for some products, so a request may be passed to the company that ran the check. An authorised agent can submit a request with proof of authorisation. GBG may ask for a copy of a valid identity document.",
+      "de": "GBG handelt nach eigener Aussage meist als Auftragsverarbeiter seiner Kunden und nur bei einigen Produkten als Verantwortlicher, daher kann eine Anfrage an das Unternehmen verwiesen werden, das die Prüfung durchgeführt hat. Ein Bevollmächtigter kann mit Vollmachtsnachweis anfragen. GBG kann eine Kopie eines gültigen Ausweisdokuments verlangen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.gbg.com/en/products-and-services-privacy-policy/",
+      "evidence": "please use this form or send an email to Privacy.Rights@gbg.com.",
+      "supports": [
+        "exists",
+        "email",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.gbg.com/en/products-and-services-privacy-policy/",
+      "evidence": "you may use an authorised agent to exercise your rights on your behalf",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.gbg.com/en/products-and-services-privacy-policy/",
+      "evidence": "a copy of a valid identity document issued by the authorised body",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.gbg.com/en/products-and-services-privacy-policy/",
+      "evidence": "Typically, customers use our products so they can verify the information that you give to them about yourself.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.gbg.com/en/products-and-services-privacy-policy/",
+      "evidence": "you can request that we remove your personal data from our systems",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.gbg.com/en/products-and-services-privacy-policy/",
+      "evidence": "This Products and Services Privacy Policy covers GB Group Plc and our wholly owned subsidiaries.",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.gbg.com/en/products-and-services-privacy-policy/",
+      "evidence": "Basic identifying information",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

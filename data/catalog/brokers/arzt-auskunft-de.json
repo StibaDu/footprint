@@ -1,0 +1,103 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "arzt-auskunft-de",
+  "name": "Arzt-Auskunft",
+  "legalName": "Stiftung Gesundheit",
+  "website": "https://www.arzt-auskunft.de",
+  "categories": [
+    "professional-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "The Arzt-Auskunft of Stiftung Gesundheit is a German online directory of doctors and other health professionals. It publishes names, titles, specialties, practice addresses and contact details taken from submissions and from public sources such as practice websites, chamber directories, registers and business directories.",
+    "de": "Die Arzt-Auskunft der Stiftung Gesundheit ist ein deutsches Online-Verzeichnis von Ärzten und anderen Heilberuflern. Sie veröffentlicht Namen, Titel, Fachgebiete, Praxisadressen und Kontaktdaten aus übermittelten Angaben und aus öffentlichen Quellen wie Praxis-Websites, Kammerverzeichnissen, Registern und Branchenverzeichnissen."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "workEmail",
+    "jobTitle"
+  ],
+  "removal": {
+    "email": "datenschutz@stiftung-gesundheit.de",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "Stiftung Gesundheit, Der Datenschutzbeauftragte, Behringstraße 28 a, 22765 Hamburg, Deutschland",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy offers correction of wrong data and an objection under Art. 21 GDPR based on the person's particular situation. Objections should state the reasons.",
+      "de": "Die Datenschutzerklärung bietet die Berichtigung unrichtiger Daten und einen Widerspruch nach Art. 21 DSGVO aus Gründen der besonderen Situation an. Widersprüche sollen begründet werden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.arzt-auskunft.de/datenschutz",
+      "evidence": "Stiftung Gesundheit - Der Datenschutzbeauftragte - Behringstraße 28 a 22765 Hamburg E-Mail: datenschutz@stiftung-gesundheit.de",
+      "supports": [
+        "email",
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.arzt-auskunft.de/datenschutz",
+      "evidence": "Die in der Arzt-Auskunft verwendeten Angaben stammen aus den von Ärzten, Heilberuflern, Kliniken, Apotheken oder ihren Beauftragten an uns übermittelten Informationen",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.arzt-auskunft.de/datenschutz",
+      "evidence": "aus allgemein bzw. öffentlich zugänglichen Quellen (z. B. Praxis-Webseiten, Kammerverzeichnisse, öffentlich zugängliche Register, Branchenverzeichnisse).",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.arzt-auskunft.de/datenschutz",
+      "evidence": "Akademischer Titel, Vor- und Nachname (bei Ärzten und Praxisinhabern) ... Fachgebiet, Teilgebiet, Zusatzbezeichnung sowie die Schwerpunkte ... Praxis- oder Klinik-Adresse ... Telefonnummer, Telefaxnummer, E-Mail-Adresse, Internetauftritt",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.arzt-auskunft.de/datenschutz",
+      "evidence": "betroffene Personen jederzeit die Möglichkeit haben, unrichtige Daten berichtigen zu lassen ... im Rahmen von Art. 21 DSGVO aus Gründen, die sich aus ihrer besonderen Situation ergeben, Widerspruch gegen die Verarbeitung zu erheben",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,88 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "creditinfo-mt",
+  "name": "Creditinfo Malta",
+  "legalName": "Creditinfo Malta Limited",
+  "website": "https://creditinfo.com.mt",
+  "categories": [
+    "credit-bureau",
+    "business-information"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "MT"
+  ],
+  "headquarters": "MT",
+  "summary": {
+    "en": "Creditinfo Malta is a licensed credit reference agency in Malta. It sells company credit reports and individual reports that give customers basic information to verify whom they are dealing with and to monitor existing customers.",
+    "de": "Creditinfo Malta ist eine lizenzierte Kreditauskunftei in Malta. Sie verkauft Unternehmensauskünfte und Personenauskünfte, mit denen Kunden prüfen können, mit wem sie es zu tun haben, und bestehende Kunden überwachen."
+  },
+  "dataCategories": [
+    "name",
+    "creditData"
+  ],
+  "removal": {
+    "email": "dpo@creditinfo.com.mt",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Creditinfo Malta Limited, 199 Eucharistic Congress Road, Mosta MST 9036, Malta",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": null
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://creditinfo.com.mt/?p=385",
+      "evidence": "In case you would like to exercise any of your rights, please contact us at dpo@creditinfo.com.mt.",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://creditinfo.com.mt/?p=374",
+      "evidence": "Individual reports provide our customers with that basic information necessary to verify with whom one is dealing, and may also be utilised to monitor existing customers.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.centralbankmalta.org/creditinfo-malta-ltd",
+      "evidence": "Creditinfo Malta Limited. Credit Reference Agency License Number: 39/5842. Principal Place of Business: 199, Eucharistic Congress Road, Mosta MST 9036, Malta",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.centralbankmalta.org/credit-reference-agencies",
+      "evidence": "Credit Reference Agencies (CRAs) issue credit scores on request by natural and legal persons, including credit institutions.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

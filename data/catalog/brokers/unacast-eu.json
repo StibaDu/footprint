@@ -1,0 +1,135 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "unacast-eu",
+  "name": "Unacast",
+  "legalName": "Gravy Analytics, Inc.",
+  "website": "https://www.unacast.com",
+  "categories": [
+    "ad-tech",
+    "data-enrichment"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "CH"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Unacast, a trading name of Gravy Analytics, Inc., provides location data services. It obtains mobile device locations together with the advertising ID from app providers and third party data suppliers.",
+    "de": "Unacast, ein Handelsname der Gravy Analytics, Inc., bietet Standortdatendienste an. Dafür bezieht Unacast Standorte mobiler Geräte zusammen mit der Werbe-ID von App-Anbietern und externen Datenlieferanten."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "location"
+  ],
+  "removal": {
+    "email": "privacy@unacast.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.unacast.com/opt-out",
+    "postal": "Gravy Analytics, Inc. dba Unacast, 44679 Endicott Drive, Suite 300, Ashburn, VA 20147, USA",
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "The EEA, UK and Switzerland notice names privacy@unacast.com as privacy and DPO contact and says opt-outs stop processing for the data services within 30 days. Data is linked to the mobile advertising ID, so a request should include it. After an opt-out the advertising ID is only kept to block further use, and a reset advertising ID has to be opted out again.",
+      "de": "Der Hinweis für EWR, Vereinigtes Königreich und Schweiz nennt privacy@unacast.com als Kontakt für Datenschutz und Datenschutzbeauftragten und sagt, dass Opt-outs die Verarbeitung für die Datendienste innerhalb von 30 Tagen beenden. Die Daten hängen an der mobilen Werbe-ID, eine Anfrage sollte sie daher enthalten. Nach einem Opt-out wird die Werbe-ID nur noch zur Sperrung aufbewahrt, eine zurückgesetzte Werbe-ID muss erneut gesperrt werden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.unacast.com/privacy-policy-eea",
+      "evidence": "Gravy Analytics, Inc. dba “Unacast” ... 44679 Endicott Drive, Suite 300 ... Ashburn, VA 20147",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.unacast.com/privacy-policy-eea",
+      "evidence": "General Privacy Email/DPO Contact: privacy@unacast.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.unacast.com/privacy-policy-eea",
+      "evidence": "IDFA and/or advertising identifier (“Advertising ID”) ... Location of the mobile device expressed as the latitude, altitude, and longitude of the mobile device",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.unacast.com/privacy-policy-eea",
+      "evidence": "We rely on app providers and our third-party data suppliers to obtain consent from you.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.unacast.com/privacy-policy-eea",
+      "evidence": "we will cease processing your Personal Data for our Data Services within 30 days or less",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.unacast.com/privacy-policy",
+      "evidence": "EEA, U.K., & Switzerland Privacy notice",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.unacast.com/privacy-policy-eea",
+      "evidence": "We may need to request specific information from you to help us confirm your identity",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.unacast.com/privacy-policy-eea",
+      "evidence": "we only retain that Advertising ID for purposes of blocking it from further use and disclosure by Unacast",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.unacast.com/privacy-policy",
+      "evidence": "Opt-Out & Do Not Sell Form",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

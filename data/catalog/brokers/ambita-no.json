@@ -1,0 +1,99 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "ambita-no",
+  "name": "Ambita · Infoland",
+  "legalName": "Ambita AS",
+  "website": "https://www.ambita.com",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "NO"
+  ],
+  "headquarters": "NO",
+  "summary": {
+    "en": "Ambita distributes digitised property information in Norway through services such as Infoland, Norges Eiendommer and PropFinder, collecting data from private and public actors and public registers, including personal data such as residential addresses and data from public documents and register extracts, for customers such as banks and estate agents.",
+    "de": "Ambita vertreibt in Norwegen digitalisierte Immobilieninformationen über Dienste wie Infoland, Norges Eiendommer und PropFinder und erhebt dafür Daten von privaten und öffentlichen Stellen und aus öffentlichen Registern, darunter personenbezogene Daten wie Wohnadressen und Angaben aus öffentlichen Dokumenten und Registerauszügen, für Kunden wie Banken und Makler."
+  },
+  "dataCategories": [
+    "address",
+    "name"
+  ],
+  "removal": {
+    "email": "support@ambita.com",
+    "emailLanguages": [
+      "no"
+    ],
+    "formUrl": null,
+    "postal": "Ambita AS, Dronning Mauds gate 10, Postboks 2923 Solli, 0250 Oslo, Norway",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Ambita bases the processing of data from private sources on legitimate interest, so an objection can be made against it; data from public registers is processed under a legal obligation. Requests go to support@ambita.com.",
+      "de": "Ambita stützt die Verarbeitung von Daten aus privaten Quellen auf berechtigte Interessen, dagegen ist Widerspruch möglich; Daten aus öffentlichen Registern werden aufgrund rechtlicher Verpflichtung verarbeitet. Anfragen gehen an support@ambita.com."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.ambita.com/personvern",
+      "evidence": "Henvendelser som nevnt over sendes til support@ambita.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.ambita.com/personvern",
+      "evidence": "vil vi kunne innhente opplysninger fra private, offentlige aktører, og offentlige registre ... Slike personopplysninger kan omfatte personopplysninger som boligadresser,",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.ambita.com/personvern",
+      "evidence": "for å kunne levere våre tjenester som en distributør av digitalisert eiendomsrelatert informasjon for våre kunder,",
+      "supports": [
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.ambita.com/personvern",
+      "evidence": "Ambita AS, Dronning Mauds gate 10 Postboks 2923 Solli, 0250 Oslo",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.ambita.com/",
+      "evidence": "Norges største leverandør av eiendomsdata",
+      "supports": [
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

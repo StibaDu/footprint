@@ -1,0 +1,122 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "solus-cz",
+  "name": "SOLUS",
+  "legalName": "SOLUS, interest association of legal entities",
+  "website": "https://www.solus.cz",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "CZ"
+  ],
+  "headquarters": "CZ",
+  "summary": {
+    "en": "SOLUS is a Czech association of creditors that runs shared registers on the payment behaviour of consumers and entrepreneurs, including a Positive Register of loans and credit applications. Member companies use the reports to assess creditworthiness and prevent fraud.",
+    "de": "SOLUS ist ein tschechischer Verband von Gläubigern, der gemeinsame Register zum Zahlungsverhalten von Verbrauchern und Selbstständigen führt, darunter ein Positivregister zu Krediten und Kreditanträgen. Mitgliedsunternehmen nutzen die Auskünfte zur Bonitätsprüfung und Betrugsvermeidung."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address",
+    "creditData"
+  ],
+  "removal": {
+    "email": "poverenec@solus.cz",
+    "emailLanguages": [
+      "cs",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "SOLUS, Antala Staška 510/38, 140 00 Praha 4, Czech Republic",
+    "identifiers": [
+      "name",
+      "birthDate",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "The objection only concerns the Positive Register: SOLUS then deletes all records about the person there and prevents new entries. Negative registers on payment defaults are not affected. SOLUS asks for an express written statement with first name, surname, birth surname, birth number, date of birth, nationality, ID card or passport number, the business ID for entrepreneurs, permanent address and a signature. The data protection officer is reachable at poverenec@solus.cz or by post.",
+      "de": "Der Widerspruch betrifft nur das Positivregister: SOLUS löscht dann alle Einträge zur Person dort und verhindert neue Einträge. Negativregister zu Zahlungsausfällen sind nicht betroffen. SOLUS verlangt eine ausdrückliche schriftliche Erklärung mit Vorname, Nachname, Geburtsname, Geburtsnummer, Geburtsdatum, Staatsangehörigkeit, Personalausweis- oder Passnummer, bei Selbstständigen der Unternehmensnummer IČ, ständiger Anschrift und Unterschrift. Der Datenschutzbeauftragte ist unter poverenec@solus.cz oder per Post erreichbar."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.solus.cz/wp-content/uploads/2016/12/Instruction-on-SOLUS-registers-for-www-SOLUS_ENG_19032026.pdf",
+      "evidence": "SOLUS has appointed a Data Protection Officer, who is available at poverenec@solus.cz or in writing at the address of the Association.",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.solus.cz/wp-content/uploads/2016/12/Instruction-on-SOLUS-registers-for-www-SOLUS_ENG_19032026.pdf",
+      "evidence": "In such a case, the operator will remove all records relating to your person from the register without undue delay and take steps to prevent further records relating to your person from being entered.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.solus.cz/wp-content/uploads/2016/12/Instruction-on-SOLUS-registers-for-www-SOLUS_ENG_19032026.pdf",
+      "evidence": "Data Controller of the Register FO, Registry IČ,Positive Register and the Register of Creditworthiness: association SOLUS, interest association of legal entities, ID No. 693 46 925, with registered office at Prague 4 - Krč, Antala Staška 510/38, Post Code 140 00.",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.solus.cz/wp-content/uploads/2016/12/Instruction-on-SOLUS-registers-for-www-SOLUS_ENG_19032026.pdf",
+      "evidence": "solely for the purpose of preventing fraudulent behaviour and assessing ability and willingness of the consumer (entrepreneur) to fulfil his contractual obligations (assessment of creditworthiness, payment discipline and credibility).",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.solus.cz/rady/odvolani-souhlasu-s-evidenci-v-registru/",
+      "evidence": "Můžete vůči SOLUS písemně vyjádřit nesouhlas s evidencí údajů o své osobě v Pozitivním registru.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.solus.cz/rady/odvolani-souhlasu-s-evidenci-v-registru/",
+      "evidence": "Takové Vaše prohlášení by mělo obsahovat křestní jméno, příjmení, rodné příjmení, ... Váš podpis.",
+      "supports": [
+        "identifiers",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.solus.cz/en/contact/",
+      "evidence": "SOLUS, association of legal entities ... Antala Staška 510/38, 140 00 Praha 4 - Krč ... info@solus.cz",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

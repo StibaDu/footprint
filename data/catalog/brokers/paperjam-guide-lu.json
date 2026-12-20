@@ -1,0 +1,146 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "paperjam-guide-lu",
+  "name": "Paperjam Guide",
+  "legalName": "Paperjam SA",
+  "website": "https://paperjam.lu/guide",
+  "categories": [
+    "professional-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "LU"
+  ],
+  "headquarters": "LU",
+  "summary": {
+    "en": "The Paperjam Guide, published by Paperjam SA, is a Luxembourg business directory with more than 10,000 profiles of people and companies; person profiles show professional details such as employer and photo, and a daily section lists people born on that day.",
+    "de": "Der Paperjam Guide der Paperjam SA ist ein luxemburgisches Wirtschaftsverzeichnis mit mehr als 10.000 Profilen von Personen und Unternehmen. Personenprofile zeigen berufliche Angaben wie Arbeitgeber und Foto, und eine tägliche Rubrik listet Personen auf, die an diesem Tag Geburtstag haben."
+  },
+  "dataCategories": [
+    "name",
+    "photos",
+    "jobTitle",
+    "employer",
+    "birthDate"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "fr",
+      "en"
+    ],
+    "formUrl": "https://paperjam.lu/contact",
+    "postal": "Paperjam SA, 10 rue des Gaulois, L-1618 Luxembourg",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy shows the DPO email only behind an obfuscated link, so requests go through the contact page or by post. Paperjam verifies identity before answering, for example with an official identity document. Profiles can also be edited through the Maison Moderne communities portal.",
+      "de": "Die Datenschutzerklärung zeigt die DPO Adresse nur hinter einem verschleierten Link, daher laufen Anträge über die Kontaktseite oder per Post. Paperjam prüft vor einer Antwort die Identität, etwa mit einem amtlichen Ausweisdokument. Profile lassen sich auch über das Maison Moderne Community Portal bearbeiten."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://paperjam.lu/guide",
+      "evidence": "Explorez plus de 10.000 profils au Luxembourg",
+      "supports": [
+        "exists",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://paperjam.lu/guide",
+      "evidence": "Ils sont nés un 06 décembre",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://paperjam.lu/privacy",
+      "evidence": "(www.wearepaperjam.lu, paperjam.lu, paperjam.lu/guide, paperjam/club.lu, delano.lu, )",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://paperjam.lu/privacy",
+      "evidence": "des informations professionnelles, telles que la société qui vous emploie ou que vous représentez",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://paperjam.lu/privacy",
+      "evidence": "nous pouvons aussi utiliser votre photo dans nos lettres d’information, nos sites Web et/ou nos publications imprimées.",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://paperjam.lu/privacy",
+      "evidence": "Chez Paperjam SA (« nous », « notre » ou « nos »)",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://paperjam.lu/privacy",
+      "evidence": "Par courrier: 10 rue des Gaulois, L-1618 Luxembourg, LUXEMBOURG",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://paperjam.lu/privacy",
+      "evidence": "Veuillez noter que nous vous demanderons de vérifier votre identité avant de répondre à ces demandes.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://paperjam.lu/privacy",
+      "evidence": "(un document d’identité officiel, par exemple)",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://paperjam.lu/contact",
+      "evidence": "Contact | Paperjam News",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,123 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "saz",
+  "name": "SAZ",
+  "legalName": "SAZ Services AG",
+  "website": "https://www.saz.com",
+  "categories": [
+    "address-trading"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE",
+    "AT",
+    "CH"
+  ],
+  "headquarters": "CH",
+  "summary": {
+    "en": "SAZ Services AG in St. Gallen is a dialogue marketing service provider that rents out address data for postal mailings and passes addresses on to third parties. SAZ Services GmbH in Garbsen is a separate company.",
+    "de": "Die SAZ Services AG aus St. Gallen ist ein Dienstleister für Dialogmarketing, der Adressdaten für Postaussendungen vermietet und Adressen an Dritte weitergibt. Die SAZ Services GmbH in Garbsen ist ein eigenständiges Unternehmen."
+  },
+  "dataCategories": [
+    "name",
+    "address"
+  ],
+  "removal": {
+    "email": "datenschutz.ch@saz.com",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": "https://www.saz.com/de/datenschutzanfrage",
+    "postal": "SAZ Services AG, Davidstrasse 38, 9000 St. Gallen, Schweiz",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "email"
+    ],
+    "agents": "not-accepted",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "The data protection request form offers an opt-out that blocks the address data from being passed on to third parties by SAZ Services AG. SAZ accepts requests only in the person's own name, answers only by post and may ask for the request again in writing by post or fax. The general contact form does not handle data protection requests. Requests about addresses passed on by the AG go to St. Gallen, not to SAZ Services GmbH in Garbsen.",
+      "de": "Das Formular für Datenschutzanfragen bietet ein Opt-out, das die Weitergabe der Adressdaten an Dritte durch die SAZ Services AG sperrt. SAZ nimmt Anfragen nur im eigenen Namen an, antwortet ausschließlich per Post und kann die Anfrage nochmals schriftlich per Post oder Fax anfordern. Über das allgemeine Kontaktformular werden Datenschutzanfragen nicht bearbeitet. Anfragen zu von der AG vermittelten Adressen gehen nach St. Gallen, nicht an die SAZ Services GmbH in Garbsen."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.saz.com/de/datenschutzerklaerung",
+      "evidence": "Dieser ist unter unseren Kontaktdaten zu erreichen sowie unter datenschutz.ch@saz.com, Telefon +41.71.227 35 00.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.saz.com/de/datenschutzerklaerung",
+      "evidence": "Verantwortlicher für die Verarbeitung Ihrer personenbezogenen Daten ist die SAZ Services AG. Unsere Anschrift lautet: Davidstrasse 38, 9000 St .Gallen, Schweiz.",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.saz.com/de/datenschutzanfrage",
+      "evidence": "Bitte sperren Sie meine Adressdaten, damit eine Weitergabe an Dritte durch die SAZ Services AG verhindert wird.",
+      "supports": [
+        "formUrl",
+        "suppressionList",
+        "summary",
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.saz.com/de/datenschutzanfrage",
+      "evidence": "Es ist nur möglich, Anfragen im eigenen Namen zu stellen. Anfragen für dritte Personen sind aus Gründen des Datenschutzes nicht erlaubt.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.saz.com/de/datenschutzanfrage",
+      "evidence": "Daher erfolgt eine Antwort auch ausschliesslich auf dem Postweg. Die SAZ Services AG behält sich vor, eine Anfrage nochmals auf dem Schriftweg (Post bzw. Fax) anzufordern",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.saz.com/de/kontakt",
+      "evidence": "Anfragen zum Datenschutz können über das Kontaktformular nicht bearbeitet werden. Bitte verwenden Sie dazu das Formular Datenschutzanfrage.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.saz.com/de/datenschutz",
+      "evidence": "Sie ist nicht mit der SAZ Services AG mit Sitz in St. Gallen, Schweiz, identisch, sondern es handelt sich um zwei eigenständige Unternehmen und Rechtspersönlichkeiten.",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

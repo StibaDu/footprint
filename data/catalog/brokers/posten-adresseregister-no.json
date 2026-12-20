@@ -1,0 +1,106 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "posten-adresseregister-no",
+  "name": "Posten · Adresseregister",
+  "legalName": "Posten Bring AS",
+  "website": "https://www.posten.no",
+  "categories": [
+    "address-trading"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "NO"
+  ],
+  "headquarters": "NO",
+  "summary": {
+    "en": "Posten Bring keeps the statutory Norwegian postal address register and uses address change data to update private and public registers in which the person is already listed.",
+    "de": "Posten Bring führt das gesetzlich vorgeschriebene norwegische Postadressregister und nutzt Adressänderungen, um private und öffentliche Register zu aktualisieren, in denen die Person bereits geführt wird."
+  },
+  "dataCategories": [
+    "name",
+    "address"
+  ],
+  "removal": {
+    "email": "personvernombud@posten.no",
+    "emailLanguages": [
+      "no"
+    ],
+    "formUrl": null,
+    "postal": "Posten og Bring kundeservice, Postboks 1883, 4686 Kristiansand, Norway",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Postal recipients can reserve themselves against Posten updating their address at other public and private organisations by a written request to Posten's customer service. Questions about processing go to the data protection officer at personvernombud@posten.no.",
+      "de": "Postempfänger können per schriftlicher Anfrage an den Kundenservice von Posten widersprechen, dass Posten ihre Adresse bei anderen öffentlichen und privaten Stellen aktualisiert. Fragen zur Verarbeitung gehen an den Datenschutzbeauftragten unter personvernombud@posten.no."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.posten.no/personvern",
+      "evidence": "E-postadressen til Personvernombudet i Posten Bring AS: personvernombud@posten.no",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.posten.no/personvern",
+      "evidence": "en lovpålagt plikt til å etablere og drifte et adresseregister, jf postloven § 37",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.posten.no/personvern",
+      "evidence": "reservere seg mot at vi oppdaterer deres adresser hos andre offentlige og private virksomheter",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.posten.no/vilkar/adresseendring/personopplysninger-varig-adresseendring",
+      "evidence": "Adresseopplysningene blir benyttet til oppdatering av private og offentlige registre. ... Dette begrenser seg til registre der man allerede er oppført.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.posten.no/vilkar/adresseendring/personopplysninger-varig-adresseendring",
+      "evidence": "Postmottakere kan ved skriftlig henvendelse til Postens kundeservice reservere seg",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.posten.no/personvern",
+      "evidence": "Posten og Bring kundeservice, Postboks 1883, 4686 Kristiansand",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,108 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "transunion-uk-marketing",
+  "name": "TransUnion UK (marketing services)",
+  "legalName": "TransUnion Information Group Limited",
+  "website": "https://www.transunion.co.uk",
+  "categories": [
+    "address-trading",
+    "marketing-lists"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "TransUnion UK's marketing services supply names and addresses from its copy of the electoral open register to clients for postal marketing and group households and postcodes into marketing categories, for example in its CAMEO product. Credit reference data is used to flag people who may be financially vulnerable so that clients can exclude them.",
+    "de": "Die Marketingdienste von TransUnion UK liefern Namen und Adressen aus der eigenen Kopie des offenen Wählerverzeichnisses an Kunden für Postwerbung und ordnen Haushalte und Postleitzahlen Marketingkategorien zu, etwa im Produkt CAMEO. Daten der Kreditauskunft dienen dazu, möglicherweise finanziell gefährdete Personen zu kennzeichnen, damit Kunden sie ausschließen können."
+  },
+  "dataCategories": [
+    "name",
+    "address"
+  ],
+  "removal": {
+    "email": "ukconsumer@transunion.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "TransUnion Information Group Limited, One Park Lane, Leeds, West Yorkshire LS3 1EP, United Kingdom",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "Email ukconsumer@transunion.com and ask to opt out of marketing services. TransUnion then adds the name to its marketing suppression list, takes the name and address out of the open register copy it supplies to clients or flags them as not for marketing, and leaves the data out when building or updating CAMEO; processing can take up to 30 days. The credit file and the open register kept by the local authority are separate: the open register needs its own opt-out at source. TransUnion does not send marketing itself, so marketing already received has to be stopped with the sender.",
+      "de": "Eine E-Mail an ukconsumer@transunion.com mit der Bitte um Opt-out aus den Marketingdiensten senden. TransUnion setzt den Namen dann auf seine Marketing-Sperrliste, entfernt Name und Adresse aus der an Kunden gelieferten Kopie des offenen Wählerverzeichnisses oder kennzeichnet sie als nicht für Werbung, und lässt die Daten beim Aufbau oder der Aktualisierung von CAMEO weg; die Bearbeitung kann bis zu 30 Tage dauern. Die Kreditauskunft und das offene Wählerverzeichnis der Kommune sind getrennt: Für das offene Wählerverzeichnis ist ein eigenes Opt-out an der Quelle nötig. TransUnion verschickt selbst keine Werbung, daher muss bereits erhaltene Werbung beim Absender gestoppt werden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.transunion.co.uk/consumer/consumer-enquiries",
+      "evidence": "If you would prefer TransUnion not use your personal data for marketing purposes, as described in our marketing information, please email: ukconsumer@transunion.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.transunion.co.uk/legal/privacy-centre/marketing-services-information",
+      "evidence": "If you opt out, we will add your name to our marketing suppression list ... it may take up to 30 days to process any opt out request",
+      "supports": [
+        "suppressionList",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.transunion.co.uk/legal/privacy-centre/marketing-services-information",
+      "evidence": "not use your personal data when building or updating our CAMEO product",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.transunion.co.uk/legal/privacy-centre/marketing-services-information",
+      "evidence": "If you want to opt out of the open register at source (so that your local authority stops supplying your name and address to all businesses, including TransUnion), please see here.",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.transunion.co.uk/legal/privacy-centre/pc-marketing-services",
+      "evidence": "except where we state otherwise, we are a controller of the personal data covered by this privacy notice",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.transunion.co.uk/legal/privacy-centre/pc-marketing-services",
+      "evidence": "One Park Lane, Leeds, West Yorkshire LS3 1EP",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

@@ -1,0 +1,94 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "intrum-ch",
+  "name": "Intrum Schweiz",
+  "legalName": "Intrum AG",
+  "website": "https://www.intrum.ch",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "CH"
+  ],
+  "headquarters": "CH",
+  "summary": {
+    "en": "Intrum AG is a Swiss debt collection company that keeps its own credit database, in which collection cases can be stored for assessing a person's creditworthiness.",
+    "de": "Die Intrum AG ist ein Schweizer Inkassounternehmen mit eigener Bonitätsdatenbank, in der Inkassofälle zur Beurteilung der Kreditwürdigkeit einer Person gespeichert werden können."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "creditData"
+  ],
+  "removal": {
+    "email": "credit.check@intrum.com",
+    "emailLanguages": [
+      "de",
+      "fr"
+    ],
+    "formUrl": "https://www.intrum.ch/de/konsumenten/uber-intrum/datenschutz/kontaktformular-auskunftsbegehren/",
+    "postal": "Intrum AG, Eschenstrasse 12, 8603 Schwerzenbach, Schweiz",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "birthDate"
+    ],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Intrum asks for a copy of an official ID with every rights request, and companies also need a current commercial register extract. Requests can go to credit.check@intrum.com or through the contact forms for access, correction and credit check explanations.",
+      "de": "Intrum verlangt für jedes Betroffenenbegehren eine Kopie eines amtlichen Ausweises, juristische Personen zusätzlich einen aktuellen Handelsregisterauszug. Anfragen gehen an credit.check@intrum.com oder über die Kontaktformulare für Auskunft, Berichtigung und Erläuterung einer Bonitätsprüfung."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.intrum.ch/de/konsumenten/uber-intrum/datenschutz/rechte-der-betreffenden-personen/",
+      "evidence": "Falls Sie Ihre Rechte mit Bezug auf die Bearbeitung Ihrer Personendaten geltend machen möchten, können Sie uns wie folgt kontaktieren: credit.check@intrum.com.",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.intrum.ch/de/konsumenten/uber-intrum/datenschutz/rechte-der-betreffenden-personen/",
+      "evidence": "Hierfür ist ein Identitätsnachweis (Kopie eines amtlichen Ausweises, bei juristischen Personen eine zusätzliche Kopie des aktuellen Handelsregisterauszuges) erforderlich.",
+      "supports": [
+        "identityCheck",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.intrum.ch/de/konsumenten/ihre-optionen/werden-meine-daten-in-der-bonitatsdatenbank-gespeichert/",
+      "evidence": "Ihre Inkassofälle können in unserer Bonitätsdatenbank zum Zwecke der Beurteilung Ihrer Kreditwürdigkeit gespeichert werden.",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "jurisdictions",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.intrum.ch/de/konsumenten/uber-intrum/datenschutz/impressum/",
+      "evidence": "Intrum AG Eschenstrasse 12 CH- 8603 Schwerzenbach",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

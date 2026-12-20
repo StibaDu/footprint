@@ -1,0 +1,134 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "srbi-sbcb-sk",
+  "name": "SRBI · Spoločný register bankových informácií",
+  "legalName": "Slovak Banking Credit Bureau, s.r.o.",
+  "website": "https://www.sbcb.sk",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "SK"
+  ],
+  "headquarters": "SK",
+  "summary": {
+    "en": "SRBI is the shared banking register of Slovak banks, operated by Slovak Banking Credit Bureau. Banks use it to check the creditworthiness, trustworthiness and payment discipline of individual clients and sole traders when concluding and carrying out transactions with them.",
+    "de": "SRBI ist das gemeinsame Bankenregister slowakischer Banken, betrieben von Slovak Banking Credit Bureau. Banken nutzen es, um Bonität, Vertrauenswürdigkeit und Zahlungsdisziplin von Privatkunden und Einzelunternehmern beim Abschluss und bei der Abwicklung von Geschäften zu prüfen."
+  },
+  "dataCategories": [
+    "creditData"
+  ],
+  "removal": {
+    "email": "sbcbklient@crif.com",
+    "emailLanguages": [
+      "sk"
+    ],
+    "formUrl": null,
+    "postal": "Klientske centrum SBCB, Mlynské nivy 14 (Twin City blok C), 821 09 Bratislava, Slovakia",
+    "identifiers": [
+      "name",
+      "birthDate"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests go through the client centre run by CRIF SK. The client must prove identity with a valid ID card or passport, and a representative needs a power of attorney with an officially verified signature. The data protection officer of the register operator can be reached at dpo@sbcb.sk.",
+      "de": "Anträge laufen über das von CRIF SK betriebene Kundenzentrum. Die Person muss sich mit gültigem Personalausweis oder Reisepass ausweisen, ein Vertreter braucht eine Vollmacht mit amtlich beglaubigter Unterschrift. Der Datenschutzbeauftragte des Registerbetreibers ist unter dpo@sbcb.sk erreichbar."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.sbcb.sk/",
+      "evidence": "Spoločný register bankových informácií (SRBI) vznikol za účelom uzatvárania a vykonávania obchodov bánk s klientmi,",
+      "supports": [
+        "exists",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.sbcb.sk/",
+      "evidence": "fyzickými osobami a fyzickými osobami podnikateľmi, pre preverovanie ich bonity, dôveryhodnosti a platobnej disciplíny.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.sbcb.sk/sk/spracovanie-udajov",
+      "evidence": "Informácie o osobných údajoch, ktoré o vás prevádzkovateľ spoločnosť Slovak Banking Credit Bureau, s.r.o. spracúva,",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.sbcb.sk/sk/spracovanie-udajov",
+      "evidence": "Zodpovednú osobu môžete kontaktovať elektronicky na adrese: dpo@sbcb.sk",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.sbcb.sk/sk/klientske-centrum",
+      "evidence": "sbcbklient@crif.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.sbcb.sk/sk/klientske-centrum",
+      "evidence": "Mlynské nivy 14 (Twin City blok C)",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.sbcb.sk/sk/klientske-centrum",
+      "evidence": "Totožnosť je potrebné preukázať platným občianskym preukazom alebo cestovným pasom.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.sbcb.sk/sk/klientske-centrum",
+      "evidence": "Klient sa môže pri podaní žiadosti o výpis nechať zastupovať na základe plnej moci.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.sbcb.sk/sk/klientske-centrum",
+      "evidence": "platnú plnú moc s úradne overeným podpisom",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

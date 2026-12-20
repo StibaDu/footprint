@@ -1,0 +1,154 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "rtbhouse-eu",
+  "name": "RTB House",
+  "legalName": "RTB HOUSE S.A.",
+  "website": "https://www.rtbhouse.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "US-CA"
+  ],
+  "headquarters": "PL",
+  "summary": {
+    "en": "RTB House is an advertising technology company based in Warsaw that shows personalized retargeting ads. It ties cookie IDs and mobile advertising IDs to the items a person viewed, put in the basket or bought on advertisers' sites and to an IP-based general location.",
+    "de": "RTB House ist ein Werbetechnologieunternehmen mit Sitz in Warschau, das personalisierte Retargeting-Anzeigen ausspielt. Es verknüpft Cookie-IDs und mobile Werbe-IDs mit den Artikeln, die eine Person auf Werbetreibenden-Websites angesehen, in den Warenkorb gelegt oder gekauft hat, sowie mit einem ungefähren IP-basierten Standort."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "purchaseData",
+    "interests",
+    "location"
+  ],
+  "removal": {
+    "email": "dpo@rtbhouse.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://optout.rtbhouse.com/",
+    "postal": "Data Protection Officer, RTB House S.A., ul. Złota 61/101, 00-819 Warszawa, Poland",
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "RTB House says it does not directly collect names or email addresses, so a request needs a cookie or advertising ID to match. The web opt-out sets an opt-out cookie that is lost when cookies are deleted. Authorized agents are described only for CCPA requests, with a signed declaration.",
+      "de": "RTB House erhebt nach eigenen Angaben keine Namen oder E-Mail-Adressen direkt, ein Antrag braucht daher eine Cookie- oder Werbe-ID zum Abgleich. Das Web-Opt-out setzt ein Opt-out-Cookie, das beim Löschen von Cookies verloren geht. Bevollmächtigte sind nur für CCPA-Anträge mit unterschriebener Erklärung beschrieben."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.rtbhouse.com/privacy-center/services-privacy-policy",
+      "evidence": "ul. Złota 61/101, 00-819 Warszawa, Poland",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.rtbhouse.com/privacy-center/services-privacy-policy",
+      "evidence": "dpo@rtbhouse.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.rtbhouse.com/privacy-center/services-privacy-policy",
+      "evidence": "Our ads are personalized, i.e., based on the information on your previous online activity.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.rtbhouse.com/privacy-center/services-privacy-policy",
+      "evidence": "which items you viewed, put in the basket, and bought",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.rtbhouse.com/privacy-center/services-privacy-policy",
+      "evidence": "IP addresses indicating your general (non-specific) location.",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.rtbhouse.com/privacy-center/services-privacy-policy",
+      "evidence": "mobile advertising ID",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.rtbhouse.com/privacy-center/services-privacy-policy",
+      "evidence": "You can opt-out by enabling Global Privacy Control or by visiting our opt-out feature:",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.rtbhouse.com/privacy-center/services-privacy-policy",
+      "evidence": "opt-out is conducted by inserting another \"opt-out cookie\" in your browser.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.rtbhouse.com/privacy-center/services-privacy-policy",
+      "evidence": "Provide any information we request in our response to your email to verify your identity.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.rtbhouse.com/privacy-center/services-privacy-policy",
+      "evidence": "in cases where the GDPR applies to our services, we assure compliance with all the requirements.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.rtbhouse.com/privacy-center/services-privacy-policy",
+      "evidence": "You can designate an authorized agent to make a request under the CCPA on your behalf if:",
+      "supports": [
+        "jurisdictions",
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

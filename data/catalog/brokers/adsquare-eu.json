@@ -1,0 +1,120 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "adsquare-eu",
+  "name": "adsquare",
+  "legalName": "adsquare GmbH",
+  "website": "https://adsquare.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "adsquare is a Berlin advertising data platform that processes mobile advertising IDs, location data, cookie information and audience segments for targeting and measurement, and shares them with clients and partners such as agencies, publishers and DSPs.",
+    "de": "adsquare ist eine Berliner Werbedatenplattform, die mobile Werbe-IDs, Standortdaten, Cookie-Informationen und Zielgruppensegmente für Targeting und Erfolgsmessung verarbeitet und mit Kunden und Partnern wie Agenturen, Publishern und DSPs teilt."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "location",
+    "interests"
+  ],
+  "removal": {
+    "email": "privacy@adsquare.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://adsquare.com/privacy",
+    "postal": "adsquare GmbH, Saarbrücker Str. 36, 10405 Berlin, Germany",
+    "identifiers": [
+      "advertisingId",
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "email-confirmation",
+    "suppressionList": null,
+    "notes": {
+      "en": "The platform privacy policy lets people exercise their rights through the request form in the Privacy Center or by writing to privacy@adsquare.com. For deletion or objection adsquare only needs the mobile advertising ID (MAID) of the device and an email address, which it verifies; it asks people not to send phone numbers, home addresses or ID documents. Deletion and objection are separate request types.",
+      "de": "Die Plattform-Datenschutzerklärung erlaubt die Ausübung der Rechte über das Anfrageformular im Privacy Center oder per E-Mail an privacy@adsquare.com. Für Löschung oder Widerspruch braucht adsquare nur die mobile Werbe-ID (MAID) des Geräts und eine E-Mail-Adresse, die verifiziert wird; Telefonnummern, Wohnanschriften oder Ausweisdaten sollen nicht mitgeschickt werden. Löschung und Widerspruch sind getrennte Anfragearten."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://adsquare.com/privacy/platform-privacy-policy",
+      "evidence": "If you wish to exercise any of these rights, you can do so at any time by filling out the privacy request form ... or by contacting us via privacy@adsquare.com",
+      "supports": [
+        "email",
+        "formUrl",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://adsquare.com/privacy/platform-privacy-policy",
+      "evidence": "adsquare GmbH, a company incorporated under the laws of Germany ... whose principal place of business is at Saarbrücker Str. 36, 10405 Berlin, Germany",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://adsquare.com/privacy/platform-privacy-policy",
+      "evidence": "Mobile Advertising ID ... Location Data (lat, long) ... Cookie Information ... Audience Segments",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://adsquare.com/privacy",
+      "evidence": "Whether you'd like to access, correct, port, or delete the personal data we hold ... start a verified request below.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://adsquare.com/privacy",
+      "evidence": "Optional. If your request concerns a specific device, paste its Mobile Advertising ID.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://adsquare.com/privacy",
+      "evidence": "Please do not share additional information such as phone number, home address, personal ID information, etc.",
+      "supports": [
+        "identifiers",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://adsquare.com/privacy",
+      "evidence": "in order to verify your email address and to reply to your enquiry",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

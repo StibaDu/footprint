@@ -1,0 +1,128 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "bizi-si",
+  "name": "Bizi.si",
+  "legalName": "TSmedia, d.o.o.",
+  "website": "https://www.bizi.si",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "SI"
+  ],
+  "headquarters": "SI",
+  "summary": {
+    "en": "Bizi.si is a Slovenian business information service run by TSmedia for checking business partners. It publishes data on founders, owners, supervisors and legal representatives of businesses, including names, addresses and personal ID numbers, taken from public registers, lists and official publications.",
+    "de": "Bizi.si ist ein slowenischer Wirtschaftsinformationsdienst von TSmedia zur Prüfung von Geschäftspartnern. Er veröffentlicht Daten über Gründer, Eigentümer, Aufsichtsräte und gesetzliche Vertreter von Unternehmen, darunter Namen, Adressen und persönliche Identifikationsnummern, aus öffentlichen Registern, Listen und amtlichen Bekanntmachungen."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "dpo@tsmedia.si",
+    "emailLanguages": [
+      "sl"
+    ],
+    "formUrl": null,
+    "postal": "TSmedia, d.o.o., Pooblaščenec za varstvo osebnih podatkov, Cigaletova ulica 15, 1000 Ljubljana, Slovenia",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Same company as the Telefonski imenik Slovenije phone directory, but the Bizi terms name a separate data protection officer contact. Objection to processing based on legitimate interest is possible; TSmedia keeps register data while it is publicly available in the official registers.",
+      "de": "Gleiche Firma wie das Telefonbuch Telefonski imenik Slovenije, die Bizi-Bedingungen nennen aber einen eigenen Kontakt des Datenschutzbeauftragten. Ein Widerspruch gegen die Verarbeitung auf Grundlage berechtigter Interessen ist möglich; TSmedia hält Registerdaten vor, solange sie in den amtlichen Registern öffentlich sind."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.bizi.si/",
+      "evidence": "Preverite, kako poslujejo vaši poslovni partnerji.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bizi.si/informacije/pravila-in-pogoji/",
+      "evidence": "oz. prek elektronske pošte: dpo@tsmedia.si",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bizi.si/informacije/pravila-in-pogoji/",
+      "evidence": "Upravljavec osebnih podatkov je nosilec, to je TSmedia, d.o.o., Cigaletova ulica 15, 1000 Ljubljana",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bizi.si/informacije/pravila-in-pogoji/",
+      "evidence": "o ustanoviteljih/lastnikih, nadzornikih ali zakonitih zastopnikih poslovnih subjektov",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bizi.si/informacije/pravila-in-pogoji/",
+      "evidence": "(fizičnih oseb: ime, priimek, naslov, EMŠO)",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bizi.si/informacije/pravila-in-pogoji/",
+      "evidence": "javno dostopnih evidenc oz. javnih organov (javni registri, seznami ipd.),",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bizi.si/informacije/pravila-in-pogoji/",
+      "evidence": "ugovarjajo obdelavi osebnih podatkov na podlagi zakonitega interesa,",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bizi.si/informacije/pravila-in-pogoji/",
+      "evidence": "se mora v vlogi, s katero uveljavlja svoje pravice, ustrezno identificirati",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

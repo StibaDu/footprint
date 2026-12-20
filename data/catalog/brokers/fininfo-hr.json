@@ -1,0 +1,106 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "fininfo-hr",
+  "name": "FinInfo",
+  "legalName": "EL KONCEPT d.o.o.",
+  "website": "https://www.fininfo.hr",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "HR"
+  ],
+  "headquarters": "HR",
+  "summary": {
+    "en": "FinInfo is a Croatian business information portal with basic data on more than 740,000 legal entities. It shows the names, personal ID numbers and functions of persons linked to businesses and of sole traders, collected from public registers and other sources.",
+    "de": "FinInfo ist ein kroatisches Wirtschaftsinformationsportal mit Basisdaten zu mehr als 740.000 juristischen Personen. Es zeigt Namen, persönliche Identifikationsnummern und Funktionen von Personen mit Bezug zu Unternehmen sowie von Einzelunternehmern, gesammelt aus öffentlichen Registern und anderen Quellen."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "szp@fininfo.hr",
+    "emailLanguages": [
+      "hr"
+    ],
+    "formUrl": null,
+    "postal": "EL KONCEPT d.o.o., Julija Knifera 2, Zagreb, Croatia",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "FinInfo bases this processing on its users' legitimate interests, so a GDPR objection applies. Its data protection officer can be reached directly at the listed address.",
+      "de": "FinInfo stützt diese Verarbeitung auf berechtigte Interessen seiner Nutzer, daher greift ein Widerspruch nach DSGVO. Der Datenschutzbeauftragte ist direkt unter der angegebenen Adresse erreichbar."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.fininfo.hr/",
+      "evidence": "Osnovnim podacima za više od 740.000 pravnih subjekata u Republici Hrvatskoj",
+      "supports": [
+        "exists",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.fininfo.hr/About/DataProtection",
+      "evidence": "Možete mu se obratiti izravno, na adresu szp@fininfo.hr ili telefonski na broj +385 1 63 96 902.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.fininfo.hr/About/DataProtection",
+      "evidence": "Ime i prezime fizičke osobe povezane s poslovnim subjektom ili ako sama obavlja poslovnu djelatnost",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.fininfo.hr/About/DataProtection",
+      "evidence": "Funkciju fizičke osobe povezane s poslovnim subjektom ili ako sama obavlja poslovnu djelatnost i njeno trajanje",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.fininfo.hr/About/DataProtection",
+      "evidence": "javno dostupne izvore tijela javne vlasti (javni registri)",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.fininfo.hr/About/DataProtection",
+      "evidence": "EL KONCEPT d.o.o. iz Zagreba, Julija Knifera 2, registrirano pri Trgovačkom sudu u Zagrebu, OIB: 96533691227.",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

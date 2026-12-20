@@ -1,0 +1,194 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "dnb-si",
+  "name": "Dun & Bradstreet Slovenia",
+  "legalName": "Dun & Bradstreet d.o.o.",
+  "website": "https://www.dnb.com/sl-si/",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "SI"
+  ],
+  "headquarters": "SI",
+  "summary": {
+    "en": "Dun & Bradstreet Slovenia offers business solutions with enriched data on business entities and builds profiles for credit rating. It processes data on founders, owners and legal representatives of businesses and on sole proprietors, such as names, tax numbers, addresses and contact details, and names, addresses and birth dates of people in personal bankruptcy proceedings, taken from public registers, official publications and partners.",
+    "de": "Dun & Bradstreet Slowenien bietet Unternehmenslösungen mit angereicherten Daten über Unternehmen und bildet Profile für die Bonitätsbewertung. Verarbeitet werden Daten über Gründer, Eigentümer und gesetzliche Vertreter von Unternehmen sowie über Einzelunternehmer, etwa Namen, Steuernummern, Adressen und Kontaktdaten, sowie Namen, Adressen und Geburtsdaten von Personen in Privatinsolvenzverfahren, aus öffentlichen Registern, amtlichen Veröffentlichungen und von Partnern."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "birthDate",
+    "companyRoles",
+    "creditData"
+  ],
+  "removal": {
+    "email": "dpo.si@dnb.com",
+    "emailLanguages": [
+      "sl"
+    ],
+    "formUrl": null,
+    "postal": "Dun & Bradstreet d.o.o., Stegne 13G, 1000 Ljubljana, Slovenia",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "email",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests by post or e-mail should state name, address and e-mail or phone; D&B may ask for more information if a unique match is not possible. The notice also lists market research and targeted advertising among its legitimate interests. It is a PDF linked from the Slovenian privacy page, last updated in April 2022.",
+      "de": "Anträge per Post oder E-Mail sollen Name, Adresse und E-Mail oder Telefon enthalten; ist keine eindeutige Zuordnung möglich, kann D&B weitere Angaben verlangen. Der Hinweis nennt auch Marktforschung und gezielte Werbung als berechtigte Interessen. Er ist ein PDF, das auf der slowenischen Datenschutzseite verlinkt ist, Stand April 2022."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.dnb.com/sl-si/varovanje-osebnih-podatkov.html",
+      "evidence": "Obvestilo o zasebnosti za posameznike, katerih podatki se obdelujejo v poslovnih rešitvah",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://accounts.bisnode.si/content/pdf/Obvestilo-o-zasebnosti-posamezniki-dnb-SI.pdf",
+      "evidence": "Dun & Bradstreet d.o.o., s sedežem v Ljubljani, Slovenija je del mednarodne korporacije Dun &",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://accounts.bisnode.si/content/pdf/Obvestilo-o-zasebnosti-posamezniki-dnb-SI.pdf",
+      "evidence": "ustanovitelji, lastniki ali zakoniti zastopniki poslovnih subjektov, kot na primer d.o.o., ipd. (ime,",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://accounts.bisnode.si/content/pdf/Obvestilo-o-zasebnosti-posamezniki-dnb-SI.pdf",
+      "evidence": "strank v postopku osebnega stečaja (ime, priimek, naslov, rojstni datum, datum smrti (v primeru",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://accounts.bisnode.si/content/pdf/Obvestilo-o-zasebnosti-posamezniki-dnb-SI.pdf",
+      "evidence": "iz javno dostopnih virov (javni registri, uradne objave, seznami ipd.);",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://accounts.bisnode.si/content/pdf/Obvestilo-o-zasebnosti-posamezniki-dnb-SI.pdf",
+      "evidence": "Dun & Bradstreet z obdelavo podatkov in oplemenitenjem le-teh oblikuje profile v smislu 4. odstavka",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://accounts.bisnode.si/content/pdf/Obvestilo-o-zasebnosti-posamezniki-dnb-SI.pdf",
+      "evidence": "možnost učinkovite raziskave trga in izvajanje ciljno usmerjenega oglaševanja;",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://accounts.bisnode.si/content/pdf/Obvestilo-o-zasebnosti-posamezniki-dnb-SI.pdf",
+      "evidence": "Pravice lahko uveljavite na način, da nam pošljete navadno pošto na naš naslov Dun & Bradstreet d.o.o.,",
+      "supports": [
+        "postal",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://accounts.bisnode.si/content/pdf/Obvestilo-o-zasebnosti-posamezniki-dnb-SI.pdf",
+      "evidence": "Stegne 13G, 1000 Ljubljana ali elektronsko pošto na spodaj navedene naslove z naslednjimi podatki:",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://accounts.bisnode.si/content/pdf/Obvestilo-o-zasebnosti-posamezniki-dnb-SI.pdf",
+      "evidence": "ime in priimek, naslov, elektronski naslov ali telefonsko številko.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://accounts.bisnode.si/content/pdf/Obvestilo-o-zasebnosti-posamezniki-dnb-SI.pdf",
+      "evidence": "potrebne za potrditev vaše identitete.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://accounts.bisnode.si/content/pdf/Obvestilo-o-zasebnosti-posamezniki-dnb-SI.pdf",
+      "evidence": "Pooblaščenka za varstvo osebnih podatkov",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://accounts.bisnode.si/content/pdf/Obvestilo-o-zasebnosti-posamezniki-dnb-SI.pdf",
+      "evidence": "dpo.si@dnb.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://accounts.bisnode.si/content/pdf/Obvestilo-o-zasebnosti-posamezniki-dnb-SI.pdf",
+      "evidence": "Pravico imate, da zahtevate izbris svojih osebnih podatkov iz naših podatkovnih baz.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://accounts.bisnode.si/content/pdf/Obvestilo-o-zasebnosti-posamezniki-dnb-SI.pdf",
+      "evidence": "Zadnja posodobitev je bila v mesecu aprilu",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

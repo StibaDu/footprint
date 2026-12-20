@@ -1,0 +1,96 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "qdq-es",
+  "name": "QDQ",
+  "legalName": "QDQ MEDIA SAU",
+  "website": "https://www.qdq.com",
+  "categories": [
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "ES"
+  ],
+  "headquarters": "ES",
+  "summary": {
+    "en": "QDQ runs a Spanish online directory of companies and professionals that can be searched by company, activity and location, and sells digital marketing services to the businesses it lists.",
+    "de": "QDQ betreibt ein spanisches Onlineverzeichnis von Unternehmen und Selbstständigen, das sich nach Firma, Tätigkeit und Ort durchsuchen lässt, und verkauft den gelisteten Betrieben Dienstleistungen für digitales Marketing."
+  },
+  "dataCategories": [],
+  "removal": {
+    "email": "atencionalcliente@qdq.com",
+    "emailLanguages": [
+      "es"
+    ],
+    "formUrl": null,
+    "postal": "QDQ Media SAU, Paseo de la Castellana 259C, planta 16 sur, 28046 Madrid, Spain",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "phone",
+      "address"
+    ],
+    "agents": "not-accepted",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "QDQ asks for a copy of the data subject's identity document and says the rights can only be exercised by the data subject in person. Its data protection officer is dpo@qdq.com.",
+      "de": "QDQ verlangt eine Kopie des Ausweises der betroffenen Person und erklärt, dass die Rechte nur von der betroffenen Person selbst ausgeübt werden können. Der Datenschutzbeauftragte ist unter dpo@qdq.com erreichbar."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.qdq.com/politica-de-privacidad",
+      "evidence": "o bien por correo electrónico al correo atencionalcliente@qdq.com acompañado de copia documento de identidad del interesado.",
+      "supports": [
+        "email",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.qdq.com/politica-de-privacidad",
+      "evidence": "Todos y cada uno de sus derechos son unipersonales e intransferibles, es decir, que únicamente pueden ser realizados por el",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.qdq.com/politica-de-privacidad",
+      "evidence": "Contacto del Delegado de Protección de Datos: dpo@qdq.com en Paseo de la Castellana 259C, planta 16 sur, 28046 de Madrid.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.qdq.com/politica-de-privacidad",
+      "evidence": "QDQ MEDIA SAU (en adelante QDQ) con CIF A 81745002",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.qdq.com/",
+      "evidence": "El directorio de empresas donde empiezan las oportunidades",
+      "supports": [
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,114 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "assilea-bdcr-it",
+  "name": "Assilea · BDCR",
+  "legalName": "Associazione Italiana Leasing (Assilea)",
+  "website": "https://www.assilea.it",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "IT"
+  ],
+  "headquarters": "IT",
+  "summary": {
+    "en": "Assilea, the Italian leasing association, runs BDCR, a credit information database that records contract data, credit approvals, contract status and unpaid amounts of leasing and other financing customers for participating companies.",
+    "de": "Assilea, der italienische Leasingverband, betreibt die BDCR, eine Kreditdatenbank, die Vertragsdaten, Kreditentscheidungen, Vertragsstatus und offene Beträge von Leasing- und anderen Finanzierungskunden für teilnehmende Unternehmen erfasst."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "creditData"
+  ],
+  "removal": {
+    "email": "postabdcr@assileaservizi.it",
+    "emailLanguages": [
+      "it"
+    ],
+    "formUrl": "https://www.assilea.it/richiestaWebBDCR.do",
+    "postal": "Assilea Servizi S.u.r.l., Via d'Azeglio 33, 00184 Roma, Italy",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "email"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Assilea Servizi handles data subject requests for BDCR and lists postabdcr@assileaservizi.it; the notice names the web portal (access only), PEC to bdcr@pec.assilea.it and post as channels. A request needs name, address, tax code, a copy of the data subject's identity document and the reply channel. A representative needs a written delegation or power of attorney, a copy of their own ID and a signed declaration of no direct or indirect interest in the data. Erasure applies when data is no longer needed, processed unlawfully or an objection prevails. Negative data is kept 36 months from contract expiry or last update, positive data 60 months. The DPO is reachable at DPO.Assilea@pec.moti-f.it.",
+      "de": "Assilea Servizi bearbeitet Betroffenenanträge zur BDCR und nennt postabdcr@assileaservizi.it; die Information nennt das Webportal (nur Auskunft), PEC an bdcr@pec.assilea.it und Post als Kanäle. Ein Antrag braucht Namen, Anschrift, Steuernummer, eine Ausweiskopie der betroffenen Person und den gewünschten Antwortweg. Eine Vertretung braucht eine schriftliche Vollmacht, eine Kopie des eigenen Ausweises und eine unterschriebene Erklärung, kein direktes oder indirektes Interesse an den Daten zu haben. Eine Löschung kommt in Betracht, wenn Daten nicht mehr nötig sind, unrechtmäßig verarbeitet wurden oder ein Widerspruch durchgreift. Negativdaten werden 36 Monate ab Vertragsende oder letzter Aktualisierung gespeichert, Positivdaten 60 Monate. Der Datenschutzbeauftragte ist unter DPO.Assilea@pec.moti-f.it erreichbar."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.assilea.it/jsp/servizi/BDCR/privacy/informativa.do",
+      "evidence": "Section b): Assilea Servizi S.u.r.l. ... Email: postabdcr@assileaservizi.it, PEC: bdcr@pec.assilea.it (responsabile for handling data subjects' requests under point p)",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.assilea.it/jsp/servizi/BDCR/privacy/informativa.do",
+      "evidence": "In alternativa si può inviare una richiesta scritta ad Assilea Servizi S.u.r.l., via PEC all'indirizzo bdcr@pec.assilea.it o per posta ai recapiti indicati nella precedente lettera b), su carta intestata del soggetto richiedente.",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.assilea.it/jsp/servizi/BDCR/privacy/informativa.do",
+      "evidence": "la fotocopia di un documento di identità dell'interessato;",
+      "supports": [
+        "identityCheck",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.assilea.it/jsp/servizi/BDCR/privacy/informativa.do",
+      "evidence": "L'interessato può conferire, per iscritto, una delega o una procura a persone fisiche o ad associazioni da cui si senta rappresentato e che istituzionalmente siano idonee a rappresentarlo.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.assilea.it/jsp/servizi/BDCR/privacy/informativa.do",
+      "evidence": "Moti-f S.r.l., con sede legale in Via Benedetto Croce 34, 00142, Roma (e-mail [email protected])",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.assilea.it/richiestaWebBDCR.do",
+      "evidence": "Consumatore ... Impresa ... Procuratore; I documenti da allegare possono essere in formato pdf, jpg e tiff",
+      "supports": [
+        "formUrl",
+        "agents",
+        "identityCheck",
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

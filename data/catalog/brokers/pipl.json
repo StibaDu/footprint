@@ -1,0 +1,115 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "pipl",
+  "name": "Pipl",
+  "legalName": "Pipl, Inc.",
+  "website": "https://pipl.com",
+  "categories": [
+    "people-search",
+    "data-enrichment"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Pipl compiles identity profiles for identity search and verification from publicly available sources and third party data providers, including names, aliases, usernames, email addresses, physical addresses, phone numbers, employment history and social media accounts, profiles and images.",
+    "de": "Pipl stellt für Identitätssuche und Identitätsprüfung Profile aus öffentlich verfügbaren Quellen und von Drittanbietern zusammen, darunter Namen, Aliasse, Benutzernamen, E-Mail-Adressen, Anschriften, Telefonnummern, beruflicher Werdegang sowie Social-Media-Konten, Profile und Bilder."
+  },
+  "dataCategories": [
+    "name",
+    "email",
+    "address",
+    "phone",
+    "employer",
+    "socialProfiles",
+    "photos"
+  ],
+  "removal": {
+    "email": "privacy@pipl.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://pipl.com/personal-information-removal-request",
+    "postal": null,
+    "identifiers": [
+      "name",
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "phone",
+      "address"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Pipl says it cannot delete or disclose data if it cannot verify the requester's identity. Requests can be made through the removal form or by email to privacy@pipl.com. Agents may need proof of authorization.",
+      "de": "Pipl gibt an, Daten nicht löschen oder herausgeben zu können, wenn sich die Identität des Anfragenden nicht prüfen lässt. Anfragen sind über das Löschformular oder per E-Mail an privacy@pipl.com möglich. Bevollmächtigte müssen gegebenenfalls ihre Befugnis nachweisen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://pipl.com/privacy-policy",
+      "evidence": "For questions or complaints about the processing of your personal data, you can email Pipl’s privacy team at privacy@pipl.com.",
+      "supports": [
+        "email",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://pipl.com/privacy-policy",
+      "evidence": "https://pipl.com/personal-information-removal-request",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://pipl.com/privacy-policy",
+      "evidence": "we obtain Personal Information from publicly available sources and from third party data providers",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://pipl.com/privacy-policy",
+      "evidence": "e-mail address; physical address; phone number ... employment history ... social media accounts, profiles, and images",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://pipl.com/privacy-policy",
+      "evidence": "We cannot respond to your request to delete or provide you with Personal Information if we cannot verify your identity",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://pipl.com/privacy-policy",
+      "evidence": "If a Consumer uses an authorized agent to submit a request, we may require the following:",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

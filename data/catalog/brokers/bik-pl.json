@@ -1,0 +1,99 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "bik-pl",
+  "name": "BIK",
+  "legalName": "Biuro Informacji Kredytowej S.A.",
+  "website": "https://www.bik.pl",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "PL"
+  ],
+  "headquarters": "PL",
+  "summary": {
+    "en": "Biuro Informacji Kredytowej (BIK) is the Polish credit bureau that holds information on credit obligations reported by financial institutions, such as amounts, outstanding balances and late payments, together with credit applications, credit decisions and inquiries.",
+    "de": "Biuro Informacji Kredytowej (BIK) ist die polnische Kreditauskunftei, die von Finanzinstituten gemeldete Kreditverpflichtungen führt, etwa Beträge, offene Salden und Zahlungsverzug, dazu Kreditanträge, Kreditentscheidungen und Anfragen."
+  },
+  "dataCategories": [
+    "creditData"
+  ],
+  "removal": {
+    "email": "kontakt@bik.pl",
+    "emailLanguages": [
+      "pl"
+    ],
+    "formUrl": null,
+    "postal": "Biuro Informacji Kredytowej S.A., ul. Zygmunta Modzelewskiego 77A, 02-679 Warszawa, Poland",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Rights requests go by post, by email to kontakt@bik.pl only when signed with a qualified electronic signature, or through the contact form in the logged-in BIK portal. A request must contain first and last name, correspondence address, PESEL and the series and number of an identity document. BIK can correct or delete credit data only on a request from the bank or institution that reported it, so the person should contact that bank directly. The data protection officer is reachable at iod@bik.pl.",
+      "de": "Betroffenenanträge gehen per Post, per E-Mail an kontakt@bik.pl nur mit qualifizierter elektronischer Signatur oder über das Kontaktformular im angemeldeten BIK-Portal. Ein Antrag muss Vor- und Nachnamen, Korrespondenzanschrift, PESEL sowie Serie und Nummer eines Ausweisdokuments enthalten. BIK kann Kreditdaten nur auf Antrag der meldenden Bank oder Institution berichtigen oder löschen, daher sollte sich die Person direkt an diese Bank wenden. Der Datenschutzbeauftragte ist unter iod@bik.pl erreichbar."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.bik.pl/rodo",
+      "evidence": "przesyłając wniosek e-mailem uwierzytelnionym podpisem kwalifikowanym na adres kontakt@bik.pl,",
+      "supports": [
+        "exists",
+        "email",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bik.pl/rodo",
+      "evidence": "imię, nazwisko, adres korespondencyjny, numer PESEL oraz serię i numer dokumentu tożsamości.",
+      "supports": [
+        "identifiers",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bik.pl/rodo",
+      "evidence": "BIK może sprostować lub usunąć Twoje dane wyłącznie na podstawie wniosku pochodzącego od banku",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bik.pl/rodo",
+      "evidence": "Biuro Informacji Kredytowej S.A. z siedzibą w Warszawie ... ul. Zygmunta Modzelewskiego 77A, 02-679 Warszawa ... informacje o zobowiązaniach przekazanych do BIK przez instytucje finansowe",
+      "supports": [
+        "postal",
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bik.pl/rodo",
+      "evidence": "z którym można się skontaktować poprzez adres e-mail: iod@bik.pl lub pisemnie",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,104 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "findymail",
+  "name": "Findymail",
+  "legalName": "Peanuts SaaS Studio",
+  "website": "https://www.findymail.com",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "US-CA"
+  ],
+  "headquarters": null,
+  "summary": {
+    "en": "Findymail is a business-to-business contact search engine whose customers look up email addresses and phone numbers of professionals.",
+    "de": "Findymail ist eine Suchmaschine für Geschäftskontakte, über die Kunden E-Mail-Adressen und Telefonnummern von Berufstätigen abfragen."
+  },
+  "dataCategories": [
+    "workEmail",
+    "phone"
+  ],
+  "removal": {
+    "email": "privacy@findymail.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://app.findymail.com/optout",
+    "postal": null,
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "Deletion can be requested with the email address or phone number in question through the opt-out page, by email or through California's DROP. Findymail removes the record from its search index and adds the identifier to a suppression list so it is not collected again. The California page says it never asks for a government ID and wants signed written permission from agents; the general privacy policy only says identity may be verified and does not mention agents. On the website the email addresses are shown in Cloudflare-obfuscated form.",
+      "de": "Die Löschung lässt sich mit der betroffenen E-Mail-Adresse oder Telefonnummer über die Opt-out-Seite, per E-Mail oder über das kalifornische DROP beantragen. Findymail entfernt den Eintrag aus seinem Suchindex und setzt die Kennung auf eine Sperrliste, damit sie nicht erneut erhoben wird. Die kalifornische Seite sagt, dass nie ein amtlicher Ausweis verlangt wird, und fordert von Vertretern eine unterschriebene schriftliche Vollmacht; die allgemeine Datenschutzerklärung sagt nur, dass die Identität geprüft werden kann, und erwähnt keine Vertreter. Auf der Website sind die E-Mail-Adressen per Cloudflare verschleiert."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.findymail.com/ccpa/",
+      "evidence": "submit your email address or phone number through app.findymail.com/optout, email [email protected], or use DROP.",
+      "supports": [
+        "exists",
+        "email",
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.findymail.com/ccpa/",
+      "evidence": "We remove the record from our search index ... add the identifier to a suppression list so the same data is not re-collected from public sources later.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.findymail.com/ccpa/",
+      "evidence": "Findymail is a business-to-business contact search engine. ... usually just the email address or phone number in question.",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.findymail.com/ccpa/",
+      "evidence": "Send us written permission signed by you, along with the request, to [email protected]. ... We will never ask you for a payment method, a government ID, or an account signup",
+      "supports": [
+        "agents",
+        "identityCheck",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.findymail.com/privacy-policy/",
+      "evidence": "Peanuts SaaS Studio (Findymail) ... operates the https://www.findymail.com website ... If you are a resident of the European Economic Area (EEA), you have certain data protection rights.",
+      "supports": [
+        "jurisdictions",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

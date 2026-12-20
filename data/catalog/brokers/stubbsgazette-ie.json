@@ -1,0 +1,103 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "stubbsgazette-ie",
+  "name": "StubbsGazette",
+  "legalName": null,
+  "website": "https://www.stubbsgazette.ie",
+  "categories": [
+    "business-information",
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "IE",
+    "GB"
+  ],
+  "headquarters": "IE",
+  "summary": {
+    "en": "StubbsGazette is a Dublin based provider of credit checking, debt recovery and compliance tools for Ireland and the UK. It publishes data it receives from the court service, such as who is being sued for unpaid debts, together with company, director, bankruptcy and insolvency searches.",
+    "de": "StubbsGazette ist ein Anbieter aus Dublin für Bonitätsprüfung, Inkasso und Compliance in Irland und im Vereinigten Königreich. Das Unternehmen veröffentlicht Daten, die es von den Gerichten erhält, etwa wer wegen offener Schulden verklagt wird, sowie Recherchen zu Firmen, Geschäftsführern, Konkursen und Insolvenzen."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "creditData",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "gdpr@stubbsgazette.ie",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "StubbsGazette, Data Compliance Officer, The Priory, Stillorgan Road, Blackrock, Dublin, Ireland",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "StubbsGazette says the rights to object and to erasure are unlikely to apply to its register of court data, so a request may mainly lead to a correction or a review.",
+      "de": "StubbsGazette erklärt, dass Widerspruchs- und Löschrecht für sein Register mit Gerichtsdaten wahrscheinlich nicht greifen, eine Anfrage führt daher eher zu einer Berichtigung oder Prüfung."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.stubbsgazette.ie/privacy-policy",
+      "evidence": "The email address for this is gdpr@StubbsGazette.ie",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.stubbsgazette.ie/privacy-policy",
+      "evidence": "StubbsGazette publishes data they receive from the court service.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.stubbsgazette.ie/privacy-policy",
+      "evidence": "It is unlikely that the right to object will apply to information held on our data register.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.stubbsgazette.ie/privacy-policy",
+      "evidence": "we may ask you to verify your identity and to provide other details to help us to respond to your request.",
+      "supports": [
+        "identityCheck",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.stubbsgazette.ie/",
+      "evidence": "Keep informed of who is being sued in the courts for unpaid debts and which companies are facing financial difficulties.",
+      "supports": [
+        "summary",
+        "jurisdictions",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

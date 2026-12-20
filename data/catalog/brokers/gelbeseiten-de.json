@@ -1,0 +1,93 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "gelbeseiten-de",
+  "name": "Gelbe Seiten",
+  "legalName": "pdm solutions GmbH",
+  "website": "https://www.gelbeseiten.de",
+  "categories": [
+    "company-directory",
+    "phone-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "Gelbe Seiten is a German online business directory. It publishes directory entries with phone number, name, address and further information, based on entries people asked their telecom provider to publish or that were commissioned through partner publishers or partners such as Yext.",
+    "de": "Gelbe Seiten ist ein deutsches Online-Branchenverzeichnis. Es veröffentlicht Verzeichniseinträge mit Telefonanschluss, Name, Anschrift und weiteren Angaben auf Grundlage von Einträgen, deren Veröffentlichung beim Telekommunikationsanbieter angegeben oder über Partner-Verlage oder Partner wie Yext beauftragt wurde."
+  },
+  "dataCategories": [
+    "name",
+    "phone",
+    "address"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "pdm solutions GmbH, Boxhagener Straße 78, 10245 Berlin, Deutschland",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy notice sends entry updates, objections to publication and objections to reverse lookup to DTM Deutsche Tele Medien GmbH, Wiesenhüttenstraße 18, 60329 Frankfurt am Main. Its email addresses for the data protection officer and for questions about published entries are hidden on the page.",
+      "de": "Die Datenschutzhinweise verweisen für Eintragsänderungen, Widerspruch gegen die Veröffentlichung und Widerspruch gegen die Inverssuche an die DTM Deutsche Tele Medien GmbH, Wiesenhüttenstraße 18, 60329 Frankfurt am Main. Die E-Mail-Adressen des Datenschutzbeauftragten und für Anfragen zu veröffentlichten Einträgen sind auf der Seite verborgen."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.gelbeseiten.de/gsservice/datenschutzhinweis",
+      "evidence": "ausschließlich pdm solutions GmbH für etwaige mit dem Besuch verbundene Datenverarbeitungsvorgänge verantwortlich ist.",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.gelbeseiten.de/gsservice/datenschutzhinweis",
+      "evidence": "Verzeichniseinträge mit Angaben zu Ihrem Telefonanschluss, Ihrem Namen, Ihrer Anschrift und ggf. weiteren Informationen",
+      "supports": [
+        "dataCategories",
+        "identifiers",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.gelbeseiten.de/gsservice/datenschutzhinweis",
+      "evidence": "Spezielle Anfragen zu Verzeichniseinträgen, die auf unserem Online-Portal veröffentlicht sind, richten Sie bitte an",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.gelbeseiten.de/gsservice/datenschutzhinweis",
+      "evidence": "Bitte wenden Sie sich dazu an die DTM Deutsche Tele Medien GmbH:",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

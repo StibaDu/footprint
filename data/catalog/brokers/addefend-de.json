@@ -1,0 +1,76 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "addefend-de",
+  "name": "AdDefend",
+  "legalName": "AdDefend GmbH",
+  "website": "https://www.addefend.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "AdDefend GmbH from Hamburg is an online advertising company that takes part in the IAB Europe Transparency and Consent Framework as vendor 539.",
+    "de": "Die AdDefend GmbH aus Hamburg ist ein Unternehmen für Onlinewerbung und nimmt als Anbieter 539 am Transparency and Consent Framework von IAB Europe teil."
+  },
+  "dataCategories": [],
+  "removal": {
+    "email": "privacy@addefend.com",
+    "emailLanguages": [
+      "de",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": null,
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "advertisingId"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy names privacy@addefend.com as the contact and lists the rights to erasure, blocking and objection. It describes the website and newsletter in detail but not which data the advertising technology keeps, so a request may only find data linked to the e-mail address.",
+      "de": "Die Datenschutzerklärung nennt privacy@addefend.com als Kontakt und führt die Rechte auf Löschung, Sperrung und Widerspruch auf. Sie beschreibt die Website und den Newsletter ausführlich, aber nicht, welche Daten die Werbetechnik speichert; eine Anfrage findet daher womöglich nur Daten zur E-Mail-Adresse."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.addefend.com/en/privacy-policy/",
+      "evidence": "AdDefend GmbH participates in the IAB Europe Transparency & Consent Framework and complies with its Specifications and Policies. AdDefend GmbH’s identification number within the framework is 539.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.addefend.com/en/privacy-policy/",
+      "evidence": "22765 Hamburg ... contact: privacy@addefend.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.addefend.com/en/privacy-policy/",
+      "evidence": "AdDefend GmbH’s Data Privacy Policy complies with the relevant statutory provisions of the German Federal Data Protection Act (BDSG), the German Telemedia Act (TMG) and the future provisions of the EU General Data Protection Regulation (GDPR).",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-09",
+  "verification": "verified"
+}

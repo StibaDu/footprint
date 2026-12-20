@@ -1,0 +1,148 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "explore-fr",
+  "name": "Explore",
+  "legalName": "EXPLORE SAS",
+  "website": "https://www.explore.fr",
+  "categories": [
+    "b2b-contacts",
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Explore, part of the Intescia group, monitors thousands of public and non public sources for business signals such as construction and real estate projects, tenders and appointments, and makes the professional contacts identified in these projects available to its clients.",
+    "de": "Explore aus der Intescia Gruppe durchsucht tausende öffentliche und nicht öffentliche Quellen nach geschäftlichen Signalen wie Bau und Immobilienprojekten, Ausschreibungen und Ernennungen und stellt seinen Kunden die in diesen Projekten ermittelten beruflichen Kontakte zur Verfügung."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "workEmail",
+    "phone"
+  ],
+  "removal": {
+    "email": "donneespersonnelles@explore.fr",
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": null,
+    "postal": "EXPLORE, Délégué à la Protection des Données Personnelles, Axe Seine, Immeuble A, 8 rue Rouget de Lisle, 92130 Issy-les-Moulineaux, France",
+    "identifiers": [
+      "name",
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Rights requests go to the data protection officer. Letters should state name, first name, home address and email plus a clear description of the request. The retention table lists identity documents supplied with a rights request for identity checks.",
+      "de": "Betroffenenanfragen gehen an den Datenschutzbeauftragten. Briefe sollen Name, Vorname, Wohnadresse und E-Mail sowie eine klare Beschreibung des Anliegens enthalten. Die Aufbewahrungstabelle nennt mit einem Antrag eingereichte Ausweisdokumente zur Identitätsprüfung."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://info.exploredata.fr/hubfs/Conformite/rgpd.pdf",
+      "evidence": "Par courrier électronique : donneespersonnelles@explore.fr.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://info.exploredata.fr/hubfs/Conformite/rgpd.pdf",
+      "evidence": "Vous pouvez exercer ces droits auprès du Délégué à la Protection des Données Personnelles :",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://info.exploredata.fr/hubfs/Conformite/rgpd.pdf",
+      "evidence": "Nous sommes amenés à traiter des données personnelles relatives aux contacts professionnels identifiés dans les projets. Celles-ci sont mises à disposition auprès de nos clients dans le cadre de notre activité commerciale de mise à disposition de données",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://info.exploredata.fr/hubfs/Conformite/rgpd.pdf",
+      "evidence": "Données relatives à votre vie professionnelle (ex : fonction, adresse e-mail, téléphone).",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://info.exploredata.fr/hubfs/Conformite/rgpd.pdf",
+      "evidence": "Données d’identification (ex : nom, prénoms, civilité).",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://info.exploredata.fr/hubfs/Conformite/rgpd.pdf",
+      "evidence": "la collecte sur des sources accessibles au public (par ex. communiqués de presse, bases de données ouvertes, réseaux sociaux, sites institutionnels d’entreprise) ;",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://info.exploredata.fr/hubfs/Conformite/rgpd.pdf",
+      "evidence": "la société EXPLORE, société par actions simplifiée dont le siège social est situé 1 BOULEVARD AMPERE, 44470 CARQUEFOU, immatriculée au RCS de Nantes sous le numéro 518 891 395",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://info.exploredata.fr/hubfs/Conformite/rgpd.pdf",
+      "evidence": "Par lettre à l’adresse suivante : Axe Seine, Immeuble A, 8 rue Rouget de Lisle, 92130 Issy-les-Moulineaux en indiquant votre nom, prénom, domicile et e-mail",
+      "supports": [
+        "postal",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://info.exploredata.fr/hubfs/Conformite/rgpd.pdf",
+      "evidence": "Vérifier votre identité",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.explore.fr/",
+      "evidence": "repère dans plusieurs milliers de sources les signaux qui annoncent un besoin",
+      "supports": [
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

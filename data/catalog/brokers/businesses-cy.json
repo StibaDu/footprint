@@ -1,0 +1,102 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "businesses-cy",
+  "name": "Businesses Cyprus",
+  "legalName": null,
+  "website": "https://businesses.cy",
+  "categories": [
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "CY"
+  ],
+  "headquarters": null,
+  "summary": {
+    "en": "Businesses Cyprus (businesses.cy) is an online directory of Cypriot businesses listing trading and legal names, registration numbers, business addresses, phone numbers, email addresses and websites, compiled from OpenStreetMap and, per its privacy policy, public registers, professional bodies and company websites; for sole traders these contact details are personal data.",
+    "de": "Businesses Cyprus (businesses.cy) ist ein Online-Verzeichnis zyprischer Unternehmen mit Handels- und Firmennamen, Registernummern, Geschäftsadressen, Telefonnummern, E-Mail-Adressen und Websites aus OpenStreetMap sowie laut Datenschutzerklärung aus öffentlichen Registern, Berufsverbänden und Unternehmenswebsites; bei Einzelunternehmern sind diese Kontaktdaten personenbezogene Daten."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "workEmail"
+  ],
+  "removal": {
+    "email": "contact@waterproofed.cy",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://businesses.cy/remove-listing",
+    "postal": null,
+    "identifiers": [
+      "name",
+      "email"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "Listing removal or correction goes through the form, which checks the requester's connection to the business and records a reference with a 30 day deadline. Access requests, objections and complaints about personal data go to contact@waterproofed.cy with 'Data protection' in the subject line. Removed listings are marked as suppressed so later crawls do not reinstate them.",
+      "de": "Entfernung oder Berichtigung eines Eintrags läuft über das Formular, das die Verbindung zum Unternehmen prüft und eine Referenz mit 30-Tage-Frist vergibt. Auskunftsersuchen, Widersprüche und Beschwerden zu personenbezogenen Daten gehen an contact@waterproofed.cy mit 'Data protection' im Betreff. Entfernte Einträge werden als unterdrückt markiert, damit spätere Crawls sie nicht wieder aufnehmen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://businesses.cy/contact",
+      "evidence": "Access requests, objections and complaints about how we handle personal data go to contact@waterproofed.cy with \"Data protection\" in the subject line.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://businesses.cy/privacy",
+      "evidence": "Trading and legal name, registration number, business address, business telephone, business email, website. ... Contact details for a sole trader are personal data under the GDPR.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://businesses.cy/privacy",
+      "evidence": "Public registers (the Department of Registrar of Companies) ... We keep the suppression marker itself so that we can honour the request permanently.",
+      "supports": [
+        "suppressionList",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://businesses.cy/remove-listing",
+      "evidence": "We check that you are connected to the business. ... Removal is permanent: the listing is marked as suppressed, which is what stops our crawler reinstating it.",
+      "supports": [
+        "formUrl",
+        "identifiers",
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://businesses.cy/bot",
+      "evidence": "Today, entirely from OpenStreetMap, under the Open Database Licence.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

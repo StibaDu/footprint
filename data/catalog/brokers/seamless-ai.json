@@ -1,0 +1,130 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "seamless-ai",
+  "name": "Seamless.AI",
+  "legalName": "Seamless Contacts, Inc.",
+  "website": "https://seamless.ai",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Seamless.AI runs a business information platform that collects business contact details and professional information about individuals from public sources, its customers and browser plugins, so that customers can identify and research business contacts.",
+    "de": "Seamless.AI betreibt eine Plattform für Geschäftsinformationen, die geschäftliche Kontaktdaten und berufliche Angaben über Personen aus öffentlichen Quellen, von Kunden und über Browser-Plugins sammelt, damit Kunden Geschäftskontakte finden und recherchieren können."
+  },
+  "dataCategories": [
+    "name",
+    "workEmail",
+    "phone",
+    "address",
+    "jobTitle",
+    "employer",
+    "socialProfiles"
+  ],
+  "removal": {
+    "email": "privacy@seamlessleads.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://preferences.seamless.ai/",
+    "postal": "Seamless, Attention Privacy Officer, 7652 Sawmill Road, Suite 341, Dublin, Ohio 43016, United States",
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "Requests go to privacy@seamlessleads.com or the Seamless Privacy Request Center. Seamless may verify the requester's identity and authority to make the request; the notice does not describe agent rules in more detail. After an objection, deletion or opt out Seamless may keep a limited suppression record so the data is not reintroduced. An EU representative (eurep@itgovernance.eu) and a UK representative (ukrep@grcilaw.com) are named as well.",
+      "de": "Anträge gehen an privacy@seamlessleads.com oder an das Seamless Privacy Request Center. Seamless kann Identität und Befugnis der antragstellenden Person prüfen; genauere Regeln für Bevollmächtigte nennt der Hinweis nicht. Nach Widerspruch, Löschung oder Opt-out kann Seamless einen beschränkten Sperrvermerk behalten, damit die Daten nicht erneut aufgenommen werden. Zusätzlich sind ein EU-Vertreter (eurep@itgovernance.eu) und ein UK-Vertreter (ukrep@grcilaw.com) benannt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://seamless.ai/policies/gdpr-article-14-notice",
+      "evidence": "Submit a request through the Seamless Privacy Request Center or email privacy@seamlessleads.com.",
+      "supports": [
+        "exists",
+        "email",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://seamless.ai/policies/gdpr-article-14-notice",
+      "evidence": "Seamless Contacts, Inc., doing business as Seamless, is the controller responsible for the processing described in this notice. ... Last updated: Sep 30, 2026",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://seamless.ai/policies/gdpr-article-14-notice",
+      "evidence": "We may retain limited information in a suppression record where necessary to honor an objection, deletion request,",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://seamless.ai/policies/gdpr-article-14-notice",
+      "evidence": "We may take reasonable steps to verify your identity and authority to make the request.",
+      "supports": [
+        "identityCheck",
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://seamless.ai/policies/gdpr-article-14-notice",
+      "evidence": "Identity information, such as your name and professional profile identifiers. ... Business contact information, such as a business email address, telephone number, mailing address, and professional networking ... Professional and employment information, such as employer, job title",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://seamless.ai/policies/gdpr-article-14-notice",
+      "evidence": "Publicly available sources, including company websites, public professional profiles ... Browser plugins and other Seamless product features used by our customers and users.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://seamless.ai/policies/gdpr-article-14-notice",
+      "evidence": "Seamless, Attention Privacy Officer ... 7652 Sawmill Road, Suite 341 ... IT Governance Europe Limited ... eurep@itgovernance.eu ... ukrep@grcilaw.com",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://seamless.ai/policies/privacy-policy",
+      "evidence": "We may need to verify your identity and the applicability of the rights under the law to you ... Last updated: Nov 20, 2026",
+      "supports": [
+        "identityCheck",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

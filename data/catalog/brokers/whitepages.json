@@ -1,0 +1,122 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "whitepages",
+  "name": "Whitepages",
+  "legalName": "Whitepages, Inc",
+  "website": "https://www.whitepages.com",
+  "categories": [
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "US"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Whitepages, Inc. is a registered data broker that collects personal information from public records and publishes it online as people search listings on whitepages.com.",
+    "de": "Whitepages, Inc. ist ein registrierter Datenhändler, der personenbezogene Daten aus öffentlichen Registern sammelt und auf whitepages.com als Personensuch-Einträge veröffentlicht."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "email",
+    "relatives",
+    "birthDate"
+  ],
+  "removal": {
+    "email": "legal@whitepages.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.whitepages.com/suppression-requests",
+    "postal": "Whitepages, Inc, 2033 6th Ave, Suite 1100, Seattle, WA 98121, USA",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Whitepages registered legal@whitepages.com as its contact address in the California data broker registry and names its privacy page for consumer rights. The suppression form asks for the listing URL and confirms the request with an automated phone call and a four digit code. Information may return after an opt-out because the data is updated regularly. Whitepages blocks automated reading of its own pages, so its agent rules could not be checked.",
+      "de": "Whitepages hat im kalifornischen Datenhändlerregister legal@whitepages.com als Kontaktadresse eingetragen und verweist für Verbraucherrechte auf seine Datenschutzseite. Das Sperrformular fragt nach der URL des Eintrags und bestätigt die Anfrage per automatischem Anruf mit einem vierstelligen Code. Nach einem Opt-out können Daten wieder erscheinen, weil der Bestand regelmäßig aktualisiert wird. Whitepages sperrt das automatische Lesen seiner Seiten, daher ließen sich die Regeln für Bevollmächtigte nicht prüfen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry2025.csv",
+      "evidence": "Data broker name: Whitepages, Inc ... Data broker primary website: https://www.whitepages.com ... Data broker primary contact email address: legal@whitepages.com",
+      "supports": [
+        "exists",
+        "email",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry2025.csv",
+      "evidence": "2033 6th Ave, Suite 1100 ... Seattle ... WA ... 98121 ... https://www.whitepages.com/privacy",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://duckduckgo.com/duckduckgo-help-pages/whitepages-opt-out",
+      "evidence": "Whitepages is a well-known data broker that collects personal information from public records and displays it online.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://duckduckgo.com/duckduckgo-help-pages/whitepages-opt-out",
+      "evidence": "Names, addresses, phone numbers, email addresses, relatives, associates, and more ... Age and birthdate",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://duckduckgo.com/duckduckgo-help-pages/whitepages-opt-out",
+      "evidence": "https://www.whitepages.com/suppression-requests ... Paste your listing URL from Step 1, then click Next.",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://duckduckgo.com/duckduckgo-help-pages/whitepages-opt-out",
+      "evidence": "Enter your phone number, then check the confirmation box. ... Input the four-digit code shown on your screen when prompted by the call.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://duckduckgo.com/duckduckgo-help-pages/whitepages-opt-out",
+      "evidence": "Because Whitepages regularly updates its data, your information may return after you opt out.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

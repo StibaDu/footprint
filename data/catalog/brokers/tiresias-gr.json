@@ -1,0 +1,159 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "tiresias-gr",
+  "name": "TIRESIAS",
+  "legalName": "Banking Information Systems S.A. (TIRESIAS S.A.)",
+  "website": "https://www.tiresias.gr",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "GR"
+  ],
+  "headquarters": "GR",
+  "summary": {
+    "en": "TIRESIAS S.A. (Banking Information Systems S.A.) is a Greek credit bureau. It keeps files on defaulted financial obligations such as bounced cheques, unpaid bills of exchange, bankruptcies and payment orders, on mortgages and prenotations, and on loans and cards, and provides them to credit and financial institutions.",
+    "de": "Die TIRESIAS S.A. (Banking Information Systems S.A.) ist eine griechische Auskunftei. Sie führt Dateien über Zahlungsausfälle wie geplatzte Schecks, unbezahlte Wechsel, Insolvenzen und Zahlungsbefehle, über Hypotheken und Vormerkungen sowie über Kredite und Karten und stellt sie Kredit- und Finanzinstituten bereit."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "creditData"
+  ],
+  "removal": {
+    "email": "customerservice@tiresias.gr",
+    "emailLanguages": [
+      "el",
+      "en"
+    ],
+    "formUrl": "https://www.tiresias.gr/media/w1elhsh5/e-ek-02-1-aitisi-fysikou-prosopou-15.pdf",
+    "postal": "Τραπεζικά Συστήματα Πληροφοριών ΑΕ (TIRESIAS), Αλαμάνας 1, 151 25 Μαρούσι, Greece",
+    "identifiers": [
+      "name",
+      "address",
+      "phone"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "accepted",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Correction or deletion applications use the official form, which asks for name, father's name, tax number (ΑΦΜ), ID card number (ΑΔΤ), address and phone and must include the documents that justify the deletion. The person or a lawfully authorized representative can send it to customerservice@tiresias.gr, and replies arrive by registered letter. For bounced cheques, bills of exchange and payment orders the original documents must be sent by post. Tiresias says it may refuse erasure or objection where processing is required by law or by lenders' legitimate interests. Its policy also names tiresias@tiresias.gr for written requests and dpo@tiresias.gr for the DPO.",
+      "de": "Anträge auf Berichtigung oder Löschung laufen über das offizielle Formular, das Name, Vatersname, Steuernummer (ΑΦΜ), Personalausweisnummer (ΑΔΤ), Anschrift und Telefon abfragt und die Belege für den Löschgrund verlangt. Die Person oder ein rechtmäßig bevollmächtigter Vertreter kann es an customerservice@tiresias.gr senden, die Antwort kommt per Einschreiben. Bei geplatzten Schecks, Wechseln und Zahlungsbefehlen müssen die Originalunterlagen per Post geschickt werden. Laut Tiresias kann eine Löschung oder ein Widerspruch abgelehnt werden, wenn die Verarbeitung gesetzlich vorgeschrieben ist oder berechtigten Interessen der Kreditgeber dient. Die Richtlinie nennt außerdem tiresias@tiresias.gr für schriftliche Anträge und dpo@tiresias.gr für den Datenschutzbeauftragten."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.tiresias.gr/el/idiotes/exypiretisi-koinou/",
+      "evidence": "Η αίτηση υποβάλλεται αυτοπροσώπως ή από νόμιμα εξουσιοδοτημένο άτομο στο customerservice@tiresias.gr.",
+      "supports": [
+        "email",
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.tiresias.gr/el/idiotes/exypiretisi-koinou/",
+      "evidence": "Η απάντηση σας αποστέλλεται ταχυδρομικά, με συστημένη επιστολή.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.tiresias.gr/el/idiotes/exypiretisi-koinou/",
+      "evidence": "Σε αυτές τις περιπτώσεις απαιτείται η αποστολή του πρωτότυπου εγγράφου",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.tiresias.gr/media/w1elhsh5/e-ek-02-1-aitisi-fysikou-prosopou-15.pdf",
+      "evidence": "Επώνυμο ... Όνομα ... Όνομα Πατρός ... Α.Φ.Μ. ... Διεύθυνση ... Α.Δ.Τ. ... Τ.Κ. /Πόλη ... Τηλ.",
+      "supports": [
+        "identifiers",
+        "identityCheck",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.tiresias.gr/media/w1elhsh5/e-ek-02-1-aitisi-fysikou-prosopou-15.pdf",
+      "evidence": "Σας υποβάλλω τα απαιτούμενα δικαιολογητικά ώστε να προβείτε, ανάλογα, σε διαγραφή ή συμπλήρωση του αρχείου σας",
+      "supports": [
+        "formUrl",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.tiresias.gr/media/w1elhsh5/e-ek-02-1-aitisi-fysikou-prosopou-15.pdf",
+      "evidence": "ΤΡΑΠΕΖΙΚΑ ΣΥΣΤΗΜΑΤΑ ΠΛΗΡΟΦΟΡΙΩΝ ΑΕ ... Αλαμάνας 1 ... 151 25 Μαρούσι ... 1.5 / 16.01.2025 ... e-mail: customerservice@tiresias.gr",
+      "supports": [
+        "postal",
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.tiresias.gr/media/kljhbcbb/2024-10-geniki-politiki-epexergasias-prosopikon-dedomenon_en-final.pdf",
+      "evidence": "In addition, you can address your request in writing to the above address or via e-mail to tiresias@tiresias.gr.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.tiresias.gr/media/kljhbcbb/2024-10-geniki-politiki-epexergasias-prosopikon-dedomenon_en-final.pdf",
+      "evidence": "(Tel. +30 210 36.76.700, dpo@tiresias.gr, 2, Alamanas Str., 151 25 Maroussi, Athens, Greece)",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.tiresias.gr/media/kljhbcbb/2024-10-geniki-politiki-epexergasias-prosopikon-dedomenon_en-final.pdf",
+      "evidence": "The company styled “BANKING INFORMATION SYSTEMS SA” with the distinctive title “TIRESIAS S.A.” (“TIRESIAS”) (data controller), headquartered in Maroussi, Attica at 2,",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.tiresias.gr/media/kljhbcbb/2024-10-geniki-politiki-epexergasias-prosopikon-dedomenon_en-final.pdf",
+      "evidence": "I. Data on Default Financial Obligations (DFO) - to protect commercial credit and help",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.tiresias.gr/media/kljhbcbb/2024-10-geniki-politiki-epexergasias-prosopikon-dedomenon_en-final.pdf",
+      "evidence": "In accordance with the above, TIRESIAS the right to deny your request for restriction of processing, erasure of your personal data or objection, unless",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

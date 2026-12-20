@@ -1,0 +1,157 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "achivix",
+  "name": "Achivix",
+  "legalName": null,
+  "website": "https://www.achivix.com",
+  "categories": [
+    "b2b-contacts",
+    "data-enrichment"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB"
+  ],
+  "headquarters": "other",
+  "summary": {
+    "en": "Achivix is a B2B data and research company based in India that builds lead lists and enriches CRM data with business contact details taken from publicly accessible professional profiles, business directories, company filings, events and third-party sources.",
+    "de": "Achivix ist ein B2B-Daten- und Rechercheunternehmen mit Sitz in Indien, das Leadlisten erstellt und CRM-Daten mit geschäftlichen Kontaktdaten aus öffentlich zugänglichen Berufsprofilen, Branchenverzeichnissen, Unternehmensunterlagen, Veranstaltungen und Drittquellen anreichert."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "employer",
+    "workEmail",
+    "phone",
+    "socialProfiles",
+    "location"
+  ],
+  "removal": {
+    "email": "privacy@achivix.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.achivix.com/do-not-sell-or-share/",
+    "postal": "Achivix, 69, Mayur Vihar Phase III, Kondli, New Delhi, Delhi 110096, India",
+    "identifiers": [
+      "name",
+      "workEmail"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "The GDPR page asks EU and UK individuals to email privacy@achivix.com and name the right they want to exercise. The request form also offers deletion and accepts authorised agents who send the person's signed permission; Achivix may ask questions or contact the person to confirm the request. Limited suppression data may be kept so that opted-out people are not contacted again.",
+      "de": "Die DSGVO-Seite bittet Personen aus der EU und dem Vereinigten Königreich, an privacy@achivix.com zu schreiben und das gewünschte Recht zu nennen. Das Anfrageformular bietet ebenfalls die Löschung an und akzeptiert Bevollmächtigte, die die unterschriebene Erlaubnis der Person schicken; Achivix kann Rückfragen stellen oder die Person zur Bestätigung kontaktieren. Begrenzte Sperrdaten können gespeichert bleiben, damit abgemeldete Personen nicht erneut kontaktiert werden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.achivix.com/gdpr/",
+      "evidence": "Send your request to privacy@achivix.com, telling us which right you would like to exercise.",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.achivix.com/gdpr/",
+      "evidence": "Where personal information moves across borders, particularly out of the European Economic Area or the United Kingdom",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.achivix.com/gdpr/",
+      "evidence": "We may ask a few questions to confirm the request is genuinely yours.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.achivix.com/privacy-policy/",
+      "evidence": "a B2B data and research company based in India ... Publicly accessible professional profiles",
+      "supports": [
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.achivix.com/privacy-policy/",
+      "evidence": "Nominating another person to exercise applicable rights on your behalf",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.achivix.com/privacy-policy/",
+      "evidence": "We may request reasonable information to verify the identity of the person making the request.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.achivix.com/privacy-policy/",
+      "evidence": "We may retain limited suppression information where necessary",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.achivix.com/privacy-policy/",
+      "evidence": "Professional profile URL",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.achivix.com/privacy-policy/",
+      "evidence": "69, Mayur Vihar Phase III, Kondli, New Delhi, Delhi 110096",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.achivix.com/do-not-sell-or-share/",
+      "evidence": "Use this page to opt out, for yourself or on someone else's behalf.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.achivix.com/do-not-sell-or-share/",
+      "evidence": "As an authorized agent for someone else. You'll need to send us their signed permission.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

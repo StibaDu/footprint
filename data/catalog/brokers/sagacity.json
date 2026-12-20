@@ -1,0 +1,139 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "sagacity",
+  "name": "Sagacity (My Data Choices)",
+  "legalName": "Sagacity Solutions Limited",
+  "website": "https://www.mydatachoices.co.uk",
+  "categories": [
+    "address-trading",
+    "marketing-lists"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Sagacity Solutions compiles marketing data about UK consumers and households, such as names, addresses, household details and lifestyle information like hobbies, holidays and cars, from sources including the edited electoral register, surveys, mail order and competition websites, and shares it with clients.",
+    "de": "Sagacity Solutions sammelt Marketingdaten über Verbraucher und Haushalte im Vereinigten Königreich, etwa Namen, Adressen, Haushaltsangaben und Lebensstilinformationen wie Hobbys, Urlaube und Autos, aus Quellen wie dem bereinigten Wählerverzeichnis, Umfragen, Versandhandel und Gewinnspielseiten und gibt sie an Kunden weiter."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "birthDate",
+    "interests",
+    "deviceIds"
+  ],
+  "removal": {
+    "email": "dpo@sagacitysolutions.co.uk",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.mydatachoices.co.uk/Suppress",
+    "postal": "Data Protection Officer, Sagacity Solutions Limited, 5th Floor, 24 Monument Street, London, EC3R 8AJ, United Kingdom",
+    "identifiers": [
+      "name",
+      "address",
+      "email"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "The privacy policy lets people manage their data through My Data Choices, by email to dpo@sagacitysolutions.co.uk or by letter to the Data Protection Officer. The suppression form requires title, first and last name, email and the full address with town, county and postcode, and its details are used only for suppression. After a removal Sagacity keeps a version of the record on its suppression file so that the person is not added again from other sources. Proof of identification is requested before a subject access request is answered.",
+      "de": "Die Datenschutzerklärung erlaubt es, die eigenen Daten über My Data Choices, per E-Mail an dpo@sagacitysolutions.co.uk oder per Brief an den Datenschutzbeauftragten zu verwalten. Das Sperrformular verlangt Anrede, Vor- und Nachname, E-Mail-Adresse und die vollständige Anschrift mit Ort, Grafschaft und Postleitzahl, und die Angaben dienen nur der Sperrung. Nach einer Löschung behält Sagacity eine Fassung des Datensatzes in seiner Sperrdatei, damit die Person nicht erneut aus anderen Quellen aufgenommen wird. Vor der Beantwortung eines Auskunftsersuchens wird ein Identitätsnachweis verlangt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.mydatachoices.co.uk/privacy",
+      "evidence": "You can manage all of this via My Data Choices www.mydatachoices.co.uk, or by email to dpo@sagacitysolutions.co.uk",
+      "supports": [
+        "email",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mydatachoices.co.uk/privacy",
+      "evidence": "We are Sagacity Solutions Limited (05526751) and owned by Sagacity Group Ltd (13350011). ... Last updated 30/04/2026",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mydatachoices.co.uk/privacy",
+      "evidence": "Data Protection Officer, Sagacity Solutions Limited 5th Floor, 24 Monument Street, London, EC3R 8AJ",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mydatachoices.co.uk/privacy",
+      "evidence": "If you have asked us to remove you from our databases we do retain a version of your record on our suppression file.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mydatachoices.co.uk/privacy",
+      "evidence": "We will ask for proof of identification before complying with your SAR.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mydatachoices.co.uk/privacy",
+      "evidence": "Sagacity Solutions gathers personal information from a variety of sources including the Edited Electoral Register",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mydatachoices.co.uk/privacy",
+      "evidence": "name and address information you may have provided information about your household",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mydatachoices.co.uk/Suppress",
+      "evidence": "Here you can send a request for your information to be suppressed from Sagacity systems ... the details you enter in this form will only be used for suppression purposes",
+      "supports": [
+        "formUrl",
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mydatachoices.co.uk/Suppress",
+      "evidence": "Fields marked with an asterisk (*) are required.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

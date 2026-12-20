@@ -1,0 +1,152 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "dud-de",
+  "name": "Dun & Bradstreet Deutschland",
+  "legalName": "Dun & Bradstreet Deutschland GmbH",
+  "website": "https://www.dnb.com/de-de/",
+  "categories": [
+    "business-information",
+    "credit-bureau",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "Dun & Bradstreet Deutschland runs a business information database used for credit reports and direct marketing. It holds company master data, financial and risk indicators and personal data of owners, shareholders and managers such as name, date of birth, address and contact details.",
+    "de": "Dun & Bradstreet Deutschland betreibt einen Auskunftsdatenbestand für Wirtschaftsauskünfte und Direktmarketing. Er enthält Stammdaten von Unternehmen, Bilanz- und Risikokennzahlen sowie personenbezogene Daten von Inhabern, Gesellschaftern und Leitungspersonen wie Name, Geburtsdatum, Anschrift und Kontaktinformationen."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address",
+    "companyRoles",
+    "creditData"
+  ],
+  "removal": {
+    "email": "datenschutz.de@dnb.com",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": "https://www.dnb.com/de-de/warum-dnb/datenschutz/ihre-rechte-als-betroffener/selbstauskunft-widerspruch/werbewiderspruch-fuer-privatpersonen-und-unternehmen.html",
+    "postal": "Dun & Bradstreet Deutschland GmbH, Brüsseler Straße 1-3, 60327 Frankfurt am Main, Germany",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "birthDate"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "The advertising objection needs no reasons and works comprehensively: D&B then stops its own advertising use and no longer provides the data to anyone for advertising. It cannot be limited to certain advertisers. Objections against credit reporting need reasons from the person's particular situation. D&B must identify the person first, and an ID copy (blacked out except name, address, place and date of birth) speeds this up. The website routes requests to online forms and not by phone, while the privacy notice for persons in the database names datenschutz.de@dnb.com as the preferred contact, also for the data protection officer.",
+      "de": "Der Werbewiderspruch braucht keine Begründung und wirkt umfassend: D&B nutzt die Daten dann nicht mehr für eigene Werbung und stellt sie niemandem mehr für Werbezwecke zur Verfügung. Er lässt sich nicht auf einzelne Werbetreibende beschränken. Ein Widerspruch gegen Wirtschaftsauskünfte braucht Gründe aus der besonderen Situation der Person. D&B muss die Person zuvor eindeutig identifizieren, eine Ausweiskopie (geschwärzt bis auf Name, Anschrift, Ort und Geburtsdatum) beschleunigt das. Die Website verweist auf Online-Formulare und bearbeitet Anträge nicht telefonisch, die Datenschutzinformation für Personen im Auskunftsdatenbestand nennt datenschutz.de@dnb.com als bevorzugten Kontakt, auch für den Datenschutzbeauftragten."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.dnb.com/content/dam/web/int/de/misc/pdfs/DnB-DSGVO-Auskunftsdatenbestand-DE-2024_07_X3.pdf",
+      "evidence": "Dun & Bradstreet Deutschland GmbH, Brüsseler Straße 1-3, 60327 Frankfurt am Main. Sie erreichen uns am besten per E-Mail unter datenschutz.de@dnb.com.",
+      "supports": [
+        "email",
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/content/dam/web/int/de/misc/pdfs/DnB-DSGVO-Auskunftsdatenbestand-DE-2024_07_X3.pdf",
+      "evidence": "Unseren betrieblichen Datenschutzbeauftragten erreichen Sie ebenfalls unter den genannten Anschriften und Kontaktdaten.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/content/dam/web/int/de/misc/pdfs/DnB-DSGVO-Auskunftsdatenbestand-DE-2024_07_X3.pdf",
+      "evidence": "unternehmensbezogene Personendaten (Name, Geburtsdatum, Adresse und Kontaktinformationen von Inhabern, Gesellschaftern oder Personen mit Leitungsfunktion).",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/content/dam/web/int/de/misc/pdfs/DnB-DSGVO-Auskunftsdatenbestand-DE-2024_07_X3.pdf",
+      "evidence": "Die Daten, die wir für unsere geschäftsmäßigen Auskunfts- und Direktmarketingzwecke verarbeiten, umfassen allgemeine Stammdaten",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/content/dam/web/int/de/misc/pdfs/DnB-DSGVO-Auskunftsdatenbestand-DE-2024_07_X3.pdf",
+      "evidence": "Er bewirkt, dass wir die weitere Verarbeitung für Direktwerbezwecke unterlassen (Art. 21 Abs. 2 und 3 DSGVO). Bitte beachten Sie, dass eine solche Werbesperre umfassend wirkt.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/de-de/warum-dnb/datenschutz/ihre-rechte-als-betroffener/selbstauskunft-widerspruch/werbewiderspruch-fuer-privatpersonen-und-unternehmen.html",
+      "evidence": "Wir werden Ihre Daten dann sowohl für eigene Werbung nicht mehr nutzen als auch Dritten nicht mehr zur Verfügung stellen.",
+      "supports": [
+        "formUrl",
+        "suppressionList",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/de-de/warum-dnb/datenschutz/ihre-rechte-als-betroffener/selbstauskunft-widerspruch/werbewiderspruch-fuer-privatpersonen-und-unternehmen.html",
+      "evidence": "Bitte nutzen Sie die über die nachfolgenden Links bereitgestellten Kontaktformulare.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/de-de/warum-dnb/datenschutz/ihre-rechte-als-betroffener/selbstauskunft-widerspruch/werbewiderspruch-fuer-privatpersonen-und-unternehmen.html",
+      "evidence": "Wir müssen Sie aufgrund der gesetzlichen Vorgaben zuvor eindeutig identifizieren.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/de-de/warum-dnb/datenschutz/ihre-rechte-als-betroffener/selbstauskunft-widerspruch/selbstauskunft-privatperson.html",
+      "evidence": "Mit einer Ausweiskopie erleichtern Sie uns Ihre Identifikation und vermeiden Rückfragen.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/de-de/warum-dnb/datenschutz/ihre-rechte-als-betroffener/selbstauskunft-widerspruch/selbstauskunft-privatperson.html",
+      "evidence": "Vollständiger Firmenname ... Aktuelle Firmenadresse (+ evtl. frühere Adressen bzw. Namen für eine raschere Zuordnung) ... Vollständiger Vor- & Familienname des Antragstellers",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

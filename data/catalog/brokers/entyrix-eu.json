@@ -1,0 +1,140 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "entyrix-eu",
+  "name": "Entyrix",
+  "legalName": "Inger s.r.o.",
+  "website": "https://entyrix.com",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "AT",
+    "CZ",
+    "DE",
+    "EE",
+    "FI",
+    "FR",
+    "GB",
+    "HR",
+    "IE",
+    "LT",
+    "LV",
+    "NO",
+    "SI",
+    "SK"
+  ],
+  "headquarters": "SK",
+  "summary": {
+    "en": "Entyrix, run by the Slovak company Inger s.r.o., combines data from public business registers in 15 European countries and pan-EU sources on about 34.6 million companies and several million officers, beneficial owners and sole traders.",
+    "de": "Entyrix, betrieben von der slowakischen Inger s.r.o., führt Daten aus öffentlichen Unternehmensregistern in 15 europäischen Ländern und aus europaweiten Quellen zu rund 34,6 Millionen Unternehmen und mehreren Millionen Organmitgliedern, wirtschaftlich Berechtigten und Einzelunternehmern zusammen."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles",
+    "birthDate"
+  ],
+  "removal": {
+    "email": "info@entyrix.com",
+    "emailLanguages": [
+      "sk",
+      "en"
+    ],
+    "formUrl": "https://entyrix.com/privacy-request",
+    "postal": "Inger s.r.o., Azalková 6524/10, 974 01 Banská Bystrica, Slovak Republic",
+    "identifiers": [
+      "name",
+      "email"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Use the subject line 'DSAR Public Records' for requests to info@entyrix.com; dpo@entyrix.com is a further mailbox for corrections, personality rights claims and contesting a credit grade (no DPO is appointed). Identity is verified with name, a national ID or company ID and one further detail, and the form asks for the register country and identifier. Entyrix erases a record when the source register removed it, the legal ground has ceased or the objection outweighs its legitimate interest.",
+      "de": "Für Anträge an info@entyrix.com den Betreff 'DSAR Public Records' verwenden; dpo@entyrix.com ist ein weiteres Postfach für Berichtigungen, Persönlichkeitsrechte und Einwände gegen eine Bonitätseinstufung (ein Datenschutzbeauftragter ist nicht bestellt). Die Identität wird mit Name, nationaler Kennung oder Firmennummer und einem weiteren Merkmal geprüft, das Formular fragt nach Registerland und Kennung. Entyrix löscht einen Eintrag, wenn das Quellregister ihn entfernt hat, die Rechtsgrundlage weggefallen ist oder der Widerspruch das berechtigte Interesse überwiegt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://entyrix.com/api/v1/public/public-records-privacy-policy",
+      "evidence": "Controller: Inger s.r.o., company ID 50178831, registered seat: Azalková 6524/10, 974 01 Banská Bystrica, Slovak Republic",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://entyrix.com/api/v1/public/public-records-privacy-policy",
+      "evidence": "To exercise any of these rights, contact us: Email: [email protected] (subject: `DSAR Public Records`)",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://entyrix.com/api/v1/public/public-records-privacy-policy",
+      "evidence": "Data protection: [email protected]",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://entyrix.com/api/v1/public/public-records-privacy-policy",
+      "evidence": "We process data only from the following public business registers and their authorised aggregators: [table: SK, CZ, FR, GB, DE, AT, IE, NO, FI, LT, LV, EE, SI, HR, UA]",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://entyrix.com/api/v1/public/public-records-privacy-policy",
+      "evidence": "Entyrix combines data on about 34.6 million companies and several million officers, beneficial owners and sole traders. ... Beneficial owners' dates of birth are reduced to the year.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://entyrix.com/api/v1/public/public-records-privacy-policy",
+      "evidence": "Before we disclose any data we need to verify your identity (name plus a national ID or company ID, and one further identifying detail), as Art. 12(6) GDPR allows.",
+      "supports": [
+        "identityCheck",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://entyrix.com/api/v1/public/public-records-privacy-policy",
+      "evidence": "We erase when the source register removed the record, OR the legal ground for processing has ceased, OR your objection outweighs the legitimate interest.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://entyrix.com/privacy-request",
+      "evidence": "Pred sprístupnením údajov si vyžiadame doklad totožnosti, aby sme chránili vaše údaje pred neoprávneným prístupom.",
+      "supports": [
+        "formUrl",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

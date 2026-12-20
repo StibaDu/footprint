@@ -1,0 +1,104 @@
+{% extends "base.html" %}
+{% block title %}Requests{% endblock %}
+{% block heading %}Removal requests{% endblock %}
+{% block subheading %}<p class="subheading">Each request is a tracked case: draft, approved and sent, reply received, follow-up, and independent verification. You can edit every draft before it leaves your mailbox.</p>{% endblock %}
+{% block actions %}
+<button class="btn" type="button" data-run-url="/api/runs/reply-sync" data-run-title="Checking mailbox for replies" {% if not has_mailbox %}disabled title="Connect a mailbox or use Apple Mail first"{% endif %}>Check mailbox for replies</button>
+<a class="btn btn-primary" href="/catalog">Add from catalog</a>
+{% endblock %}
+
+{% block content %}
+{% if not has_mailbox %}
+<div class="callout callout-info mb-16">
+  <div><strong>No mailbox connected yet.</strong> You can prepare and edit drafts now. To send automatically and collect replies, <a href="/mailbox">connect a mailbox or use Apple Mail</a>. Manual tasks (forms, postal letters, ID checks) can always be marked as sent by hand.</div>
+</div>
+{% endif %}
+
+<div id="run-panel" class="run-panel" hidden>
+  <div class="run-head">
+    <div><span class="run-status" id="run-status">Starting…</span> <strong id="run-title"></strong></div>
+    <a class="btn btn-sm" id="run-reload" href="/requests" hidden>Reload page</a>
+  </div>
+  <div class="run-summary" id="run-summary"></div>
+  <pre class="run-log" id="run-log"></pre>
+</div>
+
+<div class="tabs" aria-label="Filter requests">
+  <a class="tab {% if status == 'all' %}active{% endif %}" href="/requests?status=all">All <span class="count">{{ counts.all }}</span></a>
+  <a class="tab {% if status == 'draft' %}active{% endif %}" href="/requests?status=draft">Drafts <span class="count">{{ counts.draft }}</span></a>
+  <a class="tab {% if status == 'active' %}active{% endif %}" href="/requests?status=active">Active <span class="count">{{ counts.active }}</span></a>
+  <a class="tab {% if status == 'needs' %}active{% endif %}" href="/requests?status=needs">Needs attention <span class="count">{{ counts.needs }}</span></a>
+  <a class="tab {% if status == 'done' %}active{% endif %}" href="/requests?status=done">Done <span class="count">{{ counts.done }}</span></a>
+</div>
+
+<form method="post" action="/requests/bulk_send" data-confirm="Send the selected draft requests from your connected mailbox? This cannot be undone." id="requests-form">
+  {% if requests %}
+  <div class="card table-wrap">
+    <table class="request-table">
+      <thead>
+        <tr>
+          <th class="check-cell"><input type="checkbox" data-check-all="ids" aria-label="Select all draft requests"></th>
+          <th>Target</th>
+          <th>Type &amp; channel</th>
+          <th>Status</th>
+          <th>Dates</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for req in requests %}
+        <tr>
+          <td class="check-cell">
+            {% if req.status == 'draft' %}
+            <input type="checkbox" name="ids" value="{{ req.id }}" aria-label="Select request {{ req.id }} for {{ req.target_name }}">
+            {% endif %}
+          </td>
+          <td>
+            <a class="request-target" href="/requests/{{ req.id }}">{{ req.target_name }}</a>
+            <div class="request-sub">
+              {{ req.kind|kind_label }}
+              {% if req.recipient_email %}, {{ req.recipient_email }}{% elif req.channel == 'manual' %}, manual task{% endif %}
+            </div>
+          </td>
+          <td>
+            {% if req.channel == 'email' %}<span class="pill pill-green">Email</span>{% else %}<span class="pill pill-amber">Manual / form</span>{% endif %}
+            <div class="request-sub">{{ req.language|upper }}, {{ req.legal_basis[:42] }}{% if req.legal_basis|length > 42 %}…{% endif %}</div>
+          </td>
+          <td>
+            <span class="pill {% if req.status == 'verified_removed' %}pill-green{% elif req.status == 'draft' %}pill-gray{% elif req.status in ('needs_action', 'rejected') %}pill-red{% elif req.status == 'completed_claimed' %}pill-amber{% else %}pill-blue{% endif %}">{{ req.status|status_label }}</span>
+            {% if req.follow_up_due and req.status in ('sent', 'awaiting', 'reply_received', 'needs_action', 'rejected') %}
+            <div class="mt-8"><span class="pill pill-amber">Follow-up due {{ req.follow_up_at|fmt_date }}</span></div>
+            {% endif %}
+          </td>
+          <td class="small muted">
+            {% if req.sent_at %}<div>Sent {{ req.sent_at|fmt_date }}</div>{% else %}<div>Drafted {{ req.created_at|fmt_date }}</div>{% endif %}
+            {% if req.recheck_at and req.status != 'verified_removed' %}<div>Re-check {{ req.recheck_at|fmt_date }}</div>{% endif %}
+            {% if req.completed_at %}<div>Verified {{ req.completed_at|fmt_date }}</div>{% endif %}
+          </td>
+          <td class="nowrap"><a class="btn btn-sm" href="/requests/{{ req.id }}">Open</a>{% if req.status == 'draft' %} <button class="btn btn-sm btn-danger-soft" type="submit" formaction="/requests/{{ req.id }}/delete" formmethod="post" data-confirm="Delete draft #{{ req.id }} for {{ req.target_name }}? This cannot be undone.">Delete</button>{% endif %}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="bulk-bar">
+    <div>
+      <strong><span data-selected-count="ids">0</span> draft(s) selected</strong>
+      <div class="small muted">Send at most 25 at once. Requests are sent from your mailbox; drafts without a recipient stay unchecked or fail safely. Deleting drafts cannot be undone.</div>
+    </div>
+    <div class="row">
+      <button class="btn btn-danger-soft" type="submit" formaction="/requests/bulk_delete" formmethod="post" data-confirm="Delete the selected draft requests? This cannot be undone.">Delete selected drafts</button>
+      <button class="btn btn-primary" type="submit">Approve &amp; send selected</button>
+    </div>
+  </div>
+  {% else %}
+  <div class="card empty">
+    <h3>No requests in this view</h3>
+    <p>Queue brokers from the catalog, or send an item from your inbox to create a draft. Nothing is sent until you approve it.</p>
+    <a class="btn btn-primary" href="/catalog">Browse broker catalog</a>
+    <a class="btn" href="/inbox">Open decision inbox</a>
+  </div>
+  {% endif %}
+</form>
+{% endblock %}

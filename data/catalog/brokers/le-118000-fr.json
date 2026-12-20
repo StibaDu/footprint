@@ -1,0 +1,121 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "le-118000-fr",
+  "name": "118 000",
+  "legalName": "Pratique Media & Services",
+  "website": "https://www.118000.fr",
+  "categories": [
+    "phone-directory",
+    "company-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "118000.fr publishes the contact details of subscribers listed in the French universal and non-universal phone directory, with directories of private individuals and businesses and a reverse phone lookup.",
+    "de": "118000.fr veröffentlicht die Kontaktdaten von Teilnehmern aus dem französischen universellen und nicht universellen Telefonverzeichnis, mit Verzeichnissen für Privatpersonen und Unternehmen sowie einer Rückwärtssuche nach Telefonnummern."
+  },
+  "dataCategories": [
+    "name",
+    "phone",
+    "address"
+  ],
+  "removal": {
+    "email": "privacy@groupe-pratique.com",
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": "https://www.118000.fr/contact.html",
+    "postal": "Pratique Media & Services, 16 rue Auber, 75009 Paris, France",
+    "identifiers": [
+      "name",
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "email"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The listings come from the phone operators. To stay out of all directories for good, the person can also ask their fixed or mobile operator not to be listed; 118 000 applies such operator updates within 24 hours.",
+      "de": "Die Einträge stammen von den Telefonanbietern. Um dauerhaft aus allen Verzeichnissen zu verschwinden, kann die Person zusätzlich ihren Festnetz oder Mobilfunkanbieter bitten, nicht eingetragen zu werden. 118 000 übernimmt solche Meldungen der Anbieter binnen 24 Stunden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.118000.fr/cgu.html",
+      "evidence": "Par email : privacy@groupe-pratique.com",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.118000.fr/cgu.html",
+      "evidence": "Ces droits s'exercent par courrier à l'adresse suivante : Pratique Media & Services, 16 rue Auber, 75009 Paris",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.118000.fr/cgu.html",
+      "evidence": "Formulaire de contact sur la page www.118000.fr/contact.html",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.118000.fr/cgu.html",
+      "evidence": "les coordonnées des abonnés à l'annuaire universel et non universel sur leur fiche détail",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.118000.fr/cgu.html",
+      "evidence": "accompagner votre demande des éléments nécessaires à votre identification (nom, prénom, email)",
+      "supports": [
+        "identifiers",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.118000.fr/cgu.html",
+      "evidence": "demander gratuitement à son ou ses opérateurs de services téléphoniques fixes et/ou mobiles à ne pas être mentionné",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.118000.fr/legals.html",
+      "evidence": "Pratique Media & Services, société anonyme au capital de 540 372,57 € ... immatriculée au RCS Paris sous le numéro 514 957 265",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

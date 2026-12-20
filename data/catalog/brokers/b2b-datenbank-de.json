@@ -1,0 +1,126 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "b2b-datenbank-de",
+  "name": "B2B-Datenbank.de",
+  "legalName": "Spaqi Einzelunternehmen",
+  "website": "https://b2b-datenbank.de",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "DE",
+    "AT",
+    "CH"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "B2B-Datenbank.de sells access to more than 5 million company profiles in Germany, Austria and Switzerland for sales prospecting, including first-level contacts such as managing directors or owners, business emails and phone numbers. It says the data come from public sources such as company websites and the commercial register.",
+    "de": "B2B-Datenbank.de verkauft Zugang zu mehr als 5 Millionen Unternehmensprofilen aus Deutschland, Österreich und der Schweiz für die Neukundenakquise, darunter Ansprechpartner der ersten Führungsebene wie Geschäftsführer oder Inhaber, Unternehmens-E-Mails und Telefonnummern. Die Daten stammen nach eigenen Angaben aus öffentlichen Quellen wie Unternehmenswebsites und Handelsregister."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles",
+    "employer",
+    "workEmail",
+    "phone"
+  ],
+  "removal": {
+    "email": "datenschutz@b2b-datenbank.de",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "B2B-Datenbank.de, Hamburger Str. 180, 22083 Hamburg, Germany",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "workEmail",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "robots.txt closes the privacy policy and imprint pages to automated readers, so this entry relies on the contact page, which names datenschutz@b2b-datenbank.de for privacy matters such as withdrawing consent by letter or email, and on search snippets of the imprint. A deletion request can concern the personal data of a listed contact person, for example a managing director or owner.",
+      "de": "robots.txt sperrt Datenschutzerklärung und Impressum für automatisierte Leser, daher stützt sich dieser Eintrag auf die Kontaktseite, die datenschutz@b2b-datenbank.de für Datenschutzanliegen wie den Widerruf einer Einwilligung per Brief oder E-Mail nennt, und auf Suchausschnitte des Impressums. Ein Löschantrag kann die personenbezogenen Daten einer gelisteten Kontaktperson betreffen, etwa eines Geschäftsführers oder Inhabers."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://b2b-datenbank.de/kontakt",
+      "evidence": "Diese Einwilligung kann ich jederzeit schriftlich per Brief oder per E-Mail an datenschutz@b2b-datenbank.de mit Wirkung für die Zukunft widerrufen.",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.b2b-datenbank.de/impressum-crawler",
+      "evidence": "Hamburger Str. 180 ... 22083 Hamburg, Deutschland ... connect@b2b-datenbank.de",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.b2b-datenbank.de/impressum/",
+      "evidence": "Angaben gemäß § 5 TMG: Spaqi Einzelunternehmen Hamburger Straße 180 22083 Hamburg",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.b2b-datenbank.de/",
+      "evidence": "Über 5 Millionen strukturierte Unternehmensprofile im DACH Raum",
+      "supports": [
+        "summary",
+        "jurisdictions",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.b2b-datenbank.de/",
+      "evidence": "Ansprechpartner aus der ersten Führungsebene wie z.B. den Geschäftsführer oder Inhaber",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://b2b-datenbank.de/daten",
+      "evidence": "Unternehmens-E-Mails, Telefonnummern und Ansprechpartner, sofern öffentlich auffindbar.",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.b2b-datenbank.de/",
+      "evidence": "Alle Daten stammen aus klar definierten öffentlichen Quellen.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

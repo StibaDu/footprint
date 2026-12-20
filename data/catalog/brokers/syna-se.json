@@ -1,0 +1,99 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "syna-se",
+  "name": "Syna",
+  "legalName": "AB Syna",
+  "website": "https://upplysningar.syna.se",
+  "categories": [
+    "credit-bureau",
+    "business-information"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "SE"
+  ],
+  "headquarters": "SE",
+  "summary": {
+    "en": "Syna is a Swedish credit reference agency that processes data on all private persons over 15 registered as resident in Sweden and sells credit reports on companies and persons to customers as a basis for credit assessment.",
+    "de": "Syna ist eine schwedische Kreditauskunftei, die Daten über alle in Schweden gemeldeten Privatpersonen über 15 Jahre verarbeitet und Kreditauskünfte über Unternehmen und Personen als Grundlage für Kreditentscheidungen an Kunden verkauft."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "creditData"
+  ],
+  "removal": {
+    "email": "dso@syna.se",
+    "emailLanguages": [
+      "sv"
+    ],
+    "formUrl": null,
+    "postal": "Syna Dataskyddsombud, Box 244, 201 22 Malmö, Sweden",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "A free register extract once per calendar year must be ordered with a completed and signed form sent by letter; Syna does not accept orders by phone, email or fax. Rectification requests go in writing to Syna Utredningsavdelningen, Box 244, 201 22 Malmö. Syna says it does not sell personal data to third parties for marketing.",
+      "de": "Ein kostenloser Registerauszug einmal pro Kalenderjahr muss mit einem ausgefüllten und unterschriebenen Formular per Brief bestellt werden; Bestellungen per Telefon, E-Mail oder Fax nimmt Syna nicht an. Berichtigungen gehen schriftlich an Syna Utredningsavdelningen, Box 244, 201 22 Malmö. Syna erklärt, keine Personendaten zu Marketingzwecken an Dritte zu verkaufen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://upplysningar.syna.se/PublicArticle/integritetspolicy",
+      "evidence": "E-post: dso@syna.se",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://upplysningar.syna.se/PublicArticle/integritetspolicy",
+      "evidence": "Syna behandlar uppgifter om samtliga folkbokförda privatpersoner över 15 år i Sverige",
+      "supports": [
+        "exists",
+        "summary",
+        "jurisdictions",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://upplysningar.syna.se/PublicArticle/integritetspolicy",
+      "evidence": "Syna Dataskyddsombud, Box 244, 201 22 Malmö",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://upplysningar.syna.se/PublicArticle/integritetspolicy",
+      "evidence": "Vi tar ej emot beställningar via telefon, e-post eller fax.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://upplysningar.syna.se/",
+      "evidence": "AB Syna, 556049-7314",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

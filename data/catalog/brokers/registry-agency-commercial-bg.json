@@ -1,0 +1,87 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "registry-agency-commercial-bg",
+  "name": "Bulgarian Registry Agency, Commercial Register",
+  "legalName": "Агенция по вписванията (Registry Agency of Bulgaria)",
+  "website": "https://portal.registryagency.bg",
+  "categories": [
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "BG"
+  ],
+  "headquarters": "BG",
+  "summary": {
+    "en": "The Bulgarian Registry Agency keeps the Commercial Register and the Register of Non-Profit Legal Entities, which publish acts filed by companies and associations. Natural persons can ask for the deletion of personal data in published acts where the data go beyond what the law requires, while their names must stay published.",
+    "de": "Die bulgarische Registeragentur führt das Handelsregister und das Register der gemeinnützigen juristischen Personen, die von Unternehmen und Vereinen eingereichte Akte veröffentlichen. Natürliche Personen können die Löschung personenbezogener Daten in veröffentlichten Akten beantragen, soweit diese über das gesetzlich Erforderliche hinausgehen, während ihre Namen veröffentlicht bleiben müssen."
+  },
+  "dataCategories": [
+    "name"
+  ],
+  "removal": {
+    "email": "gdpr@registryagency.bg",
+    "emailLanguages": [
+      "bg"
+    ],
+    "formUrl": null,
+    "postal": "Агенция по вписванията, ул. „Елисавета Багряна“ № 20, район „Слатина“, 1111 София, България",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The request uses the agency's approved template and can be filed on paper in Sofia or at any territorial office, or by email to gdpr@registryagency.bg in line with the Bulgarian law on electronic documents and electronic certification services, which makes a plain email insufficient. A representative may file it with an express power of attorney attached. The names of the natural person must be published by law and are not removed.",
+      "de": "Der Antrag folgt dem genehmigten Muster der Agentur und kann auf Papier in Sofia oder in jeder Außenstelle oder per E-Mail an gdpr@registryagency.bg nach dem bulgarischen Gesetz über elektronische Dokumente und elektronische Zertifizierungsdienste eingereicht werden, eine einfache E-Mail genügt daher nicht. Ein Vertreter kann ihn mit beigefügter ausdrücklicher Vollmacht einreichen. Die Namen der natürlichen Person sind gesetzlich zu veröffentlichen und werden nicht entfernt."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://portal.registryagency.bg/page/115",
+      "evidence": "Агенция по вписванията ... в гр. София, п.к. 1111, община Столична, район „Слатина“, ул. „Елисавета Багряна” № 20 ... във всяко териториално звено на Агенцията",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://portal.registryagency.bg/page/115",
+      "evidence": "По електронен път на официалния електронен адрес на Агенцията: gdpr@registryagency.bg ... при спазване условията на Закона за електронния документ и електронните удостоверителни услуги",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://portal.registryagency.bg/page/115",
+      "evidence": "Писменото искане може да се подаде лично от субекта на данни или от изрично упълномощено лице. ... При подаването на искането от упълномощено лице към искането се прилага и пълномощното.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://portal.registryagency.bg/page/115",
+      "evidence": "когато данните са повече от изискуемите по закон ... са имената на физическото лице ... субект на данни",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

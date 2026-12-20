@@ -1,0 +1,129 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "diffbot",
+  "name": "Diffbot",
+  "legalName": "Diffbot Technologies Corp",
+  "website": "https://www.diffbot.com",
+  "categories": [
+    "data-enrichment",
+    "professional-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Diffbot extracts information from public websites into web indexes and a knowledge graph, including people's names, employers and roles taken from company websites, government filings, university alumni directories and public LinkedIn and GitHub profiles.",
+    "de": "Diffbot überführt Informationen von öffentlichen Websites in Webindizes und einen Wissensgraphen, darunter Namen, Arbeitgeber und Funktionen von Personen aus Firmenwebsites, Behördenunterlagen, Alumni-Verzeichnissen von Hochschulen sowie öffentlichen LinkedIn- und GitHub-Profilen."
+  },
+  "dataCategories": [
+    "name",
+    "employer",
+    "jobTitle"
+  ],
+  "removal": {
+    "email": "privacy@diffbot.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Diffbot Technologies Corp, 333 Ravenswood Ave, Menlo Park, CA 94025, USA",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "email",
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "To find a person in its indexes Diffbot may ask for the name and a current or past employer or school. After removal it keeps a minimal list of sources to suppress. No Diffbot account is needed.",
+      "de": "Um eine Person in seinen Indizes zu finden, kann Diffbot nach Namen und einem aktuellen oder früheren Arbeitgeber oder einer Schule fragen. Nach der Entfernung behält Diffbot eine minimale Liste zu sperrender Quellen. Ein Diffbot-Konto ist nicht nötig."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.diffbot.com/company/privacy-eeu",
+      "evidence": "If you are not satisfied with our response, you can contact our Data Protection Officer at privacy@diffbot.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.diffbot.com/company/privacy-eeu",
+      "evidence": "Data Protection Officer: privacy@diffbot.com",
+      "supports": [
+        "email",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.diffbot.com/company/privacy-eeu",
+      "evidence": "If you want to remove public web data containing personal information about you from our indexes",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.diffbot.com/company/privacy-eeu",
+      "evidence": "public company websites, government filings, university alumni directories, public LinkedIn and GitHub profiles",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.diffbot.com/company/privacy-eeu",
+      "evidence": "Details extracted from websites can include your name",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.diffbot.com/company/privacy-eeu",
+      "evidence": "To find your information in our web indexes, we may ask for your name and a current or past employer or school.",
+      "supports": [
+        "identifiers",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.diffbot.com/company/privacy-eeu",
+      "evidence": "We keep only the minimum information needed, such as a list of sources to suppress from inclusion",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.diffbot.com/company/privacy-eeu",
+      "evidence": "Diffbot Technologies Corp, 333 Ravenswood Ave, Menlo Park, CA 94025, USA",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

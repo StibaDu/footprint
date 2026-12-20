@@ -1,0 +1,178 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "swordfish-ai",
+  "name": "Swordfish",
+  "legalName": "Swordfish AI Inc.",
+  "website": "https://swordfish.ai",
+  "categories": [
+    "b2b-contacts",
+    "data-enrichment"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Swordfish AI provides business profiles that link a name to email addresses, phone numbers, postal addresses and social media URLs. It builds them from publicly available sources, social networks and third party directories.",
+    "de": "Swordfish AI stellt Geschäftsprofile bereit, die einen Namen mit E-Mail-Adressen, Telefonnummern, Postanschriften und Social-Media-URLs verknüpfen. Die Profile stammen aus öffentlich zugänglichen Quellen, sozialen Netzwerken und Verzeichnissen von Drittanbietern."
+  },
+  "dataCategories": [
+    "name",
+    "email",
+    "phone",
+    "address",
+    "socialProfiles"
+  ],
+  "removal": {
+    "email": "contact@swordfish.ai",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.swordfish.ai/Optout",
+    "postal": null,
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "phone",
+      "name",
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Swordfish names contact@swordfish.ai as the address of its data protection officer. A blank email with the word remove sent from the address to be removed is accepted as an opt-out. Swordfish says it is not required to comply with the GDPR but has voluntarily adopted some of its principles and grants the corresponding rights.",
+      "de": "Swordfish nennt contact@swordfish.ai als Adresse seines Datenschutzbeauftragten. Eine leere E-Mail mit dem Wort remove, gesendet von der zu entfernenden Adresse, gilt als Widerspruch. Swordfish erklärt, nicht zur Einhaltung der DSGVO verpflichtet zu sein, hat aber einige ihrer Grundsätze freiwillig übernommen und gewährt die entsprechenden Rechte."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://swordfish.ai/policy",
+      "evidence": "you should first contact our data protection officer by email at contact@swordfish.ai.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://swordfish.ai/policy",
+      "evidence": "sending us a blank message with the word “remove” to contact@swordfish.ai",
+      "supports": [
+        "email",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://swordfish.ai/policy",
+      "evidence": "by filling in your relevant details here - www.swordfish.ai/Optout",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://swordfish.ai/policy",
+      "evidence": "we will make sure that our Services will not return any personal information associated with your email address.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://swordfish.ai/policy",
+      "evidence": "Business Profiles consist of available contact information (name, phone number, email address, postal address,",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://swordfish.ai/policy",
+      "evidence": "social media account URLs available to us about the requested individual",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://swordfish.ai/policy",
+      "evidence": "(ii) information from publicly available sources, such as via the Internet and social networks.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://swordfish.ai/policy",
+      "evidence": "they receive personal information from their business partners who own established and legitimate directories",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://swordfish.ai/policy",
+      "evidence": "Swordfish AI Inc. is a Delaware corporation.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://swordfish.ai/policy",
+      "evidence": "Swordfish is a registered data broker in the States of California and Vermont.",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://swordfish.ai/policy",
+      "evidence": "For residents of California, U.S.A. subject to this Privacy Policy, see the supplement",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://swordfish.ai/GDPR",
+      "evidence": "Swordfish has voluntarily adopted some of the principles mandated by the GDPR",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://swordfish.ai/GDPR",
+      "evidence": "please contact our data protection officer by email at contact@swordfish.ai",
+      "supports": [
+        "email",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

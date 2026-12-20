@@ -1,0 +1,111 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "180-no",
+  "name": "180.no",
+  "legalName": "180 Nummeropplysningen AS",
+  "website": "https://www.180.no",
+  "categories": [
+    "phone-directory",
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "NO"
+  ],
+  "headquarters": "NO",
+  "summary": {
+    "en": "180.no is a Norwegian directory enquiry service and app for looking up private persons and businesses, including caller lookup for unknown calls, based on directory data that telephone providers must hand over under the Norwegian Electronic Communications Act.",
+    "de": "180.no ist ein norwegischer Auskunftsdienst mit App zum Nachschlagen von Privatpersonen und Unternehmen, einschließlich Anruferkennung bei unbekannten Anrufen, auf Grundlage von Verzeichnisdaten, die Telefonanbieter nach dem norwegischen Telekommunikationsgesetz übermitteln müssen."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address",
+    "phone",
+    "employer"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "no"
+    ],
+    "formUrl": null,
+    "postal": "180 Nummeropplysningen AS, Grensen 16, 0159 Oslo, Norway",
+    "identifiers": [
+      "name",
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "birthDate"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "To be deleted from all directory services, a person can ask their telephone provider to mark them as reserved; 180 also accepts deletion requests for its own services directly. 180 says it will check the requester's identity. No email address is shown in the privacy policy.",
+      "de": "Für die Löschung aus allen Auskunftsdiensten kann man den eigenen Telefonanbieter bitten, einen als gesperrt zu markieren; 180 nimmt Löschanträge für die eigenen Dienste auch direkt an. 180 kündigt eine Identitätsprüfung an. Die Datenschutzerklärung nennt keine E-Mail-Adresse."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.180.no/privacy",
+      "evidence": "Behandlingsansvarlig er 180 Nummeropplysningen AS, org. nr. 987 428 317.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.180.no/privacy",
+      "evidence": "fødselsdato, personnavn, postadresse, telefonnummer",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.180.no/privacy",
+      "evidence": "180 mottar nummeropplysningsinformasjon fra tilbyder av offentlig telefontjeneste med grunnlag i ekomloven § 7-4.",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.180.no/privacy",
+      "evidence": "Du har alternativt anledning til å kontakte oss i 180 direkte for sletting fra våre nummeropplysningstjenester.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.180.no/privacy",
+      "evidence": "vil vi kontrollere din identitet",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.180.no/privacy",
+      "evidence": "Grensen 16 ... 0159 Oslo",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

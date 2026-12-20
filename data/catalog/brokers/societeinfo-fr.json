@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "societeinfo-fr",
+  "name": "SocieteInfo",
+  "legalName": null,
+  "website": "https://societeinfo.com",
+  "categories": [
+    "b2b-contacts",
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "SocieteInfo offers data on French companies, self-employed people and professional contacts for prospecting. This description repeats the earlier check, because the site could not be read again.",
+    "de": "SocieteInfo bietet Daten zu französischen Unternehmen, Selbstständigen und beruflichen Ansprechpartnern für die Akquise. Diese Beschreibung übernimmt die frühere Prüfung, weil die Website nicht erneut gelesen werden konnte."
+  },
+  "dataCategories": [
+    "name"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": "https://share.hsforms.com/14hYSqekRQqe-1i2O8ghf6Abmpir",
+    "postal": null,
+    "identifiers": [],
+    "optionalIdentifiers": [
+      "name",
+      "workEmail"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "SocieteInfo directs deletion requests to its own HubSpot form, according to the earlier check of its privacy page. In December 2026 societeinfo.com refused automated access (HTTP 403) and the form only renders with JavaScript, so neither the form fields nor a privacy email could be confirmed.",
+      "de": "Laut der früheren Prüfung der Datenschutzseite leitet SocieteInfo Löschanträge auf ein eigenes HubSpot-Formular. Im Dezember 2026 verweigerte societeinfo.com den automatisierten Zugriff (HTTP 403), und das Formular wird nur per JavaScript angezeigt, daher ließen sich weder die Formularfelder noch eine Datenschutz-E-Mail-Adresse bestätigen."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://societeinfo.com/privacy",
+      "evidence": "robots.txt request to societeinfo.com answered with HTTP 403, page not fetched",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://share.hsforms.com/14hYSqekRQqe-1i2O8ghf6Abmpir",
+      "evidence": "Form",
+      "supports": [
+        "formUrl",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "unverified"
+}

@@ -1,0 +1,131 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "infirmy-cz",
+  "name": "InFirmy.cz",
+  "legalName": "Primecore s.r.o.",
+  "website": "https://infirmy.cz",
+  "categories": [
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "CZ"
+  ],
+  "headquarters": "CZ",
+  "summary": {
+    "en": "InFirmy.cz is a Czech online catalog of companies and entrepreneurs. Entries can contain names, business addresses, contact emails and phone numbers of natural persons.",
+    "de": "InFirmy.cz ist ein tschechischer Online-Katalog von Firmen und Gewerbetreibenden. Einträge können Namen, Geschäftsadressen, Kontakt-E-Mails und Telefonnummern natürlicher Personen enthalten."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "email",
+    "phone"
+  ],
+  "removal": {
+    "email": "info@infirmy.cz",
+    "emailLanguages": [
+      "cs"
+    ],
+    "formUrl": null,
+    "postal": "Primecore s.r.o., Jankovcova 1037/49, 170 00 Praha 7, Czech Republic",
+    "identifiers": [
+      "name",
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The terms (Art. IV) accept erasure requests in free form. The request must show who is asking, which data is meant or that all data should go, and give an email or postal address for the confirmation. The confirmation goes only to the data subject. There is no dedicated privacy address: the terms point to the contacts on the website, where info@infirmy.cz is the only email. Removal from the public catalog is complete, data under a legal retention duty stays internally.",
+      "de": "Die Geschäftsbedingungen (Art. IV) akzeptieren formlose Löschanträge. Der Antrag muss erkennen lassen, wer ihn stellt, welche Daten gemeint sind oder dass alle Daten gelöscht werden sollen, und eine E-Mail- oder Postanschrift für die Bestätigung nennen. Die Bestätigung geht ausschließlich an die betroffene Person. Eine eigene Datenschutzadresse gibt es nicht: Die Bedingungen verweisen auf die Kontakte der Website, dort ist info@infirmy.cz die einzige E-Mail-Adresse. Die Entfernung aus dem öffentlichen Katalog ist vollständig, Daten mit gesetzlicher Aufbewahrungspflicht bleiben intern."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://infirmy.cz/obchodni-podminky",
+      "evidence": "Kterákoli fyzická osoba uveřejněná v katalogu je oprávněna kdykoli požádat volnou formou o opravu, revizi a aktualizaci svých osobních údajů, popř. uplatnit právo být zapomenuta.",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://infirmy.cz/obchodni-podminky",
+      "evidence": "Z žádosti o výmaz osobních údajů musí být objektivně seznatelné, která osoba ji činí, ... v ní musí být uvedena e-mailová eventuálně korespondenční adresa",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://infirmy.cz/obchodni-podminky",
+      "evidence": "Zákazník, jakož i kterákoli třetí osoba uveřejněná v databázi je oprávněna se kdykoli obrátit na provozovatele s žádostí o poskytnutí informace týkající se ochrany jejích osobních údajů na kontaktech uveřejněných na webových stránkách",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://infirmy.cz/obchodni-podminky",
+      "evidence": "O provedené opravě, úpravě, nebo výmazu osobních údajů informuje provozovatel vždy výlučně subjekt, kterého se takové údaje týkají.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://infirmy.cz/obchodni-podminky",
+      "evidence": "Provozovatel provádí výmaz z veřejné databáze zcela. Z databáze neveřejné odstraní veškeré osobní údaje, vyjma těch, které je povinen uchovávat z důvodů určených zvláštním právním předpisem.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://infirmy.cz/obchodni-podminky",
+      "evidence": "Z uvedených údajů zákazníka především jméno a příjmení, adresa místa podnikání, kontaktní e-maily, telefonní čísla, tj. údaje vztahující se k fyzickým osobám, požívají režimu ochrany dle nařízení GDPR.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://infirmy.cz/kontakt",
+      "evidence": "Primecore s.r.o. ... Jankovcova 1037/49, 170 00 Praha 7 ... Zákaznická podpora InFirmy.cz ... info@infirmy.cz",
+      "supports": [
+        "email",
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://infirmy.cz/",
+      "evidence": "Katalog firem • InFirmy.cz ... Aktivujte si rozšířený firemní záznam v katalogu InFirmy.cz a získejte zvýraznění oproti konkurenci.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

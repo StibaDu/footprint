@@ -1,0 +1,113 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "ividence-newsli-fr",
+  "name": "Ividence / Newsli Media",
+  "legalName": "Ividence SASU",
+  "website": "https://newsli-media.fr",
+  "categories": [
+    "marketing-lists",
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Ividence publishes Newsli Media, a set of daily editorial newsletters with advertising produced with partner media. Partners such as sweepstakes operators pass on the name, email address, gender, birth date and postal address of people who consented, and Ividence also displays targeted advertising based on hashed email addresses and cookies.",
+    "de": "Ividence gibt Newsli Media heraus, eine Reihe täglicher redaktioneller Newsletter mit Werbung in Partnerschaft mit Medien. Partner wie Gewinnspielbetreiber übermitteln Name, E-Mail-Adresse, Geschlecht, Geburtsdatum und Postanschrift von Personen, die eingewilligt haben, und Ividence spielt außerdem gezielte Werbung auf Basis gehashter E-Mail-Adressen und Cookies aus."
+  },
+  "dataCategories": [
+    "name",
+    "email",
+    "birthDate",
+    "address",
+    "deviceIds"
+  ],
+  "removal": {
+    "email": "privacy@ividence.com",
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": null,
+    "postal": "Ividence, DPO, 3 Rue Henri Rol-Tanguy, 93100 Montreuil, France",
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Ividence's privacy policy names privacy@ividence.com, or a letter to its DPO in Montreuil, for access, erasure and objection, with a reply within one month. Ividence and the partners that collected the data act as joint controllers for the newsletters, so partners may keep their own copies. Unsubscribing through the link in each newsletter or the form on newsli-media.fr is separate from erasure. The policy does not mention representatives or identity documents.",
+      "de": "Die Datenschutzerklärung von Ividence nennt privacy@ividence.com oder einen Brief an den Datenschutzbeauftragten in Montreuil für Auskunft, Löschung und Widerspruch, mit Antwort innerhalb eines Monats. Ividence und die Partner, die die Daten erhoben haben, sind für die Newsletter gemeinsam verantwortlich, Partner können daher eigene Kopien behalten. Die Abmeldung über den Link in jedem Newsletter oder das Formular auf newsli-media.fr ist von der Löschung getrennt. Vertreter oder Ausweisdokumente erwähnt die Erklärung nicht."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://newsli-media.fr/home/politique-de-confidentialite/",
+      "evidence": "Par email : privacy@ividence.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://newsli-media.fr/home/politique-de-confidentialite/",
+      "evidence": "En cas de consentement, nos Partenaires nous transmettent les données suivantes : Nom, prénom, adresse email, genre, date de naissance, adresse postale.",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://newsli-media.fr/home/politique-de-confidentialite/",
+      "evidence": "Ividence et ces partenaires agissent en qualité de responsables conjoints de traitement",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://newsli-media.fr/home/politique-de-confidentialite/",
+      "evidence": "envoyer les Newsletters éditoriales comprenant des publicités",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://newsli-media.fr/home/mentions-legales/",
+      "evidence": "IVIDENCE S.A.S.U ... N° de SIRET : 88050289300014 ... Siège social : 3 Rue Henri Rol Tanguy 93100 Montreuil",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://newsli-media.fr/",
+      "evidence": "Nous vous proposons une sélection de newsletters quotidiennes en partenariat avec les meilleurs médias",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

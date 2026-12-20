@@ -1,0 +1,135 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "dnb-uk",
+  "name": "Dun & Bradstreet UK",
+  "legalName": "Dun & Bradstreet Limited",
+  "website": "https://www.dnb.co.uk",
+  "categories": [
+    "business-information",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "GB",
+    "IE"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Dun & Bradstreet provides business information and licenses or sells professional business contact information for marketing and data management. Its Professional Contact Data covers names, job titles, professional email addresses, office and mobile phone numbers and employers, sourced from over 2000 commercial and public sources including public websites.",
+    "de": "Dun & Bradstreet bietet Wirtschaftsinformationen an und lizenziert oder verkauft berufliche Kontaktdaten für Marketing und Datenmanagement. Die Professional Contact Data umfassen Namen, Positionen, berufliche E-Mail-Adressen, Büro- und Mobilnummern sowie Arbeitgeber aus über 2000 kommerziellen und öffentlichen Quellen einschließlich öffentlicher Websites."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "workEmail",
+    "phone",
+    "employer"
+  ],
+  "removal": {
+    "email": "eudpo@dnb.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "D&B Business Information Solutions Unlimited Company, The Chase, Sandyford Industrial Estate, Carmanhall Road, Dublin 18, D18 Y3X2, Ireland",
+    "identifiers": [
+      "name",
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "phone"
+    ],
+    "agents": "accepted",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The UK privacy notice and the global contact data statement both name the same DPO mailbox. D&B honours requests from a verified individual or an authorized representative. Where it does not delete data, it says it may suppress or anonymise it instead. The postal address is the Irish EU representative named in the contact data statement.",
+      "de": "Die britische Datenschutzerklärung und die globale Erklärung zu Kontaktdaten nennen dasselbe Postfach des Datenschutzbeauftragten. D&B bearbeitet Anfragen verifizierter Personen oder bevollmächtigter Vertreter. Wo es Daten nicht löscht, kann es sie laut eigener Angabe sperren oder anonymisieren. Die Postanschrift ist die des irischen EU-Vertreters aus der Kontaktdaten-Erklärung."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://dnb.co.uk/utility-pages/privacy-policy.html",
+      "evidence": "The Data Protection Officer for D&B can be contacted on EUDPO@dnb.com",
+      "supports": [
+        "exists",
+        "email",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://dnb.co.uk/utility-pages/privacy-policy.html",
+      "evidence": "licences or sells professional business contact information for marketing and data management purposes",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/content/dam/english/economic-and-industry-insight/DB-Professional-Contact-Data-Transparency-Statements-v2.0.pdf",
+      "evidence": "D&B Professional Contact Data provides insights for our customers, who license this information for their business-to-business marketing, sales, business development",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/content/dam/english/economic-and-industry-insight/DB-Professional-Contact-Data-Transparency-Statements-v2.0.pdf",
+      "evidence": "First Name, Last Name, Office Telephone, Job Level, Title, Professional Email, Mobile Telephone, Business Name",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/content/dam/english/economic-and-industry-insight/DB-Professional-Contact-Data-Transparency-Statements-v2.0.pdf",
+      "evidence": "We source our Professional Contact Data in our D&B Data Cloud from over 2000 commercial and public data sources, including public web sites",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/content/dam/english/economic-and-industry-insight/DB-Professional-Contact-Data-Transparency-Statements-v2.0.pdf",
+      "evidence": "If you are based in the European Union, you may contact us at eudpo@dnb.com through the designated representative of The Dun & Bradstreet Corporation",
+      "supports": [
+        "email",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/content/dam/web/company/content/data-subject-rights-policy-statement/DNB_Tier-2-FP-2-Global-Data-Subject-Rights-Statement_Policy.pdf",
+      "evidence": "Upon valid request from a verified individual or that individual’s authorized representative,",
+      "supports": [
+        "agents",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/content/dam/web/company/content/data-subject-rights-policy-statement/DNB_Tier-2-FP-2-Global-Data-Subject-Rights-Statement_Policy.pdf",
+      "evidence": "Where D&B does not honor a deletion request, D&B may consider suppression of data",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

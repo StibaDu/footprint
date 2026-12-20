@@ -1,0 +1,137 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "crunchbase",
+  "name": "Crunchbase",
+  "legalName": "Crunchbase, Inc.",
+  "website": "https://www.crunchbase.com",
+  "categories": [
+    "business-information",
+    "professional-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Crunchbase publishes a database of company and person profiles, including current and past employers and job titles of individuals, compiled from its users and publicly available web sources.",
+    "de": "Crunchbase veröffentlicht eine Datenbank mit Unternehmens- und Personenprofilen, darunter aktuelle und frühere Arbeitgeber und Positionen von Einzelpersonen, die aus Beiträgen der Nutzer und öffentlich zugänglichen Webquellen stammen."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "employer"
+  ],
+  "removal": {
+    "email": "privacy@crunchbase.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://preferences.crunchbase.com/privacy",
+    "postal": "Crunchbase, Inc., 564 Market Street, Suite 500, San Francisco, CA 94104, USA",
+    "identifiers": [
+      "name",
+      "profileUrl"
+    ],
+    "optionalIdentifiers": [
+      "email"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Crunchbase accepts agents designated in writing or by power of attorney and may ask for proof. Its EU representative is DP-Dock GmbH in Hamburg (crunchbase@gdpr-rep.com).",
+      "de": "Crunchbase akzeptiert schriftlich oder per Vollmacht benannte Bevollmächtigte und kann einen Nachweis verlangen. EU-Vertreter ist die DP-Dock GmbH in Hamburg (crunchbase@gdpr-rep.com)."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://about.crunchbase.com/terms-of-service/gdpr-privacy-policy",
+      "evidence": "For more information about these rights, or to submit a request, please email privacy@crunchbase.com.",
+      "supports": [
+        "email",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://about.crunchbase.com/terms-of-service/gdpr-privacy-policy",
+      "evidence": "Crunchbase is the controller of Personal Data processed subject to this GDPR Privacy Notice.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://about.crunchbase.com/terms-of-service/gdpr-privacy-policy",
+      "evidence": "employment-related information including current & past employers, current & past job title",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://about.crunchbase.com/terms-of-service/gdpr-privacy-policy",
+      "evidence": "we collect this information and Person Profile Data from other users of the Services, publicly-available web sources",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://about.crunchbase.com/terms-of-service/gdpr-privacy-policy",
+      "evidence": "DP-Dock GmbH, Attn: Crunchbase, Inc., Ballindamm 39, 20095 Hamburg, German",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://about.crunchbase.com/terms-of-service/gdpr-privacy-policy",
+      "evidence": "564 Market Street, Suite 500, San Francisco, CA 94104",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://about.crunchbase.com/privacy-policy/",
+      "evidence": "Submitting a request at: https://preferences.crunchbase.com/privacy",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://about.crunchbase.com/privacy-policy/",
+      "evidence": "You may designate, in writing or through a power of attorney document, an authorized agent",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://about.crunchbase.com/privacy-policy/",
+      "evidence": "we may need you to verify your identity directly with us",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

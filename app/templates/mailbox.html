@@ -1,0 +1,208 @@
+{% extends "base.html" %}
+{% block title %}Mailbox &amp; settings{% endblock %}
+{% block heading %}Mailbox &amp; settings{% endblock %}
+{% block subheading %}<p class="subheading">Footprint can use the email accounts already in Apple Mail on this Mac, or a separate IMAP/SMTP mailbox. Scanning and replies stay local; requests are sent in your name only when you approve them.</p>{% endblock %}
+{% block actions %}
+<a class="btn" href="/inbox?type=account">Account findings</a>
+<a class="btn" href="/discover">Run a scan</a>
+{% endblock %}
+
+{% block content %}
+<div class="grid grid-main-side">
+  <div class="stack">
+    <section class="card card-pad" id="mac-mail">
+      <div class="section-head">
+        <div>
+          <h2>Mail on this Mac</h2>
+        </div>
+        {% if has_mac %}<span class="pill pill-green">{{ mac_accounts|length }} account(s) found</span>{% else %}<span class="pill pill-gray">No accounts found</span>{% endif %}
+      </div>
+      {% if mac_error and not has_mac %}
+      <div class="callout callout-warn mb-16"><div><strong>Apple Mail could not be read:</strong> {{ mac_error }}</div></div>
+      {% endif %}
+      {% if has_mac %}
+      <p class="small muted">Footprint reads the accounts already set up in Apple Mail and can scan their local inbox index for account discovery and replies. Nothing is marked read, moved, or deleted.</p>
+      <div class="stack-sm mt-12">
+        {% for account in mac_accounts %}
+        <div class="url-row">
+          <div>
+            <strong class="small">{{ account.email }}</strong>
+            <div class="tiny muted">{{ account.description or 'Apple Mail account' }}</div>
+          </div>
+          {% if mac_sender and mac_sender|lower == account.email|lower %}<span class="pill pill-green">Sending via Apple Mail</span>{% endif %}
+        </div>
+        {% endfor %}
+      </div>
+      <form method="post" action="/mailbox" class="row mt-16">
+        <input type="hidden" name="action" value="set_mac_sender">
+        <div class="field grow" style="max-width:340px;">
+          <label class="sr-only" for="mac_sender_email">Apple Mail sender account</label>
+          <select id="mac_sender_email" name="mac_sender_email">
+            {% for account in mac_accounts %}<option value="{{ account.email }}" {% if mac_sender and mac_sender|lower == account.email|lower %}selected{% endif %}>{{ account.email }}</option>{% endfor %}
+          </select>
+        </div>
+        <button class="btn btn-primary btn-sm" type="submit">{% if mac_sender %}Change sending account{% else %}Use Apple Mail for sending{% endif %}</button>
+      </form>
+      {% if mac_sender %}
+      <form method="post" action="/mailbox" class="mt-12" data-confirm="Stop using Apple Mail for sending? Drafts can still be sent manually.">
+        <input type="hidden" name="action" value="clear_mac_sender">
+        <button class="btn btn-ghost btn-sm" type="submit">Stop using Apple Mail for sending</button>
+      </form>
+      {% endif %}
+      <p class="small muted mt-12">Sending hands the saved letter to Mail.app via AppleScript. macOS may ask once to allow control of Mail, and Full Disk Access is needed to read Mail's local data. Without a chosen sender, scans still work and drafts stay ready to copy or send manually.</p>
+      {% else %}
+      <p class="small muted">No Apple Mail accounts were detected on this Mac. Open Mail once with an account, or connect a mailbox over IMAP below. If Mail is set up and you see a permissions message, grant Full Disk Access to the app running Footprint in System Settings → Privacy &amp; Security.</p>
+      {% endif %}
+    </section>
+
+    <section class="card card-pad">
+      <div class="section-head">
+        <div>
+          <h2>{% if has_mailbox %}Your IMAP mailbox connection{% else %}Connect an IMAP mailbox{% endif %}</h2>
+        </div>
+        {% if has_mailbox %}<span class="pill pill-green">Credentials encrypted</span>{% else %}<span class="pill pill-gray">Optional alternative</span>{% endif %}
+      </div>
+
+      <div class="callout callout-green mb-16">
+        <div>
+          <strong>Use a mailbox you will keep.</strong>
+          <p class="mt-8">Requests are sent in your name, so recipients will reply to this address and may send confirmation links. A dedicated mailbox (only for privacy requests) keeps those replies separate from your normal inbox. Any IMAP/SMTP provider works; you need an app password if your provider supports two-factor authentication.</p>
+        </div>
+      </div>
+
+      <div class="row mb-16" aria-label="Provider presets">
+        <span class="small muted">Fill host settings:</span>
+        <button class="btn btn-xs" type="button" data-mail-preset data-imap="imap.gmail.com" data-smtp="smtp.gmail.com" data-port="465" data-security="ssl" data-user-domain="gmail.com">Gmail / Googlemail</button>
+        <button class="btn btn-xs" type="button" data-mail-preset data-imap="imap.mailbox.org" data-smtp="smtp.mailbox.org" data-port="465" data-security="ssl" data-user-domain="mailbox.org">mailbox.org</button>
+        <button class="btn btn-xs" type="button" data-mail-preset data-imap="imap.fastmail.com" data-smtp="smtp.fastmail.com" data-port="465" data-security="ssl" data-user-domain="fastmail.com">Fastmail</button>
+        <button class="btn btn-xs" type="button" data-mail-preset data-imap="imap.web.de" data-smtp="smtp.web.de" data-port="587" data-security="starttls" data-user-domain="web.de">web.de</button>
+        <button class="btn btn-xs" type="button" data-mail-preset data-imap="imap.gmx.net" data-smtp="mail.gmx.net" data-port="587" data-security="starttls" data-user-domain="gmx.de">GMX</button>
+        <button class="btn btn-xs" type="button" data-mail-preset data-imap="imap.mail.me.com" data-smtp="smtp.mail.me.com" data-port="587" data-security="starttls" data-user-domain="icloud.com">iCloud Mail</button>
+      </div>
+
+      <form method="post" action="/mailbox" id="mail-form">
+        <div class="form-grid">
+          <div class="field">
+            <label for="mail-email">Mailbox email address</label>
+            <input id="mail-email" name="email" type="email" required value="{{ cfg.email or '' }}" placeholder="privacy.requests@gmail.com" autocomplete="username">
+            <span class="help">This address appears as the sender and receives replies.</span>
+          </div>
+          <div class="field">
+            <label for="display_name">Display name</label>
+            <input id="display_name" name="display_name" type="text" value="{{ cfg.display_name or '' }}" placeholder="e.g. Erika Mustermann" autocomplete="name">
+            <span class="help">Use your real name, so requests are clearly from you.</span>
+          </div>
+          <div class="field">
+            <label for="imap_host">IMAP server (incoming, read-only)</label>
+            <input id="imap_host" name="imap_host" type="text" required value="{{ cfg.imap_host or '' }}" placeholder="imap.example.com" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="imap_port">IMAP port</label>
+            <input id="imap_port" name="imap_port" type="number" min="1" max="65535" value="{{ cfg.imap_port or 993 }}">
+            <span class="help">Always implicit TLS (port 993).</span>
+          </div>
+          <div class="field">
+            <label for="smtp_host">SMTP server (outgoing)</label>
+            <input id="smtp_host" name="smtp_host" type="text" required value="{{ cfg.smtp_host or '' }}" placeholder="smtp.example.com" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="smtp_port">SMTP port &amp; security</label>
+            <div class="row" style="flex-wrap:nowrap;">
+              <input id="smtp_port" name="smtp_port" type="number" min="1" max="65535" value="{{ cfg.smtp_port or 465 }}" style="width:96px;">
+              <select id="smtp_security" name="smtp_security">
+                <option value="ssl" {% if (cfg.smtp_security or 'ssl') == 'ssl' %}selected{% endif %}>SSL/TLS (465)</option>
+                <option value="starttls" {% if cfg.smtp_security == 'starttls' %}selected{% endif %}>STARTTLS (587)</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="username">Login username</label>
+            <input id="username" name="username" type="text" value="{{ cfg.username or '' }}" placeholder="Usually your email address" autocomplete="off">
+            <span class="help">Leave blank to use the email address above.</span>
+          </div>
+          <div class="field">
+            <label for="password">Password / app password</label>
+            <input id="password" name="password" type="password" placeholder="{% if has_password %}Leave blank to keep the saved password{% else %}App password from your mail provider{% endif %}" autocomplete="new-password">
+            <span class="help">Stored encrypted. Never shown again after saving.</span>
+          </div>
+          <div class="field">
+            <label for="scan_months">Default mailbox look-back</label>
+            <select id="scan_months" name="scan_months">
+              {% for m, label in [(6, '6 months'), (12, '12 months'), (24, '24 months'), (60, '5 years')] %}
+              <option value="{{ m }}" {% if (cfg.scan_months or 12)|int == m %}selected{% endif %}>{{ label }}</option>
+              {% endfor %}
+            </select>
+            <span class="help">You can change this for each scan on the Discover page.</span>
+          </div>
+        </div>
+
+        <div class="row mt-24">
+          <button class="btn btn-primary" type="submit" name="action" value="save">{% if has_mailbox %}Save changes &amp; test{% else %}Save &amp; test connection{% endif %}</button>
+          {% if has_mailbox %}
+          <button class="btn" type="submit" name="action" value="test" formnovalidate>Test saved connection</button>
+          {% endif %}
+          <span class="muted small">Testing logs in to IMAP and SMTP once. No email is sent.</span>
+        </div>
+      </form>
+      {% if has_mailbox %}
+      <hr class="divider">
+      <form method="post" action="/mailbox" data-confirm="Remove the saved mailbox credentials from this Mac?">
+        <input type="hidden" name="action" value="remove_mailbox">
+        <button class="btn btn-danger-soft btn-sm" type="submit">Remove saved mailbox</button>
+      </form>
+      {% endif %}
+    </section>
+
+    <section class="card card-pad card-soft">
+      <h3>Getting an app password (IMAP option)</h3>
+      <div class="grid grid-2 mt-12">
+        <div>
+          <strong class="small">Gmail / Googlemail</strong>
+          <p class="small muted mt-8">Turn on 2-Step Verification, then create an App Password for “Mail”. Use that 16-character password here, not your Google password. A brand-new Google account used only for privacy requests keeps this separate from your main inbox.</p>
+        </div>
+        <div>
+          <strong class="small">Other providers</strong>
+          <p class="small muted mt-8">mailbox.org, Fastmail, web.de and GMX offer IMAP/SMTP with app passwords. iCloud requires an app-specific password. Any provider that gives you IMAP port 993 and SMTP submission works.</p>
+        </div>
+      </div>
+      <p class="small muted mt-12">No mailbox yet? Create one first at your preferred provider, then come back and paste the app password. Footprint does not create provider accounts for you.</p>
+    </section>
+
+    <section class="card card-pad" id="breach-check">
+      <div class="section-head">
+        <div>
+          <h2>Breach checks</h2>
+        </div>
+        <span class="pill pill-green">Free, no key</span>
+      </div>
+      <p class="small muted">Breach checks use XposedOrNot's free public API. No account or API key is needed. When you start a check, only the email addresses you select are sent to <span class="mono">api.xposedornot.com</span>.</p>
+      {% if has_mac %}
+      <p class="small muted mt-8">Apple Mail addresses included on the Discover page: {% for account in mac_accounts %}<span class="mono">{{ account.email }}</span>{% if not loop.last %}, {% endif %}{% endfor %}.</p>
+      {% else %}
+      <p class="small muted mt-8">Connect Apple Mail or add email addresses to your profile, then choose which ones to check on the Discover page.</p>
+      {% endif %}
+    </section>
+  </div>
+
+  <aside class="stack">
+    <section class="card card-pad card-soft">
+      <h3>What Footprint reads</h3>
+      <ul class="small muted" style="margin:10px 0 0; padding-left:18px; line-height:1.7;">
+        <li><strong>Apple Mail:</strong> reads the local message index (From, Subject, Date) read-only for account scans. Reply sync opens a full message only when its sender domain matches a recipient domain of a request you sent. Mail's data is never modified.</li>
+        <li><strong>IMAP mailbox, if connected:</strong> opens <span class="mono">INBOX</span> read-only. Account scans fetch only From, Subject, Date and List-Unsubscribe; reply sync reads full messages from domains you already sent a request to. Contacts and calendars are never read.</li>
+        <li><strong>Breach checks, only when you start one:</strong> selected email addresses go to XposedOrNot's free API. Nothing else leaves this Mac.</li>
+      </ul>
+    </section>
+    <section class="callout callout-info">
+      <div>
+        <strong>Local data location</strong>
+        <p class="mt-8">Database: <span class="mono">~/Library/Application Support/Footprint/footprint.db</span><br>Vault key: macOS Keychain item <span class="mono">com.footprint.vault</span>. Keep both for backups. <a href="/export.json">Export all data as JSON</a>.</p>
+      </div>
+    </section>
+    <section class="card card-pad card-soft">
+      <h3>What if a provider blocks app passwords?</h3>
+      <p class="small muted mt-8">Some providers disable password login entirely. In that case, create a dedicated mailbox with another provider for privacy requests, or keep Footprint in manual mode: draft letters here, then send them from your normal webmail yourself.</p>
+    </section>
+  </aside>
+</div>
+{% endblock %}

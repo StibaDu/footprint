@@ -1,0 +1,164 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "caci-uk",
+  "name": "CACI",
+  "legalName": "CACI Limited",
+  "website": "https://www.caci.co.uk",
+  "categories": [
+    "marketing-lists",
+    "data-enrichment"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "CACI Limited compiles consumer data such as names, addresses, dates of birth and email addresses from the open electoral register, marketing data providers and research surveys. It uses this data in marketing data products such as Ocean and Acorn and for direct mailings by its clients.",
+    "de": "CACI Limited stellt Verbraucherdaten wie Namen, Anschriften, Geburtsdaten und E-Mail-Adressen aus dem offenen Wählerverzeichnis, von Marketingdatenanbietern und aus Umfragen zusammen. Diese Daten nutzt CACI in Marketingdatenprodukten wie Ocean und Acorn und für Direktmailings seiner Kunden."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "birthDate",
+    "email"
+  ],
+  "removal": {
+    "email": "compliance@caci.co.uk",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.caci.co.uk/data-privacy/privacy-policy/gdpr-suppression-form/",
+    "postal": "Compliance Team, CACI Limited, CACI House, Kensington Village, Avonmore Road, London W14 8TS, United Kingdom",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "birthDate",
+      "email"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "CACI adds people who opt out to a suppression file so their data is not used again. Full deletion is possible on request. CACI says the opt-out is usually effective within 7 days but may take up to three months to reach all clients. A DPO is also reachable at dpo@caci.co.uk.",
+      "de": "CACI nimmt Personen nach einem Widerspruch in eine Sperrdatei auf, damit ihre Daten nicht erneut genutzt werden. Eine vollständige Löschung ist auf Antrag möglich. Laut CACI wirkt der Widerspruch meist innerhalb von 7 Tagen, kann aber bis zu drei Monate brauchen, bis er bei allen Kunden ankommt. Der Datenschutzbeauftragte ist zusätzlich unter dpo@caci.co.uk erreichbar."
+    },
+    "formRecipe": {
+      "url": "https://www.caci.co.uk/data-privacy/privacy-policy/gdpr-suppression-form/",
+      "hosts": [
+        "caci.co.uk"
+      ],
+      "replies": "us",
+      "steps": [
+        {
+          "action": "fill",
+          "selector": "form.caci-contact-form__form input[name=\"firstname\"]",
+          "value": "name.given"
+        },
+        {
+          "action": "fill",
+          "selector": "form.caci-contact-form__form input[name=\"lastname\"]",
+          "value": "name.family"
+        },
+        {
+          "action": "fill",
+          "selector": "form.caci-contact-form__form input[name=\"address\"]",
+          "value": "address.street"
+        },
+        {
+          "action": "fill",
+          "selector": "form.caci-contact-form__form input[name=\"city\"]",
+          "value": "address.city"
+        },
+        {
+          "action": "fill",
+          "selector": "form.caci-contact-form__form input[name=\"zip\"]",
+          "value": "address.postalCode"
+        },
+        {
+          "action": "fill",
+          "selector": "form.caci-contact-form__form input[name=\"email\"]",
+          "value": "agent.email"
+        },
+        {
+          "action": "submit",
+          "selector": "form.caci-contact-form__form button.caci-contact-form__submit"
+        }
+      ],
+      "success": {
+        "response": "contact-form/submit",
+        "text": [
+          "Thanks for submitting the form"
+        ]
+      },
+      "checkedAt": "2026-12-09"
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.caci.co.uk/data-privacy/privacy-policy/",
+      "evidence": "You can also email compliance@caci.co.uk.",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.caci.co.uk/data-privacy/privacy-policy/",
+      "evidence": "Complete this form to request removal of your personal data from our products and any direct mailing from our clients.",
+      "supports": [
+        "formUrl",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.caci.co.uk/data-privacy/privacy-policy/",
+      "evidence": "We will retain your data still on a suppression list so that we know not to use your data again going forwards.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.caci.co.uk/data-privacy/privacy-policy/",
+      "evidence": "Marketing Data Providers who capture name, address, and date of birth",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.caci.co.uk/data-privacy/privacy-policy/",
+      "evidence": "We may need to confirm your identity in order to assist you.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.caci.co.uk/data-privacy/privacy-policy/",
+      "evidence": "Compliance Team CACI Limited CACI House Kensington Village Avonmore Road London, W14 8TS",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

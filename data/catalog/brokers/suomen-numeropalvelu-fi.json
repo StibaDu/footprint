@@ -1,0 +1,109 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "suomen-numeropalvelu-fi",
+  "name": "Suomen Numeropalvelu · 118",
+  "legalName": "Suomen Numeropalvelu Oy",
+  "website": "https://www.suomennumeropalvelu.fi",
+  "categories": [
+    "phone-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "FI"
+  ],
+  "headquarters": "FI",
+  "summary": {
+    "en": "Suomen Numeropalvelu runs Finland's national subscriber database: telecom operators pass names, addresses and phone numbers of subscribers to it, and it discloses the data intended for publication to directory service providers. It also runs the 118 number service.",
+    "de": "Suomen Numeropalvelu betreibt Finnlands nationale Teilnehmerdatenbank: Telekommunikationsanbieter übermitteln Namen, Adressen und Telefonnummern ihrer Teilnehmer, und die zur Veröffentlichung bestimmten Daten gehen an Anbieter von Verzeichnisdiensten. Das Unternehmen betreibt auch den Auskunftsdienst 118."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone"
+  ],
+  "removal": {
+    "email": "tietosuoja@fonecta.com",
+    "emailLanguages": [
+      "fi",
+      "sv"
+    ],
+    "formUrl": null,
+    "postal": "Suomen Numeropalvelu Oy, PL 6, 00521 Helsinki, Finland",
+    "identifiers": [
+      "name",
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Correction and deletion requests must be made directly to the person's own telecom operator; access and deletion requests to Suomen Numeropalvelu need a copy of an ID document. The company is owned by Fonecta, Dynava and Finda and shares Fonecta's data protection contact.",
+      "de": "Berichtigungs- und Löschanträge sind direkt beim eigenen Telefonanbieter zu stellen; Auskunfts- und Löschanträge an Suomen Numeropalvelu erfordern eine Ausweiskopie. Das Unternehmen gehört Fonecta, Dynava und Finda und teilt sich den Datenschutzkontakt mit Fonecta."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.suomennumeropalvelu.fi/tietosuojaseloste",
+      "evidence": "Rekisteröidyt voivat ottaa yhteyttä yhtiön tietosuojavastaavaan lähettämällä sähköpostin osoitteeseen tietosuoja@fonecta.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.suomennumeropalvelu.fi/tietosuojaseloste",
+      "evidence": "Tietojen korjaus- ja poistopyynnöt tulee tehdä suoraan omalle teleyritykselle",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.suomennumeropalvelu.fi/tietosuojaseloste",
+      "evidence": "Kopio henkilöllisyystodistuksesta (passi, ajokortti tai henkilökortti)",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.suomennumeropalvelu.fi/tietosuojaseloste",
+      "evidence": "yhteystietopalveluiden tarjoajille",
+      "supports": [
+        "summary",
+        "jurisdictions",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.suomennumeropalvelu.fi/tietosuojaseloste",
+      "evidence": "Suomen Numeropalvelu Oy ... Finlands Nummertjänst Ab",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.suomennumeropalvelu.fi/",
+      "evidence": "PL 6, 00521 Helsinki",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

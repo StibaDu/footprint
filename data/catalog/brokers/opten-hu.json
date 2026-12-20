@@ -1,0 +1,130 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "opten-hu",
+  "name": "OPTEN",
+  "legalName": "OPTEN Informatikai Kft.",
+  "website": "https://www.opten.hu",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "HU"
+  ],
+  "headquarters": "HU",
+  "summary": {
+    "en": "OPTEN is a Hungarian business information provider. It makes data on persons connected to registered companies, such as signatories' names, mothers' names, home addresses and birth dates, and data on sole traders available to its clients, including diagrams of owners' and executives' business history.",
+    "de": "OPTEN ist ein ungarischer Anbieter von Wirtschaftsinformationen. Es stellt seinen Kunden Daten über Personen mit Bezug zu eingetragenen Firmen bereit, etwa Namen, Mädchennamen der Mutter, Wohnadressen und Geburtsdaten von Zeichnungsberechtigten, dazu Daten über Einzelunternehmer und Diagramme zur Geschäftshistorie von Eigentümern und Führungskräften."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "birthDate",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "ugyfelszolgalat@opten.hu",
+    "emailLanguages": [
+      "hu"
+    ],
+    "formUrl": null,
+    "postal": "OPTEN Informatikai Kft., Népfürdő utca 22, Duna Tower B, 11. emelet, 1138 Budapest, Hungary",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "birthDate",
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "OPTEN has not appointed a data protection officer. Its privacy notice sends questions and requests to the registered office or to the customer service e-mail, and says data processed on legitimate interest is no longer processed after a successful objection.",
+      "de": "OPTEN hat keinen Datenschutzbeauftragten benannt. Laut Datenschutzhinweis gehen Fragen und Anträge an den Firmensitz oder an die Kundendienst-Adresse, und auf berechtigtes Interesse gestützte Daten werden nach einem erfolgreichen Widerspruch nicht weiter verarbeitet."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.opten.hu/adatkezelesi-tajekoztato",
+      "evidence": "tesz hozzáférhetővé az ügyfelei számára",
+      "supports": [
+        "exists",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.opten.hu/adatkezelesi-tajekoztato",
+      "evidence": "cégek esetében cégjegyzésre jogosult lakcíme;",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.opten.hu/adatkezelesi-tajekoztato",
+      "evidence": "cégek esetében cégjegyzésre jogosult születési ideje;",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.opten.hu/adatkezelesi-tajekoztato",
+      "evidence": "ugyfelszolgalat_kukac_opten.hu",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.opten.hu/adatkezelesi-tajekoztato",
+      "evidence": "a 4. pontban megjelölt székhely címre, illetve e-mail címre küldhetőek",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.opten.hu/adatkezelesi-tajekoztato",
+      "evidence": "székhely: 1138 Budapest, Népfürdő utca 22. Duna Tower, ’B’ torony, 11. emelet",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.opten.hu/adatkezelesi-tajekoztato",
+      "evidence": "adatvédelmi tisztviselő kijelölésére nem került sor.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.opten.hu/",
+      "evidence": "Átlátható ábrával szemlélteti az adott cég tulajdonosi körének és vezetőinek üzleti előéletét",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

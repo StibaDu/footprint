@@ -1,0 +1,114 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "getprospect",
+  "name": "GetProspect",
+  "legalName": null,
+  "website": "https://getprospect.com",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": null,
+  "summary": {
+    "en": "GetProspect collects profiles from publicly available professional sources and licensed B2B data providers and holds business information such as name, job title, employer, location, a professional profile link, a business email and sometimes a phone number.",
+    "de": "GetProspect sammelt Profile aus öffentlich zugänglichen beruflichen Quellen und von lizenzierten B2B-Datenanbietern und führt berufliche Angaben wie Name, Funktion, Arbeitgeber, Ort, einen Link zum Berufsprofil, eine geschäftliche E-Mail-Adresse und teils eine Telefonnummer."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "employer",
+    "location",
+    "socialProfiles",
+    "workEmail",
+    "phone"
+  ],
+  "removal": {
+    "email": "personal-data@getprospect.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://getprospect.com/personal-data",
+    "postal": null,
+    "identifiers": [
+      "name",
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "email-confirmation",
+    "suppressionList": true,
+    "notes": {
+      "en": "The help center describes removal through the form or by email with the full name and the business email address or LinkedIn profile URL; the form sends a confirmation link to the business email. A privacy service may send the request with evidence that the person authorized it. GetProspect keeps a small do-not-collect record, even when it holds nothing yet, so the data is not added again; copies already exported by customers are outside its control. On 2026-12-06 the email address was blank in every fetched page, so the address from the prototype research is kept unconfirmed.",
+      "de": "Das Hilfe-Center beschreibt die Entfernung über das Formular oder per E-Mail mit vollständigem Namen und geschäftlicher E-Mail-Adresse oder LinkedIn-Profiladresse; das Formular schickt einen Bestätigungslink an die geschäftliche Adresse. Ein Datenschutzdienst kann den Antrag mit einem Nachweis der Bevollmächtigung stellen. GetProspect behält einen kleinen Nicht-Erheben-Eintrag, auch wenn noch keine Daten vorliegen, damit die Daten nicht erneut aufgenommen werden; von Kunden bereits exportierte Kopien liegen außerhalb seiner Kontrolle. Am 2026-12-06 war die E-Mail-Adresse auf allen abgerufenen Seiten leer, daher bleibt die Adresse aus der Prototyp-Recherche unbestätigt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://getprospect.com/help-center/data-and-privacy/prospect-deletion-request",
+      "evidence": "You can remove your data from GetProspect at https://getprospect.com/personal-data. ... If you cannot use the form, email with your full name and your business email address or LinkedIn profile URL.",
+      "supports": [
+        "exists",
+        "formUrl",
+        "identifiers",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://getprospect.com/help-center/data-and-privacy/remove-your-data",
+      "evidence": "Someone else, such as a privacy service, can send the request for you with evidence that you authorized it.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://getprospect.com/help-center/data-and-privacy/remove-your-data",
+      "evidence": "After a removal we keep a small do-not-collect record ... used only to stop your data from being added again.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://getprospect.com/help-center/data-and-privacy/remove-your-data",
+      "evidence": "the confirmation link is sent there",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://getprospect.com/help-center/data-and-privacy/is-it-legal",
+      "evidence": "Holds business information only: name, job title, employer, location, a professional profile link, a business email and, in some cases, a phone number.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://getprospect.com/help-center/data-and-privacy/is-it-legal",
+      "evidence": "GetProspect processes business data under legitimate interest (GDPR Art. 6(1)(f)) and lets anyone remove their data. ... Our production databases and backups are hosted in the European Union.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "unverified"
+}

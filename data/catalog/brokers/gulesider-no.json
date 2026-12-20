@@ -1,0 +1,96 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "gulesider-no",
+  "name": "Gule Sider",
+  "legalName": "Gule Sider AS",
+  "website": "https://www.gulesider.no",
+  "categories": [
+    "phone-directory",
+    "company-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "NO"
+  ],
+  "headquarters": "NO",
+  "summary": {
+    "en": "Gule Sider is a Norwegian online directory of businesses and private persons; its erasure request form covers data that Gule Sider processes about a person, such as name, address and phone number.",
+    "de": "Gule Sider ist ein norwegisches Online-Verzeichnis von Unternehmen und Privatpersonen; sein Löschantragsformular betrifft Daten, die Gule Sider über eine Person verarbeitet, etwa Name, Adresse und Telefonnummer."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone"
+  ],
+  "removal": {
+    "email": "privacy@gulesider.no",
+    "emailLanguages": [
+      "no"
+    ],
+    "formUrl": "https://static5.eniro.com/rfi/RTBF_NO.pdf",
+    "postal": "Gule Sider AS, Att.: Dataansvarlig, Langkaia 1, 0150 Oslo, Norway",
+    "identifiers": [
+      "name",
+      "address",
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "email"
+    ],
+    "agents": "not-accepted",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Erasure is requested with Gule Sider's requisition form plus a copy of an ID document (driving licence or passport), sent by post or to privacy@gulesider.no. The form states that a person can only request deletion of data about themselves and promises execution within 3 to 5 working days. The form was created in 2019 and is hosted on Eniro's file server.",
+      "de": "Die Löschung wird mit dem Antragsformular von Gule Sider und einer Ausweiskopie (Führerschein oder Pass) per Post oder an privacy@gulesider.no beantragt. Laut Formular kann man nur die Löschung eigener Daten verlangen; die Umsetzung erfolgt innerhalb von 3 bis 5 Werktagen. Das Formular stammt von 2019 und liegt auf dem Dateiserver von Eniro."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://static5.eniro.com/rfi/RTBF_NO.pdf",
+      "evidence": "Den utfylte rekvisisjonen samt kopi av legitimasjon (f.eks. førerkort eller pass) sendes til: Gule Sider AS, Langkaia 1, 0150 Oslo Att.: Dataansvarlig Eller pr. e-post på: privacy@gulesider.no",
+      "supports": [
+        "email",
+        "postal",
+        "identityCheck",
+        "formUrl",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://static5.eniro.com/rfi/RTBF_NO.pdf",
+      "evidence": "Man kan kun rekvirere sletting av opplysninger om sin egen person.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://static5.eniro.com/rfi/RTBF_NO.pdf",
+      "evidence": "Undertegnede ønsker å få slettet data som Gule Sider behandler, som har med min person å gjøre.",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://static5.eniro.com/rfi/RTBF_NO.pdf",
+      "evidence": "*Fornavn/mellomnavn/etternavn: * Adresse: *Postnr. og poststed: * Telefonnummer:",
+      "supports": [
+        "identifiers",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

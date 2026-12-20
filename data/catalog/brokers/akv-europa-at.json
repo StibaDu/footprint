@@ -1,0 +1,93 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "akv-europa-at",
+  "name": "AKV EUROPA",
+  "legalName": "AKV EUROPA, Alpenländischer Kreditorenverband",
+  "website": "https://www.akv.at",
+  "categories": [
+    "credit-bureau",
+    "business-information"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "AT"
+  ],
+  "headquarters": "AT",
+  "summary": {
+    "en": "AKV EUROPA is an Austrian creditor protection association that, among other purposes, operates a credit agency business under section 152 GewO. It processes creditworthiness, claim and court data about debtors and other third persons, taken from clients, courts, the company register, the central residents register, address publishers and other credit agencies.",
+    "de": "Der AKV EUROPA ist ein österreichischer Kreditorenverband, der unter anderem das Gewerbe der Auskunftei nach § 152 GewO betreibt. Er verarbeitet Bonitäts-, Forderungs- und Gerichtsdaten über Schuldner und andere Dritte aus Mandantschaft, Gerichten, Firmenbuch, Zentralem Melderegister, Adressverlagen und anderen Auskunfteien."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "birthDate",
+    "creditData"
+  ],
+  "removal": {
+    "email": "datenschutz@akveuropa.at",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "AKV EUROPA, Alpenländischer Kreditorenverband, Schleifmühlgasse 2, 1040 Wien, Österreich",
+    "identifiers": [
+      "name",
+      "birthDate",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy lists the rights under Art. 15 to 22 GDPR and gives datenschutz@akveuropa.at as the data protection contact, without a further procedure.",
+      "de": "Die Datenschutzerklärung nennt die Rechte nach Art. 15 bis 22 DSGVO und datenschutz@akveuropa.at als Datenschutzkontakt, ohne weiteres Verfahren."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.akv.at/datenschutz",
+      "evidence": "oder datenschutz@akveuropa.at.",
+      "supports": [
+        "email",
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.akv.at/datenschutz",
+      "evidence": "des Betreiben des Gewerbes der Auskunftei nach § 152 GewO",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.akv.at/datenschutz",
+      "evidence": "von unserer Mandantschaft, Schuldner, deren Vertreter, Drittschuldner, Gericht, Firmenbuch",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.akv.at/datenschutz",
+      "evidence": "fremde Bonitätsdaten",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

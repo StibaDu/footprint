@@ -1,0 +1,148 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "implisense-de",
+  "name": "Implisense",
+  "legalName": "Implisense GmbH",
+  "website": "https://implisense.com",
+  "categories": [
+    "business-information",
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "Implisense runs a platform with data on about 2.3 million active German companies from the commercial register and other public sources. Its company database includes personal data of board members and shareholders.",
+    "de": "Implisense betreibt eine Plattform mit Daten zu rund 2,3 Millionen aktiven deutschen Unternehmen aus dem Handelsregister und weiteren öffentlich zugänglichen Quellen. Die Firmendatenbank enthält auch personenbezogene Daten von Organmitgliedern und Gesellschaftern."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "info@implisense.com",
+    "emailLanguages": [
+      "de",
+      "en"
+    ],
+    "formUrl": "https://privacy.implisense.pro",
+    "postal": "Implisense GmbH, Spiekermannstraße 31a, 13189 Berlin, Germany",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl",
+      "email"
+    ],
+    "agents": "unclear",
+    "identityCheck": "email-confirmation",
+    "suppressionList": true,
+    "notes": {
+      "en": "Persons with a management role in a company can use the privacy portal privacy.implisense.pro to request access, erasure, objection or blocking of the whole company profile, confirmed by a link sent by email. Persons who cannot be matched this way, such as shareholders without a management role, are asked to write to info@implisense.com, and the privacy policy also accepts objections at that address. After an objection Implisense keeps only the name as a block, the person no longer appears in results, and documents naming the person are no longer offered for download.",
+      "de": "Personen mit Leitungsfunktion können über das Datenschutzportal privacy.implisense.pro Auskunft, Löschung, Widerspruch oder die Sperrung des ganzen Unternehmensprofils beantragen, bestätigt per Link in einer E-Mail. Wer sich so nicht zuordnen lässt, etwa Gesellschafter ohne Leitungsfunktion, soll an info@implisense.com schreiben, und die Datenschutzerklärung nimmt auch Widersprüche unter dieser Adresse an. Nach einem Widerspruch speichert Implisense nur den Namen als Sperrvermerk, die Person erscheint in keinem Ergebnis mehr, und Dokumente mit ihrem Namen werden nicht mehr zum Herunterladen angeboten."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://app.implisense.com/de/datenschutz",
+      "evidence": "Implisense GmbH, Spiekermannstraße 31a, 13189 Berlin ... info@implisense.com",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://app.implisense.com/de/datenschutz",
+      "evidence": "Betroffene Personen können der Verarbeitung unter info@implisense.com widersprechen.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://app.implisense.com/de/datenschutz",
+      "evidence": "Wer sich so nicht zuordnen lässt, etwa als Gesellschafter ohne Leitungsfunktion, schreibt uns bitte an info@implisense.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://app.implisense.com/de/datenschutz",
+      "evidence": "betroffene Personen erhalten über unser Datenschutzportal unter privacy.implisense.pro Auskunft und können der Verarbeitung widersprechen.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://app.implisense.com/de/datenschutz",
+      "evidence": "Löschung, Widerspruch gegen die Verarbeitung, Sperrung des vollständigen Unternehmensprofils ... Sie bestätigen die Anfrage per Link in Ihrer E-Mail",
+      "supports": [
+        "formUrl",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://app.implisense.com/de/datenschutz",
+      "evidence": "personenbezogene Daten von Organmitgliedern und Gesellschaftern",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://app.implisense.com/de/datenschutz",
+      "evidence": "Wir vermerken den Namen, und die Person erscheint in keinem Ergebnis mehr ... Wir speichern dafür ausschließlich den Namen.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://app.implisense.com/de/datenschutz",
+      "evidence": "Das gelingt, wenn sie in der Leitung der Gesellschaft steht",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://implisense.com/de/faq",
+      "evidence": "Rund 2,3 Millionen aktive deutsche Unternehmen ... Aus dem deutschen Handelsregister und weiteren öffentlich zugänglichen Quellen",
+      "supports": [
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://implisense.com/de/faq",
+      "evidence": "Implisense verarbeitet öffentlich zugängliche B2B-Firmendaten",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

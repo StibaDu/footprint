@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "radaris-us",
+  "name": "Radaris",
+  "legalName": null,
+  "website": "https://radaris.com",
+  "categories": [
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "US"
+  ],
+  "headquarters": null,
+  "summary": {
+    "en": "Radaris.com was a people search site that collected personal information on hundreds of millions of people from public records, social media and other data broker databases. After a New Jersey court ordered the domain transferred in August 2026, radaris.com redirects to a notice of the transfer.",
+    "de": "Radaris.com war eine Personensuchseite, die personenbezogene Daten zu Hunderten Millionen Menschen aus öffentlichen Registern, sozialen Medien und Datenbanken anderer Datenhändler sammelte. Nachdem ein Gericht in New Jersey im August 2026 die Übertragung der Domain angeordnet hatte, leitet radaris.com auf einen Hinweis zu dieser Übertragung weiter."
+  },
+  "dataCategories": [],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": null,
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Because the radaris.com domain now belongs to another party, mail to radaris.com addresses may not reach the former operator. Radaris has moved to vacate the default judgment, so the site could return. The German site radaris.de is a separate catalog entry.",
+      "de": "Da die Domain radaris.com inzwischen einer anderen Partei gehört, erreicht Post an radaris.com-Adressen den früheren Betreiber möglicherweise nicht. Radaris hat beantragt, das Versäumnisurteil aufzuheben, die Seite könnte daher zurückkehren. Die deutsche Seite radaris.de ist ein eigener Katalogeintrag."
+    }
+  },
+  "automation": "unsupported",
+  "status": "defunct",
+  "sources": [
+    {
+      "url": "https://krebsonsecurity.com/2026/09/data-broker-radaris-loses-domains-in-privacy-fight/",
+      "evidence": "The consumer data broker Radaris.com has long had a reputation for ignoring requests to remove personal information from its vast empire of people-search services online.",
+      "supports": [
+        "exists",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://krebsonsecurity.com/2026/09/data-broker-radaris-loses-domains-in-privacy-fight/",
+      "evidence": "Radaris.com now redirects to a notice of the court-ordered domain transfer.",
+      "supports": [
+        "defunct",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://krebsonsecurity.com/2026/09/data-broker-radaris-loses-domains-in-privacy-fight/",
+      "evidence": "That reputation caught up with the company recently in a lawsuit alleging Radaris violated a New Jersey privacy law",
+      "supports": [
+        "defunct"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.security.org/data-removal/opt-out/radaris/",
+      "evidence": "an online database that collects personal information on hundreds of millions of people ... social media, public records, and other data broker databases",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

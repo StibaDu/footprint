@@ -1,0 +1,134 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "nrki-nbcb-sk",
+  "name": "NRKI · Nebankový register klientskych informácií",
+  "legalName": "Non Banking Credit Bureau, ZZPO",
+  "website": "https://www.nbcb.sk",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "SK"
+  ],
+  "headquarters": "SK",
+  "summary": {
+    "en": "NRKI is the Slovak non-bank register of client information, run by the association of legal entities Non Banking Credit Bureau. It describes the register as a tool for reducing credit risk.",
+    "de": "NRKI ist das slowakische Nichtbanken-Register für Kundeninformationen, betrieben vom Verband juristischer Personen Non Banking Credit Bureau. Es beschreibt das Register als Instrument zur Verringerung des Kreditrisikos."
+  },
+  "dataCategories": [
+    "creditData"
+  ],
+  "removal": {
+    "email": "nbcbklient@crif.com",
+    "emailLanguages": [
+      "sk"
+    ],
+    "formUrl": null,
+    "postal": "Klientske centrum NBCB, Mlynské nivy 14 (Twin City blok C), 821 09 Bratislava, Slovakia",
+    "identifiers": [
+      "name",
+      "birthDate"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests go through the client centre run by CRIF SK. The client must prove identity with a valid ID card or passport, and a representative needs a power of attorney with an officially verified signature. The register operator also lists a data protection officer address, dpo@nbcb.sk.",
+      "de": "Anträge laufen über das von CRIF SK betriebene Kundenzentrum. Die Person muss sich mit gültigem Personalausweis oder Reisepass ausweisen, ein Vertreter braucht eine Vollmacht mit amtlich beglaubigter Unterschrift. Der Registerbetreiber nennt außerdem die Adresse des Datenschutzbeauftragten, dpo@nbcb.sk."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.nbcb.sk/",
+      "evidence": "Nebankový register klientskych informácií (NRKI) prevádzkuje záujmové združenie právnických osôb",
+      "supports": [
+        "exists",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nbcb.sk/",
+      "evidence": "Register je nástrojom znižovania úverového rizika",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nbcb.sk/sk/spracovanie-udajov",
+      "evidence": "Informácie o osobných údajoch, ktoré o vás prevádzkovateľ Non Banking Credit Bureau, ZZPO spracúva",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nbcb.sk/sk/spracovanie-udajov",
+      "evidence": "dpo@nbcb.sk",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nbcb.sk/sk/klientske-centrum",
+      "evidence": "nbcbklient@crif.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nbcb.sk/sk/klientske-centrum",
+      "evidence": "Mlynské nivy 14 (Twin City blok C)",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nbcb.sk/sk/klientske-centrum",
+      "evidence": "Totožnosť je potrebné preukázať platným občianskym preukazom alebo cestovným pasom.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nbcb.sk/sk/klientske-centrum",
+      "evidence": "Klient sa môže pri podaní žiadosti o výpis nechať zastupovať na základe plnej moci.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nbcb.sk/sk/klientske-centrum",
+      "evidence": "platnú plnú moc s úradne overeným podpisom",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

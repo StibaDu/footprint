@@ -1,0 +1,105 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "mrkoll-se",
+  "name": "MrKoll",
+  "legalName": "Nusvar AB",
+  "website": "https://mrkoll.se",
+  "categories": [
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "SE"
+  ],
+  "headquarters": "SE",
+  "summary": {
+    "en": "MrKoll is a free Swedish people-search service run by Nusvar AB that publishes names, registered addresses and personal identity numbers and, where available, phone numbers, previous names, some professional licences, dog ownership, company roles and vehicle ownership. It also sells court and prosecution documents.",
+    "de": "MrKoll ist eine kostenlose schwedische Personensuche der Nusvar AB, die Namen, Meldeadressen und Personennummern sowie, soweit vorhanden, Telefonnummern, frühere Namen, bestimmte Berufszulassungen, Hundehaltung, Firmenbeteiligungen und Fahrzeugbesitz veröffentlicht. Sie verkauft außerdem Dokumente von Gerichten und Staatsanwaltschaft."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "sv"
+    ],
+    "formUrl": "https://mrkoll.se/om/kundservice/",
+    "postal": null,
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Nusvar told the Swedish data protection authority (IMY) that it carries out erasure requests without further review and that requests can be made through the contact form on mrkoll.se, by email to its customer service or by post; it has since launched a self-service deletion with BankID. In November 2026 IMY reprimanded Nusvar for mishandling erasure requests under Article 17 GDPR. Hiding an address or phone number for 30 days is not an erasure. The customer service email address could not be read because mrkoll.se and nusvar.se block automated access.",
+      "de": "Nusvar hat der schwedischen Datenschutzbehörde (IMY) mitgeteilt, dass es Löschanträge ohne weitere Prüfung umsetzt und Anträge über das Kontaktformular auf mrkoll.se, per E-Mail an den Kundenservice oder per Post möglich sind; inzwischen gibt es eine Selbstbedienungslöschung mit BankID. Im November 2026 erteilte IMY Nusvar eine Rüge wegen mangelhafter Bearbeitung von Löschanträgen nach Art. 17 DSGVO. Das Ausblenden von Adresse oder Telefonnummer für 30 Tage ist keine Löschung. Die E-Mail-Adresse des Kundenservice war nicht lesbar, weil mrkoll.se und nusvar.se automatisierte Zugriffe sperren."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.imy.se/globalassets/dokument/beslut/2026/beslut-om-tillsyn-enligt-dataskyddsforordningen--nusvar-ab.pdf",
+      "evidence": "Integritetsskyddsmyndigheten konstaterar att Nusvar AB (556991-1224) har behandlat personuppgifter i strid med artikel 17.1 i dataskyddsförordningen",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.imy.se/globalassets/dokument/beslut/2026/beslut-om-tillsyn-enligt-dataskyddsforordningen--nusvar-ab.pdf",
+      "evidence": "En individ kan ge in en begäran om radering på flera sätt som via det kontaktformulär som tillhandahålls på www.mrkoll.se, via e-post till bolagets kundtjänst, eller brevledes till bolagets postadress.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.imy.se/globalassets/dokument/beslut/2026/beslut-om-tillsyn-enligt-dataskyddsforordningen--nusvar-ab.pdf",
+      "evidence": "lanserat en självbetjäningstjänst som möjliggör radering genom BankID-autentisering",
+      "supports": [
+        "formUrl",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.imy.se/globalassets/dokument/beslut/2026/beslut-om-tillsyn-enligt-dataskyddsforordningen--nusvar-ab.pdf",
+      "evidence": "Utöver uppgifter om namn, folkbokföringsadress och personnummer tillhandahålls, i den mån sådan information föreligger, även telefonnummer, uppgift om tidigare namn, vissa yrkeslegitimationer, hundinnehav, bolagsengagemang samt fordonsinnehav.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.imy.se/globalassets/dokument/beslut/2026/beslut-om-tillsyn-enligt-dataskyddsforordningen--nusvar-ab.pdf",
+      "evidence": "denna möjlighet att under 30 dagar dölja en adress eller ett telefonnummer i tjänsten vid exempelvis flytt eller andra tillfälliga omständigheter",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dfri.se/sv/engagera-dig/hur-tar-jag-bort/",
+      "evidence": "Mrkoll.se Via webbformulär https://mrkoll.se/om/kundservice-kundkontakt/",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

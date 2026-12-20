@@ -1,0 +1,117 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "contactout",
+  "name": "ContactOut",
+  "legalName": "ContactOut Limited",
+  "website": "https://contactout.com",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": null,
+  "summary": {
+    "en": "ContactOut compiles professional contact data such as names, companies, office addresses, phone numbers, email addresses, job titles, education and social media URLs from public sources, customers and third-party providers, and provides it to business customers for sales, marketing and recruiting.",
+    "de": "ContactOut sammelt berufliche Kontaktdaten wie Namen, Firmen, Büroanschriften, Telefonnummern, E-Mail-Adressen, Berufsbezeichnungen, Ausbildung und Social-Media-Links aus öffentlichen Quellen, von Kunden und von Drittanbietern und stellt sie Geschäftskunden für Vertrieb, Marketing und Personalgewinnung bereit."
+  },
+  "dataCategories": [
+    "name",
+    "employer",
+    "address",
+    "phone",
+    "email",
+    "jobTitle",
+    "socialProfiles"
+  ],
+  "removal": {
+    "email": "support@contactout.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://contactout.com/optout",
+    "postal": null,
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "name",
+      "profileUrl"
+    ],
+    "agents": "accepted",
+    "identityCheck": "email-confirmation",
+    "suppressionList": null,
+    "notes": {
+      "en": "The data subject notice asks people who want to exercise their rights to write to support@contactout.com and to provide enough information to verify that they are the person concerned; ContactOut answers within one month. The self-service opt-out sends a verification link to the email address and deletes the profile within 24 hours. The California section allows a person authorised to act on the consumer's behalf; the UK ICO is named as the complaint authority.",
+      "de": "Der Hinweis für Betroffene bittet Personen, die ihre Rechte ausüben wollen, an support@contactout.com zu schreiben und genug Angaben zu machen, um sie als betroffene Person zu verifizieren; ContactOut antwortet innerhalb eines Monats. Der Selbstbedienungs-Opt-out schickt einen Bestätigungslink an die E-Mail-Adresse und löscht das Profil innerhalb von 24 Stunden. Der Abschnitt zu Kalifornien erlaubt eine bevollmächtigte Person; als Beschwerdestelle wird die britische Aufsicht ICO genannt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://contactout.com/privacy_data_subjects",
+      "evidence": "If you would like to exercise any of these rights, please contact us at our email: [email protected]",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://contactout.com/privacy_data_subjects",
+      "evidence": "Provide sufficient information to allow us to reasonably verify you are the person",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://contactout.com/privacy_data_subjects",
+      "evidence": "Only you or a person authorized to act on your behalf may make a consumer request",
+      "supports": [
+        "agents",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://contactout.com/privacy_data_subjects",
+      "evidence": "you may contact the Information Commissioner's Office ico.org.uk.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://contactout.com/privacy_data_subjects",
+      "evidence": "publicly available sources such as websites and government records ... lawful sales, marketing, and recruiting",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://contactout.com/optout",
+      "evidence": "To request the removal of your data and business information from ContactOut, please follow the steps below. ... Send verification link",
+      "supports": [
+        "formUrl",
+        "identityCheck",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

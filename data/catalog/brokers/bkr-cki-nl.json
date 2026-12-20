@@ -1,0 +1,93 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "bkr-cki-nl",
+  "name": "BKR",
+  "legalName": "Stichting Bureau Krediet Registratie",
+  "website": "https://www.bkr.nl",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "NL"
+  ],
+  "headquarters": "NL",
+  "summary": {
+    "en": "Stichting BKR runs the Dutch credit register CKI and has managed credit data on people in the Netherlands since 1965 for credit providers, municipalities and individuals.",
+    "de": "Stichting BKR betreibt das niederländische Kreditregister CKI und verwaltet seit 1965 Kreditdaten über Menschen in den Niederlanden für Kreditgeber, Gemeinden und Privatpersonen."
+  },
+  "dataCategories": [
+    "creditData"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "nl"
+    ],
+    "formUrl": "https://www.mijnkredietregistratie.nl/nl/verzoek-tot-verwijdering-van-registratie",
+    "postal": "Stichting Bureau Krediet Registratie, Postbus 6310, 4000 HH Tiel, Netherlands",
+    "identifiers": [
+      "name",
+      "birthDate",
+      "address",
+      "email",
+      "phone"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "BKR publishes no privacy email. Removal of a CKI registration goes through the official form, which asks for name, birth date, sex, address, email, phone, consumer or access number, the lender, the contract number, the reason and supporting documents; removal is possible only in some cases and BKR submits the request to the lender that made the registration. Other GDPR requests use the AVG form or a letter, with the consumer number or a copy of an ID with BSN and photo hidden. Do not send the BSN or irrelevant medical data.",
+      "de": "BKR veröffentlicht keine Datenschutz-E-Mail. Die Löschung einer CKI-Registrierung läuft über das offizielle Formular, das Name, Geburtsdatum, Geschlecht, Anschrift, E-Mail, Telefon, Verbraucher- oder Auskunftsnummer, Kreditgeber, Vertragsnummer, Grund und Belege verlangt; eine Löschung ist nur in manchen Fällen möglich, und BKR legt den Antrag dem meldenden Kreditgeber vor. Andere DSGVO-Anträge laufen über das AVG-Formular oder per Brief, mit Verbrauchernummer oder einer Ausweiskopie mit unkenntlich gemachter BSN und unkenntlichem Foto. Die BSN und irrelevante Gesundheitsdaten sollen nicht übermittelt werden."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://communicatie.bkr.nl/nl/privacy",
+      "evidence": "Sinds 1965 beheren wij kredietgegevens van alle mensen in Nederland.",
+      "supports": [
+        "exists",
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://communicatie.bkr.nl/nl/privacy",
+      "evidence": "Als u een ander verzoek met betrekking tot een recht onder de AVG bij Stichting BKR wil indienen ... Stichting Bureau Krediet Registratie Teisterbantlaan 2a Postbus 6310 4000 HH Tiel",
+      "supports": [
+        "postal",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://communicatie.bkr.nl/nl/privacy",
+      "evidence": "Maak een veilige kopie van uw paspoort, rijbewijs of ander identiteitsbewijs door het BSN en de foto onzichtbaar te maken.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mijnkredietregistratie.nl/nl/verzoek-tot-verwijdering-van-registratie",
+      "evidence": "In sommige gevallen is dit mogelijk. ... zal BKR uw verzoek om verwijdering moeten voorleggen aan de deelnemer die de registratie heeft gedaan",
+      "supports": [
+        "formUrl",
+        "identifiers",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,173 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "global-group-de",
+  "name": "Global Group",
+  "legalName": "Global Group TDA Germany GmbH",
+  "website": "https://www.global-group.de",
+  "categories": [
+    "address-trading",
+    "data-enrichment"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "Global Group TDA Germany, part of TDA Group, keeps a marketing and information database with address data of persons and offers data quality and analysis services. It forwards blocking requests to its suppliers and, where applicable, to its customers.",
+    "de": "Global Group TDA Germany, Teil der TDA Group, führt einen Marketing- und Auskunftsdatenbestand mit Adressdaten von Personen und bietet Leistungen zu Datenqualität und Analyse an. Sperrwünsche leitet das Unternehmen an seine Lieferanten und gegebenenfalls Kunden weiter."
+  },
+  "dataCategories": [
+    "name",
+    "address"
+  ],
+  "removal": {
+    "email": "datenschutz@global-group.de",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": "https://www.global-group.de/sofortige-sperrung",
+    "postal": "Global Group TDA Germany GmbH, Serviceware-Kreisel 1, 65510 Idstein, Germany",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "email"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "Global Group's privacy notice for people in its data pool (PDF, May 2024) names datenschutz@global-group.de as the best way to reach Global Group and its data protection officer. A request should give first name, last name and the full postal address; if Global Group cannot identify the person, it may ask for a redacted copy of an ID document. The privacy page also offers two web forms, both protected by Cloudflare Turnstile: an immediate block that puts the data on the blocking list and forwards the block to suppliers and customers (mailings from campaigns already under way can still arrive for 5 to 6 weeks), and a manual form for erasure and other rights that can take up to 4 weeks. The PDF sits on a host whose robots.txt could not be checked, so its text was read by a person, not fetched by a crawler.",
+      "de": "Die Datenschutzinformation von Global Group für Personen im Datenbestand (PDF, Mai 2024) nennt datenschutz@global-group.de als besten Weg zu Global Group und zum Datenschutzbeauftragten. Eine Anfrage soll Vor- und Nachname sowie die vollständige Anschrift enthalten; kann Global Group die Person nicht eindeutig identifizieren, kann es eine geschwärzte Ausweiskopie verlangen. Die Datenschutzseite bietet außerdem zwei Webformulare, beide durch Cloudflare Turnstile geschützt: eine sofortige Sperrung, die die Daten auf die Sperrliste setzt und die Sperre an Lieferanten und Kunden weitergibt (Werbung aus laufenden Aktionen kann noch 5 bis 6 Wochen kommen), und ein manuelles Formular für Löschung und weitere Rechte, das bis zu 4 Wochen dauern kann. Das PDF liegt auf einem Server, dessen robots.txt sich nicht prüfen ließ; sein Text wurde deshalb von einer Person gelesen, nicht von einem Crawler abgerufen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://cdn.prod.website-files.com/699dc238abf2cf5dff7dae8d/69dce64efcf059f076cb6d96_global-group-datenschutzhinweise-personen-mai-2024.pdf",
+      "evidence": "Sie erreichen uns am besten per E-Mail unter der Adresse datenschutz@global-group.de. Unseren betrieblichen Datenschutzbeauftragten erreichen Sie ebenfalls unter dieser Anschrift und diesen Kontaktdaten.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-18",
+      "robots": "unknown"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/699dc238abf2cf5dff7dae8d/69dce64efcf059f076cb6d96_global-group-datenschutzhinweise-personen-mai-2024.pdf",
+      "evidence": "Bitte geben Sie bei einer Anfrage daher immer Ihren Vor- und Nachnamen sowie die vollständige postalische Anschrift an ... können wir eine geschwärzte Ausweiskopie von Ihnen anfordern.",
+      "supports": [
+        "identifiers",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-18",
+      "robots": "unknown"
+    },
+    {
+      "url": "https://www.global-group.de/datenschutz",
+      "evidence": "Diese Anfrage wird automatisiert bearbeitet und sofort umgesetzt.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.global-group.de/datenschutz",
+      "evidence": "Diese Anfragen werden manuell bearbeitet.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.global-group.de/datenschutz",
+      "evidence": "GLOBAL GROUP wird Anträgen auf Beauskunftung, Sperrung oder Löschung personenbezogener Daten unverzüglich nachkommen.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.global-group.de/datenschutz",
+      "evidence": "Datenschutzhinweise für Personen im Marketing- und Auskunftsdatenbestand",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.global-group.de/sofortige-sperrung",
+      "evidence": "MEINE DATEN SOFORT AUF DIE SPERRLISTE SETZEN",
+      "supports": [
+        "suppressionList",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.global-group.de/sofortige-sperrung",
+      "evidence": "Ihren Wunsch nach Sperrung leiten wir an unsere betroffenen Lieferanten und ggf. Kunden",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.global-group.de/sofortige-sperrung",
+      "evidence": "Es ist dennoch möglich, dass Sie trotz der Sperrung Ihrer Adressdaten aus bereits gestarteten Werbekampagnen",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.global-group.de/de-weitere-betroffenenrechte",
+      "evidence": "Vorname ... Nachname ... Straße/Hausnummer ... Postleitzahl ... Ort ... Ich möchte ein sonstiges Betroffenenrecht wahrnehmen:",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.global-group.de/de-weitere-betroffenenrechte",
+      "evidence": "Je nach Aufkommen kann die Bearbeitung und Beantwortung bis zu 4 Wochen dauern.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.global-group.de/impressum",
+      "evidence": "Global Group TDA Germany GmbH ... Serviceware-Kreisel 1, 65510 Idstein ... Amtsgericht Frankfurt, HRB 125394 ... info@global-group.de",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.global-group.de/impressum",
+      "evidence": "Global Group ist Teil von TDA Group",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-18",
+  "verification": "verified"
+}

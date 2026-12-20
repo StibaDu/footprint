@@ -1,0 +1,107 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "eniro-se",
+  "name": "Eniro",
+  "legalName": "Eniro Sverige AB",
+  "website": "https://www.eniro.se",
+  "categories": [
+    "people-search",
+    "phone-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "SE"
+  ],
+  "headquarters": "SE",
+  "summary": {
+    "en": "Eniro runs a Swedish search and directory service whose register holds personal details such as names, addresses and phone numbers.",
+    "de": "Eniro betreibt einen schwedischen Such- und Verzeichnisdienst, dessen Register personenbezogene Angaben wie Namen, Anschriften und Telefonnummern enthält."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone"
+  ],
+  "removal": {
+    "email": "privacy.se@eniro.com",
+    "emailLanguages": [
+      "sv"
+    ],
+    "formUrl": "https://uppdatera.eniro.se/person",
+    "postal": "Eniro Sverige AB, Att.: Dataskyddsansvarig, Box 4085, SE-169 04 Solna, Sweden",
+    "identifiers": [
+      "name",
+      "address",
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "birthDate",
+      "email"
+    ],
+    "agents": "not-accepted",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "The visible entry can be changed or removed by the person with Mobile BankID at uppdatera.eniro.se. A separate erasure request under Article 17 for Eniro's register needs name, address, postcode and town, phone number, date, signature and a copy of approved photo ID such as a driving licence or passport, sent by post to the data protection officer or by email to privacy.se@eniro.com. Only requests about one's own person are accepted; Eniro handles them within 3 to 4 days. Data of current or former customers may be kept under other rules.",
+      "de": "Den sichtbaren Eintrag kann die Person mit Mobilt BankID unter uppdatera.eniro.se ändern oder entfernen. Ein gesonderter Löschantrag nach Art. 17 für Eniros Register braucht Name, Anschrift, Postleitzahl und Ort, Telefonnummer, Datum, Unterschrift und eine Kopie eines anerkannten Lichtbildausweises wie Führerschein oder Reisepass, per Post an den Datenschutzverantwortlichen oder per E-Mail an privacy.se@eniro.com. Angenommen werden nur Anträge zur eigenen Person; Eniro bearbeitet sie innerhalb von 3 bis 4 Tagen. Daten aktueller oder früherer Kunden können nach anderen Vorschriften gespeichert bleiben."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://static5.eniro.com/rfi/RTBF_SE.pdf",
+      "evidence": "Begäran samt kopia av godkänd fotolegitimation (t.ex. körkort eller pass) skickas till: Eniro Sverige AB Box 4085 SE-169 04 Solna Att.: Dataskyddsansvarig Eller via e-mail på: privacy.se@eniro.com",
+      "supports": [
+        "email",
+        "postal",
+        "identityCheck",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://static5.eniro.com/rfi/RTBF_SE.pdf",
+      "evidence": "Man kan endast beställa ett borttag av uppgifter som rör ens egen person, vilket du med din underskrift och kopia av din legitimation garanterar.",
+      "supports": [
+        "agents",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://static5.eniro.com/rfi/RTBF_SE.pdf",
+      "evidence": "*Förnamn och Efternamn: *Adress: *Postnummer/ort: *Telefonnummer: Övriga telefonnummer: E-mail: Personnummer/födelsetid:",
+      "supports": [
+        "identifiers",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://static5.eniro.com/rfi/RTBF_SE.pdf",
+      "evidence": "Om du är, eller tidigare varit, kund hos Eniro kommer delar av din data inte lämnas ut/tas bort då uppgifterna i dessa fall omfattas av andra regelverk.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dfri.se/sv/engagera-dig/hur-tar-jag-bort/",
+      "evidence": "Eniro.se Via Mobilt BankID https://uppdatera.eniro.se/person",
+      "supports": [
+        "formUrl",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

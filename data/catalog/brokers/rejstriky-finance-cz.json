@@ -1,0 +1,116 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "rejstriky-finance-cz",
+  "name": "Finance.cz · Rejstříky",
+  "legalName": null,
+  "website": "https://rejstriky.finance.cz",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "CZ"
+  ],
+  "headquarters": "CZ",
+  "summary": {
+    "en": "Rejstříky on the Czech finance portal Finance.cz offers free access to information on economic entities in the Czech Republic, including a register of firms and self-employed persons with person pages. It combines open data from state bodies, data obtained from businesses and data from other publicly available databases.",
+    "de": "Rejstříky auf dem tschechischen Finanzportal Finance.cz bietet kostenlosen Zugang zu Informationen über Wirtschaftssubjekte in Tschechien, darunter ein Register von Firmen und Selbständigen mit Personenseiten. Es kombiniert offene Daten staatlicher Stellen, Daten von Unternehmen und Daten aus anderen öffentlich zugänglichen Datenbanken."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "info@iinfo.cz",
+    "emailLanguages": [
+      "cs"
+    ],
+    "formUrl": null,
+    "postal": null,
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl",
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The register names info@iinfo.cz for objections to the processing of personal data and for corrections, the same address as the Měšec.cz company register. It warns that the deadline does not run for incorrectly submitted requests and objections.",
+      "de": "Das Register nennt info@iinfo.cz für Einwände gegen die Verarbeitung personenbezogener Daten und für Korrekturen, dieselbe Adresse wie das Firmenregister von Měšec.cz. Es weist darauf hin, dass für fehlerhaft eingereichte Anträge und Einwände keine Frist läuft."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://rejstriky.finance.cz/",
+      "evidence": "snadný a rychlý přístup návštěvníků k informacím o ekonomických subjektech",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://rejstriky.finance.cz/",
+      "evidence": "data získána přímo od podnikatelských subjektů nebo data získaná z jiných veřejně dostupných databází",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://rejstriky.finance.cz/",
+      "evidence": "Rejstřík firem a OSVČ",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://rejstriky.finance.cz/",
+      "evidence": "V případě, že máte výhrady ke zpracování svého osobního údaje v našem rejstříku,",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://rejstriky.finance.cz/",
+      "evidence": "je možné nás kontaktovat prostřednictvím emailu: info@iinfo.cz",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://rejstriky.finance.cz/",
+      "evidence": "Osobní údaje jsou zpracovávány v souladu s Nařízením (EU) 2016/679 (GDPR)",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://rejstriky.finance.cz/",
+      "evidence": "U chybně podaných žádostí a námitek neběží lhůta na jejich zpracování.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

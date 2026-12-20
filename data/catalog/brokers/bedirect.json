@@ -1,0 +1,165 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "bedirect",
+  "name": "beDirect",
+  "legalName": "beDirect GmbH & Co. KG",
+  "website": "https://www.bedirect-online.de",
+  "categories": [
+    "b2b-contacts",
+    "data-enrichment"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "DE",
+    "AT",
+    "CH"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "beDirect offers about 6.3 million addresses of economically active companies in Germany, Austria and Switzerland and about 7.2 million decision-maker contacts, with data from its shareholder Creditreform and public directories. Its business clients in the EU, UK and Switzerland use the data for marketing and for maintaining their own customer records.",
+    "de": "beDirect bietet rund 6,3 Millionen Adressen wirtschaftsaktiver Firmen in Deutschland, Österreich und der Schweiz und rund 7,2 Millionen Entscheiderkontakte, mit Daten vom Gesellschafter Creditreform und aus öffentlichen Verzeichnissen. Geschäftskunden in der EU, im Vereinigten Königreich und in der Schweiz nutzen die Daten für Marketing und die Pflege eigener Kundendaten."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "jobTitle",
+    "companyRoles",
+    "employer",
+    "phone",
+    "workEmail"
+  ],
+  "removal": {
+    "email": "datenschutz@bedirect.de",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": "https://www.bedirect-online.de/datenschutz/",
+    "postal": "beDirect GmbH & Co. KG, Carl-Bertelsmann-Str. 161 S, 33311 Gütersloh, Germany",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "workEmail",
+      "phone",
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "The privacy policy names datenschutz@bedirect.de for the data protection officer (Bertelsmann SE & Co. KGaA) and refers data subject requests to these contact details; the controller's general address is info@bedirect.de. The policy page also contains an objection form for personal data of business contacts. beDirect keeps entries in its internal block list and the related correspondence permanently, and uses reasonable means to verify identity for access requests.",
+      "de": "Die Datenschutzerklärung nennt datenschutz@bedirect.de für den Datenschutzbeauftragten (Bertelsmann SE & Co. KGaA) und verweist Betroffenenanfragen auf diese Kontaktdaten, die allgemeine Adresse des Verantwortlichen ist info@bedirect.de. Die Seite enthält außerdem ein Widerspruchsformular für personenbezogene Daten von Geschäftskontakten. beDirect speichert Einträge in der internen Sperrliste und die zugehörige Korrespondenz dauerhaft und prüft bei Auskunftsersuchen die Identität mit vertretbaren Mitteln."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.bedirect-online.de/datenschutz/",
+      "evidence": "Bertelsmann SE & Co. KGaA ... Carl-Bertelsmann-Straße 270 ... E-Mail: datenschutz@bedirect.de",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bedirect-online.de/datenschutz/",
+      "evidence": "über die unter Ziffer 2 genannten Kontaktdaten.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bedirect-online.de/datenschutz/",
+      "evidence": "beDirect GmbH & Co. KG Carl-Bertelsmann-Str. 161 S 33311 Gütersloh E-Mail-Adresse: info@bedirect.de",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bedirect-online.de/datenschutz/",
+      "evidence": "Eintragungen in unsere interne Sperrliste sowie die hierzu geführte Korrespondenz werden dauerhaft gespeichert",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bedirect-online.de/datenschutz/",
+      "evidence": "Ansprechpartner: Name, Vorname, Titel, Geburtsjahr, Funktion (z.B. GF, Prokuristen, Inhaber, Abteilungsleiter).",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bedirect-online.de/datenschutz/",
+      "evidence": "Die Daten stammen von unserem Gesellschafter Creditreform ... aus öffentlich zugänglichen Verzeichnissen und Branchenbüchern.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bedirect-online.de/datenschutz/",
+      "evidence": "Empfängerkategorie Ihrer Daten sind unsere Geschäftskunden, die ihren Sitz in der EU, UK oder der Schweiz haben.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bedirect-online.de/datenschutz/",
+      "evidence": "Werbewiderspruch für Unternehmen (personenbezogene Daten) ... Ich möchte, dass meine Daten (personenbezogen) zukünftig nicht mehr zu Marketingzwecken genutzt werden.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bedirect-online.de/datenschutz/",
+      "evidence": "dass wir alle vertretbaren Mittel nutzen müssen, um Ihre Identität zu prüfen",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bedirect-online.de/firmenadressen/",
+      "evidence": "∼ 6,3 Mio. Firmenadressen von wirtschaftsaktiven Firmen in Deutschland, Österreich und der Schweiz bereit",
+      "supports": [
+        "summary",
+        "jurisdictions",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bedirect-online.de/firmenadressen/",
+      "evidence": "∼ 7,2 Mio. Entscheiderkontakte in Schlüsselrollen wie Marketing, IT, HR, Einkauf u. v. m.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

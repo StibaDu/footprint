@@ -1,0 +1,170 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "instantly",
+  "name": "Instantly",
+  "legalName": "Foo Monk, LLC",
+  "website": "https://instantly.ai",
+  "categories": [
+    "b2b-contacts",
+    "marketing-lists"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Instantly, a sales outreach platform, keeps a database of contacts with names, professional and personal email addresses, job titles, phone numbers and postal addresses, collected from websites and apps, public sources and other data compilers.",
+    "de": "Instantly, eine Plattform für Vertriebsansprache, führt eine Kontaktdatenbank mit Namen, beruflichen und privaten E-Mail-Adressen, Positionen, Telefonnummern und Postanschriften, die aus Websites und Apps, öffentlichen Quellen und von anderen Datensammlern stammen."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "email",
+    "workEmail",
+    "jobTitle",
+    "phone",
+    "address",
+    "deviceIds",
+    "interests"
+  ],
+  "removal": {
+    "email": "privacy@instantly.ai",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://app.instantly.ai/privacy/opt-out",
+    "postal": "Foo Monk, LLC dba Instantly.ai, 30 N. Gould St., Ste. R, Sheridan, Wyoming 82801, USA",
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "Instantly keeps opted-out data for suppression purposes and removes it from active marketing databases in most cases within 15 business days. European data subjects can also contact the DPO at dpo@instantly.ai. EU and UK representative: EDPO.",
+      "de": "Instantly behält Daten nach einem Opt-out für Sperrzwecke und entfernt sie in den meisten Fällen innerhalb von 15 Werktagen aus aktiven Marketingdatenbanken. Betroffene in Europa können auch den Datenschutzbeauftragten unter dpo@instantly.ai erreichen. EU- und UK-Vertreter: EDPO."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://instantly.ai/privacy",
+      "evidence": "If you wish to do this, please send an email to privacy@instantly.ai with the word “Privacy Appeal” in the subject line.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://instantly.ai/privacy",
+      "evidence": "DPO Email: dpo@instantly.ai",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://instantly.ai/privacy",
+      "evidence": "First, you may visit our opt-out page here, to have your personal information removed from our database.",
+      "supports": [
+        "formUrl",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://instantly.ai/privacy",
+      "evidence": "from websites and apps that collect the information, public sources, and other data compilers",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://instantly.ai/privacy",
+      "evidence": "Job title, history and other professional information such as organizations you belong to",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://instantly.ai/privacy",
+      "evidence": "Personal or professional telephone number, and postal address",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://instantly.ai/privacy",
+      "evidence": "First/last name, and date or month of birth",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://instantly.ai/privacy",
+      "evidence": "You may designate an authorized agent to make requests on your behalf.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://instantly.ai/privacy",
+      "evidence": "we will take reasonable steps to verify your identity before responding to a request",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://instantly.ai/privacy",
+      "evidence": "“opt out” or “do not sell” rights enable us to maintain your Information for “suppression” purposes",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://instantly.ai/privacy",
+      "evidence": "Our EU representative appointed under the EU GDPR is EDPO.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://instantly.ai/privacy",
+      "evidence": "Mail: 30 N. Gould St., Ste. R, Sheridan, Wyoming, 82801, United States",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

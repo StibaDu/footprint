@@ -1,0 +1,120 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "post-at",
+  "name": "Österreichische Post",
+  "legalName": "Österreichische Post AG",
+  "website": "https://www.post.at",
+  "categories": [
+    "address-trading"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "AT"
+  ],
+  "headquarters": "AT",
+  "summary": {
+    "en": "Österreichische Post AG runs an address publishing business that passes address data, personal master data and gender details to advertising companies such as mail order and retail businesses, financial service providers and insurers for their marketing campaigns.",
+    "de": "Die Österreichische Post AG betreibt einen Adressverlag, der Adressdaten, Personenstammdaten und geschlechtsspezifische Angaben an werbetreibende Unternehmen wie Versand- und stationären Handel, Finanzdienstleister und Versicherungen für deren Marketingaktionen weitergibt."
+  },
+  "dataCategories": [
+    "name",
+    "address"
+  ],
+  "removal": {
+    "email": "team-datenschutz@post.at",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": "https://datenschutzanfrage.post.at",
+    "postal": "Österreichische Post AG, Rochusplatz 1, 1030 Wien, Österreich",
+    "identifiers": [
+      "name",
+      "birthDate",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "email",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "none",
+    "suppressionList": null,
+    "notes": {
+      "en": "Deleting data used for third party marketing or objecting to advertising needs no photo ID or digital signature; other requests need a digitally signed request or a redacted official ID. Every request must state the concern, first and last name, date of birth and postal address, plus the YELLLOW phone number for YELLLOW customers and the email address already used with Post. Post also processes the WKO Robinson list.",
+      "de": "Für die Löschung der Daten zu Marketingzwecken Dritter oder den Widerspruch gegen Werbung braucht es weder Lichtbildausweis noch digitale Signatur; andere Anfragen brauchen eine digital signierte Anfrage oder einen geschwärzten amtlichen Ausweis. Jede Anfrage muss Anliegen, Vor- und Nachname, Geburtsdatum und Postanschrift enthalten, bei YELLLOW-Kunden zusätzlich die YELLLOW-Telefonnummer, sowie die gegenüber der Post bereits genutzte E-Mail-Adresse. Die Post verarbeitet zudem die Robinsonliste der WKÖ."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.post.at/i/c/datenschutz",
+      "evidence": "Österreichische Post AG Rochusplatz 1 1030 Wien",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.post.at/i/c/datenschutz",
+      "evidence": "die E-Mail-Adresse team-datenschutz@post.at ... das Kontaktformular unter datenschutzanfrage.post.at",
+      "supports": [
+        "email",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.post.at/i/c/datenschutz",
+      "evidence": "benötigen wir jedenfalls folgende Angaben: Beschreibung des Anliegens ... Vorname, Nachname ... Geburtsdatum (insbesondere um allfällige Namensgleichheiten zur Bearbeitung Ihrer Anfrage zu bereinigen) ... Postalische Adresse",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.post.at/i/c/datenschutz",
+      "evidence": "YELLLOW-Telefonnummer (sofern Sie Kund*in von YELLLOW sind, ... E-Mail-Adresse (soweit Sie diese für die Erbringung eines Dienstes oder zur Kontaktaufnahme gegenüber der Post angegeben haben)",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.post.at/i/c/datenschutz",
+      "evidence": "Bei Ausübung folgender Rechte ist kein Lichtbildausweis bzw. keine digitale Signatur notwendig: ... Widerruf der Einwilligung/Widerspruch zu Werbezwecken ... Löschung der Daten zu Marketingzwecken Dritter",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.post.at/i/c/datenschutz-marketing",
+      "evidence": "zur Vorbereitung und Durchführung von Marketingaktionen Dritter ... Adressdaten, Personenstammdaten ... geschlechtsspezifische Angaben",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.post.at/i/c/datenschutz-marketing",
+      "evidence": "werbetreibende Unternehmen ... Versandhandel und stationärer Handel, Finanzdienstleister*innen und Versicherungen ... Überdies verarbeiten wir die Daten der Robinsonliste der WKÖ",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

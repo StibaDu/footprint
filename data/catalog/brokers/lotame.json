@@ -1,0 +1,130 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "lotame",
+  "name": "Lotame",
+  "legalName": "Epsilon Data Management, LLC",
+  "website": "https://www.lotame.com",
+  "categories": [
+    "ad-tech",
+    "data-enrichment"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "CH"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Lotame, a division of Epsilon Data Management, operates a data platform for audience management and identity resolution. It processes cookie and device IDs, hashed and plain email addresses, behavioral data and inferred interests for business clients.",
+    "de": "Lotame, ein Geschäftsbereich von Epsilon Data Management, betreibt eine Datenplattform für Zielgruppenmanagement und Identitätsabgleich. Dabei verarbeitet Lotame Cookie- und Geräte-IDs, gehashte und unverschlüsselte E-Mail-Adressen, Verhaltensdaten und abgeleitete Interessen für Geschäftskunden."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "email",
+    "interests",
+    "location"
+  ],
+  "removal": {
+    "email": "privacy@epsilon.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://legal.epsilon.com/dsr/",
+    "postal": null,
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "advertisingId"
+    ],
+    "agents": "accepted",
+    "identityCheck": "email-confirmation",
+    "suppressionList": true,
+    "notes": {
+      "en": "Lotame now belongs to Epsilon, so requests are handled through Epsilon's privacy contacts. Epsilon prefers its rights request form and asks authorized agents to use it. For email based requests Lotame asks the person to confirm access to the mailbox. An opt-out deletes the behavior profile and flags the submitted IDs and email addresses as opted out.",
+      "de": "Lotame gehört inzwischen zu Epsilon, Anfragen laufen daher über die Datenschutzkontakte von Epsilon. Epsilon bevorzugt sein Formular für Betroffenenanfragen und bittet Bevollmächtigte, es zu nutzen. Bei Anfragen per E-Mail-Adresse lässt Lotame den Zugriff auf das Postfach bestätigen. Ein Opt-out löscht das Verhaltensprofil und markiert die übermittelten IDs und E-Mail-Adressen als widersprochen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.lotame.com/privacy/services-privacy-notice/",
+      "evidence": "Lotame, a division of Epsilon Data Management, LLC ... Lotame operates the Spherical Platform, which provides tools for audience management, identity resolution",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lotame.com/privacy/services-privacy-notice/",
+      "evidence": "please contact us at privacy@epsilon.com or by calling toll-free at (866) 267-3861.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lotame.com/privacy/services-privacy-notice/",
+      "evidence": "Identifiers: Cookie ID (aka Lotame PID), Lotame Panorama ID, Device ID, IP Address, Third Party ID, Email Address (hashed and raw); Behaviors; Inferences; Non-Precise Geolocation Data",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lotame.com/privacy/services-privacy-notice/",
+      "evidence": "GDPR Countries includes all countries in the European Union/European Economic Area that have implemented the GDPR, Switzerland, and the United Kingdom.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lotame.com/privacy/services-privacy-notice/",
+      "evidence": "If you are an authorized agent, all requests must be made by using Epsilon's rights request form",
+      "supports": [
+        "agents",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lotame.com/privacy/services-privacy-notice/",
+      "evidence": "Unless the privacy law applicable to you prohibits us from doing so, all requests will require some form of verification ... verify that you have access to the email account for the email address you provide",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lotame.com/privacy/services-privacy-notice/",
+      "evidence": "flagging those device IDs and email addresses as opted-out so that Lotame can comply with your opt-out",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lotame.com/privacy",
+      "evidence": "Your Privacy Choices Request Form",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

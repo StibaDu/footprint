@@ -1,0 +1,133 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "mobsuccess-fr",
+  "name": "Mobsuccess",
+  "legalName": "Mobsuccess SAS",
+  "website": "https://www.mobsuccess.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Mobsuccess runs a mobile advertising buying platform, jointly with Vectaury, that builds geolocated user profiles and audience segments from bid request data, precise location and data bought from partners such as Singlespot and Madvertise, linked to the mobile advertising ID.",
+    "de": "Mobsuccess betreibt gemeinsam mit Vectaury eine Plattform für den Einkauf mobiler Werbung, die aus Bid Request Daten, genauen Standorten und von Partnern wie Singlespot und Madvertise gekauften Daten geolokalisierte Nutzerprofile und Zielgruppensegmente bildet, verknüpft mit der mobilen Werbe ID."
+  },
+  "dataCategories": [
+    "location",
+    "deviceIds",
+    "interests"
+  ],
+  "removal": {
+    "email": "dpo@mobsuccess.com",
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": null,
+    "postal": "Mobsuccess, DPO, 25 rue du 4 Septembre, 75002 Paris, France",
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Mobsuccess and Vectaury act as joint controllers with the advertiser, and Mobsuccess is the contact point for all rights requests. The data is tied to the mobile advertising ID (MAID), so the request should include it. Mobsuccess may ask for further information or documents to verify identity.",
+      "de": "Mobsuccess und Vectaury handeln gemeinsam mit dem Werbetreibenden als Verantwortliche, Ansprechpartner für alle Betroffenenanfragen ist Mobsuccess. Die Daten hängen an der mobilen Werbe ID (MAID), die der Antrag deshalb enthalten sollte. Mobsuccess kann weitere Angaben oder Dokumente zur Identitätsprüfung anfordern."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.mobsuccess.com/fr/privacy",
+      "evidence": "dpo@mobsuccess.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mobsuccess.com/fr/privacy",
+      "evidence": "Vous pouvez exercer ces droits en écrivant à notre DPO aux coordonnées mentionnées à l’article 2 de la présente politique.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mobsuccess.com/fr/privacy",
+      "evidence": "Nous pourrons vous demander à cette occasion de nous fournir des informations ou documents complémentaires pour justifier votre identité.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mobsuccess.com/fr/privacy",
+      "evidence": "Mobsuccess, société par actions simplifiée, immatriculée au Registre du Commerce et des Sociétés de Paris sous le n° 809 891 583",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mobsuccess.com/fr/privacy",
+      "evidence": "Mobsuccess reste toutefois votre point de contact pour toute demande relative à vos données ainsi que pour toute demande d’exercice de vos droits",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mobsuccess.com/fr/privacy",
+      "evidence": "La constitution de profil est faite à l’aide des données issues des Bid request ainsi que des données que nous achetons auprès de partenaires (Singlespot et Madvertise).",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mobsuccess.com/fr/privacy",
+      "evidence": "Géolocalisation (géolocalisation précise moins de 500m)",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mobsuccess.com/fr/privacy",
+      "evidence": "Les données personnelles que nous collectons sont liées à l'identifiant publicitaire (MAID).",
+      "supports": [
+        "identifiers",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mobsuccess.com/fr/privacy",
+      "evidence": "Mobsuccess, 25 rue du 4 Septembre",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,107 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "peoplefinders",
+  "name": "PeopleFinders",
+  "legalName": "Peoplefinders LLC",
+  "website": "https://www.peoplefinders.com",
+  "categories": [
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "US"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Peoplefinders LLC is a registered data broker that runs the PeopleFinders people search site. Name searches and reverse lookups can show details such as where a person lives, property records and past criminal records.",
+    "de": "Peoplefinders LLC ist ein registrierter Datenhändler, der die Personensuchseite PeopleFinders betreibt. Namenssuchen und Rückwärtssuchen können Angaben wie den Wohnort, Grundbuchdaten und frühere Strafregistereinträge anzeigen."
+  },
+  "dataCategories": [
+    "name",
+    "address"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.peoplefinders.com/opt-out",
+    "postal": "Peoplefinders LLC, 548 Market St., Suite 29296, San Francisco, CA 94104, USA",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "email-confirmation",
+    "suppressionList": null,
+    "notes": {
+      "en": "The removal request form asks for the name and an email address; PeopleFinders then mails a link to a record suppression form, which expires after 24 hours. The California data broker registry lists customercare@peoplefinders.com as general contact address, but no policy text naming it for rights requests could be read. Because data gathering is automated, a removed profile can be rebuilt from other sources, so repeat checks help.",
+      "de": "Das Entfernungsformular fragt nach Namen und E-Mail-Adresse, danach schickt PeopleFinders einen Link zu einem Sperrformular, der nach 24 Stunden abläuft. Das kalifornische Datenhändlerregister nennt customercare@peoplefinders.com als allgemeine Kontaktadresse, ein Richtlinientext, der sie für Betroffenenanfragen nennt, ließ sich jedoch nicht lesen. Weil die Datensammlung automatisiert ist, kann ein entferntes Profil aus anderen Quellen neu entstehen, wiederholte Prüfungen helfen daher."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry2025.csv",
+      "evidence": "Data broker name: Peoplefinders LLC ... https://www.peoplefinders.com ... customercare@peoplefinders.com ... https://www.peoplefinders.com/about/privacy",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry2025.csv",
+      "evidence": "548 Market St., Suite 29296 ... San Francisco ... CA ... 94104",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.security.org/data-removal/opt-out/peoplefinders/",
+      "evidence": "PeopleFinder is one of the many data brokers that exist on the internet. ... where you live, past criminal records if any, property records",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.security.org/data-removal/opt-out/peoplefinders/",
+      "evidence": "https://www.peoplefinders.com/opt-out ... Fill out the Removal Request Form with your name and email address, then complete a CAPTCHA.",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.security.org/data-removal/opt-out/peoplefinders/",
+      "evidence": "PeopleFinders will then send a link to its removal form to the email address you provided.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.security.org/data-removal/opt-out/peoplefinders/",
+      "evidence": "PeopleFinders' data gathering is automated, so while opting out removes existing profiles, it doesn't stop the site from gathering your information again from other sources.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

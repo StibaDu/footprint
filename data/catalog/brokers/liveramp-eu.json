@@ -1,0 +1,156 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "liveramp-eu",
+  "name": "LiveRamp",
+  "legalName": null,
+  "website": "https://liveramp.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "LiveRamp describes itself as a data connectivity platform used by brands and their partners. It links offline identifiers such as name, postal address and phone number with online identifiers such as browser cookies and mobile advertising IDs for marketing, advertising, analytics and measurement.",
+    "de": "LiveRamp beschreibt sich als Plattform zur Datenverknüpfung für Marken und deren Partner. Das Unternehmen verknüpft Offline-Kennungen wie Name, Postanschrift und Telefonnummer mit Online-Kennungen wie Browser-Cookies und mobilen Werbe-IDs für Marketing, Werbung, Analyse und Erfolgsmessung."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "email",
+    "deviceIds"
+  ],
+  "removal": {
+    "email": "cil@liveramp.com",
+    "emailLanguages": [
+      "en",
+      "fr"
+    ],
+    "formUrl": "https://liveramp.fr/vos-donnees-personnelles-vos-droits/",
+    "postal": "LiveRamp France (attn: DPO), 25 rue Anatole France, 92300 Levallois Perret, France",
+    "identifiers": [
+      "name",
+      "address",
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "phone",
+      "advertisingId"
+    ],
+    "agents": "accepted",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "For France and every other EU country the policy names the Data Protection Officer at cil@liveramp.com and the French rights portal. It also lists country addresses such as privacy.de@liveramp.com for Germany and privacy.nl@liveramp.com for the Netherlands. LiveRamp states that it processes opt-out and deletion requests that privacy services send by email on behalf of consumers. It warns that an erasure request also removes the person from its opt-out databases, so data received later can be processed again. Access requests need a copy of an ID document. In the contact section the link behind cil@liveramp.com points to dpo.de@liveramp.com.",
+      "de": "Für Frankreich und alle anderen EU-Länder nennt die Richtlinie den Datenschutzbeauftragten unter cil@liveramp.com und das französische Rechteportal. Daneben stehen Länderadressen wie privacy.de@liveramp.com für Deutschland und privacy.nl@liveramp.com für die Niederlande. LiveRamp bearbeitet nach eigener Aussage Opt-out- und Löschanträge, die Datenschutzdienste im Namen von Verbrauchern per E-Mail senden. Das Unternehmen weist darauf hin, dass ein Löschantrag die Person auch aus den Widerspruchsdatenbanken entfernt, sodass später eingehende Daten erneut verarbeitet werden können. Für Auskunftsanträge ist eine Ausweiskopie nötig. Im Kontaktabschnitt verweist der Link hinter cil@liveramp.com auf dpo.de@liveramp.com."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://liveramp.com/privacy/service-privacy-policy",
+      "evidence": "For France or any other E.U. country, visit our Your Rights Portal or contact our Data Protection Officer [mailto:cil@liveramp.com]",
+      "supports": [
+        "exists",
+        "email",
+        "jurisdictions",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://liveramp.com/privacy/service-privacy-policy",
+      "evidence": "Online (France only): Your Rights Portal ... Email: cil@liveramp.com ... Postal Address: LiveRamp France (attn: DPO), 25 rue Anatole France, Levallois Perret 92300",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://liveramp.com/privacy/service-privacy-policy",
+      "evidence": "LiveRamp is a data connectivity platform leveraged by companies, such as brands and their partners, ... related to facilitating marketing, advertising, analytics, attribution, fraud detection, and reporting",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://liveramp.com/privacy/service-privacy-policy",
+      "evidence": "offline identifiers such as a name, postal address, phone numbers, and social security number ... online identifiers associated with devices (i.e., browser cookie or mobile advertising ID)",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://liveramp.com/privacy/service-privacy-policy",
+      "evidence": "we also offer the opportunity to opt out using a Mobile Identifier or Third Party cookie only",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://liveramp.fr/vos-donnees-personnelles-vos-droits/",
+      "evidence": "Vos nom et prénom, votre adresse postale et votre adresse e-mail ... Une copie d’une pièce d’identité valide (passeport, permis de conduire ou carte d’identité)",
+      "supports": [
+        "identifiers",
+        "identityCheck",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://liveramp.fr/vos-donnees-personnelles-vos-droits/",
+      "evidence": "nous pourrions être amenés à prendre des mesures raisonnables pour vérifier votre identité",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://liveramp.fr/vos-donnees-personnelles-vos-droits/",
+      "evidence": "cela signifie également que nous effacerons vos informations de nos bases de données d’oppositions ... et que nous n’aurons plus de trace de votre opposition.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://docs.liveramp.com/connect/en/consumer-requests-for-opt-outs,-data-access,-or-data-deletions.html",
+      "evidence": "LiveRamp also receives written requests, such as emails from privacy services that submit requests on behalf of consumers. ... LiveRamp processes opt-out and deletion requests received this way",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://docs.liveramp.com/connect/en/consumer-requests-for-opt-outs,-data-access,-or-data-deletions.html",
+      "evidence": "send consumer request files containing PII (such as name and postal, phone number, and email address) ... the client's and LiveRamp's opt-out database",
+      "supports": [
+        "identifiers",
+        "suppressionList",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

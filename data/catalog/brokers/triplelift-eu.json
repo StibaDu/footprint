@@ -1,0 +1,149 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "triplelift-eu",
+  "name": "TripleLift",
+  "legalName": "TripleLift (IRE) Limited",
+  "website": "https://triplelift.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "TripleLift runs an advertising technology platform. It processes cookie identifiers, mobile advertising IDs, IP addresses, precise location data, content consumption data, inferred interests and hashed contact information such as email addresses and mobile numbers.",
+    "de": "TripleLift betreibt eine Werbetechnologie-Plattform. Dabei verarbeitet TripleLift Cookie-Kennungen, mobile Werbe-IDs, IP-Adressen, genaue Standortdaten, Daten zur Mediennutzung, abgeleitete Interessen sowie gehashte Kontaktdaten wie E-Mail-Adressen und Mobilnummern."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "location",
+    "interests",
+    "email",
+    "phone"
+  ],
+  "removal": {
+    "email": "platformprivacy@triplelift.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://triplelift.com/user-rights-policy-and-opt-out/",
+    "postal": "TripleLift (IRE) Limited, Attn: Data Protection Officer, 22 Northumberland Road, Ballsbridge, Dublin 4, D04ED73, Ireland",
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [
+      "email"
+    ],
+    "agents": "accepted",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "TripleLift (IRE) Limited is the controller for the EEA and TripleLift UK Limited for the UK; EEA and UK requests go to the platform privacy mailbox for the attention of the Data Protection Officer. A request should give the online identifier with supporting proof, and TripleLift may ask the person to confirm the request from each email address concerned. Opt-outs are stored in an opt-out cookie in the browser.",
+      "de": "TripleLift (IRE) Limited ist für den EWR verantwortlich, TripleLift UK Limited für das Vereinigte Königreich, Anfragen aus EWR und Vereinigtem Königreich gehen an das Datenschutzpostfach der Plattform zu Händen des Datenschutzbeauftragten. Eine Anfrage sollte die Online-Kennung mit einem Nachweis enthalten, und TripleLift kann verlangen, die Anfrage von jeder betroffenen E-Mail-Adresse aus zu bestätigen. Opt-outs werden in einem Opt-out-Cookie im Browser gespeichert."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://triplelift.com/platform-privacy-policy/",
+      "evidence": "TripleLift is the controller under European data protection legislation. ... 22 Northumberland Road, Ballsbridge, Dublin 4, Ireland D04ED73",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://triplelift.com/platform-privacy-policy/",
+      "evidence": "5 The Crescent, Ashcombe House, Leatherhead, Surrey, United Kingdom KT22 8DY",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://triplelift.com/platform-privacy-policy/",
+      "evidence": "Precise location data is information related to the current or past location of your device",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://triplelift.com/platform-privacy-policy/",
+      "evidence": "information TripleLift has inferred about you based on content consumption data, including your interests",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://triplelift.com/platform-privacy-policy/",
+      "evidence": "contact information like emails and mobile phone numbers that have been cryptographically obfuscated",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://triplelift.com/platform-privacy-policy/",
+      "evidence": "Advertising Identifiers are unique and usually user-resettable identifiers",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://triplelift.com/platform-privacy-policy/",
+      "evidence": "platformprivacy((at))triplelift((dot))com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://triplelift.com/platform-privacy-policy/",
+      "evidence": "https://triplelift.com/user-rights-policy-and-opt-out/",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://triplelift.com/platform-privacy-policy/",
+      "evidence": "You may designate someone else to submit a request on your behalf as your authorized agent.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://triplelift.com/platform-privacy-policy/",
+      "evidence": "we may require you to verify your identity directly with us and confirm the request from each email address ... provide us with your online identifier and supporting proof",
+      "supports": [
+        "identityCheck",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,118 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "bt-phone-book",
+  "name": "BT Phone Book",
+  "legalName": "British Telecommunications Limited",
+  "website": "https://www.thephonebook.bt.com",
+  "categories": [
+    "phone-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "The BT Phone Book is the printed and online phone directory of BT, which Ofcom requires to hold a directory of the numbers it has issued. BT publishes the details of landline customers who choose to be listed and shares them with other providers of directory services.",
+    "de": "Das BT Phone Book ist das gedruckte und Online-Telefonverzeichnis von BT, das laut Ofcom-Vorgabe ein Verzeichnis der vergebenen Nummern führen muss. BT veröffentlicht die Angaben von Festnetzkunden, die eingetragen sein wollen, und gibt sie an andere Anbieter von Verzeichnisdiensten weiter."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://btprivacy.my.onetrust.com/webform/a0327856-31fc-4f51-b6d3-1c9e883e1ecf/064635fb-4ae0-40ad-a7fc-d2004310c918",
+    "postal": "Data Privacy Team, 1 Braham Street, London E1 8EE, United Kingdom",
+    "identifiers": [
+      "name",
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "BT publishes no privacy email: rights requests go through its online privacy forms or by post. Removal from the phone book applies to future issues only, not to printed copies already published. BT customers can go ex-directory by phone, after which their details are left out of the Phone Book, 118500 directory enquiries and the online directory.",
+      "de": "BT nennt keine Datenschutz-E-Mail: Betroffenenanfragen laufen über die Online-Datenschutzformulare oder per Post. Eine Entfernung aus dem Telefonbuch gilt nur für künftige Ausgaben, nicht für bereits gedruckte Exemplare. BT-Kunden können sich telefonisch als ex-directory eintragen lassen, danach fehlen ihre Angaben im Phone Book, bei der Auskunft 118500 und im Online-Verzeichnis."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.bt.com/privacy-policy/",
+      "evidence": "We are required by Ofcom to hold a directory of the numbers we have issued.",
+      "supports": [
+        "exists",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bt.com/privacy-policy/",
+      "evidence": "If you are in our phone book, we’ll publish your details and share that information with other providers of directory services.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bt.com/privacy-policy/",
+      "evidence": "You can ask to be removed from the public phone book at any time.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bt.com/privacy-policy/",
+      "evidence": "You can exercise any of your rights, including your right to complain, by using the online forms here",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bt.com/privacy-policy/",
+      "evidence": "Data Privacy Team / 1 Braham Street / London E1 8EE",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bt.com/privacy-policy/",
+      "evidence": "Where we use the words 'We' or 'Our' we generally mean British Telecommunications Limited (BT)",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bt.com/help/landline/calling-features-and-security/how-do-i-sign-up-to-ex-directory-services-",
+      "evidence": "Your details will not be included in the Phone Book",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

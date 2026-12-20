@@ -1,0 +1,110 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "panoramafirm-pl",
+  "name": "Panorama Firm",
+  "legalName": "WeNet sp. z o.o. and WeNet Group S.A. (joint controllers)",
+  "website": "https://panoramafirm.pl",
+  "categories": [
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "PL"
+  ],
+  "headquarters": "PL",
+  "summary": {
+    "en": "Panorama Firm is a publicly accessible online directory of businesses in Poland run by WeNet. It publishes contact data of entrepreneurs taken from public registers such as KRS, CEIDG and REGON and other public sources.",
+    "de": "Panorama Firm ist ein öffentlich zugängliches Online-Firmenverzeichnis für Polen, betrieben von WeNet. Es veröffentlicht Kontaktdaten von Unternehmern aus öffentlichen Registern wie KRS, CEIDG und REGON sowie aus anderen öffentlichen Quellen."
+  },
+  "dataCategories": [
+    "name",
+    "phone",
+    "email"
+  ],
+  "removal": {
+    "email": "iod@wenet.pl",
+    "emailLanguages": [
+      "pl"
+    ],
+    "formUrl": null,
+    "postal": "WeNet sp. z o.o., ul. Postępu 14, 02-676 Warszawa, Poland",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl",
+      "address",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The panoramafirm.pl pages sit behind bot protection, so the facts come from search snippets and WeNet's group privacy page. WeNet keeps listing data for up to three years after the business is removed from CEIDG or KRS.",
+      "de": "Die Seiten von panoramafirm.pl liegen hinter einem Bot-Schutz, daher stammen die Angaben aus Suchtreffern und der Datenschutzseite der WeNet-Gruppe. WeNet speichert Eintragsdaten bis zu drei Jahre nach der Löschung des Unternehmens aus CEIDG oder KRS."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://panoramafirm.pl/inf/obowiazek-informacyjny.html",
+      "evidence": "Dane udostępniane w serwisie internetowym panoramafirm.pl są wykorzystywane w celu prowadzenia publicznie dostępnego katalogu przedsiębiorców",
+      "supports": [
+        "exists",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://panoramafirm.pl/inf/obowiazek-informacyjny.html",
+      "evidence": "Przetwarzane będą Pani/Pana kontaktowe dane osobowe zgromadzone w publicznych rejestrach i ewidencjach",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://panoramafirm.pl/inf/polityka-prywatnosci.html",
+      "evidence": "Z publicznie dostępnych źródeł, takich jak publicznie dostępne rejestry typu KRS, CEIDG, baza internetowa REGON lub domeny publiczne, w których udostępniane są dane Użytkownika.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://wenet.pl/rodo",
+      "evidence": "W celu realizacji praw można skontaktować się z WeNet lub Inspektorem Ochrony Danych pod adresem iod@wenet.pl.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://wenet.pl/rodo",
+      "evidence": "WeNet Sp. z o.o. z siedzibą w Warszawie, ul. Postępu 14, 02-676 Warszawa, KRS 0000116894, NIP 5210125377.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://wenet.pl/rodo",
+      "evidence": "imię i nazwisko, dane reprezentowanej firmy, w tym jej nazwę i NIP, dane kontaktowe, w tym adres e-mail i numer telefonu",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

@@ -1,0 +1,131 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "asiakastieto-fi",
+  "name": "Asiakastieto",
+  "legalName": "Suomen Asiakastieto Oy",
+  "website": "https://www.asiakastieto.fi",
+  "categories": [
+    "b2b-contacts",
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "FI"
+  ],
+  "headquarters": "FI",
+  "summary": {
+    "en": "Suomen Asiakastieto Oy is a Finnish business information company. It compiles names, roles and work contact details of company decision-makers from public registers and the companies themselves and provides them to client companies for marketing and customer register maintenance.",
+    "de": "Die Suomen Asiakastieto Oy ist ein finnischer Anbieter von Wirtschaftsinformationen. Sie sammelt Namen, Funktionen und berufliche Kontaktdaten von Entscheidern aus öffentlichen Registern und von den Unternehmen selbst und stellt sie Kundenunternehmen für Marketing und die Pflege von Kundenregistern bereit."
+  },
+  "dataCategories": [
+    "name",
+    "workEmail",
+    "phone",
+    "jobTitle",
+    "employer"
+  ],
+  "removal": {
+    "email": "omatieto@asiakastieto.fi",
+    "emailLanguages": [
+      "fi",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": null,
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "workEmail",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "The privacy notice for decision-makers names omatieto@asiakastieto.fi for access, erasure and objection to marketing use, and Asiakastieto records a marketing prohibition in the register. Its marketing data page also lets people forbid disclosure for direct marketing through customer service at asiakaspalvelu@asiakastieto.fi. Clients that already received the data administer their own registers. The DPO is reachable at dpo@enento.com.",
+      "de": "Die Datenschutzinformation für Entscheider nennt omatieto@asiakastieto.fi für Auskunft, Löschung und Widerspruch gegen die Nutzung für Marketing, und Asiakastieto vermerkt ein Marketingverbot im Register. Die Seite zu den Marketingdaten erlaubt zusätzlich, die Weitergabe für Direktmarketing über den Kundenservice unter asiakaspalvelu@asiakastieto.fi zu untersagen. Kunden, die die Daten bereits erhalten haben, verwalten ihre eigenen Register. Der Datenschutzbeauftragte ist unter dpo@enento.com erreichbar."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.asiakastieto.fi/web/en/about-us/privacy-notice/privacy-notice-for-data-subjects-who-are-decision-makers-in-a-company-own-company-are-in-charge-of-a-company-or-are-beneficial-owners.html",
+      "evidence": "If you want to request erasure of personal data concerning you please send an email to omatieto@asiakastieto.fi.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.asiakastieto.fi/web/en/about-us/privacy-notice/privacy-notice-for-data-subjects-who-are-decision-makers-in-a-company-own-company-are-in-charge-of-a-company-or-are-beneficial-owners.html",
+      "evidence": "If you want to object to processing your data for marketing purposes, please send an email to above mentioned email address",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.asiakastieto.fi/web/en/about-us/privacy-notice/privacy-notice-for-data-subjects-who-are-decision-makers-in-a-company-own-company-are-in-charge-of-a-company-or-are-beneficial-owners.html",
+      "evidence": "Information on the prohibition to use your personal data for marketing purposes",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.asiakastieto.fi/web/en/about-us/privacy-notice/privacy-notice-for-data-subjects-who-are-decision-makers-in-a-company-own-company-are-in-charge-of-a-company-or-are-beneficial-owners.html",
+      "evidence": "Your name ... Email address and phone number connected to your role ... Information on your role and title in the company",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.asiakastieto.fi/web/en/about-us/privacy-notice/privacy-notice-for-data-subjects-who-are-decision-makers-in-a-company-own-company-are-in-charge-of-a-company-or-are-beneficial-owners.html",
+      "evidence": "Asiakastieto processes your personal data to provide it to the companies processing them for marketing purposes,",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.asiakastieto.fi/web/en/about-us/privacy-notice/privacy-notice-for-data-subjects-who-are-decision-makers-in-a-company-own-company-are-in-charge-of-a-company-or-are-beneficial-owners.html",
+      "evidence": "Privacy notice has been updated 12/2026.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.asiakastieto.fi/web/en/about-us/data-protection/maintenance-and-use-of-company-and-decision-maker-data-for-marketing-purposes.html",
+      "evidence": "has the right to forbid the disclosure of their data to direct marketing use by informing Asiakastieto's customer service: asiakaspalvelu@asiakastieto.fi",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.asiakastieto.fi/web/en/about-us/data-protection/maintenance-and-use-of-company-and-decision-maker-data-for-marketing-purposes.html",
+      "evidence": "The data comprise the first and last name of the decision-makers working in the company",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

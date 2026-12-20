@@ -1,0 +1,102 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "experian-no",
+  "name": "Experian Norge",
+  "legalName": "Experian AS",
+  "website": "https://www.experian.no",
+  "categories": [
+    "credit-bureau",
+    "business-information"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "NO"
+  ],
+  "headquarters": "NO",
+  "summary": {
+    "en": "Experian Norway is a credit reporting company that processes payment remarks registered by its customers, income and tax data from the Tax Administration, property and vehicle ownership and personal insolvency records about private persons; its sister company Experian Gjeldsregister runs a debt register.",
+    "de": "Experian Norwegen ist eine Kreditauskunftei, die über Privatpersonen von Kunden gemeldete Zahlungsanmerkungen, Einkommens- und Steuerdaten der Steuerverwaltung, Immobilien- und Fahrzeugbesitz sowie Privatinsolvenzen verarbeitet; die Schwestergesellschaft Experian Gjeldsregister betreibt ein Schuldenregister."
+  },
+  "dataCategories": [
+    "name",
+    "creditData",
+    "address"
+  ],
+  "removal": {
+    "email": "dponorway@experian.com",
+    "emailLanguages": [
+      "no"
+    ],
+    "formUrl": "https://www.minexperian.no/",
+    "postal": "Experian AS, Postboks 5275 Majorstua, 0303 Oslo, Norway",
+    "identifiers": [
+      "name",
+      "birthDate"
+    ],
+    "optionalIdentifiers": [
+      "email"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Experian says rectification, erasure and restriction apply only in some cases and that an objection does not necessarily lead to erasure. Access to credit information requires identity verification with name, national identity number and email. General questions go to kundesenter@no.experian.com.",
+      "de": "Experian erklärt, Berichtigung, Löschung und Einschränkung gälten nur in manchen Fällen und ein Widerspruch führe nicht zwingend zur Löschung. Für Auskunft über Kreditinformationen ist eine Identitätsprüfung mit Name, Personennummer und E-Mail nötig. Allgemeine Fragen gehen an kundesenter@no.experian.com."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.experian.no/lovlig/vilkaar-og-rettigheter/bruk-av-personopplysninger",
+      "evidence": "kan du kontakte vårt personvernombud på e-post dponorway@experian.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.no/lovlig/vilkaar-og-rettigheter/bruk-av-personopplysninger",
+      "evidence": "Experian AS, Org nr. 881917122, Postboks 5275, Majorstua, 0303 Oslo",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.no/lovlig/vilkaar-og-rettigheter/bruk-av-personopplysninger",
+      "evidence": "negative betalingsanmerkninger som vår(e) kunde(r) har registrert på deg eller din virksomhet ... opplysninger om din inntekt og skatteforhold som gitt av Skatteetaten ... opplysninger om eiendom og kjøretøy du eier",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.no/lovlig/vilkaar-og-rettigheter/bruk-av-personopplysninger",
+      "evidence": "verifisere din identitet av sikkerhetsgrunner før du kan få tilgang til kredittinformasjonen ... ditt navn, ditt fødselsnummer og din e-postadresse",
+      "supports": [
+        "identityCheck",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.no/",
+      "evidence": "Privat: https://www.minexperian.no/",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

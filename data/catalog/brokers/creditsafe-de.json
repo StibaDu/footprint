@@ -1,0 +1,107 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "creditsafe-de",
+  "name": "Creditsafe Deutschland",
+  "legalName": "Creditsafe Deutschland GmbH",
+  "website": "https://www.creditsafe.com/de/de.html",
+  "categories": [
+    "business-information",
+    "credit-bureau"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "Creditsafe Deutschland GmbH is a business credit agency. It processes names, addresses, dates of birth, contact details, company data, insolvency data and credit data of people who act as owners, authorised officers, partners or company officers, taken from public sources such as the commercial register, from data suppliers and from compliance sources.",
+    "de": "Die Creditsafe Deutschland GmbH ist eine Wirtschaftsauskunftei. Sie verarbeitet Namen, Adressen, Geburtsdaten, Kontaktdaten, Unternehmensdaten, Insolvenzdaten und Bonitätsdaten von Personen, die als Inhaber, Prokurist, Gesellschafter oder Organ eines Unternehmens auftreten, aus öffentlichen Quellen wie dem Handelsregister, von Datenlieferanten und aus Compliance-Quellen."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "birthDate",
+    "phone",
+    "email",
+    "companyRoles",
+    "creditData"
+  ],
+  "removal": {
+    "email": "selbstauskunft@creditsafede.com",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "Creditsafe Deutschland GmbH, Sonnenallee 221 F, 12059 Berlin, Deutschland",
+    "identifiers": [
+      "name",
+      "address",
+      "birthDate"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Rights requests and objections go to selbstauskunft@creditsafede.com and need no particular form. Creditsafe asks people not to attach sensitive documents such as an ID copy to an email. Reports on private persons are obtained from infoscore Consumer Data GmbH.",
+      "de": "Betroffenenanfragen und Widersprüche gehen formfrei an selbstauskunft@creditsafede.com. Creditsafe bittet, einer E-Mail keine sensiblen Unterlagen wie eine Ausweiskopie beizufügen. Auskünfte über Privatpersonen bezieht Creditsafe von der infoscore Consumer Data GmbH."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.creditsafe.com/de/de/rechtliches/datenschutzhinweise/datenschutzhinweise-fuer-auskunfteidaten.html",
+      "evidence": "Für die Geltendmachung Ihrer Betroffenenrechte können Sie sich schriftlich an selbstauskunft@creditsafede.com",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/de/de/rechtliches/datenschutzhinweise/datenschutzhinweise-fuer-auskunfteidaten.html",
+      "evidence": "Wir verarbeiten Daten zur Person wie Name, Vorname, Adresse und Geburtsdatum",
+      "supports": [
+        "dataCategories",
+        "identifiers",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/de/de/rechtliches/datenschutzhinweise/datenschutzhinweise-fuer-auskunfteidaten.html",
+      "evidence": "als Inhaber, Prokurist, Gesellschafter/Kommanditist (etc.) oder Organ eines Unternehmens",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/de/de/rechtliches/datenschutzhinweise/datenschutzhinweise-fuer-auskunfteidaten.html",
+      "evidence": "Bitte sehen Sie davon ab, Ihrer Anfrage sensible Daten wie z. B. eine Ausweiskopie beizufügen.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/de/de/rechtliches/datenschutz.html",
+      "evidence": "Ein Widerspruch ist formfrei möglich und zu richten an: selbstauskunft@creditsafede.com",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

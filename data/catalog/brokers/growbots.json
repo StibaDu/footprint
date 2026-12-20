@@ -1,0 +1,111 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "growbots",
+  "name": "Growbots",
+  "legalName": "Bushwick Growbots LLC",
+  "website": "https://www.growbots.com",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Growbots is a sales outreach platform that collects contact information about people in their capacity as employees or representatives of businesses, such as name, business email address and phone number, so that customers can build prospect lists.",
+    "de": "Growbots ist eine Plattform für Vertriebsansprache, die Kontaktdaten von Personen in ihrer Rolle als Beschäftigte oder Vertreter von Unternehmen sammelt, etwa Name, geschäftliche E-Mail-Adresse und Telefonnummer, damit Kunden Interessentenlisten aufbauen können."
+  },
+  "dataCategories": [
+    "name",
+    "workEmail",
+    "phone",
+    "employer"
+  ],
+  "removal": {
+    "email": "privacy@growbots.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.growbots.com/do-not-sell-my-info/",
+    "postal": "Bushwick Growbots LLC, 251 Little Falls Drive, Wilmington, DE 19808, United States",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "email-confirmation",
+    "suppressionList": true,
+    "notes": {
+      "en": "Opt-out from the prospect database runs through the form; other GDPR rights are exercised by email to privacy@growbots.com. Growbots verifies the email address to check that a request comes from the person and keeps records of requests to avoid adding the data again. The EU representative is Growbots Sp. z o.o. in Warsaw. The policy gives the ZIP code once as 19808 and once as 94115.",
+      "de": "Der Widerspruch gegen die Interessentendatenbank läuft über das Formular; andere DSGVO-Rechte werden per E-Mail an privacy@growbots.com ausgeübt. Growbots prüft die E-Mail-Adresse, um festzustellen, dass ein Antrag von der Person stammt, und hält Anträge fest, damit die Daten nicht erneut aufgenommen werden. EU-Vertreter ist die Growbots Sp. z o.o. in Warschau. Die Richtlinie nennt die Postleitzahl einmal als 19808 und einmal als 94115."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.growbots.com/privacy/",
+      "evidence": "For matters relating to data protection and privacy in general, you can contact us at privacy@growbots.com. ... via emailing us at: privacy@growbots.com.",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.growbots.com/privacy/",
+      "evidence": "The controller of your personal data is Bushwick Growbots LLC, 251 Little Falls Drive, Wilmington, DE 94115, United States. ... Our registered address is 251 Little Falls Drive, Wilmington, DE 19808;",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.growbots.com/privacy/",
+      "evidence": "We collect contact information about individuals in their capacity as employees or representatives of businesses ... including: name, contact information such as business email address or phone number,",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.growbots.com/privacy/",
+      "evidence": "Note that you can easily exercise your right to opt-out via the form accessible ... We will verify your email to check if a privacy request comes from you, being an authorized person.",
+      "supports": [
+        "formUrl",
+        "identityCheck",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.growbots.com/privacy/",
+      "evidence": "identify returning requests and avoid adding your personal data to our systems again,",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.growbots.com/privacy/",
+      "evidence": "PRIVACY NOTICE UNDER THE GDPR ... NOTICE ON DATA COLLECTION UNDER THE CCPA ... our representative in the EU ... Growbots Sp. z o.o. with registered office in Warsaw, Poland.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

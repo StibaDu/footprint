@@ -1,0 +1,128 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "trulioo-information-services-inc",
+  "name": "Trulioo",
+  "legalName": "Trulioo Information Services Inc.",
+  "website": "https://www.trulioo.com",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "CA",
+  "summary": {
+    "en": "Trulioo, headquartered in Canada, provides identity and business verification services to companies. For business verification it collects data about directors, officers, sole proprietors and ultimate beneficial owners from public registries, data providers, business websites and other public sources.",
+    "de": "Trulioo mit Hauptsitz in Kanada bietet Unternehmen Dienste zur Identitäts- und Unternehmensprüfung an. Für die Unternehmensprüfung erhebt es Daten über Geschäftsführer, leitende Angestellte, Einzelunternehmer und wirtschaftlich Berechtigte aus öffentlichen Registern, von Datenanbietern, von Unternehmenswebsites und aus anderen öffentlichen Quellen."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address",
+    "email",
+    "phone",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "privacy@trulioo.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Trulioo (Ireland) Limited, FAO Privacy Office, Scotch House, 3rd Floor, 6-7 Burgh Quay, Dublin D02 VK44, Ireland",
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The services privacy policy directs rights requests to a privacy email and also names a Data Protection Officer email; on trulioo.com both addresses are masked, and the Datenanfragen directory lists privacy@trulioo.com from that policy. For business verification Trulioo may act as controller or processor; for identity, document and watchlist checks it mainly acts as processor and redirects requests to the customer that ordered the check. The European office is Trulioo (Ireland) Limited in Dublin. The services policy says nothing about agents; the California notice asks for documentation of an agent's authority.",
+      "de": "Die Datenschutzerklärung für die Dienste verweist für Betroffenenanfragen auf eine Datenschutz-E-Mail-Adresse und nennt zusätzlich eine E-Mail-Adresse des Datenschutzbeauftragten; auf trulioo.com sind beide Adressen maskiert, und das Datenanfragen-Verzeichnis führt privacy@trulioo.com aus dieser Erklärung. Bei der Unternehmensprüfung kann Trulioo Verantwortlicher oder Auftragsverarbeiter sein; bei Identitäts-, Dokumenten- und Sanktionslistenprüfungen ist es überwiegend Auftragsverarbeiter und leitet Anfragen an den beauftragenden Kunden weiter. Die europäische Niederlassung ist Trulioo (Ireland) Limited in Dublin. Zu Bevollmächtigten sagt die Erklärung nichts; der kalifornische Hinweis verlangt einen Nachweis der Vertretungsbefugnis."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.trulioo.com/services-privacy-policy",
+      "evidence": "If you would like to exercise any of your privacy rights you can email us at [email protected].",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.datarequests.org/company/trulioo-information-services-inc/",
+      "evidence": "privacy@trulioo.com ... Attn: Data Protection ... Scotch House ... 3rd Floor, 6-7 Burgh Quay ... Dublin D02 VK44 ... Ireland",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.trulioo.com/services-privacy-policy",
+      "evidence": "FAO Privacy Office ... Trulioo Information Services Inc. ... Vancouver, BC V5T 1G2 ... Trulioo (Ireland) Limited ... Scotch House ... 3rd Floor, 6-7 Burgh Quay, ... Dublin D02 VK44",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.trulioo.com/services-privacy-policy",
+      "evidence": "Trulioo is headquartered in Canada, with offices in the United States, Ireland and Denmark, as well as employees globally.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.trulioo.com/services-privacy-policy",
+      "evidence": "(e.g. directors, officers, sole proprietors, ultimate beneficial owners and other business associates) ... We collect and maintain business data from public registries, data providers, business websites and other public sources.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.trulioo.com/services-privacy-policy",
+      "evidence": "we may act as either a controller or processor. ... we will redirect the request to the relevant customer.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.trulioo.com/services-privacy-policy",
+      "evidence": "name, date of birth, contact information ... first and last name ... date of birth ... nationality ... Last Updated: October 2025",
+      "supports": [
+        "dataCategories",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.trulioo.com/california-privacy-notice",
+      "evidence": "we will require documentation demonstrating your agent’s authority to submit requests on your behalf",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

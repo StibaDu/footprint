@@ -1,0 +1,93 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "proff-dk",
+  "name": "Proff.dk",
+  "legalName": "Proff ApS",
+  "website": "https://www.proff.dk",
+  "categories": [
+    "business-information",
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "DK"
+  ],
+  "headquarters": "DK",
+  "summary": {
+    "en": "Proff ApS, part of Enento Group, publishes company information on proff.dk together with data on people who run or own Danish companies, such as name, phone number and role title, collected from the Danish business register CVR.",
+    "de": "Proff ApS, Teil der Enento Group, veröffentlicht auf proff.dk Unternehmensinformationen zusammen mit Daten über Personen, die dänische Unternehmen führen oder besitzen, etwa Name, Telefonnummer und Funktion, erhoben aus dem dänischen Unternehmensregister CVR."
+  },
+  "dataCategories": [
+    "name",
+    "phone",
+    "companyRoles",
+    "address"
+  ],
+  "removal": {
+    "email": "proff@proff.dk",
+    "emailLanguages": [
+      "da",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Proff ApS, c/o Azets Insight A/S, Lyskær 3C, 2730 Herlev, Denmark",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Proff states that publishing the role data is laid down by law, which may limit erasure. A postal address is published only for sole traders whose company address is their own. The Enento Group data protection officer is reachable at dpo@enento.com.",
+      "de": "Proff erklärt, die Veröffentlichung der Funktionsdaten sei gesetzlich vorgesehen, was eine Löschung einschränken kann. Eine Postanschrift wird nur bei Einzelunternehmern veröffentlicht, deren Firmenadresse die eigene ist. Der Datenschutzbeauftragte der Enento Group ist unter dpo@enento.com erreichbar."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.proff.dk/info/?p=363",
+      "evidence": "If you want to request erasure of personal data concerning you, please send an email to proff@proff.dk.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.proff.dk/info/?p=361",
+      "evidence": "personal data which are published on proff.dk: name, phone number, role title, postal address (only for sole traders where the company address is their own)",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.proff.dk/info/?p=361",
+      "evidence": "Proff collects these details from CVR (name, postal code, phone number, role title)",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.proff.dk/info/?p=363",
+      "evidence": "Proff ApS, c/o Azets Insight A/S, Lyskær 3C, 2730 Herlev N",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

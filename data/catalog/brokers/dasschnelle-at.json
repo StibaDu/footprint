@@ -1,0 +1,84 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "dasschnelle-at",
+  "name": "DasSchnelle.at",
+  "legalName": "Heise RegioConcept GmbH & Co. KG",
+  "website": "https://www.dasschnelle.at",
+  "categories": [
+    "phone-directory",
+    "company-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "AT"
+  ],
+  "headquarters": "AT",
+  "summary": {
+    "en": "DasSchnelle.at is an Austrian online telephone directory where users can search for private persons, companies and business categories, including a person search.",
+    "de": "DasSchnelle.at ist ein österreichisches Online-Telefonbuch, in dem Nutzer nach Privatpersonen, Unternehmen und Branchen suchen können, einschließlich einer Personensuche."
+  },
+  "dataCategories": [
+    "name",
+    "phone",
+    "address"
+  ],
+  "removal": {
+    "email": "datenschutz@heise.at",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "Heise RegioConcept GmbH & Co. KG, Viktoria-Weinzierl-Straße 9, 4614 Marchtrenk, Österreich",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy names a data protection coordinator reachable at datenschutz@heise.at. It does not describe a separate process for removing a directory entry.",
+      "de": "Die Datenschutzerklärung nennt einen Datenschutzkoordinator, erreichbar unter datenschutz@heise.at. Ein eigenes Verfahren zum Entfernen eines Verzeichniseintrags beschreibt sie nicht."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.dasschnelle.at/datenschutz",
+      "evidence": "Sie erreichen den Datenschutzkoordinator unter: datenschutz@heise.at",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dasschnelle.at/datenschutz",
+      "evidence": "Heise RegioConcept GmbH & Co. KG Viktoria-Weinzierl-Straße 9 4614 Marchtrenk (Wels-Land) Österreich",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dasschnelle.at/",
+      "evidence": "Auf dasschnelle.at können Sie nach Privatpersonen, Unternehmen oder nach Branchen sortiert suchen",
+      "supports": [
+        "exists",
+        "summary",
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

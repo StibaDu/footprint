@@ -1,0 +1,117 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "crif-it",
+  "name": "CRIF",
+  "legalName": "CRIF S.p.A.",
+  "website": "https://www.crif.it",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "IT"
+  ],
+  "headquarters": "IT",
+  "summary": {
+    "en": "CRIF S.p.A. runs a private credit information system (SIC) in Italy. It collects information from lenders on loans requested and obtained by consumers and businesses, so that lenders can check an applicant's credit history.",
+    "de": "Die CRIF S.p.A. betreibt in Italien ein privates Kreditinformationssystem (SIC). Sie sammelt bei Kreditgebern Angaben zu Krediten, die Verbraucher und Unternehmen beantragt und erhalten haben, damit Kreditgeber die Kreditgeschichte von Antragstellern prüfen können."
+  },
+  "dataCategories": [
+    "name",
+    "creditData"
+  ],
+  "removal": {
+    "email": "dirprivacy@crif.com",
+    "emailLanguages": [
+      "it"
+    ],
+    "formUrl": "https://www.modulorichiesta.crif.com/consumers/Persona.aspx",
+    "postal": "CRIF S.p.A., Ufficio Relazioni con il Pubblico, Via Zanardi 41, 40131 Bologna, Italy",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "birthDate",
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "CRIF starts its 30-day response period only once it has the signed request form and identity documents. The standard access route is free for individuals. dirprivacy@crif.com is the address of the data protection officer.",
+      "de": "CRIF beginnt die 30-Tage-Frist erst, wenn das unterschriebene Antragsformular und Ausweisdokumente vorliegen. Der Standardweg für die Auskunft ist für Privatpersonen kostenlos. dirprivacy@crif.com ist die Adresse des Datenschutzbeauftragten."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.crif.it/informativa-privacy-relativa-al-sistema-di-informazioni-creditizie/",
+      "evidence": "CRIF S.p.A., con sede in Bologna, via della Beverara n. 21, gestisce, in qualità di Titolare del trattamento,",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.it/informativa-privacy-relativa-al-sistema-di-informazioni-creditizie/",
+      "evidence": "email: dirprivacy@crif.com; pec: crif@pec.crif.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.it/informativa-privacy-relativa-al-sistema-di-informazioni-creditizie/",
+      "evidence": "Ufficio Relazioni con il Pubblico, via Zanardi 41, 40131",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.it/informativa-privacy-relativa-al-sistema-di-informazioni-creditizie/",
+      "evidence": "dati identificativi, anagrafici e sociodemografici (quali, ad esempio: codice fiscale, partita Iva",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.it/consumatori/",
+      "evidence": "raccoglie dagli istituti di credito informazioni sui finanziamenti richiesti e ottenuti da consumatori e imprese",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.it/consumatori/sistema-informazioni-creditizie-sic/accedi-ai-tuoi-dati-consumatori/",
+      "evidence": "inviare una richiesta attraverso il modulo online per privati o aziende",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.it/consumatori/sistema-informazioni-creditizie-sic/accedi-ai-tuoi-dati-consumatori/",
+      "evidence": "documentazione completa (modulo di richiesta firmato e documenti identificativi)",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

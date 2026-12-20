@@ -1,0 +1,122 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "creditsafe-uk",
+  "name": "Creditsafe UK",
+  "legalName": "Creditsafe Business Solutions Limited",
+  "website": "https://www.creditsafe.com/gb/en.html",
+  "categories": [
+    "business-information",
+    "credit-bureau",
+    "marketing-lists"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Creditsafe Business Solutions Limited is a UK credit reference agency that collects and uses personal data and company information. It holds personal data on individuals connected to a business, such as directors and sole traders, and also collects information on company representatives for marketing purposes.",
+    "de": "Creditsafe Business Solutions Limited ist eine britische Kreditauskunftei, die personenbezogene Daten und Unternehmensinformationen erhebt und nutzt. Sie speichert Daten zu Personen mit Verbindung zu einem Unternehmen, etwa Geschäftsführern und Einzelunternehmern, und erhebt Informationen über Unternehmensvertreter auch für Marketingzwecke."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles",
+    "creditData"
+  ],
+  "removal": {
+    "email": "dpocsgroup@creditsafe.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://help.creditsafeuk.com/en/support/solutions/articles/7000058416-data-subject-request-gdpr-",
+    "postal": "Data Protection Officer, Creditsafe Group, Caspian Point One, Pierhead Street, Cardiff, CF10 4DQ, United Kingdom",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "email"
+    ],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": true,
+    "notes": {
+      "en": "Creditsafe asks for proof of identification and address with data subject requests, which it prefers to receive as a GDPR Request ticket in its help hub. After a marketing opt-out it marks the record as Do Not Mail for 5 years. Removal from its email database can also be requested from the affected address at optout@creditsafeuk.com.",
+      "de": "Creditsafe verlangt bei Betroffenenanfragen einen Identitäts- und Adressnachweis und bevorzugt ein Ticket vom Typ GDPR Request im Help Hub. Nach einem Marketing-Widerspruch wird der Datensatz für 5 Jahre als Do Not Mail markiert. Die Entfernung aus der E-Mail-Datenbank kann zusätzlich von der betroffenen Adresse an optout@creditsafeuk.com beantragt werden."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.creditsafe.com/gb/en/more/about/gdpr.html",
+      "evidence": "Contact Creditsafe's DPO by email here",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/gb/en/more/about/gdpr.html",
+      "evidence": "Creditsafe Group, Caspian Point One, Pierhead Street, Cardiff, CF10 4DQ.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/gb/en/more/about/gdpr.html",
+      "evidence": "is only held on those individuals who are directly connected to a business entity",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/gb/en/legal/privacy-policy.html",
+      "evidence": "a credit reference agency which collects, records and uses personal data and company information",
+      "supports": [
+        "exists",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/gb/en/legal/privacy-policy.html",
+      "evidence": "the data controller is Creditsafe Business Solutions Limited of Ty Meridian",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://help.creditsafeuk.com/en/support/solutions/articles/7000058416-data-subject-request-gdpr-",
+      "evidence": "Proof of identification and address (to enable us to verify your identity)",
+      "supports": [
+        "identityCheck",
+        "identifiers",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://help.creditsafeuk.com/en/support/solutions/articles/7000058416-data-subject-request-gdpr-",
+      "evidence": "Creditsafe will mark your record as “Do Not Mail” for a period of 5 years.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

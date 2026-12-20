@@ -1,0 +1,120 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "arnold-demmerer",
+  "name": "Arnold, Demmerer & Partner",
+  "legalName": "Arnold, Demmerer & Partner GmbH",
+  "website": "https://www.zielgruppenmarketing.de",
+  "categories": [
+    "address-trading",
+    "marketing-lists"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "Arnold, Demmerer & Partner is a Munich consultancy for target group marketing that offers address analysis, address rental and list management for postal advertising.",
+    "de": "Arnold, Demmerer & Partner ist ein Münchner Beratungsunternehmen für Zielgruppenmarketing und bietet Adressenanalyse, Adressenvermietung und Listmanagement für postalische Werbung an."
+  },
+  "dataCategories": [
+    "name",
+    "address"
+  ],
+  "removal": {
+    "email": "buchholtz@arnold-demmerer.de",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "Arnold, Demmerer & Partner GmbH, Bayerstraße 24, 80335 München, Germany",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "The consumer page asks people to contact the company directly when it is named as the responsible body on a mailing. Otherwise the sender or the address owner named on the mailing is responsible, and an objection obliges the address owner to block the address for future campaigns. The privacy policy gives buchholtz@arnold-demmerer.de as the controller contact and says rights can be exercised with any employee of the controller; the imprint lists post@arnold-demmerer.de. The consumer page still cites pre-GDPR BDSG sections.",
+      "de": "Die Verbraucherseite bittet um direkte Kontaktaufnahme, wenn das Unternehmen auf einer Werbesendung als verantwortliche Stelle genannt ist. Sonst ist der dort genannte Absender oder Adresseigentümer zuständig, und ein Widerspruch verpflichtet den Adresseigentümer, die Adresse für künftige Werbeaktionen zu sperren. Die Datenschutzerklärung nennt buchholtz@arnold-demmerer.de als Kontakt des Verantwortlichen und erlaubt die Ausübung der Rechte bei jedem Mitarbeiter des Verantwortlichen, das Impressum nennt post@arnold-demmerer.de. Die Verbraucherseite verweist noch auf BDSG-Paragrafen aus der Zeit vor der DSGVO."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.zielgruppenmarketing.de/datenschutzerklaerung.html",
+      "evidence": "Arnold, Demmerer & Partner GmbH ... Bayerstraße 24 ... 80335 München ... Deutschland ... buchholtz@arnold-demmerer.de",
+      "supports": [
+        "email",
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zielgruppenmarketing.de/datenschutzerklaerung.html",
+      "evidence": "kann sie sich hierzu jederzeit an einen Mitarbeiter des für die Verarbeitung Verantwortlichen wenden.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zielgruppenmarketing.de/portfolio/datenschutz/verbraucher.html",
+      "evidence": "Wenn wir als verantwortliche Stelle genannt sind ... jederzeit unter der im Impressum genannten Anschrift an uns wenden.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zielgruppenmarketing.de/portfolio/datenschutz/verbraucher.html",
+      "evidence": "indem er Ihre Adresse für künftige Werbeaktionen sperrt.",
+      "supports": [
+        "suppressionList",
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zielgruppenmarketing.de/impressum.html",
+      "evidence": "Arnold, Demmerer & Partner GmbH ... Bayerstraße 24 D-80335 München ... Amtsgericht München HRB 266660 ... post@arnold-demmerer.de",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zielgruppenmarketing.de/home.html",
+      "evidence": "Ihr Beratungsunternehmen für Zielgruppenmarketing",
+      "supports": [
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zielgruppenmarketing.de/portfolio/datenschutz/verbraucher.html",
+      "evidence": "Adressenvermietung / Listmanagement",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

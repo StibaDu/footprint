@@ -1,0 +1,130 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "clay",
+  "name": "Clay",
+  "legalName": "Clay Labs Inc",
+  "website": "https://www.clay.com",
+  "categories": [
+    "data-enrichment",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Clay is a data enrichment platform. Its privacy policy says it obtains information such as mailing addresses, job titles, email addresses, phone numbers and intent data from other sources, including public databases, joint marketing partners and data providers.",
+    "de": "Clay ist eine Plattform zur Datenanreicherung. Laut Datenschutzerklärung erhält Clay Informationen wie Postanschriften, Positionen, E-Mail-Adressen, Telefonnummern und Intent-Daten aus anderen Quellen, darunter öffentliche Datenbanken, gemeinsame Marketingpartner und Datenanbieter."
+  },
+  "dataCategories": [
+    "address",
+    "jobTitle",
+    "email",
+    "phone",
+    "interests"
+  ],
+  "removal": {
+    "email": "privacy@clay.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Clay Labs Inc, 119 N 11th Street, 3C, Brooklyn, NY 11249, USA",
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy served on clay.com is dated September 2020. Clay is registered as a data broker in California with privacy@clay.com.",
+      "de": "Die auf clay.com abrufbare Datenschutzerklärung stammt vom September 2020. Clay ist in Kalifornien als Datenhändler mit privacy@clay.com registriert."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.clay.com/privacy",
+      "evidence": "To request to review, update, or delete your personal information, please email us at: privacy@clay.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.clay.com/privacy",
+      "evidence": "we may obtain information about you from other sources, such as public databases, joint marketing partners",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.clay.com/privacy",
+      "evidence": "This information includes mailing addresses, job titles, email addresses, phone numbers, intent data",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.clay.com/privacy",
+      "evidence": "we may deny a request from an authorized agent that does not submit proof",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.clay.com/privacy",
+      "evidence": "we will need to verify your identity to determine you are the same person",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.clay.com/privacy",
+      "evidence": "If you are a resident in the European Economic Area and you believe we are unlawfully processing your personal information",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.clay.com/privacy",
+      "evidence": "you can designate an authorized agent to make a request under the CCPA on your behalf",
+      "supports": [
+        "agents",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry.csv",
+      "evidence": "privacy@clay.com",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

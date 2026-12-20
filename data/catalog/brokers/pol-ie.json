@@ -1,0 +1,112 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "pol-ie",
+  "name": "Pol.ie",
+  "legalName": "Mateusz Twardy (administrator of the pol.ie service)",
+  "website": "https://www.pol.ie",
+  "categories": [
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "IE",
+    "GB"
+  ],
+  "headquarters": null,
+  "summary": {
+    "en": "Pol.ie is an online directory of Polish businesses in the Republic of Ireland and Northern Ireland that publishes business names, addresses, phone numbers, email addresses and websites.",
+    "de": "Pol.ie ist ein Online-Verzeichnis polnischer Betriebe in der Republik Irland und in Nordirland, das Firmennamen, Adressen, Telefonnummern, E-Mail-Adressen und Websites veröffentlicht."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "email"
+  ],
+  "removal": {
+    "email": "info@pol.ie",
+    "emailLanguages": [
+      "pl",
+      "en"
+    ],
+    "formUrl": "https://www.pol.ie/en/contact",
+    "postal": null,
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl",
+      "address",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The home page promises to delete a listing within 24 hours after a request through the contact form. The terms name info@pol.ie for personal data protection questions and list erasure, restriction and objection. Published listings are stored until removal is requested.",
+      "de": "Die Startseite sagt die Löschung eines Eintrags innerhalb von 24 Stunden nach einer Anfrage über das Kontaktformular zu. Die Bedingungen nennen info@pol.ie für Fragen zum Datenschutz und führen Löschung, Einschränkung und Widerspruch auf. Veröffentlichte Einträge bleiben gespeichert, bis ihre Entfernung verlangt wird."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.pol.ie/en/terms",
+      "evidence": "For questions regarding personal data protection, please contact: info@pol.ie.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pol.ie/en/terms",
+      "evidence": "Administrator - the natural person operating the pol.ie service, i.e. Mateusz Twardy, email: info@pol.ie.",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pol.ie/en/terms",
+      "evidence": "Business data (name, address, phone, email, website) is publicly available upon entry publication.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pol.ie/en/terms",
+      "evidence": "Published business information is stored for the entire operation period of the Service until removal is requested.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pol.ie/en",
+      "evidence": "No problem. Contact us via the form and we'll delete the listing within 24 hours.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pol.ie/en/contact",
+      "evidence": "Email ... Topic ... Your message (contact form fields)",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,110 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "kompass-fr",
+  "name": "Kompass",
+  "legalName": "Kompass SA",
+  "website": "https://fr.kompass.com",
+  "categories": [
+    "b2b-contacts",
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Kompass SA operates a B2B database of companies and the people working for them. Its privacy policy covers every individual in this database and lists names, postal and email addresses and phone numbers among the data processed.",
+    "de": "Die Kompass SA betreibt eine B2B-Datenbank mit Unternehmen und den dort tätigen Personen. Ihre Datenschutzerklärung gilt für alle Personen in dieser Datenbank und nennt Namen, Post- und E-Mail-Adressen sowie Telefonnummern unter den verarbeiteten Daten."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "email",
+    "phone"
+  ],
+  "removal": {
+    "email": "dpo@kompass.com",
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": null,
+    "postal": "Kompass, service DPO, 6-10 rue Troyon, 92310 Sèvres, France",
+    "identifiers": [
+      "name",
+      "email",
+      "address",
+      "phone"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Kompass asks for first name, surname, email address, postal address and phone number in every request to dpo@kompass.com or to its DPO service in Sèvres. A copy of an identity document is required only for access, portability and requests by heirs, not for objection or erasure. The policy (last updated November 2024) does not mention representatives.",
+      "de": "Kompass verlangt in jedem Antrag an dpo@kompass.com oder an den Datenschutzdienst in Sèvres Vorname, Nachname, E-Mail-Adresse, Postanschrift und Telefonnummer. Eine Ausweiskopie ist nur für Auskunft, Datenübertragbarkeit und Anträge von Erben nötig, nicht für Widerspruch oder Löschung. Die Erklärung (Stand November 2024) erwähnt keine Vertreter."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://fr.solutions.kompass.com/politique-generale-confidentialite-donnees/",
+      "evidence": "Kompass, service DPO, 6-10 rue Troyon 92310 Sèvres ou par mail : dpo@kompass.com",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://fr.solutions.kompass.com/politique-generale-confidentialite-donnees/",
+      "evidence": "les informations suivantes sont nécessaires : nom, prénom, adresse mail, adresse postale, numéro de téléphone",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://fr.solutions.kompass.com/politique-generale-confidentialite-donnees/",
+      "evidence": "Dans certains cas (droit d’accès, droit à la portabilité et les droits pour les héritiers) ... vous devrez joindre une copie d’un justificatif d’identité",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://fr.solutions.kompass.com/politique-generale-confidentialite-donnees/",
+      "evidence": "Clients et fournisseurs et toutes personnes physiques présentes dans notre base de données B2B",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://fr.solutions.kompass.com/politique-generale-confidentialite-donnees/",
+      "evidence": "le nom, l'adresse, l'adresse électronique, le numéro de téléphone",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://fr.solutions.kompass.com/politique-generale-confidentialite-donnees/",
+      "evidence": "immatriculée au registre du commerce et des sociétés de Nanterre sous le numéro 395 162 738 ... Dernière mise à jour : novembre 2024",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

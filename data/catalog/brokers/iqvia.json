@@ -1,0 +1,132 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "iqvia",
+  "name": "IQVIA",
+  "legalName": "IQVIA Inc.",
+  "website": "https://www.iqvia.com",
+  "categories": [
+    "professional-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "IQVIA collects information about health care professionals directly from them, from public sources and from business partners, and uses it for health care activities such as clinical trials, real world studies and market research.",
+    "de": "IQVIA erhebt Informationen über Angehörige der Gesundheitsberufe direkt bei ihnen, aus öffentlichen Quellen und von Geschäftspartnern und nutzt sie für Aktivitäten im Gesundheitswesen wie klinische Studien, Real-World-Studien und Marktforschung."
+  },
+  "dataCategories": [],
+  "removal": {
+    "email": "privacyofficer@iqvia.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://privacyportal.onetrust.com/webform/07e8dc4d-6686-403e-9b11-39fe7347d2f4/2f999bd2-c826-498c-a504-894eaf543b6f",
+    "postal": null,
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "workEmail"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "IQVIA asks for the requester's name and physical address in an email request. An agent needs a written document signed by both the person and the agent, or a power of attorney. The privacy policy does not list the categories of health care professional data.",
+      "de": "IQVIA verlangt bei Anfragen per E-Mail Namen und Postanschrift. Ein Vertreter benötigt ein von der Person und dem Vertreter unterschriebenes Dokument oder eine Vollmacht. Die Datenschutzerklärung nennt die Kategorien der Daten über Angehörige der Gesundheitsberufe nicht."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.iqvia.com/about-us/privacy/privacy-policy",
+      "evidence": "contact us by email at privacyofficer@iqvia.com with your name, physical address",
+      "supports": [
+        "email",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.iqvia.com/about-us/privacy/privacy-policy",
+      "evidence": "To exercise any of these rights, please fill out this webform",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.iqvia.com/about-us/privacy/privacy-policy",
+      "evidence": "IQVIA collects information about health care professionals",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.iqvia.com/about-us/privacy/privacy-policy",
+      "evidence": "We use this information in connection with various health care activities, including clinical trials,",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.iqvia.com/about-us/privacy/privacy-policy",
+      "evidence": "send us a written and signed document by both you and the agent",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.iqvia.com/about-us/privacy/privacy-policy",
+      "evidence": "will still require you to provide sufficient information to allow us to reasonably verify",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.iqvia.com/about-us/privacy/privacy-policy",
+      "evidence": "If you are a California resident, you can review our California Privacy Addendum",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.iqvia.com/about-us/privacy/gdpr-at-iqvia",
+      "evidence": "we were well positioned to embrace the EU General Data Protection Regulation (GDPR) from 25 May 2018",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.iqvia.com/about-us/privacy/gdpr-at-iqvia",
+      "evidence": "contact us at PrivacyOfficer@IQVIA.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

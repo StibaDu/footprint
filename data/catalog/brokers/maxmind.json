@@ -1,0 +1,109 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "maxmind",
+  "name": "MaxMind",
+  "legalName": "MaxMind, Inc.",
+  "website": "https://www.maxmind.com",
+  "categories": [
+    "data-enrichment"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "CH",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "MaxMind, Inc. provides IP geolocation and IP intelligence (GeoIP) and processes device identifiers such as IP addresses and the location derived from them.",
+    "de": "Die MaxMind, Inc. bietet IP-Geolokalisierung und IP-Analysen (GeoIP) an und verarbeitet Gerätekennungen wie IP-Adressen und den daraus abgeleiteten Standort."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "location"
+  ],
+  "removal": {
+    "email": "dpo@maxmind.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.maxmind.com/en/data-deletion-and-verification",
+    "postal": "MaxMind, Inc., Privacy Agent, Legal Department, 51 Pleasant Street #1020, Malden, MA 02148, USA",
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "accepted",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Residents of the EU, Switzerland and the UK reach the data protection officer at dpo@maxmind.com. Other requests go through online forms for access, correction and deletion; MaxMind may ask for information to confirm the requester's identity, and people can name an authorized agent.",
+      "de": "Wer in der EU, der Schweiz oder im Vereinigten Königreich wohnt, erreicht den Datenschutzbeauftragten unter dpo@maxmind.com. Andere Anfragen laufen über Onlineformulare für Auskunft, Berichtigung und Löschung; MaxMind kann Angaben zur Bestätigung der Identität verlangen, und man kann einen Bevollmächtigten benennen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.maxmind.com/en/privacy-policy",
+      "evidence": "GeoIP: IP geolocation & intelligence ... This Privacy Policy describes the privacy practices of MaxMind, Inc. ... Device identifiers , including IP ... location derived from an IP address",
+      "supports": [
+        "exists",
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.maxmind.com/en/privacy-policy",
+      "evidence": "For residents of the EU, Switzerland and UK, Brazil-specific requests, and China-specific requests our Data Protection Officer may be reached at: By email: dpo@maxmind.com",
+      "supports": [
+        "email",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.maxmind.com/en/privacy-policy",
+      "evidence": "By mail: Privacy Agent Legal Department MaxMind, Inc. 51 Pleasant Street #1020 Malden, MA 02148 U.S.A.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.maxmind.com/en/privacy-policy",
+      "evidence": "Right to Delete: /en/data-deletion-and-verification ... We may require specific information from you to help us confirm your identity and process your request.",
+      "supports": [
+        "formUrl",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.maxmind.com/en/privacy-policy",
+      "evidence": "You can designate an authorized agent to submit requests on your behalf",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.maxmind.com/en/privacy-policy",
+      "evidence": "california-privacy@maxmind.com",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-09",
+  "verification": "verified"
+}

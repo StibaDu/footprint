@@ -1,0 +1,120 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "findem",
+  "name": "Findem",
+  "legalName": "Findem, Inc.",
+  "website": "https://www.findem.ai",
+  "categories": [
+    "professional-directory",
+    "data-enrichment"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Findem, a registered data broker, keeps a talent data lake that it uses to match candidates with employment opportunities for its recruiting customers.",
+    "de": "Findem, ein registrierter Datenhändler, unterhält einen Talent-Datenbestand, mit dem es Kandidaten für seine Recruiting-Kunden passenden Stellen zuordnet."
+  },
+  "dataCategories": [
+    "name",
+    "email"
+  ],
+  "removal": {
+    "email": "privacy@findem.ai",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.findem.ai/do-not-sell-or-share-my-personal-information",
+    "postal": null,
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Findem says it honors opt-outs from all consumers regardless of where they live and needs only an email address to process a request. For candidate data inside a customer's applicant tracking system, Findem acts as a processor.",
+      "de": "Findem gibt an, Widersprüche aller Verbraucher unabhängig vom Wohnort zu beachten, und benötigt für einen Antrag nur eine E-Mail-Adresse. Für Kandidatendaten im Bewerbermanagementsystem eines Kunden ist Findem Auftragsverarbeiter."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry.csv",
+      "evidence": "privacy@findem.ai",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.findem.ai/do-not-sell-or-share-my-personal-information",
+      "evidence": "To have your personal information updated or removed from Findem’s data lake",
+      "supports": [
+        "formUrl",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.findem.ai/why-findem/responsible-ai",
+      "evidence": "Findem is a registered data broker and the controller for platform data we collect directly.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.findem.ai/why-findem/responsible-ai",
+      "evidence": "Where a candidate exercises a right recognized in one jurisdiction, Findem honors it globally.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.findem.ai/why-findem/responsible-ai",
+      "evidence": "To correctly process a request, we ask for your email address.",
+      "supports": [
+        "identifiers",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.findem.ai/blog/privacy-practices-clarified",
+      "evidence": "we keep and use data to intelligently match candidates with employment opportunities",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.findem.ai/blog/privacy-practices-clarified",
+      "evidence": "We allow all consumers to opt out of having their data used for employment purposes",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

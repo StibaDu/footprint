@@ -1,0 +1,114 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "golden-pages-ie",
+  "name": "Golden Pages",
+  "legalName": "FCR Media Limited",
+  "website": "https://www.goldenpages.ie",
+  "categories": [
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "IE"
+  ],
+  "headquarters": "IE",
+  "summary": {
+    "en": "Golden Pages is an Irish business directory operated by FCR Media Limited. It publishes business listings with details such as name, address, telephone number and email, supplied by businesses or obtained indirectly from third party providers.",
+    "de": "Golden Pages ist ein irisches Branchenverzeichnis von FCR Media Limited. Es veröffentlicht Firmeneinträge mit Angaben wie Name, Adresse, Telefonnummer und E-Mail, die von den Unternehmen stammen oder indirekt von Drittanbietern bezogen werden."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "email",
+    "jobTitle"
+  ],
+  "removal": {
+    "email": "data@goldenpages.ie",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "FCR Media Limited, Alexandra House, 3 Ballsbridge Park, Ballsbridge, Dublin 4, D04 C7H2, Ireland",
+    "identifiers": [
+      "name",
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "email"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "FCR Media's privacy policy sits in section 7 of its general terms and conditions. Rights requests, corrections of listing data and unsubscribes go to the Golden Pages data address. FCR Media may ask for proof of identity.",
+      "de": "Die Datenschutzerklärung von FCR Media steht in Abschnitt 7 der Allgemeinen Geschäftsbedingungen. Betroffenenanfragen, Korrekturen von Eintragsdaten und Abmeldungen gehen an die Datenadresse von Golden Pages. FCR Media kann einen Identitätsnachweis verlangen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.fcrmedia.ie/privacy-policy",
+      "evidence": "You can exercise your rights in relation to your personal data by contacting us at data@goldenpages.ie",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.fcrmedia.ie/privacy-policy",
+      "evidence": "FCR Media Limited, whose head office is at Alexandra House, 3 Ballsbridge Park, Ballsbridge, Dublin 4, D04 C7H2",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.fcrmedia.ie/privacy-policy",
+      "evidence": "Goldenpages; goldenpages.ie",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.fcrmedia.ie/privacy-policy",
+      "evidence": "We may require you to provide the name, address, telephone number, email of the business you represent",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.fcrmedia.ie/privacy-policy",
+      "evidence": "We may obtain Personal Data relating to you indirectly",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.fcrmedia.ie/privacy-policy",
+      "evidence": "We may request that you provide proof of your identity for security reasons.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

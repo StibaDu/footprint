@@ -1,0 +1,136 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "creditreform-pl",
+  "name": "Creditreform Polska",
+  "legalName": "Creditreform Polska Sp. z o.o.",
+  "website": "https://www.creditreform.pl",
+  "categories": [
+    "business-information",
+    "marketing-lists"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "PL"
+  ],
+  "headquarters": "PL",
+  "summary": {
+    "en": "Creditreform Polska offers business information, payment monitoring, address marketing and debt collection in Poland. It runs a database of entrepreneurs built from publicly available sources, covering among others sole traders and partners in civil partnerships, with names, national ID numbers and functions taken from registers such as the beneficial owner register.",
+    "de": "Creditreform Polska bietet in Polen Wirtschaftsauskünfte, Zahlungsmonitoring, Adressmarketing und Inkasso an. Es führt eine Unternehmerdatenbank aus öffentlich zugänglichen Quellen, die unter anderem Einzelunternehmer und Gesellschafter bürgerlich-rechtlicher Gesellschaften erfasst, mit Namen, nationalen Identifikationsnummern und Funktionen aus Registern wie dem Register der wirtschaftlichen Eigentümer."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "rodo@creditreform-polska.com.pl",
+    "emailLanguages": [
+      "pl"
+    ],
+    "formUrl": null,
+    "postal": "Creditreform Polska Sp. z o.o., ul. Juliusza Kossaka 17, 01-576 Warszawa, Poland",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Creditreform says database entries are deleted no later than one year after the data is removed from the source. The data protection officer is reachable at IOD@creditreform.pl.",
+      "de": "Creditreform löscht Datenbankeinträge nach eigenen Angaben spätestens ein Jahr nach Entfernung der Daten aus der Quelle. Der Datenschutzbeauftragte ist unter IOD@creditreform.pl erreichbar."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.creditreform.pl/",
+      "evidence": "Marketing adresowy",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditreform.pl/",
+      "evidence": "Monitoring płatności",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditreform.pl/rodo",
+      "evidence": "W celu realizacji tego prawa prosimy o kontakt na adres siedziby Administratora lub mailowo: RODO@creditreform-polska.com.pl",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditreform.pl/rodo",
+      "evidence": "IOD@creditreform.pl",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditreform.pl/rodo",
+      "evidence": "ul. Juliusza Kossaka 17",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditreform.pl/rodo",
+      "evidence": "Dane na potrzeby prowadzenia Bazy Przedsiębiorców zostały pozyskane przez Administratora ze źródeł powszechnie dostępnych",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditreform.pl/rodo",
+      "evidence": "Osoby fizyczne prowadzące działalność gospodarczą lub rolniczą, spółki cywilne i ich wspólnicy",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditreform.pl/rodo",
+      "evidence": "imię, nazwisko, numer PESEL, pełniona funkcja, obywatelstwo, kraj zamieszkania",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditreform.pl/rodo",
+      "evidence": "nie później niż rok po ich usunięciu z właściwej strony źródłowej",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

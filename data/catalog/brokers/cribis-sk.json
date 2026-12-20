@@ -1,0 +1,137 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "cribis-sk",
+  "name": "CRIBIS",
+  "legalName": "CRIF - Slovak Credit Bureau, s.r.o.",
+  "website": "https://informacieofirmach.sk/sk/cribis",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "SK"
+  ],
+  "headquarters": "SK",
+  "summary": {
+    "en": "CRIBIS is a business information service of CRIF - Slovak Credit Bureau, s.r.o. in Bratislava with more than 10 million entities, offering company reports, payment information, insolvency records and diagrams of links between companies and persons. Its personal data come mainly from public sources and from contracted users.",
+    "de": "CRIBIS ist ein Wirtschaftsinformationsdienst der CRIF - Slovak Credit Bureau, s.r.o. in Bratislava mit mehr als 10 Millionen erfassten Subjekten, der Firmenberichte, Zahlungsinformationen, Insolvenzdaten und Diagramme der Verbindungen zwischen Unternehmen und Personen anbietet. Die personenbezogenen Daten stammen überwiegend aus öffentlichen Quellen und von Vertragsnutzern."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "email",
+    "birthDate",
+    "creditData",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "dpo.sk@crif.com",
+    "emailLanguages": [
+      "sk",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "CRIF - Slovak Credit Bureau, s.r.o., Mlynské nivy 14, 821 09 Bratislava, Slovakia",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "birthDate"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The CRIBIS data rights notice moved with the CRIBIS pages to informacieofirmach.sk, where www.cribis.sk now redirects. It names the data protection officer at dpo.sk@crif.com and lists the rights to access, rectification, erasure, restriction and objection. Processing in the Cribis UR system rests on legitimate interest (Art. 6(1)(f) GDPR), so a request can combine an objection with erasure. The crif.sk privacy notice only covers website visitors. The informacieofirmach.sk and www3.cribis.sk pages block Anthropic crawlers in robots.txt and were read from search snippets.",
+      "de": "Der Hinweis zu Betroffenenrechten in CRIBIS ist mit den CRIBIS-Seiten auf informacieofirmach.sk umgezogen, wohin www.cribis.sk jetzt weiterleitet. Er nennt den Datenschutzbeauftragten unter dpo.sk@crif.com und führt die Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung und Widerspruch auf. Die Verarbeitung im System Cribis UR stützt sich auf berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO), daher kann ein Antrag Widerspruch und Löschung verbinden. Die Datenschutzerklärung von crif.sk betrifft nur Website-Besucher. Die Seiten auf informacieofirmach.sk und www3.cribis.sk sperren Anthropic-Crawler per robots.txt und wurden über Suchergebnis-Auszüge gelesen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://informacieofirmach.sk/en/cribis-data-processing",
+      "evidence": "address: Mlynské Nivy 14, 821 09 Bratislava, email: dpo.sk@crif.com.",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://informacieofirmach.sk/en/cribis-data-processing",
+      "evidence": "data such as first name, surname, permanent address, company registration number, telephone number, email address and place of business (in the case of self-employed persons), date of birth, and information on payment history.",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://informacieofirmach.sk/en/cribis-data-processing",
+      "evidence": "The personal data processed in the Cribis UR information system is derived primarily from publicly available sources ... The legal basis for the processing of personal data at Cribis UR is Article 6(1)(f) ... the erasure of personal data in the Cribis UR information system",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://informacieofirmach.sk/sk/gdpr",
+      "evidence": "Kontaktné údaje zodpovednej osoby: Mlynské Nivy 14, 821 09 Bratislava, e-mail: dpo.sk@crif.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://informacieofirmach.sk/en/cribis",
+      "evidence": "10 mil.+ entities in the database ... they reveal links between the entities being checked, including historical ones ... Information on entities' payments. Bankruptcy and restructuring proceedings.",
+      "supports": [
+        "exists",
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.crif.sk/ochrana-osobnych-udajov/",
+      "evidence": "Kontaktné údaje zodpovednej osoby: Mlynské Nivy 14, 821 09 Bratislava, e-mail: dpo.sk@crif.com.",
+      "supports": [
+        "email",
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.crif.sk/ochrana-osobnych-udajov/",
+      "evidence": "Slovak Credit Bureau, s.r.o, Mlynské nivy 14; Twin City C; 821 09 Bratislava ... všeobecnú informáciu adresovanú tomu, kto navštívi tieto webové stránky",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cribis.sk/ochrana-osobnych-udajov/",
+      "evidence": "[not read: www.cribis.sk and cribis.sk answer with HTTP 301 to https://informacieofirmach.sk/sk/cribis, observed on the robots.txt request on 2026-12-06]",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "unknown"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

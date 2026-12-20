@@ -1,0 +1,102 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "docfinder-at",
+  "name": "DocFinder",
+  "legalName": "DocFinder GmbH",
+  "website": "https://www.docfinder.at",
+  "categories": [
+    "professional-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "AT"
+  ],
+  "headquarters": "AT",
+  "summary": {
+    "en": "DocFinder.at is an Austrian health platform for finding doctors and booking appointments. It publishes data on doctors practising in Austria, such as name, title, specialty, address, phone number, chamber diplomas, opening hours and patient reviews, taken from the official doctor and dentist lists, public directories and websites.",
+    "de": "DocFinder.at ist eine österreichische Gesundheitsplattform zur Arztsuche und Terminbuchung. Sie veröffentlicht Daten zu in Österreich niedergelassenen Ärzten wie Name, Titel, Fachrichtung, Adresse, Telefonnummer, Kammerdiplome, Ordinationszeiten und Patientenbewertungen aus der Ärzte- und Zahnärzteliste, öffentlichen Verzeichnissen und Websites."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "jobTitle"
+  ],
+  "removal": {
+    "email": "datenschutz@docfinder.at",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "DocFinder GmbH, Datenschutzbeauftragter, Hietzinger Hauptstraße 50/1, 1130 Wien, Österreich",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "DocFinder relies on legitimate interest and freedom of information for public doctor data and weighs each deletion or objection request case by case. Data is removed after a doctor is taken off the official list.",
+      "de": "DocFinder stützt sich bei öffentlichen Arztdaten auf berechtigtes Interesse und Informationsfreiheit und wägt jeden Löschungs- oder Widerspruchsanspruch im Einzelfall ab. Nach der Streichung aus der offiziellen Ärzteliste werden die Daten entfernt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.docfinder.at/datenschutz",
+      "evidence": "E-Mail: datenschutz@docfinder.at",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.docfinder.at/datenschutz",
+      "evidence": "Wir verarbeiten folgende Daten von in Österreich niedergelassenen Ärzten: Name, Titel, Anrede ... Fachrichtung(en) ... Kontaktdaten (Adresse, Telefonnummer)",
+      "supports": [
+        "dataCategories",
+        "identifiers",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.docfinder.at/datenschutz",
+      "evidence": "Diese Daten stammen aus öffentlich zugänglichen Quellen, insbesondere:",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.docfinder.at/datenschutz",
+      "evidence": "Ein Löschungs- oder Widerspruchsanspruch ist daher im Einzelfall gegen die genannten Grundrechte abzuwägen.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.docfinder.at/",
+      "evidence": "Marktführer und reichweitenstärkste Gesundheitsplattform",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

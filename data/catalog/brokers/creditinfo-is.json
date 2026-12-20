@@ -1,0 +1,100 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "creditinfo-is",
+  "name": "Creditinfo Iceland",
+  "legalName": "Creditinfo Lánstraust hf.",
+  "website": "https://www.creditinfo.is",
+  "categories": [
+    "credit-bureau",
+    "business-information"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "IS"
+  ],
+  "headquarters": "IS",
+  "summary": {
+    "en": "Creditinfo Iceland collects, processes and distributes information on the financial affairs of individuals, including a default register, credit scores and individuals' links to companies and their roles.",
+    "de": "Creditinfo Island sammelt, verarbeitet und verbreitet Informationen über die finanziellen Verhältnisse von Personen, darunter ein Zahlungsausfallregister, Bonitätsbewertungen und Verbindungen von Personen zu Unternehmen samt ihrer Funktionen."
+  },
+  "dataCategories": [
+    "name",
+    "creditData",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "personuverndarfulltrui@creditinfo.is",
+    "emailLanguages": [
+      "is"
+    ],
+    "formUrl": "https://mitt.creditinfo.is",
+    "postal": "Creditinfo Lánstraust hf., Borgartúni 25, 105 Reykjavík, Iceland",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests can also go to creditinfo@creditinfo.is or through the Mitt Creditinfo portal. The right to object covers processing based on legitimate interests; objections to default records can also be raised with the creditor.",
+      "de": "Anfragen sind auch an creditinfo@creditinfo.is oder über das Portal Mitt Creditinfo möglich. Das Widerspruchsrecht gilt für Verarbeitungen auf Grundlage berechtigter Interessen; Einwände gegen Zahlungsausfalleinträge können auch beim Gläubiger erhoben werden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.creditinfo.is/um-creditinfo/personuverndarfulltrui",
+      "evidence": "Netfang: personuverndarfulltrui@creditinfo.is",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditinfo.is/um-creditinfo/oryggi-og-personuvernd",
+      "evidence": "Creditinfo Lánstraust hf. safnar, vinnur úr og miðlar upplýsingum um fjárhagsmálefni einstaklinga",
+      "supports": [
+        "exists",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditinfo.is/um-creditinfo/personuupplysingar",
+      "evidence": "Upplýsingar um vanskil og opinberar gjörðir ... Mat á líkum á vanskilum. ... Tengsl einstaklinga við félög, staða og hlutverk",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditinfo.is/um-creditinfo/personuupplysingar",
+      "evidence": "Creditinfo Lánstraust hf., Borgartúni 25, 105 Reykjavík",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditinfo.is/um-creditinfo/personuupplysingar",
+      "evidence": "Einstaklingar eiga rétt á að andmæla vinnslu persónuupplýsinga ... gegn framvísun persónuskilríkja",
+      "supports": [
+        "identityCheck",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

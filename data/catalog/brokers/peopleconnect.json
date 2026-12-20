@@ -1,0 +1,151 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "peopleconnect",
+  "name": "PeopleConnect",
+  "legalName": "The Control Group Media Company LLC",
+  "website": "https://peopleconnect.us",
+  "categories": [
+    "people-search",
+    "background-check"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "US"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "PeopleConnect, a trade name of The Control Group Media Company LLC in San Francisco, runs a family of people search sites that sell background reports, including TruthFinder, Instant Checkmate, Intelius and USSearch, as well as phone and email reports.",
+    "de": "PeopleConnect, ein Handelsname der The Control Group Media Company LLC in San Francisco, betreibt eine Gruppe von Personensuchseiten, die Hintergrundberichte verkaufen, darunter TruthFinder, Instant Checkmate, Intelius und USSearch, sowie Telefon- und E-Mail-Berichte."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "email",
+    "birthDate"
+  ],
+  "removal": {
+    "email": "privacy@peopleconnect.us",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://suppression.peopleconnect.us/",
+    "postal": "PeopleConnect, 2261 Market Street, STE 46169, San Francisco, CA 94114, United States",
+    "identifiers": [
+      "name",
+      "email",
+      "birthDate"
+    ],
+    "optionalIdentifiers": [
+      "phone"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "email-confirmation",
+    "suppressionList": true,
+    "notes": {
+      "en": "The Suppression Tool at suppression.peopleconnect.us hides a person's background report from name searches on TruthFinder, Instant Checkmate, Intelius and USSearch and requires verifying at least one email address or phone number. The person's information can still appear in phone or email reports and remains available from other sources. Deletion and other privacy rights requests go to privacy@peopleconnect.us; an agent needs a written authorization signed by the consumer with full name, address, phone number and email, or a power of attorney. The brand sites also list their own privacy addresses, such as privacy@truthfinder.com, privacy@instantcheckmate.com and privacy@intelius.com.",
+      "de": "Das Suppression Tool unter suppression.peopleconnect.us blendet den Hintergrundbericht einer Person bei Namenssuchen auf TruthFinder, Instant Checkmate, Intelius und USSearch aus und verlangt die Bestätigung mindestens einer E-Mail-Adresse oder Telefonnummer. Die Angaben können weiterhin in Telefon- oder E-Mail-Berichten erscheinen und bleiben aus anderen Quellen verfügbar. Lösch- und andere Datenschutzanträge gehen an privacy@peopleconnect.us; Bevollmächtigte brauchen eine von der Person unterschriebene schriftliche Vollmacht mit vollem Namen, Anschrift, Telefonnummer und E-Mail-Adresse oder eine Vollmachtsurkunde. Die einzelnen Marken nennen zusätzlich eigene Datenschutzadressen, etwa privacy@truthfinder.com, privacy@instantcheckmate.com und privacy@intelius.com."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://peopleconnect.us/privacy-policy/",
+      "evidence": "contacting us at privacy@peopleconnect.us with the subject line “Nevada Do Not Sell Request” and providing us with your name and the email address associated with your account.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://peopleconnect.us/privacy-policy/",
+      "evidence": "YOUR RIGHTS AND CHOICES ... email [email protected]",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://peopleconnect.us/privacy-policy/",
+      "evidence": "The Control Group Media Company LLC, dba PeopleConnect, operating the PeopleConnect.us website ... Date of last revision: September 30, 2026",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://peopleconnect.us/privacy-policy/",
+      "evidence": "PeopleConnect, 2261 Market Street, STE 46169, San Francisco, CA 94114",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://peopleconnect.us/privacy-policy/",
+      "evidence": "Such requests must include a written authorization from the consumer ... the consumer's full name, address, telephone number ... a valid power of attorney signed by the consumer on the agent's behalf",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://peopleconnect.us/privacy-policy/",
+      "evidence": "We are required by law to take reasonable steps to verify your identity prior to responding to your request.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://peopleconnect.us/privacy-policy/",
+      "evidence": "Although our Site is intended for US residents only ... date of birth and age",
+      "supports": [
+        "jurisdictions",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://peopleconnect.us/terms-of-use/",
+      "evidence": "Such websites currently include TruthFinder.com, InstantCheckmate.com, Intelius.com, USSearch.com ... your information will not be provided if a user searches you by name.",
+      "supports": [
+        "formUrl",
+        "summary",
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://peopleconnect.us/terms-of-use/",
+      "evidence": "you are also required to verify at least one email address or phone number.",
+      "supports": [
+        "identityCheck",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://peopleconnect.us/terms-of-use/",
+      "evidence": "your name and other information may continue to appear in connection with certain features ... in phone or email reports",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

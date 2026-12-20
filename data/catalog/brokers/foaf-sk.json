@@ -1,0 +1,139 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "foaf-sk",
+  "name": "FOAF.sk",
+  "legalName": "Foaf, s.r.o.",
+  "website": "https://www.foaf.sk",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "SK"
+  ],
+  "headquarters": "SK",
+  "summary": {
+    "en": "FOAF.sk is a Slovak service for checking companies and entrepreneurs that maps ownership and business connections between firms and people. It compiles data from public registers on company partners and directors, sole traders, beneficial owners and insolvent persons, including names, permanent addresses and, for some sources, dates of birth.",
+    "de": "FOAF.sk ist ein slowakischer Dienst zur Prüfung von Firmen und Unternehmern, der Eigentums- und Geschäftsverbindungen zwischen Firmen und Personen abbildet. Er stellt Daten aus öffentlichen Registern über Gesellschafter und Geschäftsführer, Einzelunternehmer, wirtschaftliche Eigentümer und insolvente Personen zusammen, darunter Namen, Wohnadressen und bei einigen Quellen Geburtsdaten."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "birthDate",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "sk"
+    ],
+    "formUrl": null,
+    "postal": "Foaf, s.r.o., Zodpovedná osoba (DPO), Pribinova 30, Bratislava, Slovakia",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "birthDate"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The data protection officer's e-mail address is hidden by an obfuscation script on the privacy page, so only the postal route to the DPO could be confirmed. FOAF accepts objections to processing based on legitimate interests and assesses erasure requests case by case.",
+      "de": "Die E-Mail-Adresse des Datenschutzbeauftragten ist auf der Datenschutzseite durch ein Verschleierungsskript verborgen, bestätigt werden konnte nur der Postweg zum Datenschutzbeauftragten. FOAF nimmt Widersprüche gegen Verarbeitung auf Grundlage berechtigter Interessen an und prüft Löschanträge im Einzelfall."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.foaf.sk/",
+      "evidence": "Odhaľte vlastnícke a obchodné prepojenia medzi firmami a podnikateľmi pomocou nášho inteligentného algoritmu.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.foaf.sk/info/podmienky-ochrany-sukromia",
+      "evidence": "Fyzické osoby, vystupujúce vo vzťahu k právnickej osobe, najmä spoločníci, konatelia",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.foaf.sk/info/podmienky-ochrany-sukromia",
+      "evidence": "Fyzické osoby v postavení konečných užívateľov výhod",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.foaf.sk/info/podmienky-ochrany-sukromia",
+      "evidence": "titul, meno, priezvisko, adresa trvalého pobytu",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.foaf.sk/info/podmienky-ochrany-sukromia",
+      "evidence": "meno, priezvisko, adresa trvalého pobytu a dátum narodenia",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.foaf.sk/info/podmienky-ochrany-sukromia",
+      "evidence": "ktoré sprístupňujeme a vytvárame na základe verejne dostupných dát.",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.foaf.sk/info/podmienky-ochrany-sukromia",
+      "evidence": "Korešpondenčná adresa: Zodpovedná osoba (DPO), Pribinova 30.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.foaf.sk/info/podmienky-ochrany-sukromia",
+      "evidence": "spoločnosť Foaf, s.r.o. so sídlom Pribinova 30, Bratislava",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.foaf.sk/info/podmienky-ochrany-sukromia",
+      "evidence": "Právo namietať máte aj voči spracúvaniu Vašich osobných údajov na základe oprávnených záujmov.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

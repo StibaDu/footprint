@@ -1,0 +1,122 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "experian-marketing-us",
+  "name": "Experian Marketing Solutions",
+  "legalName": "Experian Marketing Solutions, LLC",
+  "website": "https://www.experian.com",
+  "categories": [
+    "marketing-lists",
+    "data-enrichment"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "US"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Experian's US consumer data business, including Experian Marketing Solutions, LLC, collects personal and online identifiers such as name, postal address and telephone number from public records and other sources and draws inferences about consumers' predicted characteristics and preferences.",
+    "de": "Das US-Verbraucherdatengeschäft von Experian, darunter Experian Marketing Solutions, LLC, erhebt persönliche und Online-Kennungen wie Name, Postanschrift und Telefonnummer aus öffentlichen Registern und anderen Quellen und leitet daraus Annahmen über voraussichtliche Merkmale und Vorlieben von Verbrauchern ab."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "interests"
+  ],
+  "removal": {
+    "email": "optout@experian.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://consumerprivacy.experian.com",
+    "postal": null,
+    "identifiers": [
+      "name",
+      "address",
+      "phone",
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "birthDate"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Experian accepts opt-out and limit requests by email at optout@experian.com without identity verification. Access, deletion and correction go through the Privacy Rights Portal, which asks for full name, current address, phone number and email address; postal requests need an identity document. Agents need signed written permission for opt-outs and a power of attorney for access, deletion and correction.",
+      "de": "Experian nimmt Widersprüche gegen Verkauf und Einschränkungsanträge per E-Mail an optout@experian.com ohne Identitätsprüfung an. Auskunft, Löschung und Berichtigung laufen über das Privacy Rights Portal, das vollständigen Namen, aktuelle Adresse, Telefonnummer und E-Mail-Adresse verlangt, schriftliche Anträge per Post brauchen ein Ausweisdokument. Bevollmächtigte benötigen für Widersprüche eine unterschriebene schriftliche Erlaubnis und für Auskunft, Löschung und Berichtigung eine Vollmacht."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.experian.com/privacy/us-consumer-data-privacy-policy",
+      "evidence": "Experian Marketing Solutions, LLC; Experian Health, Inc.; Experian Information Solutions, Inc.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.com/privacy/us-consumer-data-privacy-policy",
+      "evidence": "Personal and online identifiers (such as first and last name, postal address, telephone number ... Inferences drawn from the above information about your predicted characteristics and preferences",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.com/privacy/us-consumer-data-privacy-policy",
+      "evidence": "By email at optout@experian.com (for opt out and limit only)",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.com/privacy/us-consumer-data-privacy-policy",
+      "evidence": "Online at consumerprivacy.experian.com ... consumers from all states and territories may submit privacy rights requests through our Privacy Rights Portal.",
+      "supports": [
+        "formUrl",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.com/privacy/us-consumer-data-privacy-policy",
+      "evidence": "For requests to opt-out, you may designate an authorized agent by submitting a written and signed permission ... a power of attorney valid under the laws of your state",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.com/privacy/us-consumer-data-privacy-policy",
+      "evidence": "we will need your complete name, current address, phone number, and email address ... you must provide one item of documentation to verify your identity",
+      "supports": [
+        "identityCheck",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry2025.csv",
+      "evidence": "Data broker name: Experian Marketing Solutions, LLC ... https://www.experian.com ... privacyrequests@experian.com ... https://www.experian.com/privacy/us-consumer-data-privacy-policy",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

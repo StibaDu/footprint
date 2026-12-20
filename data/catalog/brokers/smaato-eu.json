@@ -1,0 +1,136 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "smaato-eu",
+  "name": "Smaato",
+  "legalName": "Smaato, Inc.",
+  "website": "https://www.smaato.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "CH"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Smaato runs a mobile advertising platform. It processes IP addresses, rough geolocation, cookie IDs and mobile advertising IDs, age, gender and device information of app users, which can be associated with information about their interests, demographics or transactions.",
+    "de": "Smaato betreibt eine Plattform für mobile Werbung. Dabei verarbeitet Smaato IP-Adressen, grobe Standortdaten, Cookie-IDs und mobile Werbe-IDs, Alter, Geschlecht und Geräteinformationen von App-Nutzern, die mit Angaben zu Interessen, Demografie oder Transaktionen verknüpft werden können."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "location",
+    "interests"
+  ],
+  "removal": {
+    "email": "datarights@smaato.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://verve.com/data-subject-request-form/",
+    "postal": "Smaato, Inc., 233 Spring Street, 2nd Fl, New York, NY 10013, USA",
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Smaato, Inc. is the controller for users in the EEA, Switzerland and the UK, and its Data Protection Officer is the law firm Fieldfisher in Hamburg. The current EU policy hides its email addresses from automated reading; datarights@smaato.com is the rights mailbox named in Smaato's California notice. Requests are matched to the mobile advertising ID and should name the app concerned if possible; data Smaato processes for clients is referred to them.",
+      "de": "Smaato, Inc. ist für Nutzer im EWR, in der Schweiz und im Vereinigten Königreich verantwortlich, Datenschutzbeauftragter ist die Kanzlei Fieldfisher in Hamburg. Die aktuelle EU-Richtlinie verbirgt ihre E-Mail-Adressen vor automatischem Lesen, datarights@smaato.com ist das Postfach für Betroffenenrechte aus dem kalifornischen Hinweis von Smaato. Anfragen werden der mobilen Werbe-ID zugeordnet und sollten nach Möglichkeit die betroffene App nennen, Daten, die Smaato für Kunden verarbeitet, werden an diese verwiesen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.smaato.com/privacy/",
+      "evidence": "the data controller Smaato, Inc. for users based in the European Economic Area, Switzerland or the UK.",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.smaato.com/privacy/",
+      "evidence": "233 Spring Street, 2nd Fl, New York, NY 10013.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.smaato.com/privacy/",
+      "evidence": "IP addresses, from which geographic location may be inferred ... Cookie IDs, Mobile advertising identifiers, such as iOS IDFAs and Google Advertising IDs",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.smaato.com/privacy/",
+      "evidence": "associated with other information about End Users' interests, demographics, or transactions.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.smaato.com/wp-content/uploads/2025/11/Smaato-California-Privacy-Notice.pdf",
+      "evidence": "sending an email to datarights@smaato.com;",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.smaato.com/privacy/",
+      "evidence": "Your Privacy Choices at Verve",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.smaato.com/privacy/",
+      "evidence": "Please identify the Client your request refers to (if possible).",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.smaato.com/privacy/",
+      "evidence": "consider the difficulty of verifying whether a mobile identifier and data we have linked to it truly",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.smaato.com/privacy/",
+      "evidence": "Fieldfisher Tech Rechtsanwaltsgesellschaft mbH",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,166 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "nrki-cncb-cz",
+  "name": "NRKI · Nebankovní registr klientských informací",
+  "legalName": "CNCB Czech Non-Banking Credit Bureau, z.s.p.o.",
+  "website": "https://www.cncb.cz",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "CZ"
+  ],
+  "headquarters": "CZ",
+  "summary": {
+    "en": "NRKI is the Czech register of credit information on clients of non-bank lenders, run by the association CNCB, which is also the controller. It holds names, birth dates, birth numbers and home addresses together with data on financial obligations and payment behaviour.",
+    "de": "NRKI ist das tschechische Register mit Kreditinformationen über Kunden von Nichtbanken-Kreditgebern, betrieben vom Verband CNCB, der auch Verantwortlicher ist. Es enthält Namen, Geburtsdaten, Geburtsnummern und Wohnadressen sowie Daten zu finanziellen Verpflichtungen und Zahlungsverhalten."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address",
+    "creditData"
+  ],
+  "removal": {
+    "email": "poverenec@cncb.cz",
+    "emailLanguages": [
+      "cs"
+    ],
+    "formUrl": null,
+    "postal": "CNCB Czech Non-Banking Credit Bureau, z.s.p.o., Štětkova 1638/18, 140 00 Praha 4, Czech Republic",
+    "identifiers": [
+      "name",
+      "birthDate"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "CNCB directs requests to the client centre that CRIF runs (klient@crif.com), where e-mailed requests need a qualified electronic signature; its data protection officer can be contacted by e-mail when a matter is not resolved there. Objection is possible where processing rests on legitimate interests. Data is kept four years after all obligations are met.",
+      "de": "CNCB verweist Anträge an das von CRIF betriebene Kundenzentrum (klient@crif.com), wo E-Mail-Anträge eine qualifizierte elektronische Signatur brauchen; der Datenschutzbeauftragte ist per E-Mail erreichbar, wenn ein Anliegen dort nicht gelöst wird. Ein Widerspruch ist möglich, soweit die Verarbeitung auf berechtigten Interessen beruht. Daten werden vier Jahre nach Erfüllung aller Verpflichtungen gespeichert."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.cncb.cz/",
+      "evidence": "Obsahuje data vypovídající o bonitě, důvěryhodnosti a platební morálce osob a společností.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cncb.cz/obecne-narizeni-o-ochrane-osobnich-udaju/",
+      "evidence": "Provozovatelem NRKI je CNCB, který je také správcem vašich osobních údajů v NRKI.",
+      "supports": [
+        "exists",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cncb.cz/obecne-narizeni-o-ochrane-osobnich-udaju/",
+      "evidence": "máte možnost obrátit se na pověřence pro ochranu osobních údajů elektronicky na adrese poverenec@cncb.cz.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cncb.cz/obecne-narizeni-o-ochrane-osobnich-udaju/",
+      "evidence": "Svá práva můžete uplatnit v Klientském centru provozovaném společností CRIF.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cncb.cz/obecne-narizeni-o-ochrane-osobnich-udaju/",
+      "evidence": "identifikační osobní údaje klienta (tj. jméno, příjmení, rodné příjmení, datum narození",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cncb.cz/obecne-narizeni-o-ochrane-osobnich-udaju/",
+      "evidence": "adresa bydliště klienta",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cncb.cz/obecne-narizeni-o-ochrane-osobnich-udaju/",
+      "evidence": "osobní údaje vypovídající o finančních závazcích klienta, které vznikly",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cncb.cz/obecne-narizeni-o-ochrane-osobnich-udaju/",
+      "evidence": "se sídlem Štětkova 1638/18, Nusle, 140 00 Praha 4",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cncb.cz/obecne-narizeni-o-ochrane-osobnich-udaju/",
+      "evidence": "CNCB osobní údaje dále nezpracovává, pokud Vám neprokáže závažné oprávněné důvody.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cncb.cz/obecne-narizeni-o-ochrane-osobnich-udaju/",
+      "evidence": "po dobu dalších čtyř (4) let po splnění všech závazků klienta",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://kolikmam.cz/klientske-centrum",
+      "evidence": "Plná moc k žádosti o výpis (FO)",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://kolikmam.cz/klientske-centrum",
+      "evidence": "elektronické žádosti podepsané pomocí zaručeného elektronického podpisu s certifikátem",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

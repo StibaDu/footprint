@@ -1,0 +1,131 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "brekiadata-es",
+  "name": "BrekiaData",
+  "legalName": "BREKIADATA SL",
+  "website": "https://www.brekiadata.com",
+  "categories": [
+    "b2b-contacts",
+    "address-trading"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "ES"
+  ],
+  "headquarters": "ES",
+  "summary": {
+    "en": "BrekiaData sells databases of companies and self-employed professionals in Spain with name, address, phone, email, website and activity. The data are compiled from public sources such as telephone and business directories and the BORME and re-extracted every six months.",
+    "de": "BrekiaData verkauft Datenbanken mit Unternehmen und Selbstständigen in Spanien mit Name, Adresse, Telefon, E-Mail, Website und Tätigkeit. Die Daten stammen aus öffentlichen Quellen wie Telefon- und Firmenverzeichnissen und dem BORME und werden alle sechs Monate neu extrahiert."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "workEmail"
+  ],
+  "removal": {
+    "email": "info@brekiadata.com",
+    "emailLanguages": [
+      "es"
+    ],
+    "formUrl": null,
+    "postal": "BREKIADATA SL, c/ Ambrosio de la Cuesta 12B, 41014 Sevilla",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "phone",
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "none",
+    "suppressionList": null,
+    "notes": {
+      "en": "To be excluded, a person writes to info@brekiadata.com with the email, phone number or tax ID (CIF/NIF) to exclude; any one of them is enough. BrekiaData asks for no reason and no ID copy and replies within one month. Erasure, rectification and objection requests go to the same address. If the data reappear in a later update, the removal can be requested again.",
+      "de": "Für den Ausschluss schreibt man an info@brekiadata.com und nennt die E-Mail-Adresse, Telefonnummer oder Steuerkennung (CIF/NIF), die ausgeschlossen werden soll. Eine dieser Angaben genügt. BrekiaData verlangt keine Begründung und keine Ausweiskopie und antwortet innerhalb eines Monats. Löschung, Berichtigung und Widerspruch laufen über dieselbe Adresse. Tauchen die Daten bei einer späteren Aktualisierung wieder auf, kann der Ausschluss erneut beantragt werden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.brekiadata.com/privacidad/empresas-y-profesionales/",
+      "evidence": "Escríbanos a info@brekiadata.com indicando el email, el teléfono o el CIF/NIF que quiere excluir.",
+      "supports": [
+        "email",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.brekiadata.com/privacidad/empresas-y-profesionales/",
+      "evidence": "No le pediremos copia del DNI.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.brekiadata.com/privacidad/empresas-y-profesionales/",
+      "evidence": "BREKIADATA SL, CIF B02827905, c/ Ambrosio de la Cuesta 12B, 41014 Sevilla",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.brekiadata.com/privacidad/empresas-y-profesionales/",
+      "evidence": "nombre, dirección, teléfono, email, web y actividad.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.brekiadata.com/privacidad/empresas-y-profesionales/",
+      "evidence": "Proceden de fuentes de acceso público: guías y repertorios telefónicos y de empresas",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.brekiadata.com/privacidad/empresas-y-profesionales/",
+      "evidence": "si sus datos vuelven a aparecer en una actualización, puede pedir la baja de nuevo.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.brekiadata.com/faq/",
+      "evidence": "Comercializamos bases de datos de empresas y profesionales.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.brekiadata.com/faq/",
+      "evidence": "Estas BBDD se vuelven a extraer cada 6 meses de forma que estén permanentemente actualizadas.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

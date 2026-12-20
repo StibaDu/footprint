@@ -1,0 +1,159 @@
+{% extends "base.html" %}
+{% block title %}Overview{% endblock %}
+{% block heading %}Good to see you, {{ profile.full_name.split()[0] }}.{% endblock %}
+{% block subheading %}
+<p class="subheading">Everything stays on this Mac. Review what was found, decide what stays online, and approve every request before it leaves your mailbox.</p>
+{% endblock %}
+{% block actions %}
+<a class="btn" href="/discover">Find exposures</a>
+<a class="btn btn-primary" href="/inbox">Review inbox{% if inbox_count %} ({{ inbox_count }}){% endif %}</a>
+{% endblock %}
+
+{% block content %}
+<div class="stat-grid">
+  <article class="card stat accent-amber">
+    <div class="stat-label">Needs your decision</div>
+    <div class="stat-value">{{ data.exposure_counts.get('new', 0) }}</div>
+    <div class="stat-note">New findings in the inbox</div>
+  </article>
+  <article class="card stat accent-blue">
+    <div class="stat-label">Draft requests</div>
+    <div class="stat-value">{{ data.request_counts.get('draft', 0) }}</div>
+    <div class="stat-note">Nothing is sent until you approve</div>
+  </article>
+  <article class="card stat accent-red">
+    <div class="stat-label">Active cases</div>
+    <div class="stat-value">{{ data.request_counts.get('sent', 0) + data.request_counts.get('awaiting', 0) + data.request_counts.get('reply_received', 0) + data.request_counts.get('needs_action', 0) + data.request_counts.get('completed_claimed', 0) }}</div>
+    <div class="stat-note">Waiting, replied, or needing action</div>
+  </article>
+  <article class="card stat accent-green">
+    <div class="stat-label">Verified removed</div>
+    <div class="stat-value">{{ data.request_counts.get('verified_removed', 0) }}</div>
+    <div class="stat-note">Confirmed after follow-up or re-check</div>
+  </article>
+</div>
+
+<div class="grid grid-main-side">
+  <div class="stack">
+    {% if data.due_followups or data.due_rechecks %}
+    <section class="card card-pad due-card">
+      <div class="row-between">
+        <div>
+          <h2>Keep the pressure on</h2>
+        </div>
+        <span class="pill pill-amber">{{ data.due_followups|length + data.due_rechecks|length }} item(s)</span>
+      </div>
+      <div class="stack-sm mt-16">
+        {% for req in data.due_followups %}
+        <div class="row-between">
+          <div>
+            <a class="request-target" href="/requests/{{ req.id }}">{{ req.target_name }}</a>
+            <div class="request-sub">Follow-up was due {{ req.follow_up_at|fmt_date }}, {{ req.kind|kind_label }}</div>
+          </div>
+          <a class="btn btn-amber btn-sm" href="/requests/{{ req.id }}#followup">Prepare follow-up</a>
+        </div>
+        {% endfor %}
+        {% for req in data.due_rechecks %}
+        <div class="row-between">
+          <div>
+            <a class="request-target" href="/requests/{{ req.id }}">{{ req.target_name }}</a>
+            <div class="request-sub">Re-check due {{ req.recheck_at|fmt_date }}, {{ req.status|status_label }}</div>
+          </div>
+          <a class="btn btn-sm" href="/requests/{{ req.id }}">Open case</a>
+        </div>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+
+    <section class="card card-pad">
+      <div class="section-head">
+        <div>
+          <h2>Latest requests</h2>
+        </div>
+        <a class="btn btn-sm btn-ghost" href="/requests">View all</a>
+      </div>
+      {% if data.recent_requests %}
+      <div class="table-wrap">
+        <table class="request-table">
+          <thead><tr><th>Target</th><th>Type</th><th>Status</th><th>Updated</th></tr></thead>
+          <tbody>
+            {% for req in data.recent_requests %}
+            <tr>
+              <td><a class="request-target" href="/requests/{{ req.id }}">{{ req.target_name }}</a><div class="request-sub">{{ req.recipient_email or 'Manual task' }}</div></td>
+              <td>{{ req.kind|kind_label }}</td>
+              <td><span class="pill {% if req.status == 'verified_removed' %}pill-green{% elif req.status == 'draft' %}pill-gray{% elif req.status in ('needs_action','rejected') %}pill-red{% elif req.status == 'completed_claimed' %}pill-amber{% else %}pill-blue{% endif %}">{{ req.status|status_label }}</span></td>
+              <td class="muted nowrap">{{ req.updated_at|fmt_date }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      {% else %}
+      <div class="empty">
+        <h3>No requests yet</h3>
+        <p>Find exposures first, or choose brokers from the catalog. Requests are created as drafts so you can review every word.</p>
+        <a class="btn btn-primary" href="/catalog">Open broker catalog</a>
+      </div>
+      {% endif %}
+    </section>
+
+    <section class="card card-pad">
+      <div class="section-head">
+        <div>
+          <h2>Your removal loop</h2>
+        </div>
+      </div>
+      <div class="grid grid-4">
+        <div><span class="pill pill-green">Discover</span><p class="small mt-8 muted">Mailbox accounts, manual URLs, breaches, broker search pages.</p></div>
+        <div><span class="pill pill-amber">Decide</span><p class="small mt-8 muted">Keep online, request removal, mark not mine, or snooze.</p></div>
+        <div><span class="pill pill-blue">Send</span><p class="small mt-8 muted">Edit and approve GDPR emails from your own mailbox.</p></div>
+        <div><span class="pill pill-violet">Verify</span><p class="small mt-8 muted">Log replies, chase after 30 days, confirm removal by re-check.</p></div>
+      </div>
+    </section>
+  </div>
+
+  <aside class="stack">
+    <section class="card card-pad">
+      <h2>Get to a clean sweep</h2>
+      <div class="onboarding-list">
+        <a class="step-item done" href="/profile">
+          <span class="step-num">✓</span>
+          <span><strong>Identity profile</strong><span class="step-text">{{ profile.full_name }}, {{ profile.emails|length }} email(s), {{ profile.addresses|length }} address(es)</span></span>
+        </a>
+        <a class="step-item {% if steps.mailbox %}done{% endif %}" href="/mailbox">
+          <span class="step-num">{% if steps.mailbox %}✓{% else %}2{% endif %}</span>
+          <span><strong>Connect a mailbox</strong><span class="step-text">{% if steps.mailbox and steps.sending %}Connected. Scanning and sending are available.{% elif steps.mailbox %}Mailbox found. Scanning is ready; choose a sending account under Mailbox.{% else %}Apple Mail accounts or IMAP are needed for automatic scanning and sending.{% endif %}</span></span>
+        </a>
+        <a class="step-item {% if steps.inbox_scan %}done{% endif %}" href="/discover">
+          <span class="step-num">{% if steps.inbox_scan %}✓{% else %}3{% endif %}</span>
+          <span><strong>Scan for accounts &amp; exposures</strong><span class="step-text">{% if steps.inbox_scan %}Mailbox findings are in your inbox.{% else %}Read sender domains, add URLs, check breaches.{% endif %}</span></span>
+        </a>
+        <a class="step-item {% if steps.catalog %}done{% endif %}" href="/catalog">
+          <span class="step-num">{% if steps.catalog %}✓{% else %}4{% endif %}</span>
+          <span><strong>Queue broker removals</strong><span class="step-text">{% if steps.catalog %}Drafts exist for catalog brokers.{% else %}{{ catalog_stats.email_eu }} regional brokers accept email requests.{% endif %}</span></span>
+        </a>
+        <a class="step-item {% if steps.sent %}done{% endif %}" href="/requests?status=draft">
+          <span class="step-num">{% if steps.sent %}✓{% else %}5{% endif %}</span>
+          <span><strong>Approve &amp; send</strong><span class="step-text">{% if steps.sent %}Requests have been sent from your mailbox.{% else %}Review each letter, then approve. Nothing sends by itself.{% endif %}</span></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="card card-pad card-soft">
+      <h3>Letters in German, English, and Japanese</h3>
+      <p class="muted small mt-8">Footprint matches the language to the target: German for German, Austrian, and Swiss brokers and .de/.at/.ch sites; Japanese for .jp sites, Japanese pages, and Japanese subjects; English otherwise. You can edit or rewrite every draft.</p>
+      <div class="catalog-stats mt-12">
+        <span class="pill pill-green">{{ catalog_stats.de }} focus DE</span>
+        <span class="pill pill-blue">{{ catalog_stats.eu }} DE + EU</span>
+        <span class="pill pill-gray">{{ catalog_stats.email_eu }} email-ready</span>
+      </div>
+    </section>
+
+    <section class="card card-pad card-soft">
+      <h3>What leaves this Mac?</h3>
+      <p class="muted small mt-8">Only the pages you ask Footprint to fetch, local Apple Mail reads or your IMAP server, breach lookups you start with XposedOrNot, and the removal emails you approve, sent from your own account. There is no Footprint cloud, analytics, or telemetry.</p>
+    </section>
+  </aside>
+</div>
+{% endblock %}

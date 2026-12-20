@@ -1,0 +1,113 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "red-flag-alert",
+  "name": "Red Flag Alert",
+  "legalName": "Red Flag Alert Technology Group Limited",
+  "website": "https://www.redflagalert.com",
+  "categories": [
+    "business-information",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Red Flag Alert offers a platform with entity, identity, financial and regulatory data on businesses for risk, growth, compliance and onboarding checks. Its privacy policy lists company and employment details such as position held and contact information, sourced from data suppliers and public databases including the electoral roll, and names data reselling partners among recipients.",
+    "de": "Red Flag Alert bietet eine Plattform mit Unternehmens-, Identitäts-, Finanz- und Regulierungsdaten für Risiko-, Wachstums-, Compliance- und Onboarding-Prüfungen. Die Datenschutzerklärung nennt Firmen- und Beschäftigungsdaten wie Position und Kontaktdaten aus Datenlieferungen und öffentlichen Datenbanken einschließlich des Wählerverzeichnisses und führt Wiederverkaufspartner als Empfänger auf."
+  },
+  "dataCategories": [
+    "name",
+    "email",
+    "employer",
+    "jobTitle",
+    "birthDate",
+    "creditData"
+  ],
+  "removal": {
+    "email": "dpo@redflagalert.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Data Protection Officer, Red Flag Alert Technology Group Limited, 49 Peter Street, Manchester, M2 3NG, United Kingdom",
+    "identifiers": [
+      "name",
+      "workEmail"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Rights requests go to the voluntarily appointed Data Protection Officer by email. The policy names data reselling partners among recipients, so data may also be held by them.",
+      "de": "Betroffenenanfragen gehen per E-Mail an den freiwillig bestellten Datenschutzbeauftragten. Die Datenschutzerklärung nennt Wiederverkaufspartner als Empfänger, die Daten können also auch dort liegen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.redflagalert.com/privacy-policy",
+      "evidence": "contact our voluntarily appointed Data Protection Officer at DPO@RedFlagAlert.com.",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.redflagalert.com/privacy-policy",
+      "evidence": "Company and Employment details including company, position held, and contact information",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.redflagalert.com/privacy-policy",
+      "evidence": "Sourced from data suppliers including public databases, including the electoral role.",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.redflagalert.com/privacy-policy",
+      "evidence": "Data reselling partners",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.redflagalert.com/privacy-policy",
+      "evidence": "Red Flag Alert Technology Group Limited",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.redflagalert.com/",
+      "evidence": "Assess risk, growth, compliance, and onboarding in one place.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

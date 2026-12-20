@@ -1,0 +1,112 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "unleadmited-it",
+  "name": "Unleadmited",
+  "legalName": "Unleadmited S.r.l.",
+  "website": "https://www.vinciadesso.com",
+  "categories": [
+    "marketing-lists"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "IT"
+  ],
+  "headquarters": "IT",
+  "summary": {
+    "en": "Unleadmited runs online prize contests such as vinciadesso.com and collects entrants' personal data. With consent, it passes name, sex, postal address, email and phone number to third-party companies that use them for their own marketing; the Italian data protection authority describes it as a list provider.",
+    "de": "Unleadmited betreibt Online-Gewinnspiele wie vinciadesso.com und erhebt dabei personenbezogene Daten der Teilnehmer. Mit Einwilligung gibt es Name, Geschlecht, Anschrift, E-Mail und Telefonnummer an Drittfirmen für deren eigenes Marketing weiter; die italienische Datenschutzbehörde bezeichnet es als Listenanbieter."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "email",
+    "phone",
+    "birthDate"
+  ],
+  "removal": {
+    "email": "info@unleadmitedsrl.com",
+    "emailLanguages": [
+      "it"
+    ],
+    "formUrl": null,
+    "postal": "Unleadmited S.r.l., Via G. Marconi 26, Pedara (CT), Italy",
+    "identifiers": [
+      "email",
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The data protection officer can be reached at dpo@unleadmitedsrl.com. Third-party companies that received the data act as independent controllers and need their own request.",
+      "de": "Der Datenschutzbeauftragte ist unter dpo@unleadmitedsrl.com erreichbar. Drittfirmen, die die Daten erhalten haben, handeln als eigenständige Verantwortliche und brauchen einen eigenen Antrag."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.vinciadesso.com/privacy",
+      "evidence": "Inviando un messaggio di posta elettronica all’indirizzo info@unleadmitedsrl.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.vinciadesso.com/privacy",
+      "evidence": "Unleadmited S.r.l. con sede legale in Pedara (CT), via G. Marconi n. 26, Codice Fiscale/Partita IVA n. 05774020878",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.vinciadesso.com/privacy",
+      "evidence": "saranno comunicati dal Titolare alle aziende terze appartenenti alle seguenti categorie merceologiche:",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.vinciadesso.com/privacy",
+      "evidence": "(ovvero nome, cognome, sesso, indirizzo, indirizzo di posta elettronica, telefono)",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.vinciadesso.com/",
+      "evidence": "CONCORSO A PREMI con periodo di partecipazione dal 25 agosto 2025 al giorno 24 agosto 2026",
+      "supports": [
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/print/10227081",
+      "evidence": "predispone i form di iscrizione e la raccolta dei dati",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

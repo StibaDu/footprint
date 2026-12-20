@@ -1,0 +1,135 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "people-data-labs",
+  "name": "People Data Labs",
+  "legalName": "People Data Labs, Inc.",
+  "website": "https://www.peopledatalabs.com",
+  "categories": [
+    "data-enrichment",
+    "b2b-contacts"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "People Data Labs provides person and company data through APIs such as Person Enrichment and Person Search, built from thousands of proprietary and public sources. Person records can include names, work and personal email addresses, phone numbers, job title, employer, address and social profiles.",
+    "de": "People Data Labs stellt Personen- und Firmendaten über Schnittstellen wie Person Enrichment und Person Search bereit, zusammengeführt aus tausenden eigenen und öffentlichen Quellen. Personendatensätze können Namen, berufliche und private E-Mail-Adressen, Telefonnummern, Funktion, Arbeitgeber, Anschrift und Social-Media-Profile enthalten."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "workEmail",
+    "email",
+    "phone",
+    "jobTitle",
+    "employer",
+    "address",
+    "socialProfiles"
+  ],
+  "removal": {
+    "email": "privacy@peopledatalabs.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://privacy.peopledatalabs.com/?modal=select-subject",
+    "postal": null,
+    "identifiers": [
+      "name",
+      "email"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "PDL's documentation says it honors privacy rights requests submitted through the Privacy Center form linked in its website footer and at privacy@peopledatalabs.com. Deletions and opt-outs apply immediately to the API dataset and reach data license customers with later builds. The privacy policy and Privacy Center render only in a browser app and could not be read, so rules on agents and identity checks are not confirmed. The separate Do Not Sell or Share form for U.S. residents matches records by full name and email address.",
+      "de": "Laut Dokumentation bearbeitet PDL Anträge zu Datenschutzrechten über das im Website-Footer verlinkte Privacy-Center-Formular und unter privacy@peopledatalabs.com. Löschungen und Opt-outs gelten sofort für den API-Datenbestand und erreichen Lizenzkunden mit späteren Datenständen. Datenschutzrichtlinie und Privacy Center werden nur in einer Browser-Anwendung angezeigt und waren nicht lesbar, daher sind Regeln zu Vertretern und Identitätsprüfung nicht bestätigt. Das separate Formular Do Not Sell or Share für US-Bewohner ordnet Datensätze über vollständigen Namen und E-Mail-Adresse zu."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://docs.peopledatalabs.com/docs/data-sources",
+      "evidence": "Data Subject Rights (DSR) ... We honor privacy rights requests submitted through our Privacy Center form ... in our website footer and privacy@peopledatalabs.com",
+      "supports": [
+        "exists",
+        "email",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://docs.peopledatalabs.com/docs/data-sources",
+      "evidence": "People Data Labs has thousands of data sources that enhance our person data and our ancillary canonical location, ... school and company datasets. ... Our public data sources include open-sourced datasets, publicly available data, governmental public records and others",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://docs.peopledatalabs.com/docs/data-sources",
+      "evidence": "Deletions and opt-outs are immediately applied to the dataset. ... Deletions and opt-outs are reflected in future builds.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://docs.peopledatalabs.com/docs/fields",
+      "evidence": "This page details the Person Data that we provide through our Person APIs, such as Person Enrichment and Person Search. ... The person's full name. ... The person's current work email. ... All personal emails associated with the person. ... All phone numbers associated with the person.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://docs.peopledatalabs.com/docs/fields",
+      "evidence": "The day the person was born. ... The person's current job title. ... The person's current company's name. ... The person's current street address. ... Social profiles associated with the person.",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.peopledatalabs.com/",
+      "evidence": "© 2026 People Data Labs, Inc. All rights reserved.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.peopledatalabs.com/do-not-sell-or-share",
+      "evidence": "will apply to records that can be matched using the information I provide ... I do not live in the United States",
+      "supports": [
+        "identifiers",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.peopledatalabs.com/pdf/privacy-security-overview.pdf",
+      "evidence": "Our infrastructure and software are designed to be compliant from the ground up with GDPR, CCPA",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

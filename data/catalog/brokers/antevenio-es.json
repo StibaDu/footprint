@@ -1,0 +1,87 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "antevenio-es",
+  "name": "Antevenio",
+  "legalName": "ISPD Network, S.A.",
+  "website": "https://www.antevenio.com",
+  "categories": [
+    "marketing-lists",
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "ES"
+  ],
+  "headquarters": "ES",
+  "summary": {
+    "en": "Antevenio is a Spanish performance marketing company focused on lead generation. It says it has more than 20 million users in its own databases worldwide, alongside specialised portals and audiences that it uses for advertisers' campaigns.",
+    "de": "Antevenio ist ein spanisches Performance-Marketing-Unternehmen mit Schwerpunkt Leadgenerierung. Nach eigener Aussage verfügt es über mehr als 20 Millionen Nutzer in eigenen Datenbanken weltweit sowie über Fachportale und Zielgruppen, die es für Kampagnen von Werbekunden nutzt."
+  },
+  "dataCategories": [],
+  "removal": {
+    "email": "privacy@antevenio.com",
+    "emailLanguages": [
+      "es"
+    ],
+    "formUrl": null,
+    "postal": "ISPD Network, S.A., Calle de Apolonio Morales 13C, 28036 Madrid, Spain",
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Antevenio asks for the subject line \"Derechos de Protección de Datos\". The data protection officer can be reached at dpo@letsrebold.com.",
+      "de": "Antevenio bittet um den Betreff \"Derechos de Protección de Datos\". Der Datenschutzbeauftragte ist unter dpo@letsrebold.com erreichbar."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.antevenio.com/politica-de-privacidad/",
+      "evidence": "mediante los correos electrónicos privacy@antevenio.com y/o dpo@letsrebold.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.antevenio.com/politica-de-privacidad/",
+      "evidence": "con CIF A-81872095, que tiene su domicilio en Calle de Apolonio Morales 13C, 28036 Madrid",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.antevenio.com/",
+      "evidence": "Con más de 20 millones de usuarios en BBDD propias en todo el mundo",
+      "supports": [
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.antevenio.com/",
+      "evidence": "Impulsamos el crecimiento de tu marca a través de un modelo 100% enfocado en resultados",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

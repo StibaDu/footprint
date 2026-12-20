@@ -1,0 +1,101 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "companyweb-be",
+  "name": "Companyweb",
+  "legalName": "Companyweb BV",
+  "website": "https://www.companyweb.be",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "BE"
+  ],
+  "headquarters": "BE",
+  "summary": {
+    "en": "Companyweb BV in Vilvoorde gives its paying customers information on Belgian companies, self-employed persons and directors, including identification and contact data, mandates and economic and financial information taken from the Belgian Official Gazette, the Crossroads Bank for Enterprises and payment data from other companies.",
+    "de": "Die Companyweb BV in Vilvoorde stellt zahlenden Kunden Informationen über belgische Unternehmen, Selbstständige und Geschäftsführer bereit, darunter Identifikations- und Kontaktdaten, Mandate sowie wirtschaftliche und finanzielle Angaben aus dem Belgischen Staatsblatt, der Zentralen Datenbank der Unternehmen und Zahlungsdaten anderer Unternehmen."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "email",
+    "companyRoles",
+    "creditData"
+  ],
+  "removal": {
+    "email": "dpo@companyweb.be",
+    "emailLanguages": [
+      "nl",
+      "fr",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Companyweb BV, Leuvensesteenweg 248D, 1800 Vilvoorde, Belgium",
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests for access, correction or deletion go to dpo@companyweb.be or by letter and must be accompanied by a copy of the identity card. Companyweb treats names and addresses linked to professional activity as processable without consent and does not remove published register information only because a person finds it harmful.",
+      "de": "Anträge auf Auskunft, Berichtigung oder Löschung gehen an dpo@companyweb.be oder per Brief und müssen eine Kopie des Personalausweises enthalten. Companyweb betrachtet Namen und Anschriften mit Bezug zur beruflichen Tätigkeit als ohne Einwilligung verarbeitbar und entfernt veröffentlichte Registerangaben nicht allein deshalb, weil eine Person sie als nachteilig empfindet."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.companyweb.be/en/privacy-policy",
+      "evidence": "The BV Companyweb with registered office at 1800 Vilvoorde, Leuvensesteenweg 248D ... registered with the CBE (LER Brussels) under the number: 0869.703.978.",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companyweb.be/en/privacy-policy",
+      "evidence": "to correct, modify or delete your Personal Data ... by sending an e-mail to dpo@companyweb.be or by letter to the address Leuvensesteenweg 248D, ... accompanied by a copy of your identity card.",
+      "supports": [
+        "email",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companyweb.be/en/privacy-policy",
+      "evidence": "identification data,Contact details (phone and email), personal characteristics ... economic and financial information, profession and job (mandates)",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companyweb.be/en/privacy-policy",
+      "evidence": "retrieves these Personal Data from publications in the Belgian Official Gazette, from the CBE ... we may make your Personal Data available to our paying customers",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companyweb.be/en/privacy-policy",
+      "evidence": "Names and addresses that we include are exclusively linked to your professional activity and therefore fall within our right to process without your prior consent. ... What we cannot do, however, is remove or adjust information because you feel it would be harmful",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

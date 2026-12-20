@@ -1,0 +1,111 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "creditsafe-dk",
+  "name": "Creditsafe Danmark",
+  "legalName": "Creditsafe Denmark ApS",
+  "website": "https://www.creditsafe.com/dk/da.html",
+  "categories": [
+    "credit-bureau",
+    "business-information",
+    "marketing-lists"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DK"
+  ],
+  "headquarters": "DK",
+  "summary": {
+    "en": "Creditsafe Denmark gives its customers information on the financial situation and creditworthiness of natural and legal persons, based on public sources such as the Central Business Register and Statstidende, and passes personal data to third parties for marketing unless the person has objected.",
+    "de": "Creditsafe Dänemark liefert Kunden Informationen über die wirtschaftliche Lage und Kreditwürdigkeit natürlicher und juristischer Personen auf Grundlage öffentlicher Quellen wie dem zentralen Unternehmensregister und Statstidende und gibt personenbezogene Daten zu Marketingzwecken an Dritte weiter, sofern die Person nicht widersprochen hat."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address",
+    "creditData"
+  ],
+  "removal": {
+    "email": "databeskyttelsesradgiver@creditsafe.dk",
+    "emailLanguages": [
+      "da"
+    ],
+    "formUrl": null,
+    "postal": "Creditsafe Denmark ApS, Strandvejen 125, 2900 Hellerup, Denmark",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "birthDate",
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Creditsafe states that an objection needs no special form and that requests, including deletion, go to the controller contact (support@creditsafe.dk) or the data protection adviser (databeskyttelsesradgiver@creditsafe.dk).",
+      "de": "Creditsafe erklärt, dass ein Widerspruch keine besondere Form braucht und Anfragen einschließlich Löschung an die Kontaktadresse des Verantwortlichen (support@creditsafe.dk) oder an den Datenschutzberater (databeskyttelsesradgiver@creditsafe.dk) gehen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.creditsafe.com/dk/da/legal/information-til-den-registrerede.html",
+      "evidence": "E-mail: databeskyttelsesradgiver@creditsafe.dk",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/dk/da/legal/information-til-den-registrerede.html",
+      "evidence": "Personoplysninger som fx efternavn, fornavn, fødselsdato, bopælsadresse, tidligere adresser",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/dk/da/legal/information-til-den-registrerede.html",
+      "evidence": "Dataene kommer fra offentlige kilder såsom Det centrale virksomhedsregister og Statstidende.",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/dk/da/legal/information-til-den-registrerede.html",
+      "evidence": "så længe du ikke har fremsat indsigelse",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/dk/da/legal/information-til-den-registrerede.html",
+      "evidence": "Ret venligst alle forespørgsler om oplysninger om de data, vi opbevarer om dig,",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/dk/da/legal/information-til-den-registrerede.html",
+      "evidence": "Creditsafe Denmark ApS, Strandvejen 125, 2900 Hellerup ... CVR-nummer: 36074906",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,144 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "entity-ee",
+  "name": "Entity.ee",
+  "legalName": "Confia OÜ",
+  "website": "https://entity.ee",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EE"
+  ],
+  "headquarters": "EE",
+  "summary": {
+    "en": "Entity.ee, operated by Confia OÜ, publishes information from the Estonian business register, including names, roles and role dates of persons connected to companies, ownership shares where public, country of residence and birth dates.",
+    "de": "Entity.ee, betrieben von der Confia OÜ, veröffentlicht Informationen aus dem estnischen Handelsregister, darunter Namen, Rollen und Rollendaten von Personen mit Unternehmensbezug, öffentliche Beteiligungen, Wohnsitzland und Geburtsdaten."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "info@entity.ee",
+    "emailLanguages": [
+      "et",
+      "en",
+      "ru"
+    ],
+    "formUrl": null,
+    "postal": "Confia OÜ, Pagari 1, Tallinn, Harjumaa",
+    "identifiers": [
+      "name",
+      "profileUrl"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "A removal request by email states the name as shown on the page, the link or identifier of the entry and a short reason why the display excessively infringes the person's rights. Entity.ee may check the requester's identity and answers within one month. A removal only affects entity.ee: the data stay available in the business register's open data, and corrections must also go to the registrar. Person profile pages carry a noindex directive.",
+      "de": "Ein Löschantrag per E-Mail nennt den Namen wie auf der Seite angezeigt, den Link oder die Kennung des Eintrags und eine kurze Begründung, warum die Anzeige die eigenen Rechte übermäßig beeinträchtigt. Entity.ee kann die Identität prüfen und antwortet innerhalb eines Monats. Eine Entfernung betrifft nur entity.ee: Die Daten bleiben in den offenen Daten des Handelsregisters verfügbar, und Berichtigungen müssen auch an den Registerführer gehen. Personenprofile tragen eine noindex-Anweisung."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://entity.ee/andmekaitsetingimused",
+      "evidence": "Taotlused esitada aadressile info@entity.ee.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://entity.ee/andmekaitsetingimused",
+      "evidence": "Taotluse esitaja isikusamasust võidakse kontrollida.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://entity.ee/andmekaitsetingimused",
+      "evidence": "Registrikood: 14407886",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://entity.ee/andmekaitsetingimused",
+      "evidence": "Aadress: Pagari 1, Tallinn, Harjumaa",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://entity.ee/andmekaitsetingimused",
+      "evidence": "Nende andmete allikas on äriregister.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://entity.ee/andmekaitsetingimused",
+      "evidence": "roll juriidilise isiku juures",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://entity.ee/andmekaitsetingimused",
+      "evidence": "Teenus kuvab isikulehtedel andmesubjekti sünnikuupäeva",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://entity.ee/andmete-eemaldamine",
+      "evidence": "oma nimi sellisel kujul, nagu see lehel esineb;",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://entity.ee/andmete-eemaldamine",
+      "evidence": "link lehele või isiku identifikaatorile, mille kohta vastuväide käib;",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://entity.ee/andmete-eemaldamine",
+      "evidence": "jäävad need endiselt kättesaadavaks äriregistri avaandmetes",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

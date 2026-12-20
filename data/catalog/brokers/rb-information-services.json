@@ -1,0 +1,129 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "rb-information-services",
+  "name": "RB Information Services",
+  "legalName": "RB Information Services",
+  "website": "https://rbinformationservices.de",
+  "categories": [
+    "b2b-contacts",
+    "address-trading"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "RB Information Services in Frankfurt builds a database of business addresses through ongoing telephone research. It sells or rents address lists, selectable by industry, company size, job title and region, for B2B direct marketing.",
+    "de": "RB Information Services aus Frankfurt baut durch laufende telefonische Recherchen einen Bestand an Geschäftsadressen auf. Das Unternehmen verkauft oder vermietet Adresslisten, auswählbar nach Branche, Mitarbeiterzahl, Jobtitel und Region, für die B2B-Direktwerbung."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "workEmail",
+    "employer"
+  ],
+  "removal": {
+    "email": "ruediger.birkenbach@rbinformationservices.de",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "RB Information Services, Wiener Str. 79, 60599 Frankfurt",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "workEmail"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy covers business contact data with function, salutation, first and last name and, where available, email address and company address, collected by phone and from freely accessible internet sources such as website imprints. Objections can be addressed to any RBI employee, and RBI states that erasure requests are carried out without delay. The removal email is the data protection officer's address; the general controller contact is contact@rbinformationservices.de.",
+      "de": "Die Datenschutzerklärung betrifft Geschäftskontaktdaten mit Funktion, Anrede, Vor- und Zuname sowie gegebenenfalls E-Mail-Adresse und Firmenanschrift, die telefonisch und aus frei zugänglichen Internetquellen wie Impressen erhoben werden. Widersprüche können an jede Mitarbeiterin und jeden Mitarbeiter von RBI gehen, und Löschverlangen werden laut RBI unverzüglich umgesetzt. Die Lösch-Adresse ist die des Datenschutzbeauftragten, allgemeiner Kontakt des Verantwortlichen ist contact@rbinformationservices.de."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://rbinformationservices.de/Das-Unternehmen/Datenschutz",
+      "evidence": "3. Name und Anschrift des Datenschutzbeauftragten",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://rbinformationservices.de/Das-Unternehmen/Datenschutz",
+      "evidence": "E-Mail: ruediger.birkenbach@rbinformationservices.de",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://rbinformationservices.de/Das-Unternehmen/Datenschutz",
+      "evidence": "RB Information Services Wiener Str.79 60599 Frankfurt",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://rbinformationservices.de/Das-Unternehmen/Datenschutz",
+      "evidence": "zum Zwecke der Direktwerbung im B2B Bereich (ausschließlich Geschäftskunden)",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://rbinformationservices.de/Das-Unternehmen/Datenschutz",
+      "evidence": "deren Funktion, Anrede, Vor-und Zuname, gegebenenfalls die Emailadresse und die Firmenanschrift",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://rbinformationservices.de/Das-Unternehmen/Datenschutz",
+      "evidence": "kann sich die betroffene Person direkt an jede/n Mitarbeiter/in der RBI wenden.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://rbinformationservices.de/Das-Unternehmen/Mietadressen",
+      "evidence": "Unsere ständigen telefonischen Recherchen haben mittlerweile einen Adressbestand generiert.",
+      "supports": [
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://rbinformationservices.de/Das-Unternehmen/Mietadressen",
+      "evidence": "Diese exzellenten Kontingente können Sie nach vorheriger Selektion (Branche, Mitarbeiterzahl, Jobtitel, Region) sowohl zum Kauf als auch zur Miete beziehen.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

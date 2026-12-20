@@ -1,0 +1,96 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "boniversum-de",
+  "name": "Creditreform Boniversum",
+  "legalName": "Creditreform Boniversum GmbH",
+  "website": "https://www.boniversum.de",
+  "categories": [
+    "credit-bureau",
+    "address-trading"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "Creditreform Boniversum GmbH is a German consumer credit agency that stores names, addresses, dates of birth and payment behaviour of persons, supplies credit information and scores to companies and uses part of its data to supply other company databases, including for address trading.",
+    "de": "Die Creditreform Boniversum GmbH ist eine deutsche Verbraucherauskunftei, die Namen, Anschriften, Geburtsdaten und Zahlungsverhalten von Personen speichert, Unternehmen Bonitätsauskünfte und Scorewerte liefert und einen Teil der Daten auch zur Belieferung anderer Firmendatenbanken nutzt, unter anderem für den Adresshandel."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "birthDate",
+    "email",
+    "creditData"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "Creditreform Boniversum GmbH, Hammfelddamm 13, 41460 Neuss, Deutschland",
+    "identifiers": [
+      "name",
+      "address",
+      "birthDate"
+    ],
+    "optionalIdentifiers": [
+      "email"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Boniversum names its Consumer Service at selbstauskunft@boniversum.de for objections and requests. Its data protection officer can be reached at datenschutz@boniversum.de. The domain boniversum.de no longer resolved on 2026-12-06, so the published privacy mailbox cannot receive mail; requests go by post to the address above.",
+      "de": "Boniversum nennt für Widersprüche und Anfragen seinen Consumer Service unter selbstauskunft@boniversum.de. Der Datenschutzbeauftragte ist unter datenschutz@boniversum.de erreichbar. Die Domain boniversum.de war am 2026-12-06 nicht mehr auflösbar, das veröffentlichte Datenschutzpostfach kann daher keine Mails empfangen; Anträge gehen per Post an die oben genannte Anschrift."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.wuerttembergische.de/media/media/ref/datenschutz/boniversum_informationspflicht_art_14_eu_dsgvo.pdf",
+      "evidence": "Ihren formlosen Widerspruch können Sie schriftlich an die Creditreform Boniversum GmbH, Hammfelddamm 13, 41460 Neuss oder per E-Mail an selbstauskunft@boniversum.de richten.",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.wuerttembergische.de/media/media/ref/datenschutz/boniversum_informationspflicht_art_14_eu_dsgvo.pdf",
+      "evidence": "Den zuständigen Datenschutzbeauftragten der Boniversum erreichen Sie unter folgenden Kontaktdaten: Creditreform Boniversum GmbH, Datenschutzbeauftragter, Hammfelddamm 13, 41460 Neuss, E-Mail: datenschutz@boniversum.de",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.wuerttembergische.de/media/media/ref/datenschutz/boniversum_informationspflicht_art_14_eu_dsgvo.pdf",
+      "evidence": "In der Datenbank der Creditreform Boniversum werden insbesondere Angaben gespeichert über den Namen, die Anschrift, das Geburtsdatum, ggf. die E-Mailadresse, das Zahlungsverhalten und die Beteiligungsverhältnisse von Personen.",
+      "supports": [
+        "dataCategories",
+        "identifiers",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.wuerttembergische.de/media/media/ref/datenschutz/boniversum_informationspflicht_art_14_eu_dsgvo.pdf",
+      "evidence": "Im Rahmen der gesetzlichen Bestimmungen wird ein Teil der in der Auskunftsdatenbank vorhandenen Daten auch für die Belieferung anderer Firmendatenbanken, u. a. zur Verwendung für Adress-Handelszwecke genutzt.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

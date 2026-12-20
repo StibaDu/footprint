@@ -1,0 +1,119 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "regis24",
+  "name": "Regis24",
+  "legalName": "Regis24 GmbH",
+  "website": "https://www.regis24.de",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "Regis24 is a Berlin based credit agency that processes consumer data for address research, credit checks, fraud prevention and identity and age verification. Its recipients are contractual partners such as e-commerce, telecom, insurance and financial companies, debt collectors and address publishers.",
+    "de": "Regis24 ist eine Auskunftei aus Berlin, die Verbraucherdaten zur Anschriftenermittlung, Bonitätsprüfung, Betrugsprävention sowie Identitäts- und Altersprüfung verarbeitet. Empfänger sind Vertragspartner wie Versandhandels-, Telekommunikations-, Versicherungs- und Finanzunternehmen, Inkassounternehmen und Adressverlage."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address",
+    "email",
+    "creditData"
+  ],
+  "removal": {
+    "email": "datenschutzbeauftragter@regis24.de",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": "https://selbstauskunft.regis24.com/",
+    "postal": "Regis24 GmbH, Abteilung Datenschutz, Alte Rhinstr. 16, 12681 Berlin",
+    "identifiers": [
+      "name",
+      "birthDate",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "For a self-disclosure Regis24 asks for name, birth name if any, first names, date of birth, current address and previous addresses of the last five years, and asks for a copy of an ID document to verify identity. It gives no information by phone. The online form serves self-disclosure requests. Previous addresses are kept for three years and then reviewed, and data on enquiries are deleted after three years.",
+      "de": "Für eine Selbstauskunft verlangt Regis24 Name, gegebenenfalls Geburtsname, Vornamen, Geburtsdatum, aktuelle Anschrift und Voranschriften der letzten fünf Jahre und bittet um eine Ausweiskopie zur Identitätsprüfung. Telefonische Auskünfte erteilt der Anbieter nicht. Das Online-Formular dient der Selbstauskunft. Frühere Anschriften bleiben drei Jahre gespeichert und werden dann geprüft, Angaben über Anfragen werden nach drei Jahren gelöscht."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://be.m.mail.regis24.de/asset/32%3Ainformationen-nach-art-14-dsgvo",
+      "evidence": "Ihre Anliegen können Sie schriftlich an die Regis24 GmbH, Alte Rhinstr. 16, 12681 Berlin, Abteilung Datenschutz oder per E-Mail an datenschutzbeauftragter@regis24.de richten.",
+      "supports": [
+        "email",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://be.m.mail.regis24.de/asset/32%3Ainformationen-nach-art-14-dsgvo",
+      "evidence": "Zur Verifizierung Ihrer Identität ersuchen wir Sie außerdem, eine Kopie Ihres Ausweises beizufügen.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://be.m.mail.regis24.de/asset/32%3Ainformationen-nach-art-14-dsgvo",
+      "evidence": "Name (ggf. Geburtsname), Vorname(n), Geburtsdatum, Aktuelle Anschrift (Straße, Hausnummer, Postleitzahl und Ort)",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://be.m.mail.regis24.de/asset/32%3Ainformationen-nach-art-14-dsgvo",
+      "evidence": "Von der Regis24 werden personenbezogene Daten (Name, Vorname, Geburtsdatum, Anschrift, frühere Anschrift(en), E-Mail-Adresse(n)), sowie Daten zu (Privat-) Insolvenzverfahren",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://be.m.mail.regis24.de/asset/32%3Ainformationen-nach-art-14-dsgvo",
+      "evidence": "Regis24 verarbeitet und speichert personenbezogene Daten insbesondere zur Anschriftenermittlung, Kundenbetreuung, Datenpflege, Kontaktaufnahme, Risikosteuerung oder Kreditwürdigkeitsprüfung",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://be.m.mail.regis24.de/asset/32%3Ainformationen-nach-art-14-dsgvo",
+      "evidence": "Oder nutzen Sie für eine Selbstauskunft den folgenden Link: https://selbstauskunft.regis24.com/",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.regis24.de/verbraucher-service/",
+      "evidence": "Regis24 gehört zu den führenden Anbietern von Kredit- und Bonitätsinformationen über Verbraucher.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

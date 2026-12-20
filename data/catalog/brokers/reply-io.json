@@ -1,0 +1,129 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "reply-io",
+  "name": "Reply.io",
+  "legalName": "ReplyApp Inc.",
+  "website": "https://reply.io",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "CH"
+  ],
+  "headquarters": null,
+  "summary": {
+    "en": "Reply.io, a sales engagement platform, maintains the Reply Database of business contact information such as names, employers, business email addresses, phone numbers and job titles, collected from public sources including professional social networks, company websites, customer contributions and licensed data providers.",
+    "de": "Reply.io, eine Plattform für Vertriebsansprache, führt die Reply-Datenbank mit geschäftlichen Kontaktdaten wie Namen, Arbeitgebern, geschäftlichen E-Mail-Adressen, Telefonnummern und Positionen aus öffentlichen Quellen wie beruflichen Netzwerken, Firmenwebsites, Beiträgen von Kunden und lizenzierten Datenanbietern."
+  },
+  "dataCategories": [
+    "name",
+    "employer",
+    "workEmail",
+    "phone",
+    "jobTitle"
+  ],
+  "removal": {
+    "email": "dpo@reply.io",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": null,
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Reply.io says individuals may request correction, deletion, suppression or removal of business contact information. It may infer likely business email addresses from a company's address format.",
+      "de": "Reply.io gibt an, dass Betroffene Berichtigung, Löschung, Sperrung oder Entfernung ihrer geschäftlichen Kontaktdaten verlangen können. Das Unternehmen kann wahrscheinliche geschäftliche E-Mail-Adressen aus dem Adressformat einer Firma ableiten."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://reply.io/privacy-policy/",
+      "evidence": "To exercise applicable privacy rights, please contact us at dpo@reply.io.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://reply.io/privacy-policy/",
+      "evidence": "Individuals may request correction, deletion, suppression, or removal of business contact information",
+      "supports": [
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://reply.io/privacy-policy/",
+      "evidence": "Information maintained in the Reply Database may include names, employer information, business contact details",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://reply.io/privacy-policy/",
+      "evidence": "Reply collects this information from publicly available sources including business and employment-oriented social networks",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://reply.io/privacy-policy/",
+      "evidence": "Reply may infer a likely business email address format based on the email address structure",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://reply.io/privacy-policy/",
+      "evidence": "Reply may take reasonable steps to verify requests before responding.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://reply.io/privacy-policy/",
+      "evidence": "Individuals located in the European Economic Area, United Kingdom, and Switzerland may have additional rights under GDPR",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://reply.io/privacy-policy/",
+      "evidence": "ReplyApp Inc. (“Reply,” “we,” “us,” or “our”)",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

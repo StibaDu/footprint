@@ -1,0 +1,98 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "beintoo-it",
+  "name": "Beintoo",
+  "legalName": "Beintoo S.p.A.",
+  "website": "https://beintoo.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "IT"
+  ],
+  "headquarters": "IT",
+  "summary": {
+    "en": "Beintoo, part of the Mediaset group, offers mobile advertising based on location data. It collects geolocation signals, advertising identifiers and IP addresses from its publishers' mobile apps through its own SDK and uses them to build audiences for campaigns.",
+    "de": "Beintoo aus der Mediaset-Gruppe bietet standortbasierte Mobilwerbung an. Über ein eigenes SDK erhebt das Unternehmen in Apps seiner Publisher Standortsignale, Werbe-IDs und IP-Adressen und bildet daraus Zielgruppen für Kampagnen."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "location"
+  ],
+  "removal": {
+    "email": "infoprivacy@mediaset.it",
+    "emailLanguages": [
+      "it"
+    ],
+    "formUrl": null,
+    "postal": "Beintoo S.p.A., Via Paleocapa 3, 20123 Milano, Italy",
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "A request needs the advertising ID of the device (GAID or IDFA). Users can also limit ad tracking in the device settings. The group data protection officer can be reached at infoprivacy.dpo@mediaset.it.",
+      "de": "Für einen Antrag wird die Werbe-ID des Geräts (GAID oder IDFA) benötigt. Nutzer können das Werbetracking zusätzlich in den Geräteeinstellungen einschränken. Der Datenschutzbeauftragte der Gruppe ist unter infoprivacy.dpo@mediaset.it erreichbar."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://beintoo.com/privacy-cookie-policy/",
+      "evidence": "può contattare Beintoo inviando un messaggio di posta elettronica all'indirizzo: infoprivacy@mediaset.it",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://beintoo.com/privacy-cookie-policy/",
+      "evidence": "Identificatori univoci del Dispositivo per la pubblicità (Google Advertising ID, cd. GAID",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://beintoo.com/privacy-cookie-policy/",
+      "evidence": "Geolocalizzazione e vicinanza del Suo Dispositivo a punti geografici specifici preselezionati da Beintoo",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://beintoo.com/privacy-cookie-policy/",
+      "evidence": "La società Beintoo S.p.A., con sede legale in Via Paleocapa n.3, 20123",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://beintoo.com/",
+      "evidence": "La tecnologia di Beintoo si basa su un SDK proprietario che raccoglie segnali di geolocalizzazione anonimi",
+      "supports": [
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

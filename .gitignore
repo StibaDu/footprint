@@ -1,0 +1,27 @@
+# Local runtime and secrets
+.venv/
+.env
+.env.*
+*.db
+*.db-wal
+*.db-shm
+*.log
+vault.key
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Tooling and OS
+.DS_Store
+node_modules/
+playwright-report/
+test-results/
+.hallmark/

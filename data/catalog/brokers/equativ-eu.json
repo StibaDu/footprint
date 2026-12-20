@@ -1,0 +1,125 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "equativ-eu",
+  "name": "Equativ",
+  "legalName": null,
+  "website": "https://equativ.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Equativ is a French advertising technology group that runs a sell side platform and ad serving for its clients. It processes cookie IDs, browser and device data, IP addresses and location data, the sites and apps visited and audience segment data.",
+    "de": "Equativ ist eine französische Werbetechnologie-Gruppe, die für ihre Kunden eine Sell-Side-Plattform und Ad-Serving betreibt. Dabei verarbeitet Equativ Cookie-IDs, Browser- und Gerätedaten, IP-Adressen und Standortdaten, besuchte Websites und Apps sowie Zielgruppensegmente."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "location",
+    "interests"
+  ],
+  "removal": {
+    "email": "privacy@equativ.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Equativ, 44-48 rue Châteaudun, 75009 Paris, France",
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Equativ acts both as controller and as joint controller with its advertising clients; requests can also be made to a client, which Equativ then assists. Its records are keyed to the Equativ cookie IDs (Pid, gid), so a request should include them. Equativ promises an answer within one month; its Data Protection Officer is reachable at dpo@equativ.com. An opt-out is stored in a cookie and only applies to the device where it was made.",
+      "de": "Equativ ist teils allein und teils gemeinsam mit seinen Werbekunden verantwortlich, Anfragen können auch an einen Kunden gehen, den Equativ dann unterstützt. Die Datensätze hängen an den Equativ-Cookie-IDs (Pid, gid), eine Anfrage sollte sie daher enthalten. Equativ sagt eine Antwort innerhalb eines Monats zu, der Datenschutzbeauftragte ist unter dpo@equativ.com erreichbar. Ein Opt-out wird in einem Cookie gespeichert und gilt nur für das Gerät, auf dem es gesetzt wurde."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://privacy.equativ.com/ssp-ads-end-users-privacy-policy/",
+      "evidence": "is a French based group headquartered in 44-48 rue Châteaudun, 75009 Paris, France.",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy.equativ.com/ssp-ads-end-users-privacy-policy/",
+      "evidence": "Equativ acts both as controller and as joint controller with its ADS and/or RTB clients",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy.equativ.com/ssp-ads-end-users-privacy-policy/",
+      "evidence": "Unique ID associated with an end-user (according to a domain and a browser) ... Browser and device data (e.g. type of device, screen size, user agent);",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy.equativ.com/ssp-ads-end-users-privacy-policy/",
+      "evidence": "Navigation data (e.g. IP address, timestamp, location data, longitude, latitude, connection type ... Segment name or ID;",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy.equativ.com/ssp-ads-end-users-privacy-policy/",
+      "evidence": "Your request should be addressed to privacy@equativ.com. ... We will respond within one month.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy.equativ.com/ssp-ads-end-users-privacy-policy/",
+      "evidence": "contact our DPO at dpo@equativ.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy.equativ.com/ssp-ads-end-users-privacy-policy/",
+      "evidence": "you may lodge a complaint towards the French supervisory authority the CNIL.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy.equativ.com/ssp-ads-end-users-privacy-policy/",
+      "evidence": "one cookie will be placed on your device in order to ensure the performance of your opt-out ... this opt-out will only be available for the device on which it was created.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

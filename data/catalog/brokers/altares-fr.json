@@ -1,0 +1,135 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "altares-fr",
+  "name": "Altares D&B",
+  "legalName": "Altares - D&B",
+  "website": "https://www.altares.com",
+  "categories": [
+    "b2b-contacts",
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Altares D&B runs a French B2B database on companies and the people linked to them, such as legal representatives, managers, shareholders and business contacts, and gives its clients access to it. Its Sales Intelligence division, which publishes Manageo, processes names, addresses, phone numbers, email addresses and job titles for sales and marketing.",
+    "de": "Altares D&B betreibt eine französische B2B-Datenbank zu Unternehmen und den mit ihnen verbundenen Personen wie gesetzlichen Vertretern, Führungskräften, Gesellschaftern und beruflichen Kontakten und gibt Kunden Zugriff darauf. Der Bereich Sales Intelligence, der Manageo herausgibt, verarbeitet Namen, Anschriften, Telefonnummern, E-Mail-Adressen und Berufsbezeichnungen für Vertrieb und Marketing."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "email",
+    "jobTitle",
+    "birthDate",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "dpo@altares.com",
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": null,
+    "postal": "Altares - D&B, Tour Landscape, 6 Place des Degrés, CS 40344, 92045 La Défense Cedex, France",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "workEmail",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "The Altares D&B personal data policy (last updated December 2025) says rights are exercised by email to its DPO at dpo@altares.com on presentation of proof of identity of the person concerned. It covers the Sales Intelligence base and lists objection to commercial communications and erasure among the rights. It does not say whether representatives may file requests.",
+      "de": "Die Datenschutzrichtlinie von Altares D&B (Stand Dezember 2025) sagt, dass die Rechte per E-Mail an den Datenschutzbeauftragten unter dpo@altares.com gegen Vorlage eines Identitätsnachweises der betroffenen Person ausgeübt werden. Sie umfasst die Sales-Intelligence-Datenbank und nennt Widerspruch gegen Werbung und Löschung unter den Rechten. Ob Vertreter Anträge stellen dürfen, sagt sie nicht."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.altares.com/fr/mentions-legales-cgu-altares/donnees-personnelles/",
+      "evidence": "Ces droits s'exercent par courrier électronique à l'adresse [email protected] ... sur présentation d'un justificatif d'identité de la Personne Concernée.",
+      "supports": [
+        "email",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.altares.com/fr/mentions-legales-cgu-altares/donnees-personnelles/",
+      "evidence": "Un Délégué à la Protection des Données (DPO) a été nommé et peut être contacté par e-mail à l'adresse suivante [email protected]",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.altares.com/fr/mentions-legales-cgu-altares/donnees-personnelles/",
+      "evidence": "Les personnes liées à des entreprises, telles que les représentants légaux, les directeurs opérationnels, ... les actionnaires et les contacts professionnels ;",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.altares.com/fr/mentions-legales-cgu-altares/donnees-personnelles/",
+      "evidence": "Les Données à Caractère Personnel susceptibles d'être traitées sont les noms et prénoms, l'adresse, le code postal, la ville, le numéro de téléphone, l'adresse e-mail, le titre du poste et l'adresse IP.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.altares.com/fr/mentions-legales-cgu-altares/donnees-personnelles/",
+      "evidence": "Identification et coordonnées : noms, prénoms, date de naissance, adresses e-mail, numéros de téléphone ;",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.altares.com/fr/mentions-legales-cgu-altares/donnees-personnelles/",
+      "evidence": "immatriculée au Registre du Commerce et des Sociétés de Nanterre sous le numéro Siren 572014199, ... Tour Landscape, 6, Place des Degrés CS 40344, 92045 LA DEFENSE CEDEX",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.altares.com/fr/mentions-legales-cgu-altares/donnees-personnelles/",
+      "evidence": "Dernière mise à jour : décembre 2025.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.manageo.fr/infos/politique-gestion-donnees.html",
+      "evidence": "Politique de gestion et de protection des Données à Caractère Personnel d'Altares D&B pôle Sales Intelligence",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

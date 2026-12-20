@@ -1,0 +1,98 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "reportaziende-it",
+  "name": "ReportAziende",
+  "legalName": "Media Asset S.p.A.",
+  "website": "https://www.reportaziende.it",
+  "categories": [
+    "business-information",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "IT"
+  ],
+  "headquarters": "IT",
+  "summary": {
+    "en": "ReportAziende, run by Media Asset S.p.A., collects, processes and supplies commercial information on Italian companies and the people linked to them, such as managers and office holders, drawn from public registers and other sources. It also uses this data to send commercial messages on behalf of client companies.",
+    "de": "ReportAziende, betrieben von der Media Asset S.p.A., sammelt, verarbeitet und liefert Wirtschaftsinformationen über italienische Unternehmen und die mit ihnen verbundenen Personen wie Manager und Amtsträger, gestützt auf öffentliche Register und andere Quellen. Die Daten nutzt das Unternehmen auch für Werbesendungen im Auftrag von Kunden."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address",
+    "phone",
+    "email",
+    "creditData",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "dpo@mediaasset.it",
+    "emailLanguages": [
+      "it"
+    ],
+    "formUrl": null,
+    "postal": "Media Asset S.p.A., Via Dottesio 8, 22100 Como, Italy",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "birthDate",
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The information notice for people in the database names dpo@mediaasset.it for rights requests. The general privacy policy also lists privacy@mediaasset.it.",
+      "de": "Die Datenschutzinformation für Personen in der Datenbank nennt dpo@mediaasset.it für Betroffenenanfragen. Die allgemeine Datenschutzerklärung führt zusätzlich privacy@mediaasset.it auf."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.reportaziende.it/files/2026-11-09-Nota%20Legale%20origine%20dati%20Reportaziende.pdf",
+      "evidence": "Per ogni informazione e per l’esercizio dei propri diritti, gli Interessati potranno contattare la Titolare ai seguenti recapiti: Media Asset S.p.A. Via Dottesio, 8 22100 Como dpo@mediaasset.it",
+      "supports": [
+        "email",
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.reportaziende.it/files/2026-11-09-Nota%20Legale%20origine%20dati%20Reportaziende.pdf",
+      "evidence": "Dati identificativi (es. nome, cognome, codice fiscale, data e luogo di nascita); Dati anagrafici e di contatto (es. indirizzo, telefono, e-mail); Dati economici e finanziari reperibili da fonti pubbliche (es. informazioni su eventuali procedure concorsuali, pregiudizievoli o protesti)",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.reportaziende.it/files/2026-11-09-Nota%20Legale%20origine%20dati%20Reportaziende.pdf",
+      "evidence": "fornisce la presente informativa in merito al trattamento dei dati personali effettuato nell’ambito delle proprie attività di raccolta, elaborazione e fornitura di informazioni commerciali finalizzata ai servizi offerti dal portale www.reportaziende.it.",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.reportaziende.it/privacy",
+      "evidence": "Titolare del trattamento è la società Media Asset S.p.A.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

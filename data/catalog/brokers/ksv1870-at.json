@@ -1,0 +1,97 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "ksv1870-at",
+  "name": "KSV1870",
+  "legalName": "KSV1870 Information GmbH",
+  "website": "https://www.ksv.at",
+  "categories": [
+    "credit-bureau",
+    "business-information",
+    "address-trading"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "AT"
+  ],
+  "headquarters": "AT",
+  "summary": {
+    "en": "KSV1870 Information GmbH in Vienna operates a credit agency and an address publishing business. For credit information and scoring it processes full name, date of birth, full address and payment experiences, and gives creditworthiness information to persons and firms with a legal interest.",
+    "de": "Die KSV1870 Information GmbH in Wien betreibt eine Kreditauskunftei und einen Adressverlag. Für Bonitätsauskünfte und Scoring verarbeitet sie vollständigen Namen, Geburtsdatum, vollständige Adresse und Zahlungserfahrungen und erteilt Bonitätsauskünfte an Personen und Firmen mit rechtlichem Interesse."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address",
+    "creditData"
+  ],
+  "removal": {
+    "email": "ksv1870.datenschutzbeauftragter@ksv.at",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "KSV1870 Information GmbH, Wagenseilgasse 7, 1120 Wien, Österreich",
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests go to the external data protection officer's mailbox at ksv.at. KSV1870 reviews erasure and objection requests case by case against the original purpose. The consumer credit register (KKE) and the warning list belong to the separate Kreditschutzverband von 1870. Access requests can also be filed through a digital Art. 15 request form.",
+      "de": "Anfragen gehen an das Postfach des externen Datenschutzbeauftragten unter ksv.at. KSV1870 prüft Lösch- und Widerspruchsbegehren im Einzelfall anhand des ursprünglichen Zwecks. Die Konsumentenkreditevidenz (KKE) und die Warnliste gehören zum eigenständigen Kreditschutzverband von 1870. Auskunftsbegehren sind zusätzlich über einen digitalen Antrag nach Art. 15 möglich."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.ksv.at/datenschutzerklaerung-ksv1870-information-gmbh-dsgvo",
+      "evidence": "KSV1870 Information GmbH, Firmenbuchnummer 308571g, 1120 Wien, Wagenseilgasse 7.",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.ksv.at/datenschutzerklaerung-ksv1870-information-gmbh-dsgvo",
+      "evidence": "erreichen Sie unter ksv1870.datenschutzbeauftragter@ksv.at",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.ksv.at/datenschutzerklaerung-ksv1870-information-gmbh-dsgvo",
+      "evidence": "ist ein im Rahmen der gesetzlichen Bestimmungen als Kreditauskunftei tätiges Unternehmen. ... § 151 (Adressverlage und Direktmarketingunternehmen). ... Personen und Firmen, die ein rechtliches Interesse haben",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.ksv.at/datenschutzerklaerung-ksv1870-information-gmbh-dsgvo",
+      "evidence": "Ihren vollständigen Namen; Ihr Geburtsdatum; Ihre vollständige Adresse (Straße, Nummer, Postleitzahl, Wohnort); allfällige Zahlungserfahrungen;",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.ksv.at/datenschutzerklaerung-ksv1870-information-gmbh-dsgvo",
+      "evidence": "Bei Löschbegehren nach Art 17 DSGVO wird im Einzelfall geprüft ... des Kreditschutzverbandes von 1870 (Konsumentenkreditevidenz (KKE) und Warnliste).",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

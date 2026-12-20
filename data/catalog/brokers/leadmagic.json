@@ -1,0 +1,130 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "leadmagic",
+  "name": "LeadMagic",
+  "legalName": "Lead Magic Corporation",
+  "website": "https://leadmagic.io",
+  "categories": [
+    "b2b-contacts",
+    "data-enrichment"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "LeadMagic collects business contact data from public and third-party sources and licenses it for business-to-business uses such as sales, marketing and recruiting, including enrichment and API access.",
+    "de": "LeadMagic sammelt geschäftliche Kontaktdaten aus öffentlichen Quellen und von Drittanbietern und lizenziert sie für B2B-Zwecke wie Vertrieb, Marketing und Personalgewinnung, auch per Anreicherung und API."
+  },
+  "dataCategories": [
+    "name",
+    "employer",
+    "jobTitle",
+    "workEmail",
+    "phone",
+    "email",
+    "socialProfiles",
+    "location"
+  ],
+  "removal": {
+    "email": "privacy@leadmagic.io",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://leadmagic.io/legal/privacy-request",
+    "postal": "Lead Magic Corporation, 160 Gould Street, Suite 320, Needham, MA 02494, United States",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "name",
+      "phone",
+      "profileUrl"
+    ],
+    "agents": "accepted",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "The free request form covers deletion, access, correction, opt-out and restriction for contact data, accounts and uploads; requests can also be started by email to privacy@leadmagic.io, also by an authorized agent. Deletion removes matching records and suppresses them from future enrichment; suppressed identifiers are kept without a set expiry. The form needs no identity documents; for EU and UK requests LeadMagic may ask only for information needed to confirm identity.",
+      "de": "Das kostenlose Antragsformular deckt Löschung, Auskunft, Berichtigung, Opt-out und Einschränkung für Kontaktdaten, Konten und hochgeladene Daten ab; Anträge können auch per E-Mail an privacy@leadmagic.io gestellt werden, auch durch einen bevollmächtigten Vertreter. Die Löschung entfernt passende Einträge und sperrt sie für künftige Anreicherung; gesperrte Kennungen werden ohne feste Frist aufbewahrt. Das Formular verlangt keine Ausweisdokumente; bei Anträgen aus EU und Vereinigtem Königreich kann LeadMagic nur die zur Identitätsbestätigung nötigen Angaben erfragen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://leadmagic.io/legal/privacy-policy",
+      "evidence": "You or an authorized agent can use the privacy request form or email privacy@leadmagic.io.",
+      "supports": [
+        "exists",
+        "email",
+        "agents",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://leadmagic.io/legal/privacy-policy",
+      "evidence": "Depending on the record, this can include name, employer, job title and role, work email address, mobile or direct phone number, ... personal email address, professional profile URL, work location, and employment history.",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://leadmagic.io/legal/privacy-policy",
+      "evidence": "for business-to-business uses such as sales, marketing, and recruiting.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://leadmagic.io/legal/privacy-policy",
+      "evidence": "If you are located in the European Economic Area (EEA), United Kingdom, or similar jurisdictions.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://leadmagic.io/legal/privacy-policy",
+      "evidence": "Lead Magic Corporation (\"LeadMagic,\" \"we,\" \"our,\" or \"us\") ... 160 Gould Street, Suite 320, Needham, MA 02494, United States",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://leadmagic.io/legal/privacy-request",
+      "evidence": "To start a request by email, write to privacy@leadmagic.io ... This form does not require identity documents. ... Remove matching records and suppress them from future enrichment.",
+      "supports": [
+        "email",
+        "identityCheck",
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://leadmagic.io/legal/privacy-request",
+      "evidence": "Additional email addresses ... Phone numbers ... LinkedIn URLs ... Employer domains ... California, USA ... European Union / EEA ... United Kingdom",
+      "supports": [
+        "identifiers",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

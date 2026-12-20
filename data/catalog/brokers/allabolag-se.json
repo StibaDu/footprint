@@ -1,0 +1,88 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "allabolag-se",
+  "name": "Allabolag",
+  "legalName": "UC Affärsinformation AB",
+  "website": "https://www.allabolag.se",
+  "categories": [
+    "business-information",
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "SE"
+  ],
+  "headquarters": "SE",
+  "summary": {
+    "en": "Allabolag publishes information about Swedish companies and the people who hold roles in them, such as board members, based on public sources including Statistics Sweden, the Swedish Tax Agency, the Companies Registration Office and UC.",
+    "de": "Allabolag veröffentlicht Informationen über schwedische Unternehmen und die Personen in deren Funktionen, etwa Vorstandsmitglieder, auf Grundlage öffentlicher Quellen wie Statistics Sweden, der Steuerbehörde, dem Unternehmensregister Bolagsverket und UC."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "hej@allabolag.se",
+    "emailLanguages": [
+      "sv"
+    ],
+    "formUrl": null,
+    "postal": "UC Affärsinformation AB, Box 353, 101 27 Stockholm, Sweden",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Allabolag says role information is public data from Bolagsverket and that it cannot delete or hide role holders; corrections should be made at the source. Roles of people with protected personal data at the Tax Agency are not shown.",
+      "de": "Allabolag erklärt, Funktionsangaben seien öffentliche Daten von Bolagsverket und Funktionsinhaber könnten nicht gelöscht oder ausgeblendet werden; Korrekturen sind bei der Quelle zu beantragen. Funktionen von Personen mit geschützten Personaldaten beim Finanzamt werden nicht angezeigt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.allabolag.se/info/integritetspolicy-for-registrerade-som-anvander-allabolag-tjanster-for-deras-arbetsgivares-rakning/",
+      "evidence": "Om du önskar begära att få dina personuppgifter raderade, vänligen skicka e-post till hej@allabolag.se.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.allabolag.se/info/integritetspolicy-for-registrerade-som-anvander-allabolag-tjanster-for-deras-arbetsgivares-rakning/",
+      "evidence": "Personuppgiftsansvarig: UC Affärsinformation AB, Box 353, 101 27 Stockholm, www.allabolag.se",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.allabolag.se/om/informationen",
+      "evidence": "bygger på offentliga uppgifter som hämtas från bland annat Statistiska Centralbyrån, Skatteverket, Bolagsverket och UC",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.allabolag.se/info/?p=180",
+      "evidence": "är publik information från Bolagsverket ... har ingen möjlighet att radera eller dölja information om rollinnehavare",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

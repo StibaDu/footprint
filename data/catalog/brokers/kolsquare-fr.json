@@ -1,0 +1,131 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "kolsquare-fr",
+  "name": "Kolsquare",
+  "legalName": "Kolsquare SAS",
+  "website": "https://www.kolsquare.com",
+  "categories": [
+    "professional-directory",
+    "data-enrichment"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Kolsquare is an influencer marketing platform founded in Paris whose database analyses several million creators in 180 countries, including creators not registered on the platform whose social media profiles are public.",
+    "de": "Kolsquare ist eine in Paris gegründete Influencer Marketing Plattform, deren Datenbank mehrere Millionen Creator in 180 Ländern auswertet, auch Creator, die nicht auf der Plattform registriert sind und deren Social Media Profile öffentlich sind."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "photos",
+    "socialProfiles"
+  ],
+  "removal": {
+    "email": "privacy@kolsquare.com",
+    "emailLanguages": [
+      "fr",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Kolsquare, data protection department, 124 rue Réaumur, 75002 Paris, France",
+    "identifiers": [
+      "name",
+      "profileUrl"
+    ],
+    "optionalIdentifiers": [
+      "email"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Kolsquare builds its creator database on legitimate interest from public social media profiles; creators can ask to be removed if they no longer wish to be part of the database. The request should name the social media handle or profile URL.",
+      "de": "Kolsquare baut seine Creator Datenbank auf Grundlage des berechtigten Interesses aus öffentlichen Social Media Profilen auf. Creator können die Entfernung verlangen, wenn sie nicht mehr Teil der Datenbank sein möchten. Der Antrag sollte den Social Media Namen oder die Profil URL nennen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.kolsquare.com/fr/politique-de-confidentialite",
+      "evidence": "Kolsquare - data protection department - 124 rue Réaumur - 75002 Paris - France; or privacy@kolsquare.com",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.kolsquare.com/fr/politique-de-confidentialite",
+      "evidence": "Users can exercise their rights by writing to:",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.kolsquare.com/fr/politique-de-confidentialite",
+      "evidence": "the constitution of the database of the KOLs (including the KOLs not registered on the Platform whose profile is public on social networks)",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.kolsquare.com/fr/politique-de-confidentialite",
+      "evidence": "name, first name, date of birth, nickname/alias, age, nationality, contact information, photographs",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.kolsquare.com/fr/politique-de-confidentialite",
+      "evidence": "Kolsquare processes, in this case, the Personal Data of KOLs on the basis of its legitimate interest which consists of enriching its database with public information",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.kolsquare.com/fr/politique-de-confidentialite",
+      "evidence": "a simplified joint stock company (SAS) with capital of 19,116 euros",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.kolsquare.com/",
+      "evidence": "Kolsquare est une plateforme européenne de marketing d'influence, fondée à Paris en 2018",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.kolsquare.com/",
+      "evidence": "plusieurs millions de créateurs dans 180 pays",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

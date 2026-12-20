@@ -1,0 +1,125 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "az-direct",
+  "name": "AZ Direct",
+  "legalName": "AZ Direct GmbH",
+  "website": "https://www.az-direct.com",
+  "categories": [
+    "address-trading",
+    "marketing-lists"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "AZ Direct supports companies as a service provider in acquiring new customers, mainly with postal address data. The data come from public sources, data and address service providers, opt-in brokers and partners in mail order and media.",
+    "de": "AZ Direct unterstützt Unternehmen als Dienstleister bei der Neukundengewinnung, vor allem mit postalischen Adressdaten. Die Daten stammen aus öffentlich zugänglichen Quellen, von Daten- und Adressdienstleistern, Opt-in-Brokern sowie Partnern aus Distanzhandel und Medienbranche."
+  },
+  "dataCategories": [
+    "name",
+    "address"
+  ],
+  "removal": {
+    "email": "datenschutz@az-direct.com",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "AZ Direct GmbH, Carl-Bertelsmann-Str. 161s, 33311 Gütersloh, Germany",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "AZ Direct accepts requests by email (published as datenschutz(at)az-direct.com) or by post. It needs surname (and birth name if different), first names, the current address with street, house number, postcode and town, and previous addresses of the last two years if any. Requests about another person need a written power of attorney. Answers usually go by post because identity cannot be verified by email. After an objection the record is blocked; if the person is not yet in the database, the request is stored in the advertising block file.",
+      "de": "AZ Direct nimmt Anfragen per E-Mail (veröffentlicht als datenschutz(at)az-direct.com) oder per Post an. Benötigt werden Nachname (gegebenenfalls Geburtsname), Vornamen, aktuelle Anschrift mit Straße, Hausnummer, Postleitzahl und Ort sowie gegebenenfalls Voranschriften der letzten zwei Jahre. Anfragen zu einer anderen Person erfordern eine schriftliche Vollmacht. Antworten kommen in der Regel per Post, weil sich die Identität per E-Mail nicht prüfen lässt. Nach einem Widerspruch wird der Datensatz gesperrt, ist die Person noch nicht gespeichert, wird der Sperrwunsch in der Werbesperrdatei erfasst."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.az-direct.com/site/faq",
+      "evidence": "Sie können uns Ihr Auskunftsersuchen gern per E-Mail an datenschutz(at)az-direct.com zukommen lassen",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.az-direct.com/site/faq",
+      "evidence": "AZ Direct GmbH, Carl-Bertelsmann-Str. 161s, 33311 Gütersloh",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.az-direct.com/site/faq",
+      "evidence": "Wird um Auskunft zu einer anderen Person ersucht, muss uns eine entsprechende Vollmacht schriftlich nachgewiesen werden.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.az-direct.com/site/faq",
+      "evidence": "Um einen Missbrauch des Auskunftsrechts durch Dritte zu vermeiden, benötigen wir folgende Angaben: ... Name (ggf. Geburtsname), Vorname(n) ... Aktuelle Anschrift (Straße, Hausnummer, Postleitzahl und Ort) ... Ggf. Voranschriften der letzten zwei Jahre",
+      "supports": [
+        "identifiers",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.az-direct.com/site/faq",
+      "evidence": "Sollten Sie noch nicht in unserem Datenbestand gespeichert sein, erfassen wir Ihren Sperrwunsch in unserer Werbesperrdatei.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.az-direct.com/site/faq",
+      "evidence": "Gesperrte Adressen werden in unserem Haus ausschließlich nur noch zu Sperrzwecken und zu dem Zweck verarbeitet, Ihnen Auskunft über die Sperre geben zu können.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.az-direct.com/site/faq",
+      "evidence": "Wir unterstützen Unternehmen als Dienstleister bei der Neukundengewinnung.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.az-direct.com/site/faq",
+      "evidence": "Die Daten stammen aus öffentlich zugänglichen Quellen, von Daten- und Adress-Dienstleistern, Opt-in-Brokern sowie anderen Kooperationspartnern, insbesondere aus dem Distanzhandel und der Medienbranche (Nutzungs-Verträge).",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

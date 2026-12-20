@@ -1,0 +1,101 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "valopilkku-020202-fi",
+  "name": "020202 · Nollakakkonen",
+  "legalName": "Valopilkku Oy",
+  "website": "https://www.020202.fi",
+  "categories": [
+    "phone-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "FI"
+  ],
+  "headquarters": "FI",
+  "summary": {
+    "en": "020202 is a Finnish directory enquiry service that gives out phone numbers, names and addresses of subscribers by phone, text message, website and apps, based on Suomen Numeropalvelu's national subscriber database and the population register.",
+    "de": "020202 ist ein finnischer Auskunftsdienst, der Telefonnummern, Namen und Adressen von Teilnehmern per Telefon, SMS, Website und App herausgibt, gestützt auf die nationale Teilnehmerdatenbank von Suomen Numeropalvelu und das Bevölkerungsregister."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "jobTitle"
+  ],
+  "removal": {
+    "email": "tietosuoja@fonecta.com",
+    "emailLanguages": [
+      "fi"
+    ],
+    "formUrl": null,
+    "postal": "Valopilkku Oy, PL 493, 20521 Turku, Finland",
+    "identifiers": [
+      "name",
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Valopilkku belongs to the Fonecta group and shares its data protection officer. To remove a number or address from all directory services, the subscriber must contact their own telecom operator; a direct marketing ban can be given to the data protection officer at any time. Access requests need a copy of an ID document and an electronic signature.",
+      "de": "Valopilkku gehört zur Fonecta-Gruppe und teilt deren Datenschutzbeauftragten. Um Nummer oder Adresse aus allen Auskunftsdiensten zu entfernen, muss sich der Teilnehmer an seinen eigenen Telefonanbieter wenden; ein Direktmarketingverbot kann jederzeit beim Datenschutzbeauftragten erklärt werden. Auskunftsanträge erfordern eine Ausweiskopie und eine elektronische Signatur."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.020202.fi/tietosuojaseloste/",
+      "evidence": "Fonectan tietosuojavastaavaan lähettämällä sähköpostin osoitteeseen tietosuoja@fonecta.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.020202.fi/tietosuojaseloste/",
+      "evidence": "Rekisterin sisältämät perustiedot ovat tilaajan yhteystietoja eli nimi, osoite ja puhelinnumero.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.020202.fi/tietosuojaseloste/",
+      "evidence": "Tilaajan halutessa numeronsa tai osoitteensa pois kaikista yhteystietopalveluista ... tulee hänen ottaa yhteyttä omaan teleoperaattoriinsa.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.020202.fi/tietosuojaseloste/",
+      "evidence": "Kopio henkilöllisyystodistuksesta (passi, ajokortti tai henkilökortti)",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.020202.fi/tietosuojaseloste/",
+      "evidence": "Valopilkku Oy ... PL 493, 20521 Turku",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,97 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "axesor-es",
+  "name": "Axesor",
+  "legalName": "AXESOR CONOCER PARA DECIDIR S.A.U",
+  "website": "https://www.axesor.es",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "ES"
+  ],
+  "headquarters": "ES",
+  "summary": {
+    "en": "Axesor compiles commercial reports on Spanish companies. For these reports it processes the names and positions of people who hold a role in a company, and of shareholders, taken mainly from the BORME commercial register gazette.",
+    "de": "Axesor erstellt Wirtschaftsauskünfte über spanische Unternehmen. Dafür verarbeitet das Unternehmen Namen und Funktionen von Personen, die eine Rolle in einer Gesellschaft haben, sowie von Gesellschaftern, vor allem aus dem Handelsregisterblatt BORME."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "bcatcliente@experian.com",
+    "emailLanguages": [
+      "es"
+    ],
+    "formUrl": null,
+    "postal": "Axesor Conocer para Decidir S.A.U., Avenida del Conocimiento 16, Edificio I+D Armilla, Esc. A, Planta 2, 18016 Granada, Spain",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Axesor asks for a copy of an identity document (DNI, passport or similar) with every rights request. Its data protection officer can be reached at dpospain@experian.com.",
+      "de": "Axesor verlangt bei jeder Betroffenenanfrage eine Kopie eines Ausweisdokuments (DNI, Reisepass oder Ähnliches). Der Datenschutzbeauftragte ist unter dpospain@experian.com erreichbar."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.axesor.es/informacion-tratamientos-rgpd",
+      "evidence": "Por correo electrónico a: bcatcliente@experian.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.axesor.es/informacion-tratamientos-rgpd",
+      "evidence": "usted debe adjuntar en todos los casos copia de documento que acredite su identidad (DNI, pasaporte, o similar).",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.axesor.es/informacion-tratamientos-rgpd",
+      "evidence": "Las categorías de datos personales de que se tratan se limitan únicamente al nombre y apellidos de la persona, el cargo",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.axesor.es/informacion-tratamientos-rgpd",
+      "evidence": "sobre los datos relativos a personas físicas que desarrollen una función dentro de una Persona Jurídica, así como los socios",
+      "supports": [
+        "summary",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.axesor.es/politica-privacidad.aspx",
+      "evidence": "Avenida del Conocimiento, 16, Edificio I+D Armilla, Esc. A, Planta 2 - 18016 (Granada)",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

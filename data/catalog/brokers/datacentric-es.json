@@ -1,0 +1,127 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "datacentric-es",
+  "name": "DataCentric",
+  "legalName": "ACCUMIN INTELLIGENCE, S.L.U.",
+  "website": "https://www.datacentric.es",
+  "categories": [
+    "marketing-lists",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "ES"
+  ],
+  "headquarters": "ES",
+  "summary": {
+    "en": "DataCentric, run by Accumin Intelligence, compiles business databases on companies and their contact persons, drawing among other sources on official gazettes and telephone subscriber directories. It hands the data to clients for direct marketing campaigns and statistical analysis.",
+    "de": "DataCentric, betrieben von der Accumin Intelligence, erstellt Unternehmensdatenbanken über Firmen und ihre Ansprechpersonen, unter anderem aus amtlichen Bekanntmachungsblättern und Teilnehmerverzeichnissen. Die Daten gibt das Unternehmen an Kunden für Direktmarketing und statistische Analysen weiter."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle"
+  ],
+  "removal": {
+    "email": "privacidad.datacentric@accumin.com",
+    "emailLanguages": [
+      "es"
+    ],
+    "formUrl": null,
+    "postal": "Accumin Intelligence, S.L.U., Calle José Echegaray 9, 28232 Las Rozas de Madrid, Madrid, Spain",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "workEmail",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "Accumin keeps the data of people who asked for erasure or objected in a blocked state. Its data protection officer can be reached at dpd.datacentric@accumin.com.",
+      "de": "Accumin bewahrt die Daten von Personen, die Löschung verlangt oder widersprochen haben, gesperrt auf. Der Datenschutzbeauftragte ist unter dpd.datacentric@accumin.com erreichbar."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.accumin.com/es/intelligence/politica-de-proteccion-de-datos-bases-de-datos-empresariales",
+      "evidence": "Mediante e-mail dirigido a la dirección privacidad.datacentric@accumin.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.accumin.com/es/intelligence/politica-de-proteccion-de-datos-bases-de-datos-empresariales",
+      "evidence": "Mediante un escrito dirigido a Accumin Intelligence, S.L.U., calle José Echegaray, 9, 28232 Las Rozas de Madrid, Madrid.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.accumin.com/es/intelligence/politica-de-proteccion-de-datos-bases-de-datos-empresariales",
+      "evidence": "Los datos son tratados por Accumin Intelligence para realizar campañas de marketing directo y análisis estadísticos.",
+      "supports": [
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.accumin.com/es/intelligence/politica-de-proteccion-de-datos-bases-de-datos-empresariales",
+      "evidence": "Accumin Intelligence entrega los datos a sus clientes para ser utilizados con las mismas finalidades",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.accumin.com/es/intelligence/politica-de-proteccion-de-datos-bases-de-datos-empresariales",
+      "evidence": "la guías de abonados a servicios de comunicaciones electrónicas",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.accumin.com/es/intelligence/politica-de-proteccion-de-datos-bases-de-datos-empresariales",
+      "evidence": "Datos identificativos. Datos sobre su función o actividad profesional.",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.accumin.com/es/intelligence/politica-de-proteccion-de-datos-bases-de-datos-empresariales",
+      "evidence": "Se conservan debidamente bloqueados los datos relativos a las personas jurídicas o personas físicas",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.datacentric.es/",
+      "evidence": "Somos líderes en Espana en suministro de información de alta calidad",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

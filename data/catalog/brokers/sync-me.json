@@ -1,0 +1,108 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "sync-me",
+  "name": "Sync.ME",
+  "legalName": "Sync.Me Solutions Inc",
+  "website": "https://sync.me",
+  "categories": [
+    "phone-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": null,
+  "summary": {
+    "en": "Sync.ME is a caller ID and spam blocking app. It collects information stored in its users' phonebooks, such as names, phone numbers and email addresses of their contacts, and data from public sources, and can list reported numbers in a public spam directory.",
+    "de": "Sync.ME ist eine App zur Anruferkennung und Spam-Blockierung. Sie erhebt Informationen aus den Telefonbüchern ihrer Nutzer wie Namen, Telefonnummern und E-Mail-Adressen der Kontakte sowie Daten aus öffentlichen Quellen und kann gemeldete Nummern in einem öffentlichen Spam-Verzeichnis aufführen."
+  },
+  "dataCategories": [
+    "name",
+    "phone",
+    "email"
+  ],
+  "removal": {
+    "email": "privacy@sync.me",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://sync.me/unsubscribe/",
+    "postal": null,
+    "identifiers": [
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Rights requests go to privacy@sync.me, and the opt-out page removes a number. Agents need written permission signed by the person. Sync.ME may verify identity before acting.",
+      "de": "Betroffenenanfragen gehen an privacy@sync.me, über die Opt-out-Seite lässt sich eine Nummer entfernen. Bevollmächtigte brauchen eine von der Person unterschriebene schriftliche Erlaubnis. Sync.ME kann vorher die Identität prüfen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://sync.me/privacy/",
+      "evidence": "You can exercise your rights by contacting us at privacy@sync.me.",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://sync.me/privacy/",
+      "evidence": "You can opt-out so in an easy manner through our opt-out page, available here: https://sync.me/unsubscribe/.",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://sync.me/privacy/",
+      "evidence": "information stored on your device phonebook directory (e.g. phone number, email address and name of your contacts)",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://sync.me/privacy/",
+      "evidence": "if you provide the authorized agent written permission signed by you",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://sync.me/privacy/",
+      "evidence": "To protect your privacy, we may take steps to verify your identity before fulfilling your request.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://sync.me/privacy/",
+      "evidence": "For example, the legal basis in the table below is only relevant for GDPR-protected individuals.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

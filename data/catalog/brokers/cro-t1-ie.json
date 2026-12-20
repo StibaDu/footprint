@@ -1,0 +1,88 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "cro-t1-ie",
+  "name": "Companies Registration Office (CRO)",
+  "legalName": "Companies Registration Office",
+  "website": "https://cro.ie",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "IE"
+  ],
+  "headquarters": "IE",
+  "summary": {
+    "en": "The Companies Registration Office keeps the official Irish register of companies, where filings name company officers together with their usual residential address.",
+    "de": "Das Companies Registration Office führt das amtliche irische Unternehmensregister, in dessen Meldungen Company Officers mit ihrer gewöhnlichen Wohnanschrift genannt werden."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Companies Registration Office, Bloom House, Gloucester Place Lower, Dublin 1, Ireland",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Erasure does not apply to the statutory register. An officer can only have the residential address withheld from future filings: an A1 or B10 filed in CORE with the T1 option, the original signed T1 form and a supporting letter from An Garda Síochána at Chief Superintendent rank or higher, sent to the CRO in hard copy. T1 is not retrospective and lapses if the residential address appears in a later filing. A reform that would publish a contact address instead was under consideration in 2026.",
+      "de": "Eine Löschung im gesetzlichen Register ist nicht vorgesehen. Ein Officer kann nur erreichen, dass die Wohnanschrift in künftigen Meldungen nicht erscheint: eine A1- oder B10-Meldung in CORE mit der T1-Option, das unterschriebene T1-Original und ein Unterstützungsschreiben der irischen Polizei mindestens im Rang Chief Superintendent, per Post an das CRO. T1 wirkt nicht rückwirkend und entfällt, wenn die Wohnanschrift in einer späteren Meldung erscheint. Eine Reform, nach der stattdessen eine Kontaktanschrift veröffentlicht würde, war 2026 in Prüfung."
+    }
+  },
+  "automation": "unsupported",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://cro.ie/post-registration/company-post/officer-address-disclosure/",
+      "evidence": "an A1 or B10 that appoints an officer or modifies their details to use the company's registered office instead of their residential address, a completed T1 form, and a letter from An Garda Síochána at Chief Superintendent rank or higher",
+      "supports": [
+        "exists",
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://cro.ie/post-registration/company-post/officer-address-disclosure/",
+      "evidence": "The T1 is not retrospective, so documents already on the register containing the residential address are not redacted.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://cro.ie/disclaimer/",
+      "evidence": "Postal Enquiries Section, Companies Registration Office, Bloom House, Gloucester Place Lower, Dublin 1",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://taxnews.ey.com/news/2026-0458-ireland-proposed-reforms-to-disclosure-requirements-on-directors-residential-addresses-will-increase-security-and-privacy-for-directors",
+      "evidence": "Ireland: Proposed reforms to disclosure requirements on directors' residential addresses will increase security and privacy for directors (page title, 18 February 2026)",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "unknown"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

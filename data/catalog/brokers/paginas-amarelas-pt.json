@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "paginas-amarelas-pt",
+  "name": "pai.pt",
+  "legalName": "Páginas Amarelas, S.A.",
+  "website": "https://www.pai.pt",
+  "categories": [
+    "professional-directory",
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "PT"
+  ],
+  "headquarters": "PT",
+  "summary": {
+    "en": "pai.pt is the Portuguese business and professional directory of Páginas Amarelas, S.A. According to the earlier research it also shows named entries of professionals and processes names, addresses, phone numbers and email addresses.",
+    "de": "pai.pt ist das portugiesische Branchen- und Berufsverzeichnis der Páginas Amarelas, S.A. Nach der früheren Recherche zeigt es auch namentliche Einträge von Berufstätigen und verarbeitet Namen, Anschriften, Telefonnummern und E-Mail-Adressen."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "email"
+  ],
+  "removal": {
+    "email": "dpo@paginasamarelas.pt",
+    "emailLanguages": [
+      "pt"
+    ],
+    "formUrl": null,
+    "postal": "Páginas Amarelas S.A., Rua de Santarém, 113, 2º Piso, 4400-292 Vila Nova de Gaia, Portugal",
+    "identifiers": [],
+    "optionalIdentifiers": [
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The pai.pt privacy policy was not re-read on 2026-12-06 because robots.txt on www.pai.pt blocks ClaudeBot; a search snippet confirms that it names a data protection officer reachable at the controller's address or a dedicated email, and lists access, rectification, erasure and restriction with exceptions for data needed for the service or legal duties. dpo@paginasamarelas.pt comes from the earlier research. The corporate site paginasamarelas.pt of the same controller accepts rights requests at comunicacao@paginasamarelas.pt.",
+      "de": "Die Datenschutzerklärung von pai.pt wurde am 2026-12-06 nicht erneut gelesen, weil robots.txt auf www.pai.pt ClaudeBot sperrt; ein Suchausschnitt bestätigt, dass sie einen Datenschutzbeauftragten nennt, der über die Anschrift des Verantwortlichen oder eine eigene E-Mail erreichbar ist, und Auskunft, Berichtigung, Löschung und Einschränkung mit Ausnahmen für dienst- oder gesetzlich nötige Daten aufführt. dpo@paginasamarelas.pt stammt aus der früheren Recherche. Die Unternehmensseite paginasamarelas.pt desselben Verantwortlichen nimmt Betroffenenanträge unter comunicacao@paginasamarelas.pt entgegen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.pai.pt/info/privacy-policy",
+      "evidence": "[web search result summary, page not fetched] the company has a DPO who plays a relevant role in personal data processing and can be contacted through the controller's address or by a dedicated email",
+      "supports": [
+        "exists",
+        "email",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.pai.pt/info/privacy-policy",
+      "evidence": "[not read: robots.txt on www.pai.pt disallows ClaudeBot for /; prototype facts on dpo@paginasamarelas.pt, data categories and named professional entries kept]",
+      "supports": [
+        "email",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.paginasamarelas.pt/politica-privacidade",
+      "evidence": "Rua de Santarém, 113 - 2º Piso, 4400-292 V. N. de Gaia ... O utilizador pode exercer a todo o tempo os seus direitos de acesso, atualização, apagamento, limitação",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "unverified"
+}

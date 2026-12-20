@@ -1,0 +1,111 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "cerved-it",
+  "name": "Cerved",
+  "legalName": "Cerved Group S.p.A.",
+  "website": "https://www.cerved.com",
+  "categories": [
+    "business-information",
+    "credit-bureau"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "IT"
+  ],
+  "headquarters": "IT",
+  "summary": {
+    "en": "Cerved Group is an Italian provider of business information and credit risk services. It processes personal data for commercial information purposes and, for client companies, builds risk profiles on the reliability of potential customers.",
+    "de": "Cerved Group ist ein italienischer Anbieter von Wirtschaftsinformationen und Kreditrisikodiensten. Das Unternehmen verarbeitet personenbezogene Daten für Wirtschaftsauskünfte und erstellt für Kundenunternehmen Risikoprofile zur Zuverlässigkeit möglicher Kunden."
+  },
+  "dataCategories": [
+    "address",
+    "birthDate",
+    "creditData"
+  ],
+  "removal": {
+    "email": "cerved@cerved.com",
+    "emailLanguages": [
+      "it",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Cerved Group S.p.A., Via dell'Unione Europea 6/A-6/B, San Donato Milanese, Italy",
+    "identifiers": [
+      "name",
+      "birthDate"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Cerved asks for the subject line \"Request to exercise privacy rights\". Its data protection officer can be reached directly at dpo@cerved.com.",
+      "de": "Cerved bittet um den Betreff \"Request to exercise privacy rights\". Der Datenschutzbeauftragte ist direkt unter dpo@cerved.com erreichbar."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.cerved.com/en/privacy/privacy-policy-website",
+      "evidence": "To exercise your rights above or for any other request, you may write to the Controller at the physical address indicated above or at the dedicated contact cerved@cerved.com",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cerved.com/en/privacy/privacy-policy-website",
+      "evidence": "Cerved Group S.p.A., with registered office at Via Dell'Unione Europea no. 6/A-6/B, San Donato Milanese",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cerved.com/en/privacy/personal-data-treatment-lgs-d-196-2003-cerved-group",
+      "evidence": "CG - Informativa sul trattamento dei dati personali per finalità di informazione commerciale",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.garanteprivacy.it/garante/doc.jsp?ID=10273976",
+      "evidence": "di elaborare un profilo di rischio in relazione all’affidabilità dei potenziali clienti",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.garanteprivacy.it/garante/doc.jsp?ID=10273976",
+      "evidence": "basato sulle informazioni anagrafiche del soggetto interessato (in particolare residenza/luogo di nascita ed età)",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.garanteprivacy.it/garante/doc.jsp?ID=10273976",
+      "evidence": "«Informazioni su eventi negativi»",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

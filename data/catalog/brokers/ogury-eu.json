@@ -1,0 +1,125 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "ogury-eu",
+  "name": "Ogury",
+  "legalName": "Ogury Limited",
+  "website": "https://ogury.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Ogury provides digital advertising services that let publishers sell ad space and let brands show ads to audiences that may be interested in them. It recognizes browsers and devices through cookie identifiers and mobile advertising IDs and processes IP addresses and approximate location.",
+    "de": "Ogury bietet digitale Werbedienste, mit denen Publisher Werbeflächen verkaufen und Marken Anzeigen an möglicherweise interessierte Zielgruppen ausspielen. Das Unternehmen erkennt Browser und Geräte über Cookie-Kennungen und mobile Werbe-IDs wieder und verarbeitet IP-Adressen und den ungefähren Standort."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "location"
+  ],
+  "removal": {
+    "email": "dpo@ogury.co",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.ogury.com/user-choice-portal/",
+    "postal": "Ogury Limited, 3rd Floor, Classic House, 174-180 Old Street, London EC1V 9BP, United Kingdom",
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests go to Ogury's Data Protection Officer at dpo@ogury.co or through the User Choice Portal. Each request must name the right being exercised and give a technical identifier, a cookie identifier or a mobile advertising ID, with its platform (iOS, Android or browser), one for each browser or device. If no identifier can be found, Ogury says it cannot fulfil the request. Ogury may ask the person to confirm their identity or prove they own the identifier. Data is typically kept for up to 13 months. Rules for authorized agents appear only in the section for U.S. states. The EEA representative is Ogury France in Paris.",
+      "de": "Anträge gehen an den Datenschutzbeauftragten von Ogury unter dpo@ogury.co oder über das User Choice Portal. Jeder Antrag muss das ausgeübte Recht nennen und eine technische Kennung angeben, also eine Cookie-Kennung oder eine mobile Werbe-ID, jeweils mit Plattform (iOS, Android oder Browser) und für jeden Browser und jedes Gerät einzeln. Ist keine Kennung auffindbar, kann Ogury den Antrag nach eigener Aussage nicht erfüllen. Ogury kann eine Bestätigung der Identität oder einen Nachweis verlangen, dass die Kennung der Person gehört. Daten werden in der Regel bis zu 13 Monate gespeichert. Regeln für bevollmächtigte Vertreter stehen nur im Abschnitt zu US-Bundesstaaten. Vertreter im EWR ist Ogury France in Paris."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://privacy.ogury.com/",
+      "evidence": "please contact Ogury’s Data Protection Officer ... by email at dpo@ogury.co",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy.ogury.com/",
+      "evidence": "we mean Ogury Limited (including its subsidiaries and affiliates) that acts as the controller of your data.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy.ogury.com/",
+      "evidence": "Ogury Limited ... 3rd Floor, Classic House, 174-180 Old Street ... London EC1V 9BP ... Ogury France ... 52 rue de Dunkerque ... 75009 Paris ... France",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy.ogury.com/",
+      "evidence": "We provide digital advertising services that allow: publishers to monetize their content by making ad space available on their digital properties available for purchase;",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy.ogury.com/",
+      "evidence": "Identifier of the Ogury cookies that we have assigned to the browser you use ... Mobile device advertising identifiers (i.e., Apple IDFA and Google AAID) ... Non-precise information about your location (country, region or city)",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy.ogury.com/",
+      "evidence": "The right to be forgotten ... You have the right to request the deletion of your data we may hold.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy.ogury.com/",
+      "evidence": "We may ask authorized agents to submit proof of their authority to make a request, such as a valid power of attorney",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.ogury.com/user-choice-portal/",
+      "evidence": "a technical identifier (a cookie identifier or a mobile advertising identifier) ... iOS, Android or Internet browser ... may ask you to confirm your identity and/or prove you own the data affected by your request",
+      "supports": [
+        "formUrl",
+        "identifiers",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

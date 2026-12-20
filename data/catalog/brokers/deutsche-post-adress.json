@@ -1,0 +1,125 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "deutsche-post-adress",
+  "name": "Deutsche Post Adress",
+  "legalName": "Deutsche Post Adress GmbH & Co. KG",
+  "website": "https://postadress.de",
+  "categories": [
+    "data-enrichment"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "Deutsche Post Adress lets companies compare their existing customer addresses with relocation data (POSTADRESS MOVE), which comes mainly from Deutsche Post forwarding orders. A new address is only passed on if the mover consented in the forwarding order, to requesters who already know the old address, and for at most two years.",
+    "de": "Deutsche Post Adress ermöglicht Unternehmen den Abgleich vorhandener Kundenadressen mit Umzugsdaten (POSTADRESS MOVE), die vor allem aus Nachsendeaufträgen der Deutschen Post stammen. Eine neue Anschrift wird nur weitergegeben, wenn die umziehende Person im Nachsendeauftrag eingewilligt hat, nur an Anfragende, denen die alte Anschrift bekannt ist, und höchstens zwei Jahre lang."
+  },
+  "dataCategories": [
+    "name",
+    "address"
+  ],
+  "removal": {
+    "email": "datenschutz@postadress.de",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "Deutsche Post Adress GmbH & Co. KG, Abteilung Datenschutz, Am Anger 33, 33332 Gütersloh, Germany",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Name the old and the new address or the forwarding order concerned. Consent to passing on the move address is given in the Deutsche Post forwarding order and can be withdrawn with Deutsche Post by phone or online using the order number. Deutsche Post Adress lists its data protection department at datenschutz@postadress.de.",
+      "de": "Im Antrag die alte und die neue Anschrift oder den betroffenen Nachsendeauftrag angeben. Die Einwilligung in die Weitergabe der Umzugsadresse wird im Nachsendeauftrag der Deutschen Post erteilt und kann dort telefonisch oder online mit der Auftragsnummer zurückgenommen werden. Deutsche Post Adress nennt für die Abteilung Datenschutz die Adresse datenschutz@postadress.de."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://postadress.de/site/datenschutz.html",
+      "evidence": "Deutsche Post Adress GmbH & Co. KG ... Am Anger 33 ... 33332 Gütersloh",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://postadress.de/site/datenschutz.html",
+      "evidence": "Abteilung Datenschutz ... datenschutz@postadress.de",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.deutschepost.de/de/f/footer/datenschutz.html",
+      "evidence": "Die in Ihrem Nachsendeauftrag genannte Umzugsadresse stellen wir auf Wunsch ... die Deutsche Post Adress GmbH & Co. KG ... zur Aktualisierung vorhandener Anschriften",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.deutschepost.de/de/f/footer/datenschutz.html",
+      "evidence": "und der Auftraggeber im Nachsendeauftrag die Einwilligungserklärung erteilt hat.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.deutschepost.de/de/f/footer/datenschutz.html",
+      "evidence": "dem Anfragenden die alte Anschrift bekannt ist",
+      "supports": [
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.deutschepost.de/de/f/footer/datenschutz.html",
+      "evidence": "Dies geschieht jedoch maximal für die Dauer von 2 Jahren.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://service.postdirekt.de/portal/download/AGB_Deutsche_Post_Adress.pdf",
+      "evidence": "Der Kunde darf bei Vorliegen eines berechtigten Interesses seine Bestandsdaten einmalig oder regelmäßig mit POSTADRESS MOVE abgleichen.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://service.postdirekt.de/portal/download/AGB_Deutsche_Post_Adress.pdf",
+      "evidence": "Adressinformationen nur so weitergeben kann, wie Post Adress sie von der Deutsche Post AG (Nachsendeaufträge) oder aus anderen Quellen erhält.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

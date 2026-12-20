@@ -1,0 +1,88 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "firmenhai",
+  "name": "Firmenhai",
+  "legalName": "Talenthai e.U.",
+  "website": "https://firmenhai.at",
+  "categories": [
+    "address-trading",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "AT"
+  ],
+  "headquarters": "AT",
+  "summary": {
+    "en": "Firmenhai, operated by Talenthai e.U. in Hagenberg, sells Austrian business address lists with company name, industry classification and region, plus phone numbers, email addresses, websites and coordinates where available, compiled from freely accessible public sources.",
+    "de": "Firmenhai, betrieben von der Talenthai e.U. in Hagenberg, verkauft österreichische Firmenadresslisten mit Firmenname, Branchenklassifikation und Bundesland sowie, sofern verfügbar, Telefonnummern, E-Mail-Adressen, Websites und Koordinaten aus frei zugänglichen öffentlichen Quellen."
+  },
+  "dataCategories": [
+    "phone",
+    "workEmail",
+    "location"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "Talenthai e.U., Softwarepark 35, Top 1/3, 4232 Hagenberg im Mühlkreis, Österreich",
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy covers only the website and names no contact for rights requests; office@firmenhai.at appears only as the general address in the footer and imprint. Requests about a listed business, for example a sole trader's entry, can go by post to the registered address.",
+      "de": "Die Datenschutzerklärung betrifft nur die Website und nennt keinen Kontakt für Betroffenenanfragen; office@firmenhai.at steht nur als allgemeine Adresse in Fußzeile und Impressum. Anträge zu einem gelisteten Betrieb, etwa dem Eintrag eines Einzelunternehmens, können per Post an die Geschäftsadresse gehen."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://firmenhai.at/",
+      "evidence": "Firmenadressen mit unlimitierter Nutzung günstig kaufen aus Österreich. ... Unsere Adressdaten stammen ausnahmslos aus frei und öffentlich zugänglichen Quellen.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://firmenhai.at/",
+      "evidence": "Telefonnummer ... E-Mail Adresse ... Faxnummer ... Website ... Koordinaten (Lat/Long) ... Sofern verfügbar",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://firmenhai.at/impressum/",
+      "evidence": "Talenthai e.U. ... Softwarepark 35, Top 1/3, ... 4232 Hagenberg im Mühlkreis, Österreich ... FN 529040 a ... Adressverlage und Direktmarketingunternehmen",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://firmenhai.at/datenschutzerklaerung/",
+      "evidence": "Ihnen stehen laut den Bestimmungen der DSGVO und des österreichischen Datenschutzgesetzes ... Widerspruchsrecht (Artikel 21 DSGVO)",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

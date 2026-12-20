@@ -1,0 +1,115 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "epsilon-eu",
+  "name": "Epsilon · Werbedienste Europa",
+  "legalName": "Epsilon International UK Ltd",
+  "website": "https://www.epsilon.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Epsilon, formerly also known as Conversant, is an advertising company that provides digital advertising and personalised content for its clients. Its services use an identity graph (CORE ID) that links cookie and device IDs with pseudonymised offline data supplied by clients.",
+    "de": "Epsilon, früher auch als Conversant bekannt, ist ein Werbeunternehmen, das für seine Kunden digitale Werbung und personalisierte Inhalte ausspielt. Die Dienste nutzen einen Identitätsgraphen (CORE ID), der Cookie- und Geräte-IDs mit pseudonymisierten Offline-Daten der Kunden verknüpft."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "purchaseData",
+    "interests",
+    "name",
+    "address",
+    "email"
+  ],
+  "removal": {
+    "email": "dpofficer@epsilon.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://legal.epsilon.com/dsr/",
+    "postal": "Epsilon International UK Ltd, 1st Floor 2 Television Centre, 101 Wood Lane, London, England, W12 7FR",
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "name",
+      "address",
+      "advertisingId"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The European services policy names the Data Protection Officer mailbox and links a self-service page for viewing and deleting data. Epsilon asks that the DPO mailbox be used for urgent data protection matters, so a request may be redirected to the form. Lotame, also part of Epsilon, has its own record.",
+      "de": "Die europäische Dienste-Richtlinie nennt das Postfach des Datenschutzbeauftragten und verlinkt eine Selbstbedienungsseite zum Einsehen und Löschen der Daten. Epsilon bittet, das Postfach des Datenschutzbeauftragten für dringende Datenschutzanliegen zu nutzen, daher kann eine Anfrage auf das Formular verwiesen werden. Lotame gehört ebenfalls zu Epsilon und hat einen eigenen Eintrag."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://legal.epsilon.com/eu/privacy-policy-services",
+      "evidence": "Epsilon, formerly also known as Conversant, is an advertising company. Epsilon provides its clients with digital advertising and personalised content across the Internet.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.epsilon.com/eu/privacy-policy-services",
+      "evidence": "Epsilon International UK Ltd is the controller of the Personal Data that we process as described in this Privacy Policy.",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.epsilon.com/eu/privacy-policy-services",
+      "evidence": "If you need to contact our Data Protection Officer, please email us here. [link: DPOfficer@epsilon.com]",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.epsilon.com/eu/privacy-policy-services",
+      "evidence": "You can view this information and even delete it if you choose to do so by clicking here. [link: legal.epsilon.com/dsr/]",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.epsilon.com/eu/privacy-policy-services",
+      "evidence": "other services that utilises our identity graph/CORE ID ... name, address, email address and associated transactional information",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.epsilon.com/eu/privacy-policy-services",
+      "evidence": "whose registered address is 1st Floor 2 Television Centre, 101 Wood Lane, London, England, W12 7FR",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

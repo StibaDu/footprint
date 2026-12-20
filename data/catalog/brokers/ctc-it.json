@@ -1,0 +1,98 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "ctc-it",
+  "name": "CTC · SIC",
+  "legalName": "CTC Consorzio per la Tutela del Credito S.c.a r.l.",
+  "website": "https://www.ctconline.it",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "IT"
+  ],
+  "headquarters": "IT",
+  "summary": {
+    "en": "CTC runs an Italian credit information system (SIC) that records positive and negative credit information on contracts with its participating lenders, including credit applications, payment history, defaults and recovery.",
+    "de": "CTC betreibt ein italienisches Kreditinformationssystem (SIC), das positive und negative Kreditinformationen zu Verträgen mit den teilnehmenden Kreditgebern erfasst, darunter Kreditanfragen, Zahlungsverlauf, Ausfälle und Beitreibung."
+  },
+  "dataCategories": [
+    "name",
+    "creditData"
+  ],
+  "removal": {
+    "email": "ctc@pec.ctcmail.it",
+    "emailLanguages": [
+      "it"
+    ],
+    "formUrl": "https://consumatore.ctconline.it/sic",
+    "postal": "CTC Consorzio per la Tutela del Credito S.c.a r.l., Corso Italia 17, 20122 Milano, Italy",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Rights can be exercised in the client area or by PEC to ctc@pec.ctcmail.it with a signed request, a copy of a valid identity document and the tax code or health card. A delegated third party must declare under their own responsibility that they have no direct or indirect interest in the data, otherwise CTC can refuse and inform the Garante. Retention periods (up to 36 months for unresolved negative data, 60 months for positive data) usually stand in the way of early erasure. The data protection officer is reachable at rpd.pk@legalmail.it.",
+      "de": "Die Rechte lassen sich im Kundenbereich oder per PEC an ctc@pec.ctcmail.it ausüben, mit unterschriebenem Antrag, Kopie eines gültigen Ausweises und Steuernummer oder Gesundheitskarte. Ein bevollmächtigter Dritter muss eigenverantwortlich erklären, kein direktes oder indirektes Interesse an den Daten zu haben, sonst kann CTC ablehnen und den Garante informieren. Speicherfristen (bis zu 36 Monate für ungeklärte Negativdaten, 60 Monate für Positivdaten) stehen einer vorzeitigen Löschung meist entgegen. Der Datenschutzbeauftragte ist unter rpd.pk@legalmail.it erreichbar."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.ctconline.it/accordions/sic-positivo/",
+      "evidence": "inviando una mail a ctc@pec.ctcmail.it, allegando istanza firmata, copia di un documento di identità in corso di validità e codice fiscale/tessera sanitaria",
+      "supports": [
+        "email",
+        "identityCheck",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.ctconline.it/accordions/sic-positivo/",
+      "evidence": "Il Responsabile CTC della protezione dei dati è contattabile al seguente indirizzo di posta elettronica: rpd.pk@legalmail.it",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.ctconline.it/accordions/sic-positivo/",
+      "evidence": "il terzo delegato deve dichiarare sotto la propria responsabilità di non avere un proprio interesse diretto o indiretto",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.ctconline.it/accordions/sic-positivo/",
+      "evidence": "Il Cliente può esercitare i propri diritti nell’Area Clienti",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.ctconline.it/accordions/sic-positivo/",
+      "evidence": "Il SIC CTC registra informazioni creditizie di tipo positivo e negativo",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,106 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "posti-osoitetieto-fi",
+  "name": "Posti · Address Information System",
+  "legalName": "Posti Distribution Ltd",
+  "website": "https://www.posti.fi",
+  "categories": [
+    "address-trading"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "FI"
+  ],
+  "headquarters": "FI",
+  "summary": {
+    "en": "Posti keeps an address information system with the names, addresses and other contact details of persons in Finland, including address changes, and discloses contact information corrections to companies, authorities and organisations that already hold the person's details.",
+    "de": "Posti führt ein Adressinformationssystem mit Namen, Adressen und weiteren Kontaktdaten von Personen in Finnland, einschließlich Umzugsmeldungen, und gibt Korrekturen von Kontaktdaten an Unternehmen, Behörden und Organisationen weiter, die die Daten der Person bereits besitzen."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "email"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "fi",
+      "sv",
+      "en"
+    ],
+    "formUrl": "https://www.posti.fi/en/customer-service/terms-and-statements/data-protection/data-request-form",
+    "postal": null,
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "phone",
+      "email"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests go through Posti's online data request form with strong authentication (Posti, bank or mobile certificate credentials) or a printed form by post together with any required authorisations. Posti says it does not select direct marketing target groups from the system, and a person can refuse the disclosure of their data during address checking.",
+      "de": "Anträge laufen über das Online-Formular von Posti mit starker Authentifizierung (Posti-, Bank- oder Mobilzertifikat) oder per ausgedrucktem Formular per Post mit den nötigen Vollmachten. Posti erklärt, aus dem System keine Zielgruppen für Direktmarketing auszuwählen, und Betroffene können die Weitergabe ihrer Daten bei der Adressprüfung ablehnen."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://posti.fi/en/customer-service/terms-and-statements/data-protection/privacy-statements/address-information-system",
+      "evidence": "The address information system contains the name, address and other contact details of persons",
+      "supports": [
+        "exists",
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://posti.fi/en/customer-service/terms-and-statements/data-protection/privacy-statements/address-information-system",
+      "evidence": "contact information corrections only to companies, authorities and organizations",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://posti.fi/en/customer-service/terms-and-statements/data-protection/privacy-statements/address-information-system",
+      "evidence": "Target groups are not selected from the address information system for direct marketing campaigns.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.posti.fi/en/customer-service/terms-and-statements/data-protection",
+      "evidence": "Send the completed form and any necessary authorisations in a stamped envelope to the address stated on the form.",
+      "supports": [
+        "formUrl",
+        "agents",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.posti.fi/en/customer-service/terms-and-statements/data-protection",
+      "evidence": "You can make a data request for the data stored about you in Posti’s personal data records.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

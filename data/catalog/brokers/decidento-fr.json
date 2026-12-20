@@ -1,0 +1,129 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "decidento-fr",
+  "name": "Decidento",
+  "legalName": "DECIDENTO SARL",
+  "website": "https://www.decidento.com",
+  "categories": [
+    "b2b-contacts",
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Decidento is a French B2B prospecting platform that combines company records, business news signals and decision maker contacts with name, job function, email and a LinkedIn profile link, which it says come from public sources.",
+    "de": "Decidento ist eine französische B2B Akquiseplattform, die Firmendaten, Unternehmensnachrichten und Kontakte von Entscheidern mit Name, Funktion, E-Mail und LinkedIn Profillink verbindet, die nach eigenen Angaben aus öffentlichen Quellen stammen."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "workEmail",
+    "socialProfiles",
+    "employer"
+  ],
+  "removal": {
+    "email": "privacy@decidento.com",
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": "https://platform.decidento.com/contact/rgpdrefuse",
+    "postal": "DECIDENTO, 15 place Carnot, 69002 Lyon, France",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "email-confirmation",
+    "suppressionList": null,
+    "notes": {
+      "en": "The deletion form only requires the work email address; the data is erased after the person clicks the link in a confirmation email. Access requests go to the privacy email.",
+      "de": "Das Löschformular verlangt nur die geschäftliche E-Mail-Adresse. Die Daten werden gelöscht, nachdem die Person den Link in einer Bestätigungsmail angeklickt hat. Auskunftsanfragen gehen an die Datenschutzadresse."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://platform.decidento.com/contact/rgpdrefuse",
+      "evidence": "veuillez nous envoyer un e-mail : privacy@decidento.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://platform.decidento.com/contact/rgpdrefuse",
+      "evidence": "Si vous souhaitez effacer de façon permanente toutes vos données, merci de bien vouloir remplir ce formulaire.",
+      "supports": [
+        "formUrl",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://platform.decidento.com/contact/rgpdrefuse",
+      "evidence": "Une fois vous confirmez votre demande en cliquant sur le lien présent sur l'email de confirmation,",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://platform.decidento.com/contact/rgpdrefuse",
+      "evidence": "Votre email professionnel",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.decidento.com/conformite-rgpd-decidento/",
+      "evidence": "obtenez le nom, le prénom, la fonction et l'email ainsi qu'un lien vers le profil LinkedIn",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.decidento.com/conformite-rgpd-decidento/",
+      "evidence": "Les informations fournies sont toujours issues de sources publiques, accessibles par une URL légitime et vérifiable.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.decidento.com/charte-confidentialite-decidento/",
+      "evidence": "Nos équipes sont localisées en France à Lyon, Bordeaux & Paris et nos serveurs sont en Europe.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.decidento.com/decidento/mentions-legales",
+      "evidence": "Siège social établi au 15, place carnot",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

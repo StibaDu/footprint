@@ -1,0 +1,129 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "graydoncreditsafe-be",
+  "name": "GraydonCreditsafe Belgium",
+  "legalName": "GraydonCreditsafe Belgium SA",
+  "website": "https://www.creditsafe.com/be/fr.html",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "BE"
+  ],
+  "headquarters": "BE",
+  "summary": {
+    "en": "GraydonCreditsafe Belgium sells business and credit information on companies, including personal data on company directors and shareholders taken from public sources such as the Belgian company register (BCE) and from partners.",
+    "de": "GraydonCreditsafe Belgium verkauft Wirtschafts und Bonitätsinformationen über Unternehmen, einschließlich personenbezogener Daten zu Geschäftsführern und Gesellschaftern aus öffentlichen Quellen wie dem belgischen Unternehmensregister (BCE) und von Partnern."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "support@graydoncreditsafe.be",
+    "emailLanguages": [
+      "fr",
+      "nl"
+    ],
+    "formUrl": "https://www.creditsafe.com/be/fr/plus/aide-et-support/contactez-nous.html",
+    "postal": "GraydonCreditsafe Belgium SA, Uitbreidingstraat 84/1, 2600 Berchem, Belgium",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "birthDate",
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The transparency statement sends all data subject requests to the controller contact address; an objection needs no specific form. The Creditsafe group DPO can also be reached at dpocsgroup@creditsafe.com. Data from public registers should also be corrected at the source, because the database is updated from the registers.",
+      "de": "Die Transparenzerklärung leitet alle Betroffenenanfragen an die Kontaktadresse des Verantwortlichen. Ein Widerspruch braucht kein bestimmtes Formular. Der Datenschutzbeauftragte der Creditsafe Gruppe ist zusätzlich unter dpocsgroup@creditsafe.com erreichbar. Daten aus öffentlichen Registern sollten auch an der Quelle berichtigt werden, weil die Datenbank aus den Registern aktualisiert wird."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.creditsafe.com/be/fr/legal/declarations-de-transparence.html",
+      "evidence": "Vous pouvez envoyer toutes les demandes concernant les droits des personnes concernées à l'adresse de contact",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/be/fr/legal/declarations-de-transparence.html",
+      "evidence": "E-mail : support@graydoncreditsafe.be",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/be/fr/legal/declarations-de-transparence.html",
+      "evidence": "GraydonCreditsafe Belgium SA, situé à Uitbreidingstraat 84/1, 2600 Berchem",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/be/fr/legal/declarations-de-transparence.html",
+      "evidence": "Site Web : https://www.creditsafe.com/be/fr/plus/aide-et-support/contactez-nous.html",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/be/fr/legal/declarations-de-transparence.html",
+      "evidence": "de dirigeants d'entreprises et d'actionnaires à travers le monde",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/be/fr/legal/declarations-de-transparence.html",
+      "evidence": "par exemple nom, prénom, date de naissance, lieu de naissance, adresse, adresses précédentes",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/be/fr/legal/declarations-de-transparence.html",
+      "evidence": "Les données proviennent de sources publiques telles que les registres du commerce (par exemple la BCE)",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/be/fr/legal/declarations-de-transparence.html",
+      "evidence": "Email: dpocsgroup@creditsafe.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

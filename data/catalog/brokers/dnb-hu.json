@@ -1,0 +1,107 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "dnb-hu",
+  "name": "Dun & Bradstreet Hungary",
+  "legalName": "Dun & Bradstreet Hungary Kft.",
+  "website": "https://www.dnb.com/hu-hu/",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "HU"
+  ],
+  "headquarters": "HU",
+  "summary": {
+    "en": "Dun & Bradstreet Hungary compiles business information from official sources in 18 European countries, its commercial database, website crawling and forms, including identifying data about private individuals. It uses this data for purposes ranging from credit checks to marketing.",
+    "de": "Dun & Bradstreet Hungary stellt Wirtschaftsinformationen aus amtlichen Quellen in 18 europäischen Ländern, der eigenen Datenbank, dem Durchsuchen von Websites und Formularen zusammen, darunter identifizierende Daten über Privatpersonen. Diese Daten nutzt das Unternehmen für Zwecke von der Bonitätsprüfung bis zum Marketing."
+  },
+  "dataCategories": [
+    "name",
+    "address"
+  ],
+  "removal": {
+    "email": "dpo.hungary@dnb.com",
+    "emailLanguages": [
+      "hu"
+    ],
+    "formUrl": null,
+    "postal": "Dun & Bradstreet Hungary Kft., 1093 Budapest, Közraktár u. 30-32, Hungary",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy page lists access, rectification, erasure, restriction and objection and refers data protection questions to the data protection officer by email. The address appears on the page as a Cloudflare protected link that decodes to dpo.hungary@dnb.com. The general contact page only offers a sales callback form.",
+      "de": "Die Datenschutzseite nennt Auskunft, Berichtigung, Löschung, Einschränkung und Widerspruch und verweist Datenschutzfragen per E-Mail an den Datenschutzbeauftragten. Die Adresse steht auf der Seite als von Cloudflare geschützter Link, der zu dpo.hungary@dnb.com dekodiert. Die allgemeine Kontaktseite bietet nur ein Rückrufformular für den Vertrieb."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.dnb.com/hu-hu/miert-dnb/adatvedelem-a-dun-and-bradstreetnel/szemelyes-adatok-vedelme.html",
+      "evidence": "Minden egyéb adatvédelemmel kapcsolatos kérdésben felveheti a kapcsolatot adatvédelmi tisztviselőnkkel (DPO) e-mailben a [email protected]",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/hu-hu/miert-dnb/adatvedelem-a-dun-and-bradstreetnel/szemelyes-adatok-vedelme.html",
+      "evidence": "ha szeretne hozzáférni, módosíttatni vagy töröltetni személyes adatait ... esetleg korlátozná felhasználásukat, tiltakozna az adatkezelésünk ellen",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/hu-hu/miert-dnb/adatvedelem-a-dun-and-bradstreetnel/szemelyes-adatok-vedelme.html",
+      "evidence": "magánszemélyekről személyazonosításra alkalmas adatokat is gyűjtünk ... olyan alapinformációktól, mint a név és a cím",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/hu-hu/miert-dnb/adatvedelem-a-dun-and-bradstreetnel/szemelyes-adatok-vedelme.html",
+      "evidence": "ezek a célok pedig a hitelképesség ellenőrzésétől egészen a marketing tevékenységekig terjedhetnek. ... Európában 18 országban hozzáférünk a hivatalos forrásokból elérhető adatokhoz.",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/hu-hu/miert-dnb/adatvedelem-a-dun-and-bradstreetnel/szemelyes-adatok-vedelme.html",
+      "evidence": "Dun & Bradstreet Hunagry Kft. 1093 Budapest Közraktár u. 30-32",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/hu-hu/kapcsolat.html",
+      "evidence": "Kérjen visszahívást az alábbi űrlap kitöltésével!",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

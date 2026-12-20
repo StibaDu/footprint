@@ -1,0 +1,143 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "altares-dnb-be",
+  "name": "Altares Dun & Bradstreet Belgium",
+  "legalName": "Dun & Bradstreet Belgium NV",
+  "website": "https://www.altares.be",
+  "categories": [
+    "business-information",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "BE"
+  ],
+  "headquarters": "BE",
+  "summary": {
+    "en": "Altares Dun & Bradstreet, the Dun & Bradstreet network partner for Belgium, sells company data that includes people linked to companies, such as legal representatives, directors, shareholders and professional contacts, and sole traders, taken from public registers such as the KBO, clients, partners and the D&B network.",
+    "de": "Altares Dun & Bradstreet, der Partner des Dun & Bradstreet Netzwerks für Belgien, verkauft Firmendaten mit Angaben zu Personen mit Unternehmensbezug, etwa gesetzlichen Vertretern, Direktoren, Gesellschaftern und beruflichen Kontakten, sowie zu Einzelunternehmern, aus öffentlichen Registern wie der KBO, von Kunden, Partnern und aus dem D&B Netzwerk."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "workEmail",
+    "phone",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "nl",
+      "fr",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Dun & Bradstreet Belgium NV, Inter Access Park, Pontbeekstraat 4, 1702 Dilbeek, Belgium",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "birthDate",
+      "workEmail"
+    ],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": true,
+    "notes": {
+      "en": "The privacy policy offers an email route for rights requests, but the address is hidden behind an email protection script and could not be read, so it must be copied from the page. Requests must include a proof of identity. After a deletion request, business card details are moved to a suppression list.",
+      "de": "Die Datenschutzerklärung nennt einen E-Mail-Weg für Betroffenenanfragen, die Adresse ist aber durch ein Schutzskript verborgen und konnte nicht gelesen werden. Sie muss daher von der Seite übernommen werden. Anträge müssen einen Identitätsnachweis enthalten. Nach einem Löschantrag werden Visitenkartendaten auf eine Sperrliste verschoben."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.altares.be/legal/privacy-policy/",
+      "evidence": "met maatschappelijke zetel te Inter Access Park, Pontbeekstraat 4, 1702 Dilbeek, België",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.altares.be/legal/privacy-policy/",
+      "evidence": "Deze rechten kunnen worden uitgeoefend door een e-mail te sturen naar",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.altares.be/legal/privacy-policy/",
+      "evidence": "vergezeld van een identiteitsbewijs van de betrokkene.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.altares.be/legal/privacy-policy/",
+      "evidence": "Personen die verbonden zijn aan bedrijven, zoals wettelijke vertegenwoordigers, operationele directeuren, aandeelhouders en professionele contacten;",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.altares.be/legal/privacy-policy/",
+      "evidence": "Individuele ondernemers (bijv. eenmanszaken, freelancers, boeren, vrije beroepen).",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.altares.be/legal/privacy-policy/",
+      "evidence": "Identificatie- en contactgegevens: namen, voornamen, geboortedatum, e-mailadressen, telefoonnummers;",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.altares.be/legal/privacy-policy/",
+      "evidence": "Openbare bronnen: bijvoorbeeld de Kamer van Koophandel, openbare registers, RNCS, BODACC, KBO, enz.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.altares.be/legal/privacy-policy/",
+      "evidence": "Na een verzoek tot verwijdering worden de gegevens van het visitekaartje verplaatst naar de verwijderingslijst van het betreffende bedrijf, ter uitvoering van onze wettelijke verplichting.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.altares.be/",
+      "evidence": "exclusieve partner van het Dun & Bradstreet Worldwide Network in de Benelux en Frankrijk",
+      "supports": [
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

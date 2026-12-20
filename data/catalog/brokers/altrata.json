@@ -1,0 +1,177 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "altrata",
+  "name": "Altrata · BoardEx, Wealth-X, RelSci",
+  "legalName": "Delinian",
+  "website": "https://altrata.com",
+  "categories": [
+    "business-information",
+    "professional-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "GB",
+    "EU",
+    "US-CA"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Altrata provides people intelligence products such as BoardEx, Wealth-X, RelSci and WealthEngine to its clients. The profiles can include name, age, business contact information, employment and investment history, family and professional affiliations and personal wealth estimates, drawn from public registers, media, company websites and other data providers.",
+    "de": "Altrata stellt seinen Kunden Personen-Recherchedienste wie BoardEx, Wealth-X, RelSci und WealthEngine bereit. Die Profile können Name, Alter, geschäftliche Kontaktdaten, Berufs- und Investitionsverlauf, familiäre und berufliche Verbindungen sowie Vermögensschätzungen enthalten und stammen aus öffentlichen Registern, Medien, Firmenwebsites und von anderen Datenanbietern."
+  },
+  "dataCategories": [
+    "name",
+    "employer",
+    "companyRoles",
+    "relatives"
+  ],
+  "removal": {
+    "email": "privacy@altrata.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Altrata, 4 Bouverie Street, London, EC4Y 8AX, United Kingdom",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "workEmail"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The product privacy notice covers Altrata API, BoardEx, RelSci, Wealth-X and WealthEngine. Requests must be made in writing. The notice gives privacy@altrata.com for opt-outs and assistance and legal@altrata.com for general privacy questions. An agent may have to show a power of attorney.",
+      "de": "Der Produkt-Datenschutzhinweis gilt für Altrata API, BoardEx, RelSci, Wealth-X und WealthEngine. Anträge müssen schriftlich gestellt werden. Der Hinweis nennt privacy@altrata.com für Widersprüche und Unterstützung und legal@altrata.com für allgemeine Datenschutzfragen. Ein Vertreter muss gegebenenfalls eine Vollmacht vorlegen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://altrata.com/product-privacy-notice",
+      "evidence": "by contacting us as at privacy@altrata.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://altrata.com/product-privacy-notice",
+      "evidence": "Requests should be submitted in writing as set out below.",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://altrata.com/product-privacy-notice",
+      "evidence": "Our Products include Altrata API, BoardEx, RelSci, Wealth-X, and WealthEngine.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://altrata.com/product-privacy-notice",
+      "evidence": "This information may include your name, age, business contact information, employment history, investment history,",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://altrata.com/product-privacy-notice",
+      "evidence": "family and professional affiliations, personal wealth ownership details and estimates, reputational background information, or litigation involvement.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://altrata.com/product-privacy-notice",
+      "evidence": "public registers, trade and industry references, professional directories, print and broadcast media, company websites",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://altrata.com/product-privacy-notice",
+      "evidence": "You may be entitled, in accordance with applicable law, to submit a request through an authorized agent.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://altrata.com/product-privacy-notice",
+      "evidence": "we may ask for evidence that you have provided such agent with power of attorney",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://altrata.com/product-privacy-notice",
+      "evidence": "Once we receive your request, we may verify it by requesting information sufficient to confirm your identity.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://altrata.com/product-privacy-notice",
+      "evidence": "Altrata is part of Delinian, a business registered in England and Wales with registration number 00954730",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://altrata.com/product-privacy-notice",
+      "evidence": "4 Bouverie Street, London, EC4Y 8AX.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://altrata.com/product-privacy-notice",
+      "evidence": "EEA/UK lawful basis for processing",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://altrata.com/product-privacy-notice",
+      "evidence": "California Consumer Privacy Act (“CCPA”)",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

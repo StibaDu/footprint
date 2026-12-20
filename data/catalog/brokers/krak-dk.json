@@ -1,0 +1,120 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "krak-dk",
+  "name": "Krak",
+  "legalName": "Krak A/S",
+  "website": "https://www.krak.dk",
+  "categories": [
+    "people-search",
+    "phone-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DK"
+  ],
+  "headquarters": "DK",
+  "summary": {
+    "en": "Krak.dk is a Danish directory where anyone can search private persons by name, phone number or address free of charge. Person data come from the largest Danish telecom companies and from people's own corrections through Krak's self-service.",
+    "de": "Krak.dk ist ein dänisches Verzeichnis, in dem jeder kostenlos nach Privatpersonen über Name, Telefonnummer oder Adresse suchen kann. Die Personendaten stammen von den größten dänischen Telefongesellschaften und aus eigenen Korrekturen der Personen über Kraks Self-Service."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone"
+  ],
+  "removal": {
+    "email": "dataprotectionoffice@krak.dk",
+    "emailLanguages": [
+      "da"
+    ],
+    "formUrl": "https://opdater.krak.dk/person",
+    "postal": "Eniro Sverige AB, Box 4085, 169 04 Solna, Sverige",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "phone"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "People can change or delete their own entry at opdater.krak.dk after logging in with MitID and receiving a one-time SMS code. The privacy policy gives dataprotectionoffice@krak.dk and a postal route to Eniro Sverige AB in Solna, while the FAQ names personuppgiftsombud@eniro.com, so the contact details look partly outdated. The earlier check found that a representative must send a power of attorney by post to the data protection officer; this could not be reconfirmed because krak.dk blocks automated access.",
+      "de": "Eigene Einträge lassen sich auf opdater.krak.dk nach Anmeldung mit MitID und einem SMS-Einmalcode ändern oder löschen. Die Datenschutzerklärung nennt dataprotectionoffice@krak.dk und einen Postweg zur Eniro Sverige AB in Solna, die FAQ nennt dagegen personuppgiftsombud@eniro.com, die Kontaktangaben wirken also teilweise veraltet. Laut früherer Prüfung muss eine Vertretung die Vollmacht per Post an den Datenschutzbeauftragten schicken. Das ließ sich nicht erneut bestätigen, weil krak.dk automatisierte Zugriffe sperrt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.krak.dk/hjaelp/vilkaar/privatlivspolitik",
+      "evidence": "dataprotectionoffice@krak.dk",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.krak.dk/hjaelp/vilkaar/privatlivspolitik",
+      "evidence": "Eniro-gruppen har også udnævnt en dataansvarlig, Susanne Sörensen.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.krak.dk/hjaelp/vilkaar/privatlivspolitik",
+      "evidence": "Eniro Sverige AB, Box 4085, 169 04 SOLNA, Sverige",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.krak.dk/hjaelp/personsoeg",
+      "evidence": "Oplysninger vedr personer kommer fra de største danske teleselskaber, samt gennem personernes egne rettelser via Kraks self løsning.",
+      "supports": [
+        "exists",
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.krak.dk/hjaelp/personsoeg",
+      "evidence": "beder vi dig logge ind via MitID samt sender dig en en engangskode via SMS til din mobil",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.krak.dk/hjaelp/personsoeg",
+      "evidence": "personuppgiftsombud@eniro.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://opdater.krak.dk/person",
+      "evidence": "søg efter dit navn for at se, hvilke personlige oplysninger der vises om dig på Krak",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

@@ -1,0 +1,291 @@
+{% extends "base.html" %}
+{% block title %}Request #{{ req.id }} · {{ req.target_name }}{% endblock %}
+{% block heading %}{{ req.target_name }}{% endblock %}
+{% block subheading %}
+<p class="subheading">
+  <span class="pill {% if req.status == 'verified_removed' %}pill-green{% elif req.status == 'draft' %}pill-gray{% elif req.status in ('needs_action', 'rejected') %}pill-red{% elif req.status == 'completed_claimed' %}pill-amber{% else %}pill-blue{% endif %}">{{ req.status|status_label }}</span>
+  {% if req.status_detail %}<span style="margin-left:8px;">{{ req.status_detail }}</span>{% endif %}
+</p>
+{% endblock %}
+{% block actions %}
+<a class="btn" href="/requests">All requests</a>
+{% if req.channel == 'email' and req.status == 'draft' %}
+<button class="btn btn-primary" type="submit" form="send-form" {% if not req.recipient_email or not has_mailbox %}disabled{% endif %}>Approve &amp; send now</button>
+{% endif %}
+{% endblock %}
+
+{% block content %}
+{% set meta = req.metadata or {} %}
+{% set editable = req.status == 'draft' %}
+<div class="grid grid-main-side">
+  <div class="stack">
+    {% if not editable and not (req.status == 'draft') %}
+    <section class="card card-pad">
+      <div class="section-head">
+        <div>
+          <h2>{{ req.subject }}</h2>
+        </div>
+        <button class="btn btn-sm" type="button" data-copy="#letter-body">Copy letter</button>
+      </div>
+      <pre class="letter-preview" id="letter-body">{{ req.body }}</pre>
+    </section>
+    {% endif %}
+
+    {% if editable %}
+    <form class="card card-pad" method="post" action="/requests/{{ req.id }}/save" id="edit-form">
+      <div class="section-head">
+        <div>
+          <h2>Review and edit your request</h2>
+        </div>
+        <button class="btn btn-sm" type="button" data-copy="#request-body">Copy letter</button>
+      </div>
+
+      <div class="form-grid">
+        <div class="field">
+          <label for="recipient_email">Recipient email</label>
+          <input id="recipient_email" name="recipient_email" type="email" value="{{ req.recipient_email }}" placeholder="privacy@example.com" autocomplete="off">
+          <span class="help">Leave empty for a manual task. Only email requests can be sent automatically.</span>
+        </div>
+        <div class="field">
+          <label for="channel">Channel</label>
+          <select id="channel" name="channel">
+            <option value="email" {% if req.channel == 'email' %}selected{% endif %}>Email from my mailbox</option>
+            <option value="manual" {% if req.channel == 'manual' %}selected{% endif %}>Manual task (form, post, ID check)</option>
+          </select>
+          <span class="help">Selecting manual lets you copy the letter and mark it sent yourself.</span>
+        </div>
+        <div class="field">
+          <label for="language">Language</label>
+          <select id="language" name="language">
+            <option value="de" {% if req.language == 'de' %}selected{% endif %}>German</option>
+            <option value="en" {% if req.language == 'en' %}selected{% endif %}>English</option>
+            <option value="ja" {% if req.language == 'ja' %}selected{% endif %}>Japanese</option>
+          </select>
+          <span class="help">Automatic drafts choose German, English, or Japanese from the target domain and metadata. Changing this only relabels the case until you click <strong>Rewrite letter in selected language</strong>.</span>
+        </div>
+        <div class="field">
+          <span class="field-label">Legal basis</span>
+          <div class="code-block" style="min-height:38px;">{{ req.legal_basis }}</div>
+        </div>
+        <div class="field span-2">
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" type="text" value="{{ req.subject }}" required>
+        </div>
+        <div class="field span-2">
+          <label for="request-body">Letter</label>
+          <textarea id="request-body" class="letter-edit" name="body" rows="20" required>{{ req.body }}</textarea>
+          <span class="help">Check the name, address, and legal wording. Every request is sent from your mailbox with your name, not as an anonymous agent.</span>
+        </div>
+      </div>
+
+      <div class="row mt-16">
+        <button class="btn" type="submit">Save draft</button>
+        <button class="btn btn-ghost" type="submit" formaction="/requests/{{ req.id }}/regenerate" formmethod="post">Rewrite letter in selected language</button>
+        <span class="muted small">Saving does not send anything. Rewriting replaces the subject and letter with a fresh template in the selected language.</span>
+      </div>
+    </form>
+
+    {% if req.channel == 'email' %}
+    <section class="action-panel">
+      <h3>Approve and send by email</h3>
+      {% if not has_mailbox %}
+      <p>No sending mailbox is ready. <a href="/mailbox">Connect a mailbox or choose an Apple Mail account</a> to send, or switch this draft to a manual task.</p>
+      {% elif not req.recipient_email %}
+      <p>Add a recipient email address above and save the draft first.</p>
+      {% else %}
+      <p>This sends the saved letter to <strong>{{ req.recipient_email }}</strong> from your connected mailbox. A follow-up date is scheduled 30 days out. Sent messages cannot be unsent.</p>
+      <form id="send-form" method="post" action="/requests/{{ req.id }}/send" data-confirm="Send this request to {{ req.recipient_email }} from your mailbox now?">
+        <div class="row">
+          <button class="btn btn-primary" type="submit">Approve &amp; send request</button>
+          <span class="muted small">If you changed the text above, save the draft first.</span>
+        </div>
+      </form>
+      {% endif %}
+    </section>
+    {% else %}
+    <section class="action-panel">
+      <h3>Manual task</h3>
+      <p>This request needs a form, a postal letter, or an identity check. Use the links and letter, complete the step yourself, then mark it as sent so follow-ups are scheduled.</p>
+      <div class="row">
+        {% if meta.form_url %}<a class="btn btn-primary" href="{{ meta.form_url }}" target="_blank" rel="noopener noreferrer nofollow">Open opt-out form</a>{% endif %}
+        {% if meta.contact_page %}<a class="btn btn-primary" href="{{ meta.contact_page }}" target="_blank" rel="noopener noreferrer nofollow">Open privacy or contact page</a>{% endif %}
+        {% if meta.settings_url and not meta.form_url and not meta.contact_page %}<a class="btn btn-primary" href="{{ meta.settings_url }}" target="_blank" rel="noopener noreferrer nofollow">Open service website</a>{% endif %}
+        <button class="btn" type="button" data-copy="#request-body">Copy letter</button>
+      </div>
+      <form class="mt-16" method="post" action="/requests/{{ req.id }}/mark_sent">
+        <div class="field">
+          <label for="sent-note">What did you do? (optional note)</label>
+          <input id="sent-note" name="note" type="text" placeholder="e.g. Submitted the form and confirmed by email">
+        </div>
+        <div class="row mt-12">
+          <button class="btn btn-primary" type="submit">Mark as sent manually</button>
+          <span class="muted small">Only do this after you actually submitted or emailed the request.</span>
+        </div>
+      </form>
+    </section>
+    {% endif %}
+
+    <section class="action-panel danger-zone" id="delete-draft">
+      <h3>Delete draft</h3>
+      <p>Removes this draft and its letter permanently. Nothing has been sent. If this draft came from an inbox finding, that finding returns to Open so you can decide again.</p>
+      <form method="post" action="/requests/{{ req.id }}/delete" data-confirm="Delete draft #{{ req.id }} for {{ req.target_name }}? This cannot be undone.">
+        <div class="row">
+          <button class="btn btn-danger-soft btn-sm" type="submit">Delete draft</button>
+        </div>
+      </form>
+    </section>
+    {% endif %}
+
+    {% if req.status in ('draft', 'sent', 'awaiting', 'reply_received', 'needs_action', 'completed_claimed', 'rejected') and req.sent_at %}
+    <section class="card card-pad" id="followup">
+      <div class="section-head">
+        <div>
+          <h2>Chase a silent or incomplete response</h2>
+        </div>
+        {% if req.follow_up_at %}<span class="pill {% if follow_up_due %}pill-amber{% else %}pill-gray{% endif %}">{% if follow_up_due %}Due{% else %}Scheduled{% endif %} {{ req.follow_up_at|fmt_date }}</span>{% endif %}
+      </div>
+      {% if meta.follow_up_ready and meta.follow_up_body %}
+      <form method="post" action="/requests/{{ req.id }}/followup/send" data-confirm="Send this follow-up from your mailbox?">
+        <div class="field">
+          <label for="followup-body">Follow-up text</label>
+          <textarea id="followup-body" name="body" rows="10" required>{{ meta.follow_up_body }}</textarea>
+          <span class="help">Sent as a reply in the same thread when possible. Reminds the recipient of the one-month deadline under Art. 12(3) GDPR.</span>
+        </div>
+        <div class="row mt-12">
+          <button class="btn btn-primary" type="submit" {% if req.channel != 'email' or not req.recipient_email or not has_mailbox %}disabled{% endif %}>Approve &amp; send follow-up</button>
+          {% if req.channel != 'email' or not req.recipient_email or not has_mailbox %}<span class="muted small">Email sending needs a connected mailbox or Apple Mail sender, and a recipient.</span>{% endif %}
+        </div>
+      </form>
+      {% else %}
+      <p class="muted small">A follow-up is usually appropriate after 30 days, or sooner if the reply asks for something and then goes quiet. Prepare it here whenever you need it.</p>
+      <form method="post" action="/requests/{{ req.id }}/followup/prepare">
+        <div class="row">
+          <button class="btn btn-amber" type="submit">Prepare follow-up draft</button>
+          <span class="muted small">{% if req.follow_up_at %}Scheduled date: {{ req.follow_up_at|fmt_date }}. You can prepare early.{% endif %}</span>
+        </div>
+      </form>
+      {% endif %}
+    </section>
+    {% endif %}
+
+    {% if messages %}
+    <section class="card card-pad">
+      <div class="section-head">
+        <div>
+          <h2>Message trail</h2>
+        </div>
+        <span class="pill pill-gray">{{ messages|length }} message(s)</span>
+      </div>
+      <div class="timeline">
+        {% for m in messages %}
+        <article class="message {% if m.direction == 'out' %}out{% endif %}">
+          <div class="message-head">
+            <strong>{% if m.direction == 'out' %}Sent{% else %}Received{% endif %}, {{ m.from_addr or 'me' }}{% if m.to_addr %} to {{ m.to_addr }}{% endif %}</strong>
+            <span>{{ (m.sent_at or m.received_at or m.created_at)|fmt_dt }}</span>
+          </div>
+          <div class="message-subject">{{ m.subject }}</div>
+          {% if m.classification %}<div class="mb-12"><span class="pill {% if m.classification == 'completed' %}pill-green{% elif m.classification == 'rejected' %}pill-red{% elif m.classification == 'verification' %}pill-amber{% else %}pill-gray{% endif %}">Auto-classified: {{ m.classification }}</span></div>{% endif %}
+          <div class="message-body">{{ m.body }}</div>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+
+    {% if exposure %}
+    <section class="card card-pad card-soft">
+      <div class="row-between">
+        <div>
+          <h3>{{ exposure.title }}</h3>
+          <p class="muted small mt-8">{{ exposure.source_type|source_label }}: {{ exposure.url or exposure.source_name }}. Inbox status: {{ exposure.status|exposure_label }}</p>
+        </div>
+        <a class="btn btn-sm" href="/inbox?status=all&q={{ exposure.source_name|urlencode }}">View in inbox</a>
+      </div>
+    </section>
+    {% endif %}
+  </div>
+
+  <aside class="stack">
+    <section class="card card-pad">
+      <h3>Request facts</h3>
+      <dl class="field-list mt-12">
+        <dt>Type</dt><dd>{{ req.kind|kind_label }}</dd>
+        <dt>Recipient</dt><dd>{% if req.recipient_email %}<a href="mailto:{{ req.recipient_email }}">{{ req.recipient_email }}</a>{% else %}Not set{% endif %}</dd>
+        <dt>Channel</dt><dd>{% if req.channel == 'email' %}Email from your mailbox{% else %}Manual task{% endif %}</dd>
+        <dt>Language</dt><dd>{{ req.language|upper }}</dd>
+        <dt>Legal basis</dt><dd>{{ req.legal_basis }}</dd>
+        <dt>Created</dt><dd>{{ req.created_at|fmt_dt }}</dd>
+        {% if req.sent_at %}<dt>Sent</dt><dd>{{ req.sent_at|fmt_dt }}</dd>{% endif %}
+        {% if req.follow_up_at %}<dt>Follow-up</dt><dd>{{ req.follow_up_at|fmt_dt }}</dd>{% endif %}
+        {% if req.recheck_at %}<dt>Re-check</dt><dd>{{ req.recheck_at|fmt_dt }}</dd>{% endif %}
+        {% if req.message_id %}<dt>Message-ID</dt><dd class="mono">{{ req.message_id }}</dd>{% endif %}
+      </dl>
+    </section>
+
+    {% if meta %}
+    <section class="card card-pad card-soft">
+      <h3>Where this came from</h3>
+      <dl class="field-list mt-12">
+        {% if meta.website %}<dt>Website</dt><dd><a href="{{ meta.website }}" target="_blank" rel="noopener noreferrer nofollow">{{ meta.website }}</a></dd>{% endif %}
+        {% if meta.form_url %}<dt>Opt-out page</dt><dd><a href="{{ meta.form_url }}" target="_blank" rel="noopener noreferrer nofollow">{{ meta.form_url }}</a></dd>{% endif %}
+        {% if meta.contact_page %}<dt>Privacy page</dt><dd><a href="{{ meta.contact_page }}" target="_blank" rel="noopener noreferrer nofollow">{{ meta.contact_page }}</a></dd>{% endif %}
+        {% if meta.settings_url and meta.settings_url != meta.website %}<dt>Service</dt><dd><a href="{{ meta.settings_url }}" target="_blank" rel="noopener noreferrer nofollow">{{ meta.settings_url }}</a></dd>{% endif %}
+        {% if meta.postal %}<dt>Postal address</dt><dd>{{ meta.postal }}</dd>{% endif %}
+        {% if meta.automation %}<dt>Automation</dt><dd>{{ meta.automation }}</dd>{% endif %}
+        {% if meta.identity_check %}<dt>ID check</dt><dd>{{ meta.identity_check.replace('-', ' ') }}</dd>{% endif %}
+        {% if meta.verified_at %}<dt>Contact checked</dt><dd>{{ meta.verified_at }}</dd>{% endif %}
+        {% if meta.is_credit %}<dt>Note</dt><dd>Credit bureau: some data may be legally retained. The letter asks for erasure of everything not legally required.</dd>{% endif %}
+        {% if meta.sources %}
+        <dt>Sources</dt>
+        <dd>{% for s in meta.sources %}{% if s %}<a href="{{ s }}" target="_blank" rel="noopener noreferrer nofollow">Source {{ loop.index }}</a>{% if not loop.last %}<br>{% endif %}{% endif %}{% endfor %}</dd>
+        {% endif %}
+      </dl>
+      {% if meta.notes %}
+      <hr class="divider">
+      <p class="small muted">{{ meta.notes }}</p>
+      {% endif %}
+    </section>
+    {% endif %}
+
+    <section class="action-panel">
+      <h3>Update case status</h3>
+      <p>Use “Verified removed” only after you re-checked the source or have a clear written confirmation you trust. “Broker claims completed” is not verification.</p>
+      <form method="post" action="/requests/{{ req.id }}/status">
+        <div class="field mt-12">
+          <label for="status">Status</label>
+          <select id="status" name="status">
+            {% for value, label in status_options %}
+            <option value="{{ value }}" {% if req.status == value %}selected{% endif %}>{{ label }}</option>
+            {% endfor %}
+          </select>
+        </div>
+        <div class="field mt-12">
+          <label for="status-note">What happened?</label>
+          <textarea id="status-note" name="note" rows="3" placeholder="e.g. Reply asks me to confirm my email address; sent confirmation on 21 Dec."></textarea>
+        </div>
+        <div class="row mt-12">
+          <button class="btn btn-primary" type="submit">Update status</button>
+        </div>
+      </form>
+    </section>
+
+    {% if meta.contact_candidates %}
+    <section class="card card-pad card-soft">
+      <div class="row">
+        {% for email in meta.contact_candidates %}<span class="pill pill-gray wrap-anywhere">{{ email }}</span>{% endfor %}
+      </div>
+    </section>
+    {% endif %}
+
+    <section class="card card-pad card-soft">
+      <h3>Keep this online instead</h3>
+      <p class="muted small mt-8">You can close the case and mark the linked exposure as kept. If the request was already sent, you may still need to tell the recipient directly; closing here only stops Footprint tracking it as a removal.</p>
+      <form class="mt-12" method="post" action="/requests/{{ req.id }}/status">
+        <input type="hidden" name="status" value="closed">
+        <input type="hidden" name="note" value="Closed from request page; keeping this online.">
+        <button class="btn btn-sm" type="submit" data-confirm="Close this case and keep the linked item online?">Close case &amp; keep online</button>
+      </form>
+    </section>
+  </aside>
+</div>
+{% endblock %}

@@ -1,0 +1,110 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "companywall-si",
+  "name": "CompanyWall",
+  "legalName": "CompanyWall d.o.o.",
+  "website": "https://www.companywall.si",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "SI"
+  ],
+  "headquarters": "SI",
+  "summary": {
+    "en": "CompanyWall is a Ljubljana business information service with a database on Slovenian businesses that also covers natural persons who are business entities, such as sole traders. It collects data from the businesses themselves and from public sources such as the public phone directory, company websites and AJPES registers.",
+    "de": "CompanyWall ist ein Wirtschaftsinformationsdienst aus Ljubljana mit einer Datenbank zu slowenischen Unternehmen, die auch natürliche Personen mit Geschäftstätigkeit wie Einzelunternehmer umfasst. Die Daten stammen von den Unternehmen selbst und aus öffentlichen Quellen wie dem öffentlichen Telefonverzeichnis, Unternehmenswebsites und den AJPES-Registern."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "email",
+    "phone",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "gdpr@companywall.si",
+    "emailLanguages": [
+      "sl"
+    ],
+    "formUrl": null,
+    "postal": "CompanyWall d.o.o., Kuzmičeva 7, Ljubljana, Slovenia",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy notice names the data protection officer at gdpr@companywall.si as the contact for exercising rights. Erasure is granted unless CompanyWall finds a lawful basis for further processing; for data from public registers it asks people to have the source register corrected first. Business data is generally kept long term.",
+      "de": "Die Datenschutzerklärung nennt die Datenschutzbeauftragte Stelle unter gdpr@companywall.si als Kontakt für Betroffenenrechte. Gelöscht wird, sofern CompanyWall keine Rechtsgrundlage für die weitere Verarbeitung feststellt; bei Daten aus öffentlichen Registern bittet der Anbieter, zuerst das Ausgangsregister berichtigen zu lassen. Unternehmensdaten werden grundsätzlich langfristig gespeichert."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.companywall.si/zasebnost",
+      "evidence": "se lahko obrnete na pooblaščeno osebo podjetja CompanyWall prek elektronskega naslova: gdpr@companywall.si",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companywall.si/zasebnost",
+      "evidence": "CompanyWall d.o.o.,Ljubljana, Kuzmičeva 7, DŠ: SI55591175, MŠ: 6356087000",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companywall.si/zasebnost",
+      "evidence": "ime in priimek / naslov in sedež / elektronski naslov / telefonsko številko / davčno številko (DŠ) / funkcijo ali položaj",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companywall.si/zasebnost",
+      "evidence": "posredno - iz javno dostopnih virov, kot so podatki javnega telefonskega imenika, uradne spletne strani pravnih oseb",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companywall.si/zasebnost",
+      "evidence": "Imate pravico zahtevati izbris svojih osebnih podatkov iz naših baz podatkov.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companywall.si/Home/PersonalData",
+      "evidence": "izbrišemo vaše osebne podatke",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

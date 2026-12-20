@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "veeva",
+  "name": "Veeva Systems",
+  "legalName": "Veeva Systems Inc.",
+  "website": "https://www.veeva.com",
+  "categories": [
+    "professional-directory",
+    "data-enrichment"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Veeva Systems builds data products about healthcare professionals for life sciences companies, with names, contact details, employer and role, specialty, education and professional activity, collected from public sources such as government records and association websites.",
+    "de": "Veeva Systems erstellt für Life-Sciences-Unternehmen Datenprodukte über Angehörige der Gesundheitsberufe mit Namen, Kontaktdaten, Arbeitgeber und Funktion, Fachgebiet, Ausbildung und beruflicher Tätigkeit aus öffentlichen Quellen wie Behördenregistern und Verbandswebsites."
+  },
+  "dataCategories": [
+    "name",
+    "email",
+    "phone",
+    "employer",
+    "jobTitle",
+    "socialProfiles",
+    "photos",
+    "interests"
+  ],
+  "removal": {
+    "email": "eudpo@veeva.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://privacyportal.onetrust.com/webform/3d676ed2-16b1-4c48-97f8-a911923a3adf/a0df0a98-d990-40ff-9bdb-35b5f9e06620",
+    "postal": "Veeva Systems GmbH, Taunusanlage 16/3 og, 60325 Frankfurt am Main, Germany",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "email",
+      "phone"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Veeva relies on legitimate interest for its data products and keeps the data for 10 years after a person is no longer professionally active. General privacy questions go to privacy@veeva.com. UK contact: Veeva Systems UK Ltd, London.",
+      "de": "Veeva stützt seine Datenprodukte auf berechtigtes Interesse und speichert die Daten bis 10 Jahre nach Ende der Berufstätigkeit. Allgemeine Datenschutzfragen gehen an privacy@veeva.com. Kontakt im Vereinigten Königreich: Veeva Systems UK Ltd, London."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.veeva.com/privacy/",
+      "evidence": "or our EU Data Protection Officer at",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.veeva.com/privacy/",
+      "evidence": "If you have any questions about our privacy practices, you can contact our Chief Privacy Officer at",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.veeva.com/privacy/",
+      "evidence": "The legal basis for processing personal information as part of our data products, is our legitimate interest",
+      "supports": [
+        "jurisdictions",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.veeva.com/privacy/",
+      "evidence": "We collect information such as your name, email address, phone number, gender,",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.veeva.com/privacy/",
+      "evidence": "the name, size and location of the company you work for and your role within it.",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.veeva.com/privacy/",
+      "evidence": "We collect information about your professional activity such as your specialty, educational background,",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.veeva.com/privacy/",
+      "evidence": "from publicly available sources including government and public records, association websites,",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.veeva.com/privacy/",
+      "evidence": "Authorized agents must provide appropriate documentation of their authorization (e.g., power of attorney).",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.veeva.com/privacy/",
+      "evidence": "We may require you to provide proof of your identity.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.veeva.com/privacy/",
+      "evidence": "our data controller, Veeva Systems Inc., or our various local representatives, at the addresses below",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.veeva.com/privacy/",
+      "evidence": "we keep your information for 10 years after you are no longer professionally active.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

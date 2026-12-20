@@ -1,0 +1,78 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "editus-lu",
+  "name": "Editus · D’Telefonsbuch",
+  "legalName": "Editus Luxembourg S.A.",
+  "website": "https://www.editus.lu",
+  "categories": [
+    "phone-directory",
+    "company-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "LU"
+  ],
+  "headquarters": "LU",
+  "summary": {
+    "en": "Editus runs a Luxembourg search engine for businesses and people and publishes D’Telefonsbuch, the Luxembourg telephone directory, with names, addresses and phone numbers of subscribers.",
+    "de": "Editus betreibt eine luxemburgische Suchmaschine für Unternehmen und Personen und gibt D’Telefonsbuch heraus, das luxemburgische Telefonbuch mit Namen, Adressen und Telefonnummern von Teilnehmern."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "fr",
+      "de",
+      "en"
+    ],
+    "formUrl": "https://www.editus.lu/de/rechte-an-personenbezogenen-daten",
+    "postal": null,
+    "identifiers": [
+      "name",
+      "address",
+      "phone",
+      "email"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Not re-verified on 2026-12-06: the robots.txt requests to www.editus.lu and webfiles.luxweb.com returned HTTP 403, which counts as disallowed, and the shared web search budget was exhausted. Facts from the earlier research are kept: Editus offers a form for erasure and objection that asks for name, postal address, main phone number, email and a description of the data, and recommends proof of identity; the privacy policy also names a postal route. An objection that reaches every Luxembourg directory service has to go through the person's own phone operator.",
+      "de": "Am 2026-12-06 nicht erneut geprüft: Die Abfragen der robots.txt von www.editus.lu und webfiles.luxweb.com lieferten HTTP 403, was als Sperre gilt, und das gemeinsame Suchbudget war aufgebraucht. Die Fakten der früheren Recherche bleiben: Editus bietet ein Formular für Löschung und Widerspruch, das Name, Postanschrift, Haupttelefonnummer, E-Mail und eine Beschreibung der Daten verlangt und einen Identitätsnachweis empfiehlt; die Datenschutzerklärung nennt auch den Postweg. Ein Widerspruch, der alle luxemburgischen Telefonauskünfte erreicht, muss über den eigenen Telefonanbieter laufen."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.editus.lu/de/rechte-an-personenbezogenen-daten",
+      "evidence": "Not re-read: robots.txt returned HTTP 403 (treated as disallowed) and the web search budget was exhausted; prototype form route and required fields kept",
+      "supports": [
+        "formUrl",
+        "identifiers",
+        "identityCheck",
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://webfiles.luxweb.com/files/gdpr/politique-vie-privee.pdf",
+      "evidence": "Not re-read: robots.txt returned HTTP 403 (treated as disallowed); prototype postal route note kept",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "unverified"
+}

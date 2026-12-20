@@ -1,0 +1,104 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "who-in-ireland-ie",
+  "name": "Who in Ireland",
+  "legalName": null,
+  "website": "https://whoinireland.com",
+  "categories": [
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "IE"
+  ],
+  "headquarters": null,
+  "summary": {
+    "en": "Who in Ireland is an independent directory of Irish companies that combines CRO register data such as registered office addresses with phone numbers, email addresses and websites taken from the companies' own public websites.",
+    "de": "Who in Ireland ist ein unabhängiges Verzeichnis irischer Unternehmen, das Registerdaten des CRO wie den eingetragenen Sitz mit Telefonnummern, E-Mail-Adressen und Websites von den öffentlichen Websites der Unternehmen verbindet."
+  },
+  "dataCategories": [
+    "address",
+    "phone",
+    "email"
+  ],
+  "removal": {
+    "email": "hello@whoinireland.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": null,
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "phone",
+      "email",
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy takes access, correction and erasure requests at hello@whoinireland.com. Where a registered office or contact detail identifies a sole director or another individual, the site removes or anonymises it on request. The controller is named only as the owner of whoinireland.com.",
+      "de": "Die Datenschutzerklärung nimmt Anträge auf Auskunft, Berichtigung und Löschung unter hello@whoinireland.com entgegen. Identifiziert ein eingetragener Sitz oder ein Kontakt einen alleinigen Direktor oder eine andere Person, entfernt oder anonymisiert die Website die Angabe auf Anfrage. Als Verantwortlicher ist nur der Inhaber von whoinireland.com genannt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://whoinireland.com/privacy/",
+      "evidence": "To ask for access, correction or erasure of personal data, write to the same address.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://whoinireland.com/privacy/",
+      "evidence": "The data controller is the owner of whoinireland.com, reachable at hello@whoinireland.com.",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://whoinireland.com/privacy/",
+      "evidence": "Where a registered office or contact detail identifies a sole director or an individual, we will remove or anonymise it on request.",
+      "supports": [
+        "identifiers",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://whoinireland.com/privacy/",
+      "evidence": "Names, CRO numbers, company types, statuses, incorporation dates and registered office addresses",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://whoinireland.com/privacy/",
+      "evidence": "Business contact details (phone, email, website) are taken from the company's own public website.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

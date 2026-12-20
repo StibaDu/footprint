@@ -1,0 +1,132 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "tagadamedia-fr",
+  "name": "Tagadamedia",
+  "legalName": "Tagadamedia SAS",
+  "website": "https://contest-fr.tagadamedia.com",
+  "categories": [
+    "marketing-lists",
+    "address-trading"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Tagadamedia runs online contests and tests that collect identification and contact data such as name, birth date, email, postal address and phone number. With the participant's consent it passes these data to the Tagadamedia group and listed partners for marketing, including rented data campaigns.",
+    "de": "Tagadamedia betreibt Online-Gewinnspiele und Tests, bei denen Identifikations- und Kontaktdaten wie Name, Geburtsdatum, E-Mail-Adresse, Postanschrift und Telefonnummer erhoben werden. Mit Einwilligung der Teilnehmer gibt Tagadamedia diese Daten an die Tagadamedia-Gruppe und gelistete Partner für Werbung weiter, auch für Kampagnen mit gemieteten Daten."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "email",
+    "address",
+    "phone"
+  ],
+  "removal": {
+    "email": "dpo@tagadamedia.com",
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": "https://subscription-fr.tagadamedia.com/",
+    "postal": "DPO Tagadamedia, 55 rue Legendre, 75017 Paris, France",
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "name",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Rights can be exercised with Tagadamedia's DPO at dpo@tagadamedia.com or by email to contact@tagadamedia.com, and Tagadamedia may take reasonable steps to verify identity before acting. Its subscription center finds marketing consents by the email address used to enter the contests and confirms it with an emailed link; withdrawing consent there is separate from erasure. Partners that received data act as separate controllers for their own copies.",
+      "de": "Die Rechte können beim Datenschutzbeauftragten unter dpo@tagadamedia.com oder per E-Mail an contact@tagadamedia.com ausgeübt werden, Tagadamedia kann vorher angemessene Schritte zur Identitätsprüfung unternehmen. Das Abmeldezentrum findet Werbeeinwilligungen über die bei der Teilnahme verwendete E-Mail-Adresse und bestätigt sie per Link in einer E-Mail; ein Widerruf dort ist von der Löschung getrennt. Partner, die Daten erhalten haben, sind für ihre eigenen Kopien selbst verantwortlich."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://contest-fr.tagadamedia.com/about/rgpd",
+      "evidence": "vos droits peuvent être exercés auprès de notre DPO ... par email à l'adresse contact@tagadamedia.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://contest-fr.tagadamedia.com/about/rgpd",
+      "evidence": "DPO Tagadamedia ... 55 rue Legendre, 75017 Paris ... Contact par voie électronique : dpo@tagadamedia.com",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://contest-fr.tagadamedia.com/about/rgpd",
+      "evidence": "nous pourrons prendre des mesures raisonnables pour vérifier votre identité avant de donner suite à votre demande",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://contest-fr.tagadamedia.com/about/rgpd",
+      "evidence": "en vous connectant à notre centre de désabonnement grâce à l'adresse email utilisée pour la participation aux opérations.",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://contest-fr.tagadamedia.com/about/rgpd",
+      "evidence": "telles que vos données d'identification (nom, prénom, civilité, date de naissance, etc.), ... vos données de contact (email, adresse postale, numéro de téléphone, etc.)",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://contest-fr.tagadamedia.com/about/rgpd",
+      "evidence": "vous pouvez consentir à la transmission de vos données personnelles au Groupe Tagadamedia ... ainsi qu'aux autres destinataires identifiés dans la liste des partenaires de Tagadamedia.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://contest-fr.tagadamedia.com/about/rgpd",
+      "evidence": "immatriculée au RCS de Paris sous le n°809 062 607 ... Version: 2026-08-18",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://subscription-fr.tagadamedia.com/",
+      "evidence": "Vous devez vous identifier à partir de votre adresse email ... cliquer sur le lien contenu dans le mail que nous vous enverrons",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

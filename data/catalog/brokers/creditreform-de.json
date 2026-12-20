@@ -1,0 +1,93 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "creditreform-de",
+  "name": "Creditreform",
+  "legalName": "Verband der Vereine Creditreform e.V.",
+  "website": "https://www.creditreform.de",
+  "categories": [
+    "business-information",
+    "credit-bureau"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "Creditreform runs a German business information database used for credit reports and creditor protection. Parts of the business database are also supplied to other company databases, among other things for dialogue marketing and for updating and enriching address stocks.",
+    "de": "Creditreform betreibt eine deutsche Wirtschaftsdatenbank für Bonitätsauskünfte und Gläubigerschutz. Teile der Firmendatenbank werden auch an andere Unternehmensdatenbanken geliefert, unter anderem für Dialogmarketing und die Aktualisierung und Anreicherung von Adressbeständen."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "creditData"
+  ],
+  "removal": {
+    "email": "datenschutz@verband.creditreform.de",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "Verband der Vereine Creditreform e.V., Hammfelddamm 13, 41460 Neuss, Germany",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "birthDate"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "An objection to advertising and marketing use is possible at any time and ends processing for that purpose. For credit reporting Creditreform cites compelling creditor protection interests and only stops processing on proven grounds from the person's particular situation, so deletion of credit data is assessed separately. Local Creditreform companies are separate controllers with their own data protection addresses. creditreform.de refuses automated access (robots.txt 403), so this entry relies on search snippets.",
+      "de": "Ein Widerspruch gegen die Nutzung zu Werbe- und Marketingzwecken ist jederzeit möglich und beendet die Verarbeitung zu diesem Zweck. Für Bonitätsauskünfte beruft sich Creditreform auf zwingende Gründe des Gläubiger- und Kreditschutzes und stoppt die Verarbeitung nur bei nachgewiesenen Gründen aus der besonderen Situation der Person, eine Löschung von Bonitätsdaten wird also gesondert geprüft. Örtliche Creditreform-Gesellschaften sind eigene Verantwortliche mit eigenen Datenschutzadressen. creditreform.de verweigert automatisierten Zugriff (robots.txt 403), daher stützt sich dieser Eintrag auf Suchausschnitte."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.creditreform.de/datenschutz",
+      "evidence": "Datenschutzbeauftragter, Tel: +49 2131 109-0 ... Datenschutz@verband.creditreform.de",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.creditreform.de/datenschutz",
+      "evidence": "Werden Ihre Daten für Werbe- und Marketingzwecke verarbeitet, haben Sie das Recht, jederzeit dagegen Widerspruch einzulegen. Dann werden Ihre Daten zu diesem Zweck nicht mehr verarbeitet.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.creditreform.de/datenschutz",
+      "evidence": "Die Verarbeitung der bei uns gespeicherten Daten erfolgt aus zwingenden schutzwürdigen Gründen des Gläubiger- und Kreditschutzes, die Ihre Interessen, Rechte und Freiheiten regelmäßig überwiegen.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.lobbyregister.bundestag.de/media/c4/fa/744883/Lobbyregister-Registereintraege-Detailansicht-R002790-2026-05-29_15-19-27.pdf",
+      "evidence": "Adresse: Hammfelddamm 13, 41460 Neuss, Deutschland",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "unknown"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

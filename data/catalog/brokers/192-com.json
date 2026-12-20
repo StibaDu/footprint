@@ -1,0 +1,119 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "192-com",
+  "name": "192.com",
+  "legalName": "192.com Ltd",
+  "website": "https://www.192.com",
+  "categories": [
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "192.com is a UK search site for people, businesses and addresses. It displays records about individuals from data supplier files, including electoral roll records.",
+    "de": "192.com ist eine britische Suchseite für Personen, Unternehmen und Adressen. Sie zeigt Datensätze über Personen aus Dateien von Datenlieferanten an, darunter Einträge aus dem Wählerverzeichnis."
+  },
+  "dataCategories": [
+    "name",
+    "address"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.192.com/c01/new-request/",
+    "postal": "192.com Customer Services, 36 Southwark Bridge Rd, London, SE1 9EU, United Kingdom",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "not-accepted",
+    "identityCheck": "email-confirmation",
+    "suppressionList": true,
+    "notes": {
+      "en": "The removal form may only be completed for oneself or immediate family members; requests for other people are not carried out. Each name and address needs its own form, and the removal is processed only after the confirmation link emailed to the requester has been clicked. 192.com puts the submitted name and postcode in a suppression file so that matching data from future supplier files is not displayed; a changed name or address may fall outside the match, and source records such as the open electoral register remain with their own controllers. The privacy notice also accepts removal requests by post to 192.com Customer Services; it mentions an email route, but the address is masked in every readable copy.",
+      "de": "Das Löschformular darf nur für sich selbst oder für unmittelbare Familienangehörige ausgefüllt werden; Anträge für andere Personen werden nicht bearbeitet. Jeder Name und jede Adresse braucht ein eigenes Formular, und die Entfernung wird erst bearbeitet, wenn der per E-Mail zugesandte Bestätigungslink angeklickt wurde. 192.com nimmt den übermittelten Namen und die Postleitzahl in eine Sperrdatei auf, damit passende Daten aus künftigen Lieferungen nicht angezeigt werden; ein geänderter Name oder eine neue Adresse kann aus dem Abgleich fallen, und Quelldaten wie das offene Wählerverzeichnis bleiben bei ihren eigenen Verantwortlichen. Die Datenschutzerklärung nimmt Löschanträge auch per Post an 192.com Customer Services an; sie erwähnt einen E-Mail-Weg, doch die Adresse ist in allen lesbaren Fassungen maskiert."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.192.com/c01/new-request/",
+      "evidence": "You may only complete the form on behalf of yourself or members of your immediate family. Requests to remove any other people will not be carried out.",
+      "supports": [
+        "formUrl",
+        "agents",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.192.com/misc/privacy-policy/",
+      "evidence": "We will email you a confirmation of your removal request, which will have a confirmation link in it. Your removal will not be processed until this link has been clicked.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.192.com/misc/privacy-policy/",
+      "evidence": "an online removal form needs to be completed for each name and address you wish to remove.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.192.com/misc/privacy-policy/",
+      "evidence": "by post to 192.com Customer Services, 36 Southwark Bridge Rd, London, SE1 9EU, or by email at [email protected].",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.192.com/misc/privacy-policy/",
+      "evidence": "\"192.com\" means 192.com Ltd of Trinity House, School Hill, Lewes, Sussex, England, BN7 2NN (company number: 13207491)",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.192.com/help/help-home/",
+      "evidence": "removal will remove records from all sources from our site, including electoral roll records",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://crabclear.com/blog/192-com-opt-out-guide",
+      "evidence": "creates a suppression file using the submitted name and postcode ... 192.com requires a valid email address and sends a verification link. ... Published 01 Aug 2026",
+      "supports": [
+        "suppressionList",
+        "identityCheck",
+        "identifiers",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

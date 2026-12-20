@@ -1,0 +1,135 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "nemzeticegtar-hu",
+  "name": "Nemzeti Cégtár",
+  "legalName": "BCE Nemzeti Cégtár Nonprofit Zrt.",
+  "website": "https://www.nemzeticegtar.hu",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "HU"
+  ],
+  "headquarters": "HU",
+  "summary": {
+    "en": "Nemzeti Cégtár is a free Hungarian company information service covering nearly 600,000 companies registered in Hungary. Its company data includes personal data of authorised signatories, such as names and home addresses, which it obtains from the business information provider OPTEN.",
+    "de": "Nemzeti Cégtár ist ein kostenloser ungarischer Firmeninformationsdienst zu fast 600.000 in Ungarn eingetragenen Firmen. Die Firmendaten enthalten personenbezogene Daten von Zeichnungsberechtigten wie Namen und Wohnadressen, die der Dienst vom Wirtschaftsinformationsanbieter OPTEN bezieht."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "info@nemzeticegtar.hu",
+    "emailLanguages": [
+      "hu"
+    ],
+    "formUrl": null,
+    "postal": "BCE Nemzeti Cégtár Nonprofit Zrt., Fővám tér 8, 1093 Budapest, Hungary",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "No data protection officer is appointed. The privacy notice sends requests to the registered seat or to the listed e-mail address. The data comes from OPTEN, so a request to OPTEN may also be needed.",
+      "de": "Ein Datenschutzbeauftragter ist nicht benannt. Laut Datenschutzhinweis gehen Anträge an den Sitz oder an die angegebene E-Mail-Adresse. Die Daten stammen von OPTEN, daher kann auch ein Antrag an OPTEN nötig sein."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.nemzeticegtar.hu/",
+      "evidence": "Bárki számára elérhető céges és gazdasági adatok",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nemzeticegtar.hu/",
+      "evidence": "Az összes (közel 600 ezer) Magyarországon bejegyzett cég",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nemzeticegtar.hu/adatkezelesi-tajekoztato",
+      "evidence": "e-mail: info@nemzeticegtar.hu",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nemzeticegtar.hu/adatkezelesi-tajekoztato",
+      "evidence": "a 4. pontban megjelölt székhely címre, illetve e-mail címre",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nemzeticegtar.hu/adatkezelesi-tajekoztato",
+      "evidence": "székhely: 1093 Budapest, Fővám tér 8.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nemzeticegtar.hu/adatkezelesi-tajekoztato",
+      "evidence": "cégjegyzésre jogosult vezetékneve és keresztneve",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nemzeticegtar.hu/adatkezelesi-tajekoztato",
+      "evidence": "cégjegyzésre jogosult lakcíme",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nemzeticegtar.hu/adatkezelesi-tajekoztato",
+      "evidence": "Az adatok közvetlen forrása az Adatkezelő által igénybevett céginformációs szolgáltató",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nemzeticegtar.hu/adatkezelesi-tajekoztato",
+      "evidence": "OPTEN Informatikai Korlátolt Felelősségű Társaság",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

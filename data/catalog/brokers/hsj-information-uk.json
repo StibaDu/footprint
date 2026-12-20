@@ -1,0 +1,150 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "hsj-information-uk",
+  "name": "HSJ Information",
+  "legalName": "HSJ Information Ltd",
+  "website": "https://hsjinformation.co.uk",
+  "categories": [
+    "professional-directory",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "GB",
+    "IE"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "HSJ Information Ltd sells databases of NHS and healthcare contacts, such as a Database of Hospital Doctors with about 79,000 contacts, so that clients can run campaigns to clinicians throughout the UK and Ireland. It also sends communications to healthcare professionals on behalf of its licensees.",
+    "de": "HSJ Information Ltd verkauft Datenbanken mit Kontakten aus dem NHS und dem Gesundheitswesen, etwa eine Datenbank mit rund 79.000 Krankenhausärzten, damit Kunden Kampagnen an Klinikpersonal im Vereinigten Königreich und in Irland richten können. Außerdem verschickt es im Auftrag seiner Lizenznehmer Mitteilungen an Gesundheitsfachkräfte."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "workEmail",
+    "phone",
+    "employer",
+    "address"
+  ],
+  "removal": {
+    "email": "dataprotection@hsjinformation.co.uk",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "HSJ Information Ltd, The White Chapel Building, 1st Floor, 10 Whitechapel High Street, London, E1 8QS, United Kingdom",
+    "identifiers": [
+      "name",
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "The privacy policy names this address for reviewing, correcting or erasing personal information. People in the healthcare professionals database get a separate privacy notice when HSJ sends an information notice or validates their details. Marketing opt-outs are added to a suppression list.",
+      "de": "Die Datenschutzerklärung nennt diese Adresse für Auskunft, Berichtigung und Löschung. Personen in der Datenbank der Gesundheitsfachkräfte erhalten eine eigene Datenschutzinformation, wenn HSJ einen Informationshinweis verschickt oder ihre Angaben prüft. Werbewidersprüche kommen auf eine Sperrliste."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://hsjinformation.co.uk/privacy-policy",
+      "evidence": "If you want to review, verify, correct or request erasure of your personal information, ... dataprotection@hsjinformation.co.uk",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://hsjinformation.co.uk/privacy-policy",
+      "evidence": "We are HSJ Information Ltd.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://hsjinformation.co.uk/privacy-policy",
+      "evidence": "Our registered office is The White Chapel Building, 1st Floor, 10 Whitechapel High Street, London, E1 8QS.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://hsjinformation.co.uk/privacy-policy",
+      "evidence": "We have a separate privacy notice for those who appear on our database of healthcare professionals.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://hsjinformation.co.uk/privacy-policy",
+      "evidence": "you will be added to our suppression list to ensure we do not accidentally send you further marketing.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://hsjinformation.co.uk/sites/default/files/2025-12/HSJ%20Information%20Data%20Sheet%20of%20%20Hospital%20Doctors.pdf",
+      "evidence": "We can help you to communicate and influence clinicians throughout the UK and Ireland.",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://hsjinformation.co.uk/sites/default/files/2025-12/HSJ%20Information%20Data%20Sheet%20of%20%20Hospital%20Doctors.pdf",
+      "evidence": "Database Contents: 79,197",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://hsjinformation.co.uk/sites/default/files/2026-07/HSJ%20Data%20Processing%20Agreement%20V1.5.pdf",
+      "evidence": "Healthcare Professionals (UK and ROI) in relation to their professional role",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://hsjinformation.co.uk/sites/default/files/2026-07/HSJ%20Data%20Processing%20Agreement%20V1.5.pdf",
+      "evidence": "Name and job title; Organisation name and postal address (workplace); Telephone number and email address (workplace)",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://hsjinformation.co.uk/sites/default/files/2026-07/HSJ%20Data%20Processing%20Agreement%20V1.5.pdf",
+      "evidence": "Sending out communications on behalf of Licensee",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

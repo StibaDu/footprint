@@ -1,0 +1,138 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "experian-rki-dk",
+  "name": "Experian Danmark (RKI, KOB)",
+  "legalName": "Experian A/S",
+  "website": "https://www.experian.dk",
+  "categories": [
+    "credit-bureau",
+    "business-information"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DK"
+  ],
+  "headquarters": "DK",
+  "summary": {
+    "en": "Experian A/S runs the Danish RKI register of negative payment remarks on consumers and companies, reported by its customers or taken from debt cases published in Statstidende, and the KOB database on Danish companies including management and ownership. It passes this information on to its customers.",
+    "de": "Experian A/S betreibt das dänische RKI-Register mit negativen Zahlungsvermerken zu Verbrauchern und Unternehmen, die Kunden melden oder die aus in Statstidende veröffentlichten Schuldsachen stammen, sowie die Datenbank KOB zu dänischen Unternehmen mit Leitung und Eigentumsverhältnissen. Die Informationen gibt Experian an seine Kunden weiter."
+  },
+  "dataCategories": [
+    "name",
+    "creditData",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "dpodenmark@experian.com",
+    "emailLanguages": [
+      "da"
+    ],
+    "formUrl": null,
+    "postal": "Experian A/S, Aldersrogade 1, 2100 København Ø",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "email",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy names the data protection officer at dpodenmark@experian.com for questions about the policy and the rights of registered persons, and consumer service at forbrugerservice@experian.dk for questions about registered data. An objection does not necessarily end the processing, because Experian relies on its legal basis as a credit bureau. RKI entries are deleted when the whole debt is paid or after five years. Experian asks not to send personal identity numbers or other confidential data through its unencrypted form.",
+      "de": "Die Datenschutzerklärung nennt den Datenschutzbeauftragten unter dpodenmark@experian.com für Fragen zur Erklärung und zu den Rechten registrierter Personen sowie den Verbraucherservice unter forbrugerservice@experian.dk für Fragen zu gespeicherten Daten. Ein Widerspruch beendet die Verarbeitung nicht unbedingt, weil Experian sich auf seine Rechtsgrundlage als Kreditauskunftei stützt. RKI-Einträge werden gelöscht, sobald die gesamte Schuld bezahlt ist, oder nach fünf Jahren. Experian bittet, keine Personennummern oder anderen vertraulichen Daten über das unverschlüsselte Formular zu senden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.experian.dk/gyldige/forretningsvilkaar/brug-af-personlige-oplysninger",
+      "evidence": "Databeskyttelsesrådgiver (DPO) på dpodenmark@experian.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.dk/gyldige/forretningsvilkaar/brug-af-personlige-oplysninger",
+      "evidence": "Experian A/S, CVR-nr. 63670928, Aldersrogade 1, 2100 København Ø",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.dk/gyldige/forretningsvilkaar/brug-af-personlige-oplysninger",
+      "evidence": "I RKI-registret indsamler vi negative betalingsanmærkninger",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.dk/gyldige/forretningsvilkaar/brug-af-personlige-oplysninger",
+      "evidence": "ledelse, rådgivere, koncern og ejerforhold",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.dk/gyldige/forretningsvilkaar/brug-af-personlige-oplysninger",
+      "evidence": "din indsigelse ikke nødvendigvis føre til, at vores behandling af dine data ophører.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.dk/gyldige/forretningsvilkaar/brug-af-personlige-oplysninger",
+      "evidence": "af sikkerhedsmæssige årsager, inden du får adgang",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.dk/gyldige/forretningsvilkaar/brug-af-personlige-oplysninger",
+      "evidence": "dit navn, dit CPR-nummer, din e-mailadresse dit telefonnummer",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.dk/erhverv/forbrugerinformation/kreditvurdering/registreret-i-rki",
+      "evidence": "Registreringen slettes, når hele gælden er betalt, eller når den har stået i RKI i 5 år.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.dk/erhverv/forbrugerinformation/kreditvurdering/registreret-i-rki",
+      "evidence": "Vær opmærksom på, at din henvendelse ikke må indeholde følsomme og fortrolige oplysninger",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

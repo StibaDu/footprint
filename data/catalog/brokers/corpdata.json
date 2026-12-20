@@ -1,0 +1,121 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "corpdata",
+  "name": "Corpdata",
+  "legalName": "Corpdata Ltd",
+  "website": "https://www.corpdata.co.uk",
+  "categories": [
+    "b2b-contacts",
+    "marketing-lists"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Corpdata sells UK business to business contact data on named decision makers. It holds the name and possibly the work email address and LinkedIn URL of decision makers in UK organisations, collected by telephoning organisations, web research and public sources.",
+    "de": "Corpdata verkauft britische B2B-Kontaktdaten zu namentlich genannten Entscheidern. Gespeichert werden der Name und gegebenenfalls die geschäftliche E-Mail-Adresse und LinkedIn-URL von Entscheidern in britischen Organisationen, erhoben durch Anrufe bei Organisationen, Webrecherche und öffentliche Quellen."
+  },
+  "dataCategories": [
+    "name",
+    "workEmail",
+    "socialProfiles",
+    "employer",
+    "jobTitle"
+  ],
+  "removal": {
+    "email": "updates@corpdata.co.uk",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Corpdata Ltd, Corpdata House, Den Crescent, Teignmouth, Devon, TQ14 8BQ, United Kingdom",
+    "identifiers": [
+      "name",
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": false,
+    "notes": {
+      "en": "Corpdata deletes data on request but warns that it may find the details again later and, with no record of the person, may contact them again.",
+      "de": "Corpdata löscht Daten auf Anfrage, weist aber darauf hin, dass die Angaben später erneut gefunden werden können und die Person ohne Eintrag wieder kontaktiert werden kann."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.corpdata.co.uk/about-us-privacy-statement",
+      "evidence": "request a copy of the data we hold about you please email updates@corpdata.co.uk",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.corpdata.co.uk/about-us-privacy-statement",
+      "evidence": "We may hold business contact information about you if you are a decision maker in an organisation in the UK.",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.corpdata.co.uk/about-us-privacy-statement",
+      "evidence": "The personal information we hold is your name, possibly your work email address and possibly your LinkedIn URL.",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.corpdata.co.uk/about-us-privacy-statement",
+      "evidence": "we will delete your personal data if you tell us to.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.corpdata.co.uk/about-us-privacy-statement",
+      "evidence": "we may find your details again later, and if we have no record of you we may contact you again.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.corpdata.co.uk/about-us-privacy-statement",
+      "evidence": "Corpdata House, Den Crescent, Teignmouth, Devon, TQ14 8BQ",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.corpdata.co.uk/",
+      "evidence": "Named UK decision-makers, continually verified, average record age of just 94 days.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,81 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "1888-nl",
+  "name": "1888 Nummerinformatie",
+  "legalName": "Voice Data Bridge Holding B.V.",
+  "website": "https://www.1888.nl",
+  "categories": [
+    "phone-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "NL"
+  ],
+  "headquarters": "NL",
+  "summary": {
+    "en": "1888 is a Dutch paid directory enquiry service: callers ask an agent for the phone number of a person, a company or a customer service in the Netherlands or abroad and are connected.",
+    "de": "1888 ist ein kostenpflichtiger niederländischer Telefonauskunftsdienst: Anrufer erfragen bei einem Mitarbeiter die Telefonnummer einer Person, eines Unternehmens oder eines Kundenservice in den Niederlanden oder im Ausland und werden verbunden."
+  },
+  "dataCategories": [
+    "name",
+    "phone"
+  ],
+  "removal": {
+    "email": "info@1888.nl",
+    "emailLanguages": [
+      "nl"
+    ],
+    "formUrl": null,
+    "postal": null,
+    "identifiers": [
+      "name",
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy statement names info@1888.nl for exercising rights and for complaints. It does not describe where the subscriber data comes from; in the Netherlands private listings are generally controlled via the subscriber's telecom provider or mijnnummervermelding.nl.",
+      "de": "Die Datenschutzerklärung nennt info@1888.nl für Betroffenenrechte und Beschwerden. Sie beschreibt nicht, woher die Teilnehmerdaten stammen; in den Niederlanden werden private Einträge in der Regel über den eigenen Telekommunikationsanbieter oder mijnnummervermelding.nl gesteuert."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.1888.nl/privacyverklaring/",
+      "evidence": "Indien u één van uw rechten wilt uitoefenen, dan kunt u dat kenbaar maken via info@1888.nl.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.1888.nl/privacyverklaring/",
+      "evidence": "Voice Data Bridge Holding B.V. ... KvK-nummer: 30219714",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.1888.nl/",
+      "evidence": "een persoon, een bedrijf of een klantenservice in Nederland of in het buitenland",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "jurisdictions",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

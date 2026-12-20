@@ -1,0 +1,109 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "stichting-cis-nl",
+  "name": "Stichting CIS · Verzekeringsdatabank",
+  "legalName": "Stichting CIS",
+  "website": "https://stichtingcis.nl",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "NL"
+  ],
+  "headquarters": "NL",
+  "summary": {
+    "en": "Stichting CIS runs the central information system of Dutch insurers: the CIS databank holds identifiers such as initials, surname, date of birth, gender and address together with claim records and fraud referrals, and supplies them to participating insurers for risk assessment and fraud prevention.",
+    "de": "Stichting CIS betreibt das zentrale Informationssystem niederländischer Versicherer: Die CIS-Datenbank enthält Identifikationsdaten wie Initialen, Nachname, Geburtsdatum, Geschlecht und Adresse zusammen mit Schadensmeldungen und Betrugshinweisen und liefert sie teilnehmenden Versicherern zur Risikoprüfung und Betrugsbekämpfung."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address"
+  ],
+  "removal": {
+    "email": "fg@stichtingcis.nl",
+    "emailLanguages": [
+      "nl"
+    ],
+    "formUrl": "https://stichtingcis.nl/Default.aspx?tabid=274",
+    "postal": "CIS, Postbus 91627, 2509 EE Den Haag, Netherlands",
+    "identifiers": [
+      "name",
+      "birthDate",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "not-accepted",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Access is personal and needs a copy of a valid ID document via the CIS web form or by post; only a curator, or a bewindvoerder with an explicit mandate, may request on someone else's behalf. Correction, blocking or deletion of a registration can be requested from the insurer or from CIS; the data protection officer (fg@stichtingcis.nl) handles specific cases. Claim records are kept for up to five years.",
+      "de": "Die Auskunft ist höchstpersönlich und erfordert eine Kopie eines gültigen Ausweises über das CIS-Webformular oder per Post; nur ein Kurator oder ein Betreuer mit ausdrücklichem Mandat darf für andere anfragen. Berichtigung, Sperrung oder Löschung einer Registrierung kann beim Versicherer oder bei CIS beantragt werden; der Datenschutzbeauftragte (fg@stichtingcis.nl) ist für besondere Fälle zuständig. Schadensmeldungen werden bis zu fünf Jahre gespeichert."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://stichtingcis.nl/nl-nl/Privacy-Statement",
+      "evidence": "U kunt tevens voor specifieke gevallen contact opnemen met onze Functionaris Gegevensbescherming via fg@stichtingcis.nl",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://stichtingcis.nl/nl-nl/Privacy-Statement",
+      "evidence": "CIS en haar deelnemers zijn gezamenlijk verantwoordelijk voor de verwerking van de persoonsgegevens in de CIS databank.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://stichtingcis.nl/nl-nl/Privacy-Statement",
+      "evidence": "het ontdekken, voorkomen en bestrijden van verzekeringsfraude en -criminaliteit.",
+      "supports": [
+        "summary",
+        "jurisdictions",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://stichtingcis.nl/nl-nl/Privacy-Statement",
+      "evidence": "Voor correctie, aanvulling, afscherming of verwijdering van een registratie kunt u zowel bij de deelnemer als bij CIS terecht.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://stichtingcis.nl/nl-nl/Consumenten/Inzage-in-uw-registraties",
+      "evidence": "Het uitoefenen van het recht op inzage is persoonsgebonden. ... moet bij een verzoek tot inzage via het CIS webformulier of per post een kopie van een geldig legitimatiebewijs",
+      "supports": [
+        "agents",
+        "identityCheck",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.stichtingcis.nl/",
+      "evidence": "CIS, Postbus 91627, 2509 EE Den Haag",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

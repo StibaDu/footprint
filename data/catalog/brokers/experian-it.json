@@ -1,0 +1,110 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "experian-it",
+  "name": "Experian Italia",
+  "legalName": "Experian Italia S.p.A.",
+  "website": "https://www.experian.it",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "IT"
+  ],
+  "headquarters": "IT",
+  "summary": {
+    "en": "Experian Italia S.p.A., part of the Experian group, runs a private credit information system (SIC) in Italy. It holds personal details, credit applications and payment history that lenders consult when assessing applicants.",
+    "de": "Die Experian Italia S.p.A. aus der Experian-Gruppe betreibt in Italien ein privates Kreditinformationssystem (SIC). Es enthält Personalien, Kreditanträge und Zahlungsverläufe, die Kreditgeber bei der Prüfung von Antragstellern abfragen."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "creditData"
+  ],
+  "removal": {
+    "email": "stc.italy@experian.com",
+    "emailLanguages": [
+      "it"
+    ],
+    "formUrl": null,
+    "postal": "Experian Italia S.p.A., Piazza Indipendenza 11B, 00185 Roma, Italy",
+    "identifiers": [
+      "name",
+      "birthDate"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Experian asks consumers to send its downloadable request form, filled in, to the Servizio Consumatori. Access requests sent through the business contact form are not processed. The data protection officer is dpoItaly@experian.com.",
+      "de": "Experian bittet Verbraucher, das herunterladbare Antragsformular ausgefüllt an den Servizio Consumatori zu schicken. Auskunftsanfragen über das Kontaktformular für Geschäftskunden werden nicht bearbeitet. Der Datenschutzbeauftragte ist unter dpoItaly@experian.com erreichbar."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.experian.it/consumatori/come-contattare-il-servizio-consumatori-di-experian",
+      "evidence": "E-mail: stc.italy@experian.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.it/consumatori/come-contattare-il-servizio-consumatori-di-experian",
+      "evidence": "Experian Italia - Piazza Indipendenza, 11B 00185 Roma",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.it/consumatori/Informativa-SIC",
+      "evidence": "Experian Italia S.p.A. è una società del gruppo Experian, che opera in Italia e gestisce, come titolare del trattamento",
+      "supports": [
+        "exists",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.it/consumatori/Informativa-SIC",
+      "evidence": "dati anagrafici (quali ad es. nome e cognome, data e luogo di nascita, codice fiscale e/o partita Iva",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.it/consumatori/Informativa-SIC",
+      "evidence": "dati di tipo contabile, relativi ai pagamenti, al loro andamento periodico",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.it/consumatori",
+      "evidence": "puoi utilizzare il modulo scaricabile al seguente link",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,116 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "cognism",
+  "name": "Cognism",
+  "legalName": "Cognism Limited",
+  "website": "https://www.cognism.com",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Cognism runs a B2B sales intelligence platform with professional contact data such as full names, business phone numbers and email addresses, employers, office locations, job titles and LinkedIn URLs. It says it does not collect non-business or sensitive personal data.",
+    "de": "Cognism betreibt eine B2B-Vertriebsplattform mit beruflichen Kontaktdaten wie vollständigen Namen, geschäftlichen Telefonnummern und E-Mail-Adressen, Arbeitgebern, Bürostandorten, Berufsbezeichnungen und LinkedIn-Links. Nach eigenen Angaben erhebt Cognism keine privaten oder sensiblen personenbezogenen Daten."
+  },
+  "dataCategories": [
+    "name",
+    "phone",
+    "workEmail",
+    "employer",
+    "location",
+    "jobTitle",
+    "socialProfiles"
+  ],
+  "removal": {
+    "email": "privacy@cognism.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://cognism.privacy.saymine.io/cognism",
+    "postal": null,
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "accepted",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests can go through the Cognism Privacy Centre or by email to privacy@cognism.com, addressed to the Privacy team. Cognism may ask for specific information to confirm identity. The US state notice allows authorised agents for requests to know and to delete; the EU and UK policy does not mention agents. Cognism d.o.o. in Croatia is a joint controller.",
+      "de": "Anfragen gehen über das Cognism Privacy Centre oder per E-Mail an privacy@cognism.com, adressiert an das Privacy-Team. Cognism kann bestimmte Angaben zur Identitätsprüfung verlangen. Der US-Hinweis für einzelne Bundesstaaten erlaubt Bevollmächtigte für Auskunfts- und Löschanfragen; die Erklärung für EU und Vereinigtes Königreich erwähnt keine Vertretung. Die Cognism d.o.o. in Kroatien ist gemeinsam Verantwortliche."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.cognism.com/en/privacy-policy",
+      "evidence": "To make a request, please use the Cognism Privacy Centre or contact us at privacy@cognism.com addressed to the Privacy team.",
+      "supports": [
+        "email",
+        "formUrl",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cognism.com/en/privacy-policy",
+      "evidence": "Cognism may ask you for specific information in order to confirm your identity",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cognism.com/en/privacy-policy",
+      "evidence": "Cognism Limited, a company registered in England and Wales (company number 9392705),",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cognism.com/en/privacy-policy",
+      "evidence": "If you are based in the EU/ EEA/UK, you have the following rights",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cognism.com/en/privacy-policy",
+      "evidence": "Professional contact information (telephone number, email); ... LinkedIn URL.",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.cognism.com/en/us-privacy-policy",
+      "evidence": "You may use an authorized agent to submit a request to know or a request to delete.",
+      "supports": [
+        "agents",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

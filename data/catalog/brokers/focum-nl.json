@@ -1,0 +1,92 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "focum-nl",
+  "name": "Focum",
+  "legalName": "Focum Groep B.V.",
+  "website": "https://www.focum.nl",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "NL"
+  ],
+  "headquarters": "NL",
+  "summary": {
+    "en": "Focum is a Dutch credit information and receivables management company in Amersfoort. It processes identity and contact data of consumers together with payment, debt and financial history data, and uses them for credit scores and creditworthiness checks, invoice management and collection, and fraud prevention for its clients.",
+    "de": "Focum ist ein niederländisches Unternehmen für Kreditinformationen und Forderungsmanagement mit Sitz in Amersfoort. Es verarbeitet Identitäts- und Kontaktdaten von Verbrauchern zusammen mit Zahlungs-, Schulden- und Finanzhistoriedaten und nutzt sie für Kreditscores und Bonitätsprüfungen, Rechnungsmanagement und Inkasso sowie Betrugsprävention für seine Kunden."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address",
+    "email",
+    "phone",
+    "creditData"
+  ],
+  "removal": {
+    "email": "info@focum.nl",
+    "emailLanguages": [
+      "nl"
+    ],
+    "formUrl": "https://www.focum.nl/consumenten/inzageverzoeken/",
+    "postal": "Focum Groep B.V., Postbus 2178, 3800 CD Amersfoort, Netherlands",
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "The extended privacy statement lets people exercise erasure, restriction and objection rights by email to info@focum.nl, and dpo@focum.nl answers questions about the statement. For every access request or other right Focum asks for identification via iDIN or a copy of an ID with photo and BSN masked, or a video call; on 2026-12-06 the access page said iDIN was temporarily unavailable and gave inzage@focum.nl for video verification. After an objection Focum stops the processing. Data are deleted or irreversibly anonymised at the latest seven years after the last payment was collected or after Focum received them.",
+      "de": "Nach der ausführlichen Datenschutzerklärung können Löschung, Einschränkung und Widerspruch per E-Mail an info@focum.nl geltend gemacht werden; dpo@focum.nl beantwortet Fragen zur Erklärung. Bei jedem Auskunftsantrag und jedem anderen Recht verlangt Focum eine Identifizierung per iDIN, eine Ausweiskopie mit abgedecktem Foto und abgedeckter BSN oder einen Videoanruf; am 2026-12-06 meldete die Auskunftsseite iDIN als vorübergehend nicht verfügbar und nannte inzage@focum.nl für die Videoprüfung. Nach einem Widerspruch stellt Focum die Verarbeitung ein. Die Daten werden spätestens sieben Jahre nach der zuletzt eingezogenen Zahlung oder nach ihrem Eingang bei Focum gelöscht oder unumkehrbar anonymisiert."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.focum.nl/privacyverklaring-focum-uitgebreid/",
+      "evidence": "U kunt ook bezwaar maken tegen onze verwerking van uw persoonsgegevens. ... kunt een e-mail met een dergelijk verzoek sturen naar info@focum.nl.",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.focum.nl/privacyverklaring-focum-uitgebreid/",
+      "evidence": "zal Focum u vragen om een identificatie via iDIN of om een kopie van een identiteitsbewijs met een afgeschermde foto en BSN ... Deze kopie zal na identificatie onmiddellijk worden vernietigd door Focum.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.focum.nl/over-ons/privacy-statement-focum/",
+      "evidence": "uw naam, geboortedatum, nationaliteit, adres, woonplaats, geslacht, e-mailadres, telefoonnummer, bankrekeningnummer ... Stuur een e-mail naar dpo@focum.nl en geef aan dat het gaat om 'privacy'.",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "email",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.focum.nl/consumenten/inzageverzoeken/",
+      "evidence": "De gegevens die u deelt worden alleen gebruikt om uw inzage te verwerken.",
+      "supports": [
+        "formUrl",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

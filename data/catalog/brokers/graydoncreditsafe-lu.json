@@ -1,0 +1,110 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "graydoncreditsafe-lu",
+  "name": "GraydonCreditsafe Luxembourg",
+  "legalName": "GraydonCreditsafe Luxembourg",
+  "website": "https://www.creditsafe.com/lu/fr.html",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "LU"
+  ],
+  "headquarters": "LU",
+  "summary": {
+    "en": "GraydonCreditsafe Luxembourg sells business and credit information on companies, including personal data on current directors, beneficial owners and shareholders taken from public registers and partners.",
+    "de": "GraydonCreditsafe Luxembourg verkauft Wirtschafts und Bonitätsinformationen über Unternehmen, einschließlich personenbezogener Daten zu aktuellen Geschäftsführern, wirtschaftlich Berechtigten und Gesellschaftern aus öffentlichen Registern und von Partnern."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "info@graydoncreditsafe.lu",
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": null,
+    "postal": "GraydonCreditsafe Luxembourg, 6 Rue Jean Monnet, L-2180 Luxembourg",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "birthDate",
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The transparency statement sends all data subject requests to the contact address at the top of the page. The Creditsafe group DPO can also be reached at dpocsgroup@creditsafe.com.",
+      "de": "Die Transparenzerklärung leitet alle Betroffenenanfragen an die Kontaktadresse oben auf der Seite. Der Datenschutzbeauftragte der Creditsafe Gruppe ist zusätzlich unter dpocsgroup@creditsafe.com erreichbar."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.creditsafe.com/lu/fr/juridique/declarations-de-transparence-graydoncreditsafe.html",
+      "evidence": "GraydonCreditsafe Luxembourg, situé à 6 Rue jean Monnet, L-2180 Luxembourg",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/lu/fr/juridique/declarations-de-transparence-graydoncreditsafe.html",
+      "evidence": "E-mail : info@graydoncreditsafe.lu",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/lu/fr/juridique/declarations-de-transparence-graydoncreditsafe.html",
+      "evidence": "Vous pouvez envoyer toutes les demandes concernant les droits des personnes concernées",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/lu/fr/juridique/declarations-de-transparence-graydoncreditsafe.html",
+      "evidence": "dirigeants actuels de l'entreprise et des bénéficiaires effectifs",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/lu/fr/juridique/declarations-de-transparence-graydoncreditsafe.html",
+      "evidence": "par exemple nom, prénom, date de naissance, lieu de naissance, adresse, adresses précédentes",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/lu/fr/juridique/declarations-de-transparence-graydoncreditsafe.html",
+      "evidence": "Email: dpocsgroup@creditsafe.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,202 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "onaudience",
+  "name": "OnAudience",
+  "legalName": "OnAudience Ltd",
+  "website": "https://www.onaudience.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "OnAudience, part of the Polish CloudTechnologies group, supplies audience data for digital advertising. It assigns internet users to interest segments and builds cross-device profiles from cookie IDs, mobile advertising IDs, hashed email addresses and approximate location, and shares this data with advertising technology partners.",
+    "de": "OnAudience gehört zur polnischen CloudTechnologies-Gruppe und liefert Zielgruppendaten für digitale Werbung. Es ordnet Internetnutzer Interessensegmenten zu, bildet geräteübergreifende Profile aus Cookie-IDs, mobilen Werbe-IDs, gehashten E-Mail-Adressen und ungefährem Standort und teilt diese Daten mit Werbetechnik-Partnern."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "email",
+    "interests",
+    "location"
+  ],
+  "removal": {
+    "email": "privacy@privacy.onaudience.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://onaudience.com/do-not-sell-data/",
+    "postal": "OnAudience Ltd, 1st Floor, Ealing Cross, 85 Uxbridge Road, Ealing, London W5 5TH, United Kingdom",
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "advertisingId"
+    ],
+    "agents": "unclear",
+    "identityCheck": "email-confirmation",
+    "suppressionList": null,
+    "notes": {
+      "en": "The web opt-out works with an e-mail address (hashed and confirmed through a link), a mobile advertising ID, or an opt-out cookie that must be set again after cookies are deleted. The policy's request statistics say all requests were denied because the identity could not be matched against OnAudience's identifier database.",
+      "de": "Das Web-Opt-out funktioniert mit einer E-Mail-Adresse (gehasht, Bestätigung per Link), einer mobilen Werbe-ID oder einem Opt-out-Cookie, das nach dem Löschen von Cookies neu gesetzt werden muss. Laut der Anfragestatistik in der Richtlinie wurden alle Anfragen abgelehnt, weil die Identität nicht mit der Kennungsdatenbank von OnAudience abgeglichen werden konnte."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.onaudience.com/",
+      "evidence": "We fuel digital campaigns and business solutions through high quality data with global reach.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://onaudience.com/internet-advertising-privacy-policy/",
+      "evidence": "OnAudience Ltd with its registered office in London.",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://onaudience.com/internet-advertising-privacy-policy/",
+      "evidence": "assign Users to particular interest segments",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://onaudience.com/internet-advertising-privacy-policy/",
+      "evidence": "create uniform profiles of Users using different devices",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://onaudience.com/internet-advertising-privacy-policy/",
+      "evidence": "Advertising ID, i.e. CTV ID, mobile advertising device ID",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://onaudience.com/internet-advertising-privacy-policy/",
+      "evidence": "hashed email addresses",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://onaudience.com/internet-advertising-privacy-policy/",
+      "evidence": "approximate geolocation data",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://onaudience.com/internet-advertising-privacy-policy/",
+      "evidence": "We may share information collected with third parties",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://onaudience.com/internet-advertising-privacy-policy/",
+      "evidence": "the person responsible for data protection at the following address: privacy@privacy.onaudience.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://onaudience.com/internet-advertising-privacy-policy/",
+      "evidence": "1st Floor, Ealing Cross, 85 Uxbridge Road, Ealing, London W5 5TH",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://onaudience.com/internet-advertising-privacy-policy/",
+      "evidence": "the EU Member State where you usually reside",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://onaudience.com/internet-advertising-privacy-policy/",
+      "evidence": "All requests were denied due to inability to verify consumer identity against our technical identifier database.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://onaudience.com/do-not-sell-data/",
+      "evidence": "We will hash your email address to opt out any data linked to it. Your plain-text email will not be stored.",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://onaudience.com/do-not-sell-data/",
+      "evidence": "Enter your AdID or IDFA to opt out of the sale/sharing of data tied to this device.",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://onaudience.com/do-not-sell-data/",
+      "evidence": "Please check your e-mail inbox in order to confirm your request.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://onaudience.com/do-not-sell-data/",
+      "evidence": "if you delete your browser cookies you must opt out again.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

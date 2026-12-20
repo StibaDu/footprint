@@ -1,0 +1,180 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "kendo",
+  "name": "Kendo",
+  "legalName": "Kendo.com Ltd.",
+  "website": "https://kendoemailapp.com",
+  "categories": [
+    "b2b-contacts",
+    "data-enrichment"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "US-CA"
+  ],
+  "headquarters": "other",
+  "summary": {
+    "en": "Kendo is an Israeli email and phone finder. It holds profiles of professionals with full name, social media profile URL, phone numbers, email addresses, current and former employers and titles, and country and city, collected from the public domain, bought from other companies or generated from likely patterns.",
+    "de": "Kendo ist ein israelischer Dienst zur Suche von E-Mail-Adressen und Telefonnummern. Er speichert Profile von Berufstätigen mit vollem Namen, Social-Media-Profil-URL, Telefonnummern, E-Mail-Adressen, aktuellen und früheren Arbeitgebern und Positionen sowie Land und Stadt, die aus öffentlichen Quellen stammen, von anderen Unternehmen gekauft oder aus wahrscheinlichen Mustern erzeugt wurden."
+  },
+  "dataCategories": [
+    "name",
+    "socialProfiles",
+    "phone",
+    "email",
+    "employer",
+    "jobTitle",
+    "location"
+  ],
+  "removal": {
+    "email": "support@kendoemailapp.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://kendoemailapp.com/gdpr",
+    "postal": "Kendo.com Ltd., Toval 30, Suite 19, Ramat Gan, Israel",
+    "identifiers": [
+      "profileUrl"
+    ],
+    "optionalIdentifiers": [
+      "email",
+      "phone",
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "The privacy policy routes erasure and objection requests to its opt-out page and names support@kendoemailapp.com for any question or concern. After an opt-out Kendo keeps the URLs of the person's public social profiles so that the person is less likely to be added again.",
+      "de": "Die Datenschutzerklärung verweist für Lösch- und Widerspruchsanträge auf die Opt-out Seite und nennt support@kendoemailapp.com für alle Fragen und Anliegen. Nach einem Opt-out behält Kendo die URLs der öffentlichen Social-Media-Profile, damit die Person seltener erneut aufgenommen wird."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://kendoemailapp.com/privacy",
+      "evidence": "You can contact us with any question or concern you have at: support@kendoemailapp.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://kendoemailapp.com/privacy",
+      "evidence": "Opt-Out by clicking here",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://kendoemailapp.com/privacy",
+      "evidence": "we will keep the URLs of your public social profiles so that you're less likely to get re-added",
+      "supports": [
+        "suppressionList",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://kendoemailapp.com/privacy",
+      "evidence": "Kendo.com Ltd. (“Kendo”) is an Israeli company.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://kendoemailapp.com/privacy",
+      "evidence": "a company incorporated and registered in Toval 30, Suite 19, Ramat Gan, Israel",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://kendoemailapp.com/privacy",
+      "evidence": "Identification information, namely full name, profile URL on social media",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://kendoemailapp.com/privacy",
+      "evidence": "Contact details, namely phone numbers and email addresses",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://kendoemailapp.com/privacy",
+      "evidence": "Professional information, namely current and former companies/employers and current/former positions or titles",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://kendoemailapp.com/privacy",
+      "evidence": "Location information, namely country and city",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://kendoemailapp.com/privacy",
+      "evidence": "Your data was available in the public domain and was collected by our staff or technology",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://kendoemailapp.com/privacy",
+      "evidence": "Your data was given to us or purchased by us from another company",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://kendoemailapp.com/privacy",
+      "evidence": "Your data was generated based on likely patterns",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://kendoemailapp.com/privacy",
+      "evidence": "set in the EU General Data Protection Regulation (GDPR), California Privacy Rights Act (CPRA)",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

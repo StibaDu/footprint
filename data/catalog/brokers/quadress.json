@@ -1,0 +1,136 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "quadress",
+  "name": "QUADRESS",
+  "legalName": "QUADRESS GmbH",
+  "website": "https://quadress.de",
+  "categories": [
+    "address-trading"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "QUADRESS is an address provider in Bochum that offers B2B and B2C addresses with more than 200 selection criteria for advertising campaigns. It collects them from publicly accessible sources such as directories, company websites and open portals, from its own surveys and from partner stocks.",
+    "de": "QUADRESS ist ein Adressdienstleister aus Bochum, der B2B- und B2C-Adressen mit über 200 Auswahlmerkmalen für Werbekampagnen anbietet. Die Daten stammen aus öffentlich zugänglichen Quellen wie Verzeichnissen, Unternehmenswebseiten und frei zugänglichen Portalen, aus eigenen Erhebungen und aus Partnerbeständen."
+  },
+  "dataCategories": [
+    "name",
+    "address"
+  ],
+  "removal": {
+    "email": "datenschutz@quadress.de",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": "https://quadress.de/daten-sperren.html",
+    "postal": "QUADRESS GmbH, Sophie-Opel-Str. 17, 44803 Bochum",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "email",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "The blocking form asks for first name, last name, street, postcode, town and country and opens the user's email program with a prepared request to info@quadress.de; the request can also go by post or by email to info@quadress.de. QUADRESS stores blocking list entries permanently and passes them to other data processing companies organized in the German direct marketing association to protect against unwanted advertising. The data protection officer is reachable at dsb.quadress@zb-datenschutz.de.",
+      "de": "Das Sperrformular fragt Vorname, Nachname, Straße, PLZ, Ort und Land ab und öffnet das E-Mail-Programm mit einem vorbereiteten Antrag an info@quadress.de. Der Antrag kann auch per Post oder per E-Mail an info@quadress.de gehen. QUADRESS speichert Sperrlisteneinträge dauerhaft und übermittelt sie zum Schutz vor unerwünschter Werbung an andere im Deutschen Direktmarketing Verband organisierte Datenverarbeitungsunternehmen. Der Datenschutzbeauftragte ist unter dsb.quadress@zb-datenschutz.de erreichbar."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://quadress.de/daten-sperren.html",
+      "evidence": "Für alle Fragen rund um das Thema Datenschutz, rufen Sie uns an oder schreiben uns eine E-Mail an: datenschutz@quadress.de",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://quadress.de/daten-sperren.html",
+      "evidence": "Wenn Sie keine unerwünschte Werbung durch uns erhalten möchten, tragen Sie sich in unsere Sperrliste ein:",
+      "supports": [
+        "formUrl",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://quadress.de/daten-sperren.html",
+      "evidence": "Das Formular öffnet Ihr E-Mail-Programm mit dem vorbereiteten Antrag an info@quadress.de",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://quadress.de/daten-sperren.html",
+      "evidence": "Mit * markierte Felder sind Pflichtfelder.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://quadress.de/daten-sperren.html",
+      "evidence": "Sie können natürlich auch per Post an QUADRESS GmbH, Sophie-Opel-Str. 17, 44803 Bochum oder per E-Mail an",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://quadress.de/datenschutz.html",
+      "evidence": "Wenn Sie sich für einen Eintrag in unsere hausinterne Sperrliste entscheiden, speichern wir Ihre Daten dauerhaft.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://quadress.de/datenschutz.html",
+      "evidence": "Telefon: 02203 89844-44 | E-Mail: dsb.quadress@zb-datenschutz.de | Internet: www.zb-datenschutz.de",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://quadress.de/leistungen/daten.html",
+      "evidence": "Neue Adressen: B2B und B2C, über 200 Auswahlmerkmale.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://quadress.de/leistungen/daten.html",
+      "evidence": "Aus öffentlich zugänglichen Quellen wie Verzeichnissen, Unternehmenswebseiten und frei zugänglichen Portalen",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

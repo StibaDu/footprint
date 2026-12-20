@@ -1,0 +1,129 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "sirdata-fr",
+  "name": "Sirdata",
+  "legalName": "Sirdata SAS",
+  "website": "https://www.sirdata.io",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Sirdata is a French data marketing company that collects browsing data through cookies on partner websites and groups users into advertising segments by demographics, interest or intent.",
+    "de": "Sirdata ist ein französisches Datenmarketing Unternehmen, das über Cookies auf Partnerwebsites Surfdaten sammelt und Nutzer nach Demografie, Interessen oder Kaufabsicht in Werbesegmente einteilt."
+  },
+  "dataCategories": [
+    "interests",
+    "deviceIds",
+    "location"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "fr",
+      "en"
+    ],
+    "formUrl": "https://www.sirdata.io/en/exercice-des-droits/",
+    "postal": "DPO, Sirdata, 20 rue Saint-Fiacre, 75002 Paris, France",
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "advertisingId"
+    ],
+    "agents": "unclear",
+    "identityCheck": "email-confirmation",
+    "suppressionList": null,
+    "notes": {
+      "en": "Access and erasure requests need the Sirdata cookie identifier or the email address concerned, plus a statement on honour that the person controls the device; the request is confirmed through an email link within 7 days. Objection to profiling is stored as an opt-out cookie and must be repeated in every browser.",
+      "de": "Auskunfts und Löschanträge brauchen die Sirdata Cookie Kennung oder die betroffene E-Mail-Adresse sowie eine ehrenwörtliche Erklärung, dass die Person das Gerät kontrolliert. Der Antrag wird über einen E-Mail-Link binnen 7 Tagen bestätigt. Der Widerspruch gegen Profilbildung wird als Opt-out Cookie gespeichert und muss in jedem Browser wiederholt werden."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.sirdata.io/privacy/",
+      "evidence": "at dpo@sirdata.fr, or by post to 20 rue Saint-Fiacre, 75002 Paris, France.",
+      "supports": [
+        "exists",
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.sirdata.io/privacy/",
+      "evidence": "Sirdata is a company specializing in data marketing, whose activity consists primarily of",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.sirdata.io/privacy/",
+      "evidence": "according to demographics, interest or intent criteria.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.sirdata.io/privacy/",
+      "evidence": "Sirdata may collect Data relating to the imprecise User's location through Cookies and other similar technologies.",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.sirdata.io/privacy/",
+      "evidence": "1) The Identifier of the Sirdata Cookie, or the email address the request is about.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.sirdata.io/privacy/",
+      "evidence": "No identity document is asked for.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.sirdata.io/en/exercice-des-droits/",
+      "evidence": "click its link within 7 days to confirm your request and your address",
+      "supports": [
+        "formUrl",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.sirdata.io/en/mentions-legales/",
+      "evidence": "RCS Paris, 790 193 924",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

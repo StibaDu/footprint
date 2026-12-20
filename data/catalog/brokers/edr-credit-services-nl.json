@@ -1,0 +1,96 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "edr-credit-services-nl",
+  "name": "EDR Credit Services",
+  "legalName": "Economic Data Resources B.V.",
+  "website": "https://www.edrcreditservices.nl",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "NL"
+  ],
+  "headquarters": "NL",
+  "summary": {
+    "en": "EDR Credit Services is a Dutch credit information agency that stores positive and negative payment experiences of consumers, such as payment arrears, bankruptcies, debt restructuring data and collection reports, and calculates credit scores from them for its clients.",
+    "de": "EDR Credit Services ist eine niederländische Kreditauskunftei, die positive und negative Zahlungserfahrungen von Verbrauchern speichert, etwa Zahlungsrückstände, Insolvenzen, Schuldensanierungsdaten und Inkassomeldungen, und daraus Kreditscores für ihre Kunden berechnet."
+  },
+  "dataCategories": [
+    "address",
+    "creditData"
+  ],
+  "removal": {
+    "email": "helpdesk@edrcs.nl",
+    "emailLanguages": [
+      "nl"
+    ],
+    "formUrl": "https://formulieren.edrcreditservices.nl/verwijderverzoek",
+    "postal": "EDR Credit Services, t.a.v. de Consumentenhelpdesk, Postbus 97, 2260 AB Leidschendam, Netherlands",
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "EDR verifies identity only with a copy of a valid ID document; photo, BSN, nationality and the machine readable zone should be made unreadable, and the copy is deleted after verification. A representative needs an authorization signed by the person and a copy of the representative's own ID. The removal form requires the reference number of an earlier access request and a reason; removal is possible only in limited cases, for example unlawful processing. The privacy statement names the consumer helpdesk at helpdesk@edrcs.nl for rights requests and fg@edrcs.nl for the data protection officer.",
+      "de": "EDR prüft die Identität ausschließlich anhand einer Kopie eines gültigen Ausweisdokuments; Passfoto, BSN, Staatsangehörigkeit und maschinenlesbare Zone sollen unkenntlich gemacht werden, und die Kopie wird nach der Prüfung gelöscht. Eine Vertretung braucht eine von der betroffenen Person unterschriebene Vollmacht und eine Kopie des eigenen Ausweises. Das Löschformular verlangt die Referenznummer eines früheren Auskunftsantrags und einen Grund; eine Löschung ist nur in begrenzten Fällen möglich, etwa bei unrechtmäßiger Verarbeitung. Die Datenschutzerklärung nennt den Verbraucherservice unter helpdesk@edrcs.nl für Betroffenenanträge und fg@edrcs.nl für den Datenschutzbeauftragten."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.edrcreditservices.nl/privacy-statement/",
+      "evidence": "U kunt contact opnemen met onze Consumentenhelpdesk via helpdesk@edrcs.nl ... E-mail: fg@edrcs.nl",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.edrcreditservices.nl/privacy-statement/",
+      "evidence": "EDR Credit Services (hierna: \"EDR\") is de handelsnaam van Economic Data Resources B.V. ... Postbus 97, 2260 AB Leidschendam",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.edrcreditservices.nl/particulier/",
+      "evidence": "Dit kan uitsluitend aan de hand van een kopie van een geldig legitimatiebewijs. ... een door de betrokken persoon ondertekende machtiging nodig én een kopie van uw geldige legitimatiebewijs.",
+      "supports": [
+        "identityCheck",
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.edrcreditservices.nl/particulier/",
+      "evidence": "EDR bewaart betalingservaringen, zowel positieve als negatieve ... betalingsachterstanden, faillissementen, surséances, WSNP-gegevens, incassomeldingen",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://formulieren.edrcreditservices.nl/verwijderverzoek",
+      "evidence": "Zonder het referentienummer kunnen wij uw verzoek niet in behandeling nemen.",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,137 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "taboola-eu",
+  "name": "Taboola",
+  "legalName": "Taboola.com Ltd.",
+  "website": "https://www.taboola.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "CH"
+  ],
+  "headquarters": null,
+  "summary": {
+    "en": "Taboola processes digital identifiers such as cookie IDs, IP addresses and mobile advertising IDs of people visiting its customers' websites, together with general location, the pages they access, hashed email addresses and data segments used for advertising.",
+    "de": "Taboola verarbeitet digitale Kennungen wie Cookie-IDs, IP-Adressen und mobile Werbe-IDs von Besuchern der Websites seiner Kunden, zusammen mit ungefähren Standortdaten, aufgerufenen Seiten, gehashten E-Mail-Adressen und Datensegmenten für Werbung."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "location",
+    "email",
+    "interests"
+  ],
+  "removal": {
+    "email": "dpo@taboola.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://accessrequest.taboola.com/access",
+    "postal": "Lionheart Squared (Europe) Ltd., 2 Pembroke House, Upper Pembroke Street 28-32, Dublin, D02 EK84, Ireland",
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "Taboola says it does not know the names or email addresses of the people it profiles, so a request should include the Taboola user ID or cookie ID from the browser concerned. Requests go through the Data Subject Access Request Portal or the Data Protection Officer. Opt-outs are stored in an opt-out cookie per device and browser, and Taboola keeps opt-out information so that it can keep honouring the opt-out. The postal address is Taboola's EU representative.",
+      "de": "Taboola gibt an, Namen und E-Mail-Adressen der profilierten Personen nicht zu kennen. Eine Anfrage sollte daher die Taboola-Nutzer-ID oder die Cookie-ID aus dem betroffenen Browser enthalten. Anfragen laufen über das Data Subject Access Request Portal oder den Datenschutzbeauftragten. Opt-outs werden pro Gerät und Browser in einem Opt-out-Cookie gespeichert, und Taboola bewahrt Opt-out-Informationen auf, um den Widerspruch weiter zu beachten. Die Postanschrift ist der EU-Vertreter von Taboola."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://policies.taboola.com/privacy-policy/",
+      "evidence": "Taboola.com Ltd. will be the controller of your Personal Data",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://policies.taboola.com/privacy-policy/",
+      "evidence": "Our representative in the European Union is Lionheart Squared (Europe) Ltd. ... 2 Pembroke House, Upper Pembroke Street 28-32, Dublin, D02 EK84 Ireland.",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://policies.taboola.com/privacy-policy/",
+      "evidence": "Taboola Europe Limited, Aldgate House, 2nd Floor, 33 Aldgate High Street, London EC3N 1DL, United Kingdom.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://policies.taboola.com/privacy-policy/",
+      "evidence": "we only process digital identifiers such as cookie IDs, IP addresses, mobile advertising IDs on your device",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://policies.taboola.com/privacy-policy/",
+      "evidence": "general location information (e.g., city and state) ... hashed email addresses (when made available by the User) ... A data segment is a grouping of users who share one or more attributes",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://policies.taboola.com/privacy-policy/",
+      "evidence": "we do not know or process your name, email address, or other identifiable data",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://policies.taboola.com/privacy-policy/",
+      "evidence": "contact our Data Protection Officer at dpo@taboola.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://policies.taboola.com/privacy-policy/",
+      "evidence": "Taboola's Data Subject Access Request Portal",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://policies.taboola.com/privacy-policy/",
+      "evidence": "We keep opt-out information for longer than this period so that we can continue to honor your opt-out requests.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

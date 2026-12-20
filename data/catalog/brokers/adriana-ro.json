@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "adriana-ro",
+  "name": "Adriana.ro",
+  "legalName": "Infoshare Consulting S.R.L.",
+  "website": "https://www.adriana.ro",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "RO"
+  ],
+  "headquarters": "RO",
+  "summary": {
+    "en": "Adriana.ro is a Romanian company lookup site that shows company data, shareholders and administrators from the public ANAF and ONRC registers; according to a search snippet personal data is shown masked to the public.",
+    "de": "Adriana.ro ist eine rumänische Firmensuche, die Unternehmensdaten, Gesellschafter und Geschäftsführer aus den öffentlichen Registern von ANAF und ONRC zeigt; laut einem Suchausschnitt werden personenbezogene Daten öffentlich maskiert angezeigt."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "hello@infoshare.ro",
+    "emailLanguages": [
+      "ro"
+    ],
+    "formUrl": "https://www.adriana.ro/stergere-date",
+    "postal": null,
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "Not re-verified on 2026-12-06. According to the earlier research, Adriana asks for the name as displayed, the company identifier CUI of each affected company and the right being exercised, and for an objection also the reasons relating to the person's situation; if further identity checks are needed it names a secure channel. After a justified deletion or accepted objection it blocks the name for each affected CUI so that it stays hidden after a re-import, and on request it can find further affected companies.",
+      "de": "Am 2026-12-06 nicht erneut geprüft. Nach der früheren Recherche verlangt Adriana den Namen wie angezeigt, die Unternehmenskennung CUI jeder betroffenen Firma und das geltend gemachte Recht, bei einem Widerspruch auch die Gründe aus der persönlichen Situation; ist eine weitere Identitätsprüfung nötig, nennt der Anbieter dafür einen sicheren Weg. Nach begründeter Löschung oder anerkanntem Widerspruch sperrt Adriana den Namen für jede betroffene CUI, sodass er auch nach einem erneuten Import verborgen bleibt, und kann auf Anfrage weitere betroffene Firmen ermitteln."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.adriana.ro/firma/1756437",
+      "evidence": "[web search result summary, page not fetched] A company-lookup page on the same domain has a \"Cerere ștergere date\" (data deletion request) link in its footer. It also says personal data is shown masked publicly, in line with GDPR. The page's data comes from public ANAF and ONRC registries",
+      "supports": [
+        "exists",
+        "formUrl",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.adriana.ro/stergere-date",
+      "evidence": "[not read: robots.txt on www.adriana.ro and adriana.ro disallows ClaudeBot and anthropic-ai for /, and searches returned no snippet of this page; prototype facts on hello@infoshare.ro, CUI, identity check and name block kept]",
+      "supports": [
+        "email",
+        "identifiers",
+        "identityCheck",
+        "suppressionList",
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.adriana.ro/confidentialitate",
+      "evidence": "[not read: robots.txt disallows ClaudeBot and anthropic-ai for /; prototype facts on the operator and data from public registers kept]",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "unverified"
+}

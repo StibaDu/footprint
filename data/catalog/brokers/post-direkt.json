@@ -1,0 +1,131 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "post-direkt",
+  "name": "Deutsche Post Direkt",
+  "legalName": "Deutsche Post Direkt GmbH",
+  "website": "https://www.deutschepost.de/de/d/deutsche-post-direkt.html",
+  "categories": [
+    "address-trading",
+    "b2b-contacts"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "Deutsche Post Direkt rents consumer and business addresses for postal advertising sent through lettershops and checks companies' customer address files for deliverability. It collects the data from public directories, generally accessible sources and other address providers.",
+    "de": "Deutsche Post Direkt vermietet Verbraucher- und Geschäftsadressen für postalische Werbung im Lettershop-Verfahren und prüft Kundenadressbestände von Unternehmen auf Zustellbarkeit. Die Daten stammen aus öffentlichen Verzeichnissen, allgemein zugänglichen Quellen und von anderen Adressanbietern."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "birthDate",
+    "jobTitle",
+    "employer",
+    "phone",
+    "workEmail"
+  ],
+  "removal": {
+    "email": "datenschutz@postdirekt.de",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "Deutsche Post Direkt GmbH, Junkersring 57, 53844 Troisdorf",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "An objection to advertising is implemented by keeping the address data in a block list. A full deletion also removes this block entry, so the data can be processed for advertising again after a new collection. Mailings selected before the block can still arrive. For confidential matters the data protection officer asks to be contacted by post.",
+      "de": "Ein Werbewiderspruch wird umgesetzt, indem die Adressdaten in einer Sperrliste bleiben. Eine vollständige Löschung entfernt auch diesen Sperreintrag, sodass die Daten nach einer Neuerhebung wieder für Werbung verarbeitet werden können. Vor der Sperrung selektierte Werbeschreiben können noch eintreffen. Für vertrauliche Anliegen bittet der Datenschutzbeauftragte um Kontakt auf dem Postweg."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://service.postdirekt.de/portal/download/dp-direkt-informationen-zur-dv-fuer-av-und-adressabgleich.pdf",
+      "evidence": "Unter der vorgenannten Anschrift sowie über die E-Mail-Adresse datenschutz@postdirekt.de erreichen Sie auch unseren Datenschutzbeauftragten.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://service.postdirekt.de/portal/download/dp-direkt-informationen-zur-dv-fuer-av-und-adressabgleich.pdf",
+      "evidence": "Deutsche Post Direkt GmbH Junkersring 57 53844 Troisdorf",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://service.postdirekt.de/portal/download/dp-direkt-informationen-zur-dv-fuer-av-und-adressabgleich.pdf",
+      "evidence": "Verbraucher-Adressen (Consumer-Adressen): Anrede, Vorname, Name, Geschlecht",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://service.postdirekt.de/portal/download/dp-direkt-informationen-zur-dv-fuer-av-und-adressabgleich.pdf",
+      "evidence": "in Einzelfällen und soweit gespeichert Geburtsjahr, Geburtsdatum",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://service.postdirekt.de/portal/download/dp-direkt-informationen-zur-dv-fuer-av-und-adressabgleich.pdf",
+      "evidence": "Vertretungsberechtigte und ggf. weitere Ansprechpartner im Unternehmen jeweils mit akademischem Grad, Name, Vorname, Funktion",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://service.postdirekt.de/portal/download/dp-direkt-informationen-zur-dv-fuer-av-und-adressabgleich.pdf",
+      "evidence": "Ein Werbewiderspruch lässt sich nur durch Speicherung Ihrer Adressdaten in der Sperrliste umsetzen.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://service.postdirekt.de/portal/download/dp-direkt-informationen-zur-dv-fuer-av-und-adressabgleich.pdf",
+      "evidence": "aus öffentlich zugänglichen Verzeichnissen (z. B. Telefon- und Branchenverzeichnisse, Handelsregister), aus allgemein zugänglichen Quellen (z. B. dem Internet)",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.deutschepost.de/de/d/deutsche-post-direkt/deutsche-post-direkt-datenschutz.html",
+      "evidence": "Adressvermietung und Adressabgleich",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

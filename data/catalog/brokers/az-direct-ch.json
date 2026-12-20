@@ -1,0 +1,117 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "az-direct-ch",
+  "name": "AZ Direct Schweiz",
+  "legalName": "AZ Direct AG",
+  "website": "https://www.az-direct.ch",
+  "categories": [
+    "address-trading",
+    "marketing-lists"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "CH"
+  ],
+  "headquarters": "CH",
+  "summary": {
+    "en": "AZ Direct AG is a Swiss address and direct marketing data provider. It processes consumer address and contact data together with socio-demographic data such as occupation, age bracket and purchasing power, taken from public directories such as the telephone book and commercial register, other data providers and competition entries.",
+    "de": "Die AZ Direct AG ist ein Schweizer Anbieter von Adress- und Direktmarketingdaten. Sie verarbeitet Adress- und Kontaktdaten von Konsumenten sowie soziodemografische Daten wie Beruf, Altersgruppe und Kaufkraft aus öffentlichen Verzeichnissen wie Telefonbuch und Handelsregister, von anderen Datenlieferanten und aus Wettbewerbsteilnahmen."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "email",
+    "birthDate",
+    "jobTitle",
+    "employer"
+  ],
+  "removal": {
+    "email": "datenschutz@az-direct.ch",
+    "emailLanguages": [
+      "de",
+      "fr"
+    ],
+    "formUrl": null,
+    "postal": "AZ Direct AG, Datenschutz, Lorzenparkstrasse 10, 6330 Cham, Schweiz",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "birthDate"
+    ],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": true,
+    "notes": {
+      "en": "Blocking or deletion needs a written request with a copy of an official ID. After a block the name and address stay on file, excluded from commercial use and transfer, so they are not added again. AZ Direct also honours the Robinson list of the Swiss Dialogmarketing Verband.",
+      "de": "Sperrung oder Löschung erfordern ein schriftliches Gesuch mit Kopie eines amtlichen Ausweises. Nach einer Sperrung bleiben Name und Adresse gespeichert, aber für kommerzielle Nutzung und Weitergabe gesperrt, damit sie nicht erneut aufgenommen werden. AZ Direct berücksichtigt auch die Robinsonliste des Schweizer Dialogmarketing Verbands."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.az-direct.ch/datenschutz",
+      "evidence": "Sie erreichen uns für die vorgenannten Zwecke über die E-Mail-Adresse datenschutz@az-direct.ch",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.az-direct.ch/datenschutz",
+      "evidence": "Für die Bearbeitung Ihrer Gesuche verlangen wir im Allgemeinen einen Identitätsnachweis.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.az-direct.ch/datenschutz",
+      "evidence": "Adressdaten (z.B. Anrede, Titel, Vorname, Name, Adresse) ... Kontaktdaten (z.B. Sprache, Telefonnummer, E-Mail) ... aus öffentlich publizierten Datenverzeichnissen, wie z.B. dem Telefonbuch oder dem Handelsregister",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "identifiers",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.az-direct.ch/faq-fuer-konsumentinnen/",
+      "evidence": "ein schriftliches Sperrungsbegehren sowie aus rechtlichen Gründen die Kopie eines amtlichen Ausweises",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.az-direct.ch/faq-fuer-konsumentinnen/",
+      "evidence": "wird für jegliche kommerzielle Nutzung und/oder Weitergabe an Dritte gesperrt, aber nicht gelöscht.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.az-direct.ch/faq-fuer-konsumentinnen/",
+      "evidence": "AZ Direct AG, Datenschutz, Lorzenparkstrasse 10, 6330 Cham ... E-Mail: datenschutz@az-direct.ch",
+      "supports": [
+        "postal",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

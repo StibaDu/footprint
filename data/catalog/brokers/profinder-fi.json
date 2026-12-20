@@ -1,0 +1,115 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "profinder-fi",
+  "name": "Profinder",
+  "legalName": "Leadventure Oy",
+  "website": "https://www.profinder.fi",
+  "categories": [
+    "marketing-lists",
+    "b2b-contacts",
+    "phone-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "FI"
+  ],
+  "headquarters": "FI",
+  "summary": {
+    "en": "Profinder sells lead data for sales and marketing in Finland: consumer phone directory data (name, address, phone number) from Suomen Numeropalvelu's national subscriber database and decision-maker contact data, which it regularly discloses to its customers.",
+    "de": "Profinder verkauft Lead-Daten für Vertrieb und Marketing in Finnland: Telefonverzeichnisdaten von Verbrauchern (Name, Adresse, Telefonnummer) aus der nationalen Teilnehmerdatenbank von Suomen Numeropalvelu sowie Kontaktdaten von Entscheidern, die regelmäßig an Kunden weitergegeben werden."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "workEmail",
+    "jobTitle",
+    "employer"
+  ],
+  "removal": {
+    "email": "jutta.ruuskanen@profinder.fi",
+    "emailLanguages": [
+      "fi"
+    ],
+    "formUrl": "https://gdpr.profinder.fi",
+    "postal": "Leadventure Oy, Ruoholahdenkatu 21 A, 00180 Helsinki, Finland",
+    "identifiers": [
+      "name",
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "workEmail"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Profinder routes data subject rights through gdpr.profinder.fi; the published email belongs to its named data protection officer. A person can always ban processing for direct marketing, and Profinder deletes an individual's contact details if the person forbids listing their data.",
+      "de": "Profinder leitet Betroffenenrechte über gdpr.profinder.fi; die veröffentlichte E-Mail-Adresse gehört der namentlich genannten Datenschutzbeauftragten. Ein Direktmarketingverbot ist jederzeit möglich, und Profinder löscht die Kontaktdaten einer Person, wenn sie die Eintragung ihrer Daten untersagt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.profinder.fi/profinder-palveluiden-tietosuojaseloste/",
+      "evidence": "Tietosuojavastaava Jutta Ruuskanen: jutta.ruuskanen@profinder.fi",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.profinder.fi/profinder-palveluiden-tietosuojaseloste/",
+      "evidence": "Leadventure Oy eli Profinder ... Ruoholahdenkatu 21 A 00180 Helsinki",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.profinder.fi/profinder-palveluiden-tietosuojaseloste/",
+      "evidence": "Profinder Puhelinluettelotiedot koostuvat nimestä, osoitteesta ja puhelinnumerosta.",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.profinder.fi/profinder-palveluiden-tietosuojaseloste/",
+      "evidence": "ottaa yhteyttä Profinderiin rekisteröidyn oikeuksia koskevissa asioissa seuraavan sivun kautta",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.profinder.fi/profinder-palveluiden-tietosuojaseloste/",
+      "evidence": "Yksittäisen rekisteröidyn yhteystiedot poistetaan, jos rekisteröity kieltää tietojensa merkitsemisen",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.profinder.fi/",
+      "evidence": "Liididataa, jolla tavoitat sekä yritykset että kuluttajat Suomessa.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

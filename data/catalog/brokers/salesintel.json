@@ -1,0 +1,143 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "salesintel",
+  "name": "SalesIntel",
+  "legalName": "SalesIntel Research, Inc.",
+  "website": "https://salesintel.io",
+  "categories": [
+    "b2b-contacts",
+    "data-enrichment"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "CH",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "SalesIntel maintains a business contact database with names, job titles, employers, business email addresses and phone numbers of professionals, built from public sources, licensed data partners and its own research team.",
+    "de": "SalesIntel betreibt eine Geschäftskontaktdatenbank mit Namen, Positionen, Arbeitgebern, geschäftlichen E-Mail-Adressen und Telefonnummern von Berufstätigen, die aus öffentlichen Quellen, lizenzierten Datenpartnern und eigener Recherche aufgebaut wird."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "employer",
+    "workEmail",
+    "phone",
+    "email"
+  ],
+  "removal": {
+    "email": "support@salesintel.io",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://salesintel.io/opt-out/",
+    "postal": "SalesIntel, Inc., 8614 Westwood Center Dr, Suite 460, Vienna, VA 22182, USA",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "name",
+      "phone"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "SalesIntel deletes the contact record within 30 days of a verified request and adds the person to an opt-out suppression list. Agents need written authorization.",
+      "de": "SalesIntel löscht den Kontakteintrag innerhalb von 30 Tagen nach einem verifizierten Antrag und setzt die Person auf eine Sperrliste. Bevollmächtigte brauchen eine schriftliche Vollmacht."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://salesintel.io/privacy-policy",
+      "evidence": "To submit a deletion request, contact us at support@salesintel.io",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://salesintel.io/privacy-policy",
+      "evidence": "EU, UK, and Swiss individuals with inquiries or complaints should first contact SalesIntel at support@salesintel.io",
+      "supports": [
+        "email",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://salesintel.io/privacy-policy",
+      "evidence": "You can also designate an authorized agent to make a request on your behalf by providing us with written authorization.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://salesintel.io/privacy-policy",
+      "evidence": "You will be required to verify your identity before we fulfill your request.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://salesintel.io/privacy-policy",
+      "evidence": "business professional contact information (such as name, job title, employer, and business email and phone number)",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://salesintel.io/privacy-policy",
+      "evidence": "Postal address: SalesIntel, Inc., 8614 Westwood Center Dr, Suite 460, Vienna, VA 22182",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://salesintel.io/data-gathering-privacy/",
+      "evidence": "add the individual to our opt-out suppression list to prevent re-addition.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://salesintel.io/data-gathering-privacy/",
+      "evidence": "Upon receipt of a verified deletion request, SalesIntel will delete the relevant contact record within 30 days",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://salesintel.io/data-gathering-privacy/",
+      "evidence": "some records include a personal email or mobile number, which may be shared",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,147 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "ceginfo-hu",
+  "name": "Céginfo.hu",
+  "legalName": "Céginfo.hu Kft.",
+  "website": "https://ceginfo.hu",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "HU"
+  ],
+  "headquarters": "HU",
+  "summary": {
+    "en": "Céginfo.hu is a Hungarian company information service. It makes publicly available register data on persons connected to companies and on sole traders accessible, including signatories' names, home addresses, birth dates and mothers' names, which it obtains from the business information provider OPTEN.",
+    "de": "Céginfo.hu ist ein ungarischer Firmeninformationsdienst. Er macht öffentlich zugängliche Registerdaten über Personen mit Bezug zu Firmen und über Einzelunternehmer zugänglich, darunter Namen, Wohnadressen, Geburtsdaten und Mädchennamen der Mutter von Zeichnungsberechtigten, die er vom Wirtschaftsinformationsanbieter OPTEN bezieht."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "birthDate",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "info@ceginfo.hu",
+    "emailLanguages": [
+      "hu"
+    ],
+    "formUrl": null,
+    "postal": "Céginfo.hu Kft., Telepes utca 4, 1147 Budapest, Hungary",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "birthDate",
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "No data protection officer is appointed; requests go to the registered seat or the listed e-mail address. Objection is possible for processing based on legitimate interests. The data comes from OPTEN, so a request to OPTEN may also be needed.",
+      "de": "Ein Datenschutzbeauftragter ist nicht benannt; Anträge gehen an den Sitz oder die angegebene E-Mail-Adresse. Ein Widerspruch ist bei Verarbeitung auf Grundlage berechtigter Interessen möglich. Die Daten stammen von OPTEN, daher kann auch ein Antrag an OPTEN nötig sein."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://ceginfo.hu/adatkezelesi-tajekoztato",
+      "evidence": "e-mail: info@ceginfo.hu",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://ceginfo.hu/adatkezelesi-tajekoztato",
+      "evidence": "a 4. pontban megjelölt székhely címre, illetve e-mail címre küldhetőek",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://ceginfo.hu/adatkezelesi-tajekoztato",
+      "evidence": "székhely: 1147 Budapest, Telepes utca 4.",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://ceginfo.hu/adatkezelesi-tajekoztato",
+      "evidence": "kizárólag olyan személyes adatokat tesz hozzáférhetővé, amelyek nyilvánosan elérhetőek",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://ceginfo.hu/adatkezelesi-tajekoztato",
+      "evidence": "cégek esetében cégjegyzésre jogosult lakcíme;",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://ceginfo.hu/adatkezelesi-tajekoztato",
+      "evidence": "cégek esetében cégjegyzésre jogosult születési ideje;",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://ceginfo.hu/adatkezelesi-tajekoztato",
+      "evidence": "cégek esetében cégjegyzésre jogosult vezetékneve és keresztneve;",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://ceginfo.hu/adatkezelesi-tajekoztato",
+      "evidence": "Az adatok közvetlen forrása az Adatkezelő által igénybevett céginformációs szolgáltató",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://ceginfo.hu/adatkezelesi-tajekoztato",
+      "evidence": "Az Adatkezelőnél adatvédelmi tisztviselő kijelölésére nem került sor",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://ceginfo.hu/adatkezelesi-tajekoztato",
+      "evidence": "bármikor tiltakozhat személyes adatainak kezelése ellen",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

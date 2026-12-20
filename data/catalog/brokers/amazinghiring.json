@@ -1,0 +1,102 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "amazinghiring",
+  "name": "AmazingHiring",
+  "legalName": "AmazingHiring, Inc.",
+  "website": "https://amazinghiring.com",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": null,
+  "summary": {
+    "en": "AmazingHiring runs a candidate sourcing engine for recruiters that builds candidate profiles by aggregating personal information from public sources and licensed third-party data, such as names, email addresses, phone numbers, social media profiles, photos, job titles and education.",
+    "de": "AmazingHiring betreibt eine Suchmaschine für Personalvermittler, die Kandidatenprofile aus öffentlichen Quellen und lizenzierten Drittdaten zusammenführt, etwa Namen, E-Mail-Adressen, Telefonnummern, Social-Media-Profile, Fotos, Berufsbezeichnungen und Ausbildung."
+  },
+  "dataCategories": [
+    "name",
+    "email",
+    "phone",
+    "socialProfiles",
+    "photos",
+    "jobTitle"
+  ],
+  "removal": {
+    "email": "dpo@amazinghiring.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://amazinghiring.com/gdpr-form",
+    "postal": null,
+    "identifiers": [
+      "name",
+      "email"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy offers the GDPR web form for access, erasure, rectification and objection and names dpo@amazinghiring.com for questions about the processing. The form asks for first name, last name and work email. After fulfilment the data is no longer collected, and AmazingHiring keeps the requester's details as evidence that the request was handled. The policy was last modified in September 2021.",
+      "de": "Die Datenschutzerklärung bietet das DSGVO-Webformular für Auskunft, Löschung, Berichtigung und Widerspruch an und nennt dpo@amazinghiring.com für Fragen zur Verarbeitung. Das Formular fragt nach Vorname, Nachname und geschäftlicher E-Mail-Adresse. Nach Erledigung werden die Daten nicht mehr erhoben, und AmazingHiring speichert die Angaben der antragstellenden Person als Nachweis der Bearbeitung. Die Erklärung wurde zuletzt im September 2021 geändert."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://amazinghiring.com/privacy-policy",
+      "evidence": "please feel free to contact us by email at: dpo@amazinghiring.com",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://amazinghiring.com/privacy-policy",
+      "evidence": "At all times you can submit a request form online by visiting www.amazinghiring.com/gdpr-form/.",
+      "supports": [
+        "formUrl",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://amazinghiring.com/privacy-policy",
+      "evidence": "AmazingHiring's candidate sourcing engine is designed for creating candidates profiles by aggregating personal information ... Name, Surname, email, phone number, social media profile, photo, title and educational background.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://amazinghiring.com/privacy-policy",
+      "evidence": "When request is fulfilled, you will be informed that his/her data is changed or erased and is no longer collected ... for the purposes of providing an evidence that a request has been fulfilled",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://amazinghiring.com/gdpr-form",
+      "evidence": "First name * ... Last name * ... Work email *",
+      "supports": [
+        "identifiers",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

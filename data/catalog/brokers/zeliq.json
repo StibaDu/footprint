@@ -1,0 +1,159 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "zeliq",
+  "name": "Zeliq",
+  "legalName": "Getheroes SAS",
+  "website": "https://www.zeliq.com",
+  "categories": [
+    "b2b-contacts",
+    "data-enrichment"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Zeliq is a Paris based sales prospecting platform with a lead database and email and phone enrichment. It processes identification data of prospects, such as name, email address, telephone number, position and company.",
+    "de": "Zeliq ist eine Vertriebsplattform aus Paris mit einer Lead-Datenbank und Anreicherung von E-Mail-Adressen und Telefonnummern. Sie verarbeitet Identifikationsdaten von potenziellen Kunden, etwa Name, E-Mail-Adresse, Telefonnummer, Position und Unternehmen."
+  },
+  "dataCategories": [
+    "name",
+    "email",
+    "phone",
+    "jobTitle",
+    "employer"
+  ],
+  "removal": {
+    "email": "privacy@zeliq.com",
+    "emailLanguages": [
+      "en",
+      "fr"
+    ],
+    "formUrl": "https://www.zeliq.com/compliance/do-not-sell-informations",
+    "postal": "Getheroes SAS, 160 rue Jeanne d’Arc, 75013 Paris, France",
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "name",
+      "phone"
+    ],
+    "agents": "not-accepted",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Zeliq states that requests cannot come from anyone other than the data subject and that deletion requests must be made directly by the person through its form. Its DPO can be reached at privacy@zeliq.com.",
+      "de": "Zeliq erklärt, dass Anträge nur von der betroffenen Person selbst kommen dürfen und Löschanträge direkt von der Person über das Formular gestellt werden müssen. Der Datenschutzbeauftragte ist unter privacy@zeliq.com erreichbar."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.zeliq.com/privacy-policy",
+      "evidence": "You can contact our DPO at any time and free of charge at privacy@zeliq.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zeliq.com/privacy-policy",
+      "evidence": "Requests cannot come from anyone other than you. We may therefore ask you to provide proof of identity",
+      "supports": [
+        "agents",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zeliq.com/privacy-policy",
+      "evidence": "For a request for deletion to be taken into account, it must be made directly by you using the form below:",
+      "supports": [
+        "formUrl",
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zeliq.com/compliance/do-not-sell-informations",
+      "evidence": "Request deletion of your personal data from our systems completing the form below.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zeliq.com/privacy-policy",
+      "evidence": "The personal data concerned may include your surname, first name, e-mail address, telephone number",
+      "supports": [
+        "dataCategories",
+        "identifiers",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zeliq.com/privacy-policy",
+      "evidence": "Professional identification data (e.g. surname, first name, position, company, etc.)",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zeliq.com/privacy-policy",
+      "evidence": "any other information that our customers provide to us when adding prospects to their database",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zeliq.com/privacy-policy",
+      "evidence": "those of the General Data Protection Regulation (\"GDPR\").",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zeliq.com/privacy-policy",
+      "evidence": "Getheroes SAS (hereinafter \"ZELIQ\"), which manages the www.zeliq.com website",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zeliq.com/legal-information/terms-and-conditions",
+      "evidence": "registered office at 160 rue Jeanne d’Arc, 75013 Paris",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.zeliq.com/legal-information/terms-and-conditions",
+      "evidence": "Search 450M+ prospects for free",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,67 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "aleo-pl",
+  "name": "ALEO.com",
+  "legalName": "ING Usługi dla Biznesu",
+  "website": "https://aleo.com",
+  "categories": [
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "PL"
+  ],
+  "headquarters": "PL",
+  "summary": {
+    "en": "ALEO publishes profiles of Polish companies, including the names of representatives and board members taken from public registers.",
+    "de": "ALEO veröffentlicht Profile polnischer Unternehmen, einschließlich der Namen von Vertretungsberechtigten und Organmitgliedern aus öffentlichen Registern."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "pl"
+    ],
+    "formUrl": "https://pomoc.aleo.com/centrum-pomocy/bezpieczenstwo/",
+    "postal": null,
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Not re-verified on 2026-12-06. According to the earlier research, a deletion request goes through the help centre contact form with the category 'dane osobowe' (personal data), and the help centre also explains how to correct outdated company details. ALEO decides on requests for its own data set; the underlying public register entries stay unchanged.",
+      "de": "Am 2026-12-06 nicht erneut geprüft. Nach der früheren Recherche läuft ein Löschantrag über das Kontaktformular des Hilfezentrums mit der Kategorie 'dane osobowe' (personenbezogene Daten); das Hilfezentrum erklärt auch die Berichtigung veralteter Firmenangaben. ALEO entscheidet über Anträge für seinen eigenen Datenbestand; die zugrunde liegenden öffentlichen Registereinträge bleiben unverändert."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://pomoc.aleo.com/centrum-pomocy/bezpieczenstwo/",
+      "evidence": "[not read: robots.txt on pomoc.aleo.com, aleo.com and www.aleo.com answers HTTP 403 (treated as disallowed) and the session's web search budget was exhausted; prototype form route kept]",
+      "supports": [
+        "formUrl",
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://pomoc.aleo.com/polityka-prywatnosci/",
+      "evidence": "[not read: robots.txt answers HTTP 403 (treated as disallowed); prototype facts on data from public registers kept]",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "unverified"
+}

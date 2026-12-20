@@ -1,0 +1,146 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "cuebiq-eu",
+  "name": "Cuebiq",
+  "legalName": "Cuebiq Group, LLC",
+  "website": "https://www.cuebiq.com",
+  "categories": [
+    "ad-tech",
+    "data-enrichment"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "CH"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Cuebiq offers location intelligence services that give its customers location based analytics and measurement. It receives location data and mobile advertising IDs through an SDK in partner apps and from other sources and groups devices into interest segments.",
+    "de": "Cuebiq bietet Location-Intelligence-Dienste an, die Kunden standortbezogene Analysen und Messungen liefern. Das Unternehmen erhält Standortdaten und mobile Werbe-IDs über ein SDK in Partner-Apps und aus weiteren Quellen und ordnet Geräte Interessensegmenten zu."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "location",
+    "interests"
+  ],
+  "removal": {
+    "email": "dpo@cuebiq.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.cuebiq.com/privacy-request/",
+    "postal": "Cuebiq Group, LLC, 1460 Broadway, New York, NY 10036, USA",
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "Cuebiq's data is tied to the mobile advertising ID, so a request should name the device ID. An opt-out stops collection and puts the device on an opt-out list shared with partners; an erasure request alone does not stop future collection. People in the UK, the EEA and Switzerland can write to the Data Protection Officer, and privacy@cuebiq.com is the general privacy contact.",
+      "de": "Die Daten von Cuebiq hängen an der mobilen Werbe-ID, eine Anfrage sollte daher die Geräte-ID nennen. Ein Opt-out beendet die Erhebung und setzt das Gerät auf eine Opt-out-Liste, die mit Partnern geteilt wird, ein reiner Löschantrag stoppt künftige Erhebungen nicht. Personen im Vereinigten Königreich, im EWR und in der Schweiz können sich an den Datenschutzbeauftragten wenden, privacy@cuebiq.com ist der allgemeine Datenschutzkontakt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://cuebiq.com/privacypolicy/",
+      "evidence": "Cuebiq Group, LLC, a U.S. company with a registered office at 1460 Broadway, New York, New York, 10036 United States",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cuebiq.com/privacypolicy/",
+      "evidence": "Cuebiq offers location intelligence services that provide Customers location-based, AI-driven analytics and measurement.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cuebiq.com/privacypolicy/",
+      "evidence": "Location Data is received either from an “SDK” (software development kit) that it provides to mobile application partners",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cuebiq.com/privacypolicy/",
+      "evidence": "Unique device identifiers such as advertising IDs (Google Advertiser ID or IDFA) ... we use this information to categorize Device users into “interest segments”",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cuebiq.com/privacypolicy/",
+      "evidence": "all U.S. consumers, as well as individuals in the EEA, UK, and Switzerland, are entitled to the privacy rights",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cuebiq.com/privacypolicy/",
+      "evidence": "For users based in the UK, EEA, or Switzerland ... contact Cuebiq’s DPO (Data Protection Officer) at the following address: dpo@cuebiq.com",
+      "supports": [
+        "email",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cuebiq.com/privacypolicy/",
+      "evidence": "You may opt-out via the privacy request form on our website",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cuebiq.com/privacypolicy/",
+      "evidence": "To use an authorized agent, you must provide the agent with written authorization.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cuebiq.com/privacypolicy/",
+      "evidence": "you will be required to verify your identity with Cuebiq.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cuebiq.com/privacypolicy/",
+      "evidence": "add you to the opt-out list that we share with all partners.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

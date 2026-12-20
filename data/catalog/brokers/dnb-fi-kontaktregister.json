@@ -1,0 +1,141 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "dnb-fi-kontaktregister",
+  "name": "Dun & Bradstreet Finland",
+  "legalName": "Dun & Bradstreet Finland Oy",
+  "website": "https://www.dnb.com/fi-fi/",
+  "categories": [
+    "phone-directory",
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "FI"
+  ],
+  "headquarters": "FI",
+  "summary": {
+    "en": "Dun & Bradstreet Finland Oy runs a contact information service built from the national subscriber database of Suomen Numeropalvelu Oy. It holds subscribers' names, addresses, phone numbers and job titles and discloses them to contract customers for an electronic contact information service.",
+    "de": "Die Dun & Bradstreet Finland Oy betreibt einen Kontaktdatendienst auf Basis der landesweiten Teilnehmerdatenbank der Suomen Numeropalvelu Oy. Er enthält Namen, Anschriften, Telefonnummern und Berufsbezeichnungen von Teilnehmern und gibt sie an Vertragskunden für einen elektronischen Kontaktdatendienst weiter."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "jobTitle"
+  ],
+  "removal": {
+    "email": "asiakaspalvelu@dnb.com",
+    "emailLanguages": [
+      "fi"
+    ],
+    "formUrl": "https://submit-irm.trustarc.eu/services/validation/ba81b98f-997d-4216-b4cc-d64cf261b082",
+    "postal": "Dun & Bradstreet Finland Oy, Asiakaspalvelu, Alvar Aallonkatu 5 C, 00100 Helsinki, Finland",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": true,
+    "notes": {
+      "en": "Requests sent by email to asiakaspalvelu@dnb.com or by post must be signed, carry a copy of an official ID and state the person's name and exact address. Replies go to the address in the Finnish population register. The privacy statement also links a rights request form, and the OmaData portal sets a direct marketing ban after strong electronic identification. D&B recommends sending erasure and correction requests to one's own telecom operator so that they also reach other directory services.",
+      "de": "Anträge per E-Mail an asiakaspalvelu@dnb.com oder per Post müssen unterschrieben sein, eine Kopie eines amtlichen Ausweises enthalten und Namen sowie genaue Anschrift nennen. Antworten gehen an die Anschrift im finnischen Melderegister. Die Datenschutzerklärung verlinkt außerdem ein Formular für Betroffenenanträge, und das Portal OmaData setzt nach starker elektronischer Identifizierung eine Direktwerbesperre. D&B empfiehlt, Löschung und Berichtigung beim eigenen Telefonanbieter zu beantragen, damit sie auch andere Auskunftsdienste erreichen."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.dnb.com/fi-fi/miksi-dnb/tietojen-lapinakyvyys/henkilotiedot/yhteystietopalvelun-tietosuojaseloste.html",
+      "evidence": "Rekisteröidyn oikeuksien toteuttamista koskevat pyynnöt voit myös lähettää kirjallisena tai sähköisenä, allekirjoitettuna ja varustettuna kopiolla virallisesta henkilöllisyystodistuksesta osoitteeseen:",
+      "supports": [
+        "identityCheck",
+        "postal",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/fi-fi/miksi-dnb/tietojen-lapinakyvyys/henkilotiedot/yhteystietopalvelun-tietosuojaseloste.html",
+      "evidence": "tai: [email protected]",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/fi-fi/miksi-dnb/tietojen-lapinakyvyys/henkilotiedot/yhteystietopalvelun-tietosuojaseloste.html",
+      "evidence": "Pyynnössä on mainittava myös henkilön nimi ja tarkka osoite, jotta rekisteröity voidaan täysin tunnistaa.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/fi-fi/miksi-dnb/tietojen-lapinakyvyys/henkilotiedot/yhteystietopalvelun-tietosuojaseloste.html",
+      "evidence": "Jos haluat käyttää tietosuojaa koskevia oikeuksiasi, täytä rekisteröidyn oikeuksia koskeva lomake.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/fi-fi/miksi-dnb/tietojen-lapinakyvyys/henkilotiedot/yhteystietopalvelun-tietosuojaseloste.html",
+      "evidence": "Dun & Bradstreetin yhteystietopalvelun osalta poistopyynnöt on suositeltavaa tehdä suoraan omalle teleyritykselle, jotta pyynnöt välittyisivät myös muille yhteystietopalveluyrityksille.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/fi-fi/miksi-dnb/tietojen-lapinakyvyys/henkilotiedot/yhteystietopalvelun-tietosuojaseloste.html",
+      "evidence": "Suomen Numeropalvelu Oy:n valtakunnallinen tilaajatietokanta ... tilaajan ammattinimike ... telemarkkinointikielto",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/fi-fi/miksi-dnb/tietojen-lapinakyvyys/henkilotiedot/yhteystietopalvelun-tietosuojaseloste.html",
+      "evidence": "Dun & Bradstreet Finland Oy (y-tunnus: 2014838-7) ... Päivitetty: 19.12.2022",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/fi-fi/omadata.html",
+      "evidence": "asettaa suoramarkkinointikiellon koskien Dun & Bradstreetin yhteystieto- ja henkilömarkkinointirekisteriä",
+      "supports": [
+        "suppressionList",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.dnb.com/fi-fi/omadata.html",
+      "evidence": "Kirjautuminen OmaData-palveluun tapahtuu vahvan sähköisen tunnistautumisen avulla, joten et tarvitse käyttäjätunnuksia.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

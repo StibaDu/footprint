@@ -1,0 +1,102 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "youvia-detelefoongids-nl",
+  "name": "De Telefoongids · Gouden Gids",
+  "legalName": "Youvia B.V.",
+  "website": "https://www.detelefoongids.nl",
+  "categories": [
+    "phone-directory",
+    "company-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "NL"
+  ],
+  "headquarters": "NL",
+  "summary": {
+    "en": "Youvia publishes De Telefoongids and Gouden Gids, Dutch online directories where users can search private persons and businesses; listings of private persons show name, address and phone number supplied by telecom providers.",
+    "de": "Youvia betreibt De Telefoongids und Gouden Gids, niederländische Online-Verzeichnisse, in denen Nutzer Privatpersonen und Unternehmen suchen können; Einträge von Privatpersonen zeigen Name, Adresse und Telefonnummer, die von Telekommunikationsanbietern stammen."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone"
+  ],
+  "removal": {
+    "email": "privacy@youvia.nl",
+    "emailLanguages": [
+      "nl"
+    ],
+    "formUrl": "https://www.mijnnummervermelding.nl",
+    "postal": "Youvia B.V., John M. Keynesplein 12-46, 1066 EP Amsterdam, Netherlands",
+    "identifiers": [
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "name",
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Youvia says it receives private listings from telecom providers with the subscriber's consent and cannot remove them itself; private numbers are unlisted via mijnnummervermelding.nl, and the change reaches the COIN database within 24 hours. Other privacy requests go to the data protection officer at privacy@youvia.nl.",
+      "de": "Youvia erhält private Einträge nach eigener Aussage mit Einwilligung des Teilnehmers vom Telekommunikationsanbieter und kann sie nicht selbst entfernen; private Nummern werden über mijnnummervermelding.nl ausgetragen, die Änderung erreicht die COIN-Datenbank innerhalb von 24 Stunden. Andere Datenschutzanfragen gehen an den Datenschutzbeauftragten unter privacy@youvia.nl."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.detelefoongids.nl/privacy",
+      "evidence": "Functionaris Gegevensbescherming van Youvia via: privacy@youvia.nl",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.detelefoongids.nl/privacy",
+      "evidence": "persoonsgegevens (waaronder naam, adres en telefoonnummer)",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.detelefoongids.nl/privacy",
+      "evidence": "De publicatie van een particulier nummer (vast of mobiel) kan alleen via https://www.mijnnummervermelding.nl",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.detelefoongids.nl/privacy",
+      "evidence": "John M. Keynesplein 12-46",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.detelefoongids.nl/",
+      "evidence": "Vind snel een persoon in Nederland",
+      "supports": [
+        "summary",
+        "jurisdictions",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

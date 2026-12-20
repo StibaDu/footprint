@@ -1,0 +1,128 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "firmenliste",
+  "name": "Firmenliste.net",
+  "legalName": "Adresskontor GmbH",
+  "website": "https://www.firmenliste.net",
+  "categories": [
+    "company-directory",
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "Firmenliste.net, a service of Adresskontor GmbH, compiles company information from publicly accessible sources such as the commercial register and the company register and provides it to business customers, including names and functions of legal representatives.",
+    "de": "Firmenliste.net, ein Dienst der Adresskontor GmbH, stellt Unternehmensinformationen aus allgemein zugänglichen Quellen wie Handels- und Unternehmensregister zusammen und gibt sie an Geschäftskunden weiter, einschließlich Namen und Funktionen gesetzlicher Vertreter."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "office@branchen-adressen.com",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "Adresskontor GmbH, Am Höfel 1, 40885 Ratingen, Germany",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The Firmenliste.net privacy policy refers to objection under Art. 21 and erasure under Art. 17 GDPR and to contact by email or letter via the imprint, but shows its email addresses only in obfuscated form. The privacy policy of Branchen-Adressen, another Adresskontor GmbH site, says an email to office@branchen-adressen.com is enough to object. The external data protection officer is Dr. Sebastian Kraska, IITR Datenschutz GmbH. The two sites give different Ratingen street addresses, the Firmenliste.net imprint names Am Höfel 1.",
+      "de": "Die Datenschutzerklärung von Firmenliste.net verweist auf Widerspruch nach Art. 21 und Löschung nach Art. 17 DSGVO sowie auf Kontakt per E-Mail oder Brief über das Impressum, zeigt ihre E-Mail-Adressen aber nur verschleiert an. Laut Datenschutzerklärung von Branchen-Adressen, einer weiteren Website der Adresskontor GmbH, genügt für einen Widerspruch eine E-Mail an office@branchen-adressen.com. Externer Datenschutzbeauftragter ist Dr. Sebastian Kraska, IITR Datenschutz GmbH. Die beiden Websites nennen unterschiedliche Straßenanschriften in Ratingen, das Impressum von Firmenliste.net nennt Am Höfel 1."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.branchen-adressen.com/datenschutz/",
+      "evidence": "Möchten Sie von Ihrem Widerrufs- oder Widerspruchsrecht Gebrauch machen, genügt eine E-Mail an office@branchen-adressen.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.branchen-adressen.com/datenschutz/",
+      "evidence": "Adresskontor GmbH ... An der Pönt 46 ... 40885 Ratingen ... office@branchen-adressen.com",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.firmenliste.net/datenschutz.php",
+      "evidence": "Unternehmen: Adresskontor GmbH ... Adresse: Am Höfel 1, 40885 Ratingen, Deutschland",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.firmenliste.net/datenschutz.php",
+      "evidence": "Angaben über gesetzliche Vertreter (insb. Name und Funktion)",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.firmenliste.net/datenschutz.php",
+      "evidence": "die ausschließlich aus allgemein zugänglichen Quellen stammen ... insbesondere das Handelsregister, das Unternehmensregister",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.firmenliste.net/datenschutz.php",
+      "evidence": "Geschäftskunden, die Unternehmensinformationen abrufen.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.firmenliste.net/datenschutz.php",
+      "evidence": "Hier finden Sie die Möglichkeit, uns per E-Mail oder Brief zu kontaktieren.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.firmenliste.net/impressum.php",
+      "evidence": "Ein Service der Adresskontor GmbH. ... Handelsregister Düsseldorf HRB: Düsseldorf 89996",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Footprint finds where your identity appears online and helps you send GDPR erasure requests from your own mailbox. Local-first, private, and under your control.">
+  <title>{% if profile %}How Footprint works{% else %}Welcome{% endif %} · {{ app_name }}</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body class="welcome-page">
+<a class="skip-link" href="#main-content">Skip to content</a>
+
+<header class="welcome-nav">
+  <a class="brand welcome-brand" href="/" aria-label="Footprint home">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 36 36" width="34" height="34" fill="none">
+        <rect class="mark-bg" x="4" y="4" width="28" height="28" rx="7"/>
+        <path class="mark-leaf" d="M12 23c0-7 4.5-11 12-11 0 7.5-4 12-11 12"/>
+        <path class="mark-stem" d="M11 25c3-5 6.5-8 11-10" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </span>
+    <span>
+      <strong>{{ app_name }}</strong>
+      <small>{{ app_tagline }}</small>
+    </span>
+  </a>
+  <nav class="welcome-nav-links" aria-label="Welcome navigation">
+    <a class="welcome-nav-link" href="#how-it-works">How it works</a>
+    <a class="welcome-nav-link" href="#privacy">Privacy</a>
+    {% if profile %}
+    <a class="btn btn-sm btn-primary" href="/">Open your overview</a>
+    {% else %}
+    <a class="btn btn-sm btn-primary" href="/profile">Get started</a>
+    {% endif %}
+  </nav>
+</header>
+
+<main class="welcome-main" id="main-content">
+  {% if profile %}
+  <div class="callout callout-green welcome-return">
+    <div><strong>Your profile is already set up on this Mac.</strong> This is the guided tour of how Footprint works. When you are ready, <a href="/">open your overview</a> to continue.</div>
+  </div>
+  {% endif %}
+
+  <section class="welcome-hero">
+    <div class="welcome-hero-copy">
+      <ul class="welcome-tags" aria-label="At a glance">
+        <li class="pill pill-green">Local-first</li>
+        <li class="pill pill-blue">GDPR</li>
+        <li class="pill pill-gray">No account</li>
+      </ul>
+      <h1>Take your data back, one clear decision at a time.</h1>
+      <p class="welcome-lead">Footprint finds where your identity appears online, lets you choose what stays public, and helps you send GDPR erasure requests from your own mailbox. It runs on this Mac. No Footprint account, no cloud, no telemetry.</p>
+      <div class="welcome-cta">
+        {% if profile %}
+        <a class="btn btn-primary btn-lg" href="/">Open your overview</a>
+        <a class="btn btn-lg" href="#how-it-works">How it works</a>
+        {% else %}
+        <a class="btn btn-primary btn-lg" href="/profile">Create your encrypted profile</a>
+        <a class="btn btn-lg" href="#how-it-works">See how it works</a>
+        {% endif %}
+      </div>
+      <ul class="welcome-facts" aria-label="At a glance">
+        <li>About 3 minutes to start</li>
+        <li>No mailbox needed to begin</li>
+        <li>{{ catalog_stats.eu }} Germany/EU brokers in the catalog</li>
+      </ul>
+    </div>
+
+    <div class="welcome-demo" aria-hidden="true">
+      <div class="demo-head">
+        <span class="demo-title">A case in Footprint</span>
+        <span class="pill pill-gray">Example</span>
+      </div>
+      <ol class="flow">
+        <li class="flow-step">
+          <span class="flow-num">1</span>
+          <div class="flow-body">
+            <strong>Found: account at Example Shop</strong>
+            <span class="flow-sub">Mailbox scan, matched your email</span>
+          </div>
+        </li>
+        <li class="flow-step is-active">
+          <span class="flow-num">2</span>
+          <div class="flow-body">
+            <strong>You decide in the inbox</strong>
+            <span class="flow-sub">Nothing happens until you choose</span>
+            <div class="flow-actions">
+              <span class="flow-choice">Keep</span>
+              <span class="flow-choice active">Remove</span>
+              <span class="flow-choice">Not mine</span>
+            </div>
+          </div>
+        </li>
+        <li class="flow-step">
+          <span class="flow-num">3</span>
+          <div class="flow-body">
+            <strong>Draft ready for review</strong>
+            <span class="flow-sub">GDPR erasure request, German</span>
+            <div class="flow-letter">Sehr geehrte Damen und Herren,<br>hiermit beantrage ich die Löschung meiner personenbezogenen Daten nach Art. 17 DSGVO …</div>
+            <div class="flow-meta">
+              <span class="flow-from"><span class="flow-dot"></span>From your mailbox</span>
+              <span class="flow-send">Approve &amp; send</span>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="welcome-section" id="how-it-works" aria-labelledby="how-heading">
+    <div class="welcome-section-head">
+      <h2 id="how-heading">Four steps from “where am I?” to “it’s gone.”</h2>
+      <p>Footprint keeps the letters and the reminders in order. You stay in charge of every finding and every email.</p>
+    </div>
+    <ol class="welcome-steps">
+      <li class="welcome-step">
+        <span class="welcome-step-num">01</span>
+        <div>
+          <h3>Create your private profile</h3>
+          <p>Enter your name, email addresses, and optionally your postal address, phone number, and date of birth. Footprint uses them only to match records and fill in letters.</p>
+          <p class="welcome-step-note">Encrypted on this Mac. Never uploaded to Footprint.</p>
+        </div>
+      </li>
+      <li class="welcome-step">
+        <span class="welcome-step-num">02</span>
+        <div>
+          <h3>Find where you appear</h3>
+          <p>Scan your mailbox headers for accounts and services, add a public URL that lists you, run a breach check, or browse the built-in catalog of {{ catalog_stats.eu }} data brokers relevant to Germany/EU residents.</p>
+          <p class="welcome-step-note">Nothing is removed automatically. Every finding waits for you.</p>
+        </div>
+      </li>
+      <li class="welcome-step">
+        <span class="welcome-step-num">03</span>
+        <div>
+          <h3>Decide what stays online</h3>
+          <p>Every finding lands in your Decision inbox. Choose <strong>Keep online</strong>, <strong>Remove</strong>, <strong>Not mine</strong>, or <strong>Snooze</strong>. Kept items are remembered and never queued for removal again.</p>
+          <p class="welcome-step-note">Keeping something is a first-class choice, not a failure to act.</p>
+        </div>
+      </li>
+      <li class="welcome-step">
+        <span class="welcome-step-num">04</span>
+        <div>
+          <h3>Send, follow up, confirm</h3>
+          <p>Review each GDPR letter in German, English, or Japanese, then approve it from your own mailbox. Footprint tracks replies, prepares 30-day follow-ups, and schedules re-checks.</p>
+          <p class="welcome-step-note">A case is only “verified removed” when you confirm it.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="welcome-section" aria-labelledby="need-heading">
+    <div class="welcome-section-head">
+      <h2 id="need-heading">What you need before you start</h2>
+      <p>No subscription, no sign-up, and no mailbox required on day one.</p>
+    </div>
+    <div class="welcome-needs">
+      <article class="welcome-need">
+        <h3>Your identity details <span class="pill pill-green">Required</span></h3>
+        <p>Your full name and at least one email address. Old addresses, former names, and previous addresses can be added too.</p>
+      </article>
+      <article class="welcome-need">
+        <h3>A mailbox you control <span class="pill pill-blue">Optional</span></h3>
+        <p>Use Apple Mail on this Mac or any IMAP/SMTP mailbox to scan for accounts, send approved letters, and collect replies. Without one, drafts stay manual.</p>
+      </article>
+      <article class="welcome-need">
+        <h3>A little judgement <span class="pill pill-amber">Helpful</span></h3>
+        <p>Some sites need a web form, captcha, postal letter, or ID check. Footprint flags those as manual tasks instead of pretending to automate them.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="welcome-section" aria-labelledby="privacy-heading">
+    <div class="welcome-privacy" id="privacy">
+      <div class="welcome-section-head">
+        <h2 id="privacy-heading">Your data stays on this Mac. What leaves is your choice.</h2>
+        <p>There is no Footprint cloud, analytics, or telemetry. The app listens on 127.0.0.1 only and rejects non-local requests.</p>
+      </div>
+      <div class="welcome-privacy-grid">
+        <div class="privacy-col">
+          <h3>Stays local</h3>
+          <ul class="privacy-list">
+            <li>Your profile, letters, and case history, encrypted at rest with a key held in your macOS Keychain.</li>
+            <li>Mailbox credentials and the Apple Mail sender you pick, stored encrypted in the local database.</li>
+            <li>Apple Mail reads happen in place and read-only. Footprint never modifies your Mail library.</li>
+          </ul>
+        </div>
+        <div class="privacy-col">
+          <h3>Leaves only when you choose</h3>
+          <ul class="privacy-list leaves">
+            <li>Pages you ask Footprint to fetch for a custom URL or broker scan.</li>
+            <li>Your mailbox provider, when you connect IMAP/SMTP or sync replies.</li>
+            <li>Selected email addresses sent to XposedOrNot for a breach check.</li>
+            <li>Removal requests you approve, sent in your name from your own mailbox.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="welcome-section" aria-labelledby="limits-heading">
+    <div class="welcome-section-head">
+      <h2 id="limits-heading">What Footprint does not pretend to do</h2>
+    </div>
+    <div class="welcome-limits">
+      <p><strong>The catalog is a request list, not proof.</strong> A broker may hold nothing about you, or may ask for identity verification before answering.</p>
+      <p><strong>Some steps stay manual.</strong> Forms, captchas, postal mail, phone calls, and ID checks are yours to complete. Footprint drafts the letter and tracks the case.</p>
+      <p><strong>Not everything can be erased.</strong> Legal retention duties, court records, news, and social posts fall outside erasure. Letters are general GDPR wording, not legal advice.</p>
+    </div>
+  </section>
+
+  <section class="welcome-final">
+    <div>
+      <h2>Ready to see where you appear?</h2>
+      <p>Start with your encrypted profile. You can preview everything before a single email is sent.</p>
+    </div>
+    <div class="welcome-cta">
+      {% if profile %}
+      <a class="btn btn-primary btn-lg" href="/">Open your overview</a>
+      {% else %}
+      <a class="btn btn-primary btn-lg" href="/profile">Create your encrypted profile</a>
+      <a class="btn btn-lg" href="#privacy">Read the privacy notes</a>
+      {% endif %}
+    </div>
+  </section>
+</main>
+
+<footer class="welcome-footer">
+  <div class="welcome-footer-inner">
+    <p><strong>{{ app_name }}</strong>: {{ app_tagline }} Local-first, open source, not a law firm.</p>
+    <nav class="welcome-footer-links" aria-label="Footer">
+      <a href="#how-it-works">How it works</a>
+      <a href="#privacy">Privacy</a>
+      {% if profile %}<a href="/">Open your overview</a>{% else %}<a href="/profile">Create your profile</a>{% endif %}
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

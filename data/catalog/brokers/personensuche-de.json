@@ -1,0 +1,116 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "personensuche-de",
+  "name": "Personensuche.de",
+  "legalName": "Kraut Assets Ltd",
+  "website": "https://www.personensuche.de",
+  "categories": [
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE",
+    "AT",
+    "CH"
+  ],
+  "headquarters": "CY",
+  "summary": {
+    "en": "Personensuche.de is a German language people search service that lets users search for anyone by name, email address, phone number or photo. It states that its person database holds over 31 billion records on over 4 billion identities and also offers an API.",
+    "de": "Personensuche.de ist eine deutschsprachige Personensuche, mit der Nutzer jede Person nach Name, E-Mail-Adresse, Telefonnummer oder Foto suchen können. Nach eigenen Angaben umfasst die Personen-Datenbank über 31 Milliarden Datensätze zu über 4 Milliarden Identitäten, zudem wird eine API angeboten."
+  },
+  "dataCategories": [
+    "name",
+    "email",
+    "phone",
+    "photos"
+  ],
+  "removal": {
+    "email": "support@personensuche.de",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": "https://www.personensuche.de/support",
+    "postal": "Kraut Assets Ltd, 11-13 Georgiou Karaiskaki, 7560 Pervolia, Larnaka, Zypern",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "email",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy says rights to access, correction, deletion and objection are exercised by contacting the company, and gives support@personensuche.de and the support page. It may ask the person to verify their identity first.",
+      "de": "Laut Datenschutzerklärung werden die Rechte auf Zugang, Berichtigung, Löschung und Widerspruch durch Kontaktaufnahme ausgeübt, genannt werden support@personensuche.de und die Support-Seite. Vorher kann eine Identitätsprüfung verlangt werden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.personensuche.de/datenschutzerklaerung",
+      "evidence": "Sie können Ihre Rechte auf Zugang, Berichtigung, Löschung und Widerspruch ausüben, indem Sie uns kontaktieren.",
+      "supports": [
+        "email",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.personensuche.de/datenschutzerklaerung",
+      "evidence": "Kraut Assets Ltd, 11-13 Georgiou Karaiskaki, 7560 Pervolia, Larnaka, Zypern ... support@personensuche.de",
+      "supports": [
+        "postal",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.personensuche.de/datenschutzerklaerung",
+      "evidence": "Bitte beachten Sie, dass wir Sie bitten können, Ihre Identität zu verifizieren, bevor wir auf solche Anfragen antworten.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.personensuche.de/",
+      "evidence": "Über 31 Mrd. Datensätze zu über 4 Mrd. Identitäten machen unsere Personen-Datenbank zu einer der größten weltweit.",
+      "supports": [
+        "exists",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.personensuche.de/",
+      "evidence": "Finde jeden nach Name, E-Mail, Telefon oder Foto",
+      "supports": [
+        "dataCategories",
+        "identifiers",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.personensuche.de/support",
+      "evidence": "Am besten erreichen Sie uns entweder per E-Mail unter support@personensuche.de oder über dieses Kontakt-Formular.",
+      "supports": [
+        "formUrl",
+        "email"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

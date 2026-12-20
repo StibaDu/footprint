@@ -1,0 +1,137 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "bureau-van-dijk-be",
+  "name": "Bureau van Dijk · Orbis",
+  "legalName": "Bureau van Dijk Editions Electroniques Srl",
+  "website": "https://www.moodys.com",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "CH"
+  ],
+  "headquarters": "BE",
+  "summary": {
+    "en": "Bureau van Dijk, a Moody's company in Brussels, sells company databases such as Orbis, Bel-first, Diane and Fame that include information on owners, directors, shareholders, managers, advisors and sole traders, mostly taken from public company records, company websites and annual reports.",
+    "de": "Bureau van Dijk, ein Unternehmen von Moody's mit Sitz in Brüssel, verkauft Firmendatenbanken wie Orbis, Bel-first, Diane und Fame mit Angaben zu Eigentümern, Geschäftsführern, Gesellschaftern, Managern, Beratern und Einzelunternehmern, überwiegend aus öffentlichen Firmenregistern, Firmenwebsites und Jahresberichten."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles",
+    "birthDate"
+  ],
+  "removal": {
+    "email": "privacy@moodys.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Legal Department, Moody's Corporation, 7 World Trade Center at 250 Greenwich Street, New York, NY 10007, USA",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "birthDate"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The notice asks for the subject line Privacy Inquiry. BVD may request further information needed to identify the person and locate the data.",
+      "de": "Die Erklärung bittet um den Betreff Privacy Inquiry. BVD kann weitere Angaben anfordern, um die Person zu identifizieren und die Daten zu finden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.moodys.com/web/en/us/legal/orbis-privacy-notice.html",
+      "evidence": "to exercise applicable privacy rights, or any concerns regarding the data in the Products, please email us at privacy@moodys.com or write to us at:",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.moodys.com/web/en/us/legal/orbis-privacy-notice.html",
+      "evidence": "a Moody’s Corporation company of Avenue Louise 250, 1050 Brussels, Belgium,",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.moodys.com/web/en/us/legal/orbis-privacy-notice.html",
+      "evidence": "such as owners, directors, shareholders, managers and professional advisors, and patent holders,",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.moodys.com/web/en/us/legal/orbis-privacy-notice.html",
+      "evidence": "and information about businesses which are not corporate entities (for example, sole traders)",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.moodys.com/web/en/us/legal/orbis-privacy-notice.html",
+      "evidence": "Positions held within companies",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.moodys.com/web/en/us/legal/orbis-privacy-notice.html",
+      "evidence": "such as national company information databases, companies’ own websites and their annual reports.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.moodys.com/web/en/us/legal/orbis-privacy-notice.html",
+      "evidence": "To transfer Personal Data outside of the EEA, Switzerland and the UK within Moody's Corporation",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.moodys.com/web/en/us/legal/orbis-privacy-notice.html",
+      "evidence": "as necessary to identify Company-Related Individuals and locate their Personal Data.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.moodys.com/web/en/us/legal/orbis-privacy-notice.html",
+      "evidence": "please mark the subject heading of your e-mail “Privacy Inquiry.”",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

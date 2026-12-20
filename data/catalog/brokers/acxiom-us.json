@@ -1,0 +1,141 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "acxiom-us",
+  "name": "Acxiom",
+  "legalName": "Acxiom LLC",
+  "website": "https://www.acxiom.com",
+  "categories": [
+    "marketing-lists",
+    "data-enrichment"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "US"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Acxiom LLC sells marketing data products with information about individuals and households in the US, such as names, aliases, postal and email addresses, demographic data and summarised purchase information, drawn from public records and other data brokers.",
+    "de": "Acxiom LLC verkauft Marketingdatenprodukte mit Informationen über Personen und Haushalte in den USA, etwa Namen, Aliasnamen, Post- und E-Mail-Adressen, demografische Daten und zusammengefasste Kaufinformationen aus öffentlichen Registern und von anderen Datenhändlern."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "email",
+    "birthDate",
+    "purchaseData"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.acxiom.com/optout/",
+    "postal": "Acxiom LLC, Attention: Consumer Rights Requests, P.O. Box 2000, Conway, AR 72033, USA",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "email"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Acxiom takes US consumer requests through web forms, a toll free number (1-877-774-2094) and post, and publishes no email address for them. Access and deletion are open to consumers nationwide regardless of their state; opting out of the marketing data products also covers Acxiom's targeted advertising. Access requests can require authentication questions in the consumer portal. Acxiom's German and international products have their own notices.",
+      "de": "Acxiom nimmt Anfragen von US-Verbrauchern über Webformulare, eine gebührenfreie Nummer (1-877-774-2094) und per Post entgegen und nennt dafür keine E-Mail-Adresse. Auskunft und Löschung stehen Verbrauchern landesweit unabhängig vom Bundesstaat offen, ein Widerspruch gegen die Marketingdatenprodukte gilt auch für zielgerichtete Werbung von Acxiom. Für Auskunftsanträge können Authentifizierungsfragen im Verbraucherportal nötig sein. Die deutschen und internationalen Produkte von Acxiom haben eigene Hinweise."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.acxiom.com/privacy/us/",
+      "evidence": "These products contain information about individuals and households in the U.S.",
+      "supports": [
+        "exists",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.acxiom.com/privacy/us/",
+      "evidence": "Personal identifiers (e.g., name, alias, postal address, IP address, email address, account name ... date of birth, race, ethnicity and religious affiliation",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.acxiom.com/privacy/us/",
+      "evidence": "summarized or aggregated purchase information ... data brokers",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.acxiom.com/privacy/us/",
+      "evidence": "Acxiom provides consumers nationwide, regardless of their state of residence, the right to make access and deletion requests.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.acxiom.com/privacy/us/",
+      "evidence": "Consumers who wish to opt out of Acxiom marketing data products, including targeted advertising",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.acxiom.com/privacy/",
+      "evidence": "Opt out of marketing products",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.acxiom.com/privacy/us/",
+      "evidence": "Attention: Consumer Rights Requests ... P.O. Box 2000 ... Our telephone number is 1-877-774-2094.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.acxiom.com/privacy/us/",
+      "evidence": "Acxiom requires, upon request, that the authorized agent provide written authorization from the consumer.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.acxiom.com/privacy/us/",
+      "evidence": "Acxiom is permitted to verify your identity. ... This may require that you submit certain personal information for us to compare and match to data we have about you.",
+      "supports": [
+        "identityCheck",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

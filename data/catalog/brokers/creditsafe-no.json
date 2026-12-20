@@ -1,0 +1,111 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "creditsafe-no",
+  "name": "Creditsafe Norge",
+  "legalName": "Creditsafe Norge AS",
+  "website": "https://www.creditsafe.com/no/no.html",
+  "categories": [
+    "credit-bureau",
+    "business-information"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "NO"
+  ],
+  "headquarters": "NO",
+  "summary": {
+    "en": "Creditsafe Norway is a credit reporting company whose person reports give customers with a legitimate need a person's income, tax and wealth for three years, payment remarks, a credit score, company roles and property, based partly on public registers such as the Tax Administration.",
+    "de": "Creditsafe Norwegen ist eine Kreditauskunftei, deren Personenauskünfte Kunden mit berechtigtem Bedarf Einkommen, Steuern und Vermögen einer Person für drei Jahre, Zahlungsanmerkungen, einen Bonitätswert, Unternehmensfunktionen und Immobilien liefern, teils aus öffentlichen Registern wie der Steuerverwaltung."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address",
+    "creditData",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "personvernombud@creditsafe.no",
+    "emailLanguages": [
+      "no"
+    ],
+    "formUrl": null,
+    "postal": "Creditsafe Norway AS, Postboks 6334 Etterstad, 0604 Oslo, Norway",
+    "identifiers": [
+      "name",
+      "birthDate"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Every person report triggers a copy letter to the person saying who obtained which information. A voluntary credit freeze can be registered via Creditsafe's private section. Creditsafe also uses company information including data on company representatives for marketing.",
+      "de": "Jede Personenauskunft löst einen Durchschlagbrief an die Person aus, der nennt, wer welche Informationen abgerufen hat. Eine freiwillige Kreditsperre kann im Privatbereich von Creditsafe eingetragen werden. Creditsafe nutzt zudem Unternehmensinformationen einschließlich Daten über Unternehmensvertreter für Marketing."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.creditsafe.com/no/no/product/privacy-policy.html",
+      "evidence": "Personvernombudet kan kontaktes på personvernombud@creditsafe.no.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/no/no/product/privacy-policy.html",
+      "evidence": "I lovens forstand er databehandleren Creditsafe Norge AS, 9143258888, (heretter «Creditsafe», «vi» eller «oss»).",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/no/no/product/privacy-policy.html",
+      "evidence": "Creditsafe Norway AS Postboks 6334 Etterstad 0604 Oslo",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/no/no/kreditt-risiko/kredittsjekk/personopplysning.html",
+      "evidence": "Inntekt, skatt, skatteklasse og formue for de tre siste årene. ... En risikovurdering som prognostiserer personens fremtidige betalingsevne",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/no/no/kreditt-risiko/kredittsjekk/personopplysning.html",
+      "evidence": "baseres blant annet på data fra offentlige registre, som Skatteetaten ... For å innhente en personopplysning må det foreligge saklig behov.",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.creditsafe.com/no/no/kreditt-risiko/kredittsjekk/personopplysning.html",
+      "evidence": "Hver gang det tas en personopplysning må vi sende et gjenpartsbrev",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

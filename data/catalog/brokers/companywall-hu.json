@@ -1,0 +1,137 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "companywall-hu",
+  "name": "CompanyWall Hungary",
+  "legalName": "Companywall Kft.",
+  "website": "https://www.companywall.hu",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "HU"
+  ],
+  "headquarters": "HU",
+  "summary": {
+    "en": "CompanyWall Hungary is a business information platform covering Hungarian companies, including persons, ownership and the ownership and management history of companies. It publishes data on entrepreneurs, business owners, company members and executives taken from public registers and other publicly available sources.",
+    "de": "CompanyWall Hungary ist eine Wirtschaftsinformationsplattform zu ungarischen Firmen, einschließlich Personen, Eigentumsverhältnissen und der Eigentümer- und Führungshistorie von Firmen. Sie veröffentlicht Daten über Unternehmer, Geschäftsinhaber, Gesellschafter und Führungskräfte aus öffentlichen Registern und anderen öffentlich zugänglichen Quellen."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "gdpr@companywall.hu",
+    "emailLanguages": [
+      "hu"
+    ],
+    "formUrl": null,
+    "postal": "Companywall Kft., Könyves Kálmán krt. 12-14, 1097 Budapest, Hungary",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Sister site of CompanyWall Croatia and Slovenia. The data protection officer can be reached directly by e-mail. CompanyWall says the published data does not go beyond what is found in public registers and other public sources.",
+      "de": "Schwesterseite von CompanyWall Kroatien und Slowenien. Der Datenschutzbeauftragte ist direkt per E-Mail erreichbar. CompanyWall erklärt, dass die veröffentlichten Daten nicht über das hinausgehen, was in öffentlichen Registern und anderen öffentlichen Quellen steht."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.companywall.hu/",
+      "evidence": "A CompanyWall jóval több, mint egy egyszerű vállalati információs rendszer.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companywall.hu/",
+      "evidence": "Személyek és tulajdonjog",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companywall.hu/",
+      "evidence": "tulajdonosi és vezetési történetét",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companywall.hu/Home/PersonalData",
+      "evidence": "Közvetlenül elérheti őt a következő e-mail címen gdpr@companywall.hu",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companywall.hu/Home/PersonalData",
+      "evidence": "a Companywall Kft., egy Budapesti (1097, Könyves Kálmán krt. 12-14.) székhellyel rendelkező társaság",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companywall.hu/Home/PersonalData",
+      "evidence": "vállalkozók, üzlettulajdonosok, társasági tagok, társaságok vezetőségi tagjai",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companywall.hu/Home/PersonalData",
+      "evidence": "közhatalmi szervek nyilvánosan elérhető forrásaiból (nyilvános nyilvántartások)",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companywall.hu/Home/PersonalData",
+      "evidence": "nem haladja meg a nyilvános nyilvántartásokban és más nyilvánosan elérhető forrásokban található adatokat",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companywall.hu/Home/PersonalData",
+      "evidence": "kérheti tőlünk az Ön személyes adatainak törlését",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

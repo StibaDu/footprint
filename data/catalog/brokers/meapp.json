@@ -1,0 +1,136 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "meapp",
+  "name": "Me Caller ID",
+  "legalName": "N.F.O SOFTWARE DEVELOPMENT LTD",
+  "website": "https://me.app",
+  "categories": [
+    "phone-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "other",
+  "summary": {
+    "en": "Me is a caller ID app that identifies telephone numbers, similar to a telephone directory, and shows names next to numbers. It processes contact details such as name, phone number and email, and names can appear next to the numbers of people who are not registered users.",
+    "de": "Me ist eine Anrufer-ID-App, die Telefonnummern ähnlich wie ein Telefonbuch identifiziert und Namen neben Nummern anzeigt. Sie verarbeitet Kontaktdaten wie Name, Telefonnummer und E-Mail-Adresse, und Namen können auch neben den Nummern von Personen erscheinen, die nicht registriert sind."
+  },
+  "dataCategories": [
+    "name",
+    "phone",
+    "email"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://me.app/opt-out/",
+    "postal": "N.F.O SOFTWARE DEVELOPMENT LTD, Data Protection Officer, 4 Arba Imaot St., Ashdod 7773504, Israel",
+    "identifiers": [
+      "phone"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "Non-users whose name appears next to their phone number can ask through the opt-out form to delete or update their details, which blocks the number from being identified. The privacy policy and terms name email addresses for removal and deletion requests, but the site hides every address behind script obfuscation, so none could be read. The policy also names a Data Protection Officer at a postal address in Ashdod, Israel. It states that showing a name next to a number is not considered personal information under the law.",
+      "de": "Nicht registrierte Personen, deren Name neben ihrer Telefonnummer erscheint, können über das Opt-out-Formular die Löschung oder Änderung ihrer Angaben beantragen. Damit wird die Nummer für die Identifizierung gesperrt. Datenschutzrichtlinie und Nutzungsbedingungen nennen E-Mail-Adressen für Entfernungs- und Löschanträge, doch die Website verbirgt alle Adressen hinter einer Skript-Verschleierung, sodass keine lesbar war. Die Richtlinie nennt außerdem einen Datenschutzbeauftragten mit Postanschrift in Ashdod, Israel. Sie vertritt die Auffassung, dass die Anzeige eines Namens neben einer Nummer rechtlich keine personenbezogene Information sei."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://me.app/privacy-policy/",
+      "evidence": "identify telephone numbers, similarly to a telephone directory book or Yellow Pages ... Contact details, such as name, phone number and email;",
+      "supports": [
+        "exists",
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://me.app/privacy-policy/",
+      "evidence": "If your name appears next to a phone number in the app, even if you are not a registered user ... may still request to delete or update your information through the opt-out form",
+      "supports": [
+        "formUrl",
+        "identifiers",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://me.app/privacy-policy/",
+      "evidence": "ME is the data controller of the Service. ... Data Protection Officer ... 4 Arba Imaot St., Ashdod 7773504, Israel",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://me.app/privacy-policy/",
+      "evidence": "Anyone may request to remove their details via [email protected]. ... users can request immediate deletion via [email protected].",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://me.app/privacy-policy/",
+      "evidence": "is not considered 'personal information' under the law.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://me.app/privacy/",
+      "evidence": "To block your number from being identified (Opt-out), please click here to contact us.",
+      "supports": [
+        "suppressionList",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://me.app/terms-of-use/",
+      "evidence": "the corporation N.F.O SOFTWARE DEVELOPMENT LTD, Reg.No. 515017382 ... Anyone may request removal of their details without needing to register.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://me.app/privacy-center/",
+      "evidence": "We are fully GDPR compliant.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://me.app/opt-out/",
+      "evidence": "Opt Out of Me Caller ID · Remove or Update Your Number",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

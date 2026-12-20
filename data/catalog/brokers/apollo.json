@@ -1,0 +1,136 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "apollo",
+  "name": "Apollo.io",
+  "legalName": "ZenLeads, Inc. d/b/a Apollo.io",
+  "website": "https://www.apollo.io",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "CH",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Apollo.io runs a sales platform with a database of business contact and firmographic information, including names, business email addresses, employment history, job titles, phone numbers and social networking URLs.",
+    "de": "Apollo.io betreibt eine Vertriebsplattform mit einer Datenbank zu Geschäftskontakten und Unternehmensdaten, darunter Namen, geschäftliche E-Mail-Adressen, beruflicher Werdegang, Berufsbezeichnungen, Telefonnummern und Social-Network-Links."
+  },
+  "dataCategories": [
+    "name",
+    "workEmail",
+    "email",
+    "phone",
+    "jobTitle",
+    "employer",
+    "socialProfiles",
+    "location"
+  ],
+  "removal": {
+    "email": "privacy@apollo.io",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.apollo.io/privacy-policy/remove",
+    "postal": "ZenLeads Inc., 440 N Barranca Ave #4750, Covina, CA 91723-1722, USA",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "accepted",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "To opt out, Apollo points to its Removal Page, which asks for the business email address, or to privacy@apollo.io. Authorised agents may submit requests; Apollo may ask for proof of their authority and verify identity directly. Apollo keeps the minimum data in a suppression list so that the profile is not added again. EEA and UK residents can also reach the DPO at dpo@apollo.io.",
+      "de": "Für den Widerspruch verweist Apollo auf seine Removal Page, die nach der geschäftlichen E-Mail-Adresse fragt, oder auf privacy@apollo.io. Bevollmächtigte dürfen Anfragen stellen; Apollo kann einen Nachweis ihrer Befugnis verlangen und die Identität direkt prüfen. Apollo speichert die minimal nötigen Daten in einer Sperrliste, damit das Profil nicht erneut aufgenommen wird. Personen aus dem EWR und dem Vereinigten Königreich erreichen den Datenschutzbeauftragten auch unter dpo@apollo.io."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.apollo.io/privacy-policy",
+      "evidence": "To opt out, visit our Removal Page in the Privacy Center or email privacy@apollo.io.",
+      "supports": [
+        "email",
+        "formUrl",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.apollo.io/privacy-policy",
+      "evidence": "ZenLeads, Inc. d/b/a Apollo.io (“Apollo,” “we,” “us,” or “our”) ... Covina, CA 91723-1722",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.apollo.io/privacy-policy",
+      "evidence": "Information for Residents of the European Economic Area, the UK, and Switzerland",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.apollo.io/privacy-policy",
+      "evidence": "You may designate an authorized agent to submit a privacy request on your behalf.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.apollo.io/privacy-policy",
+      "evidence": "We may verify certain requests as necessary to confirm your identity and authority to make the request.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.apollo.io/privacy-policy",
+      "evidence": "Apollo may retain the minimum information necessary in a suppression list",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.apollo.io/privacy-policy",
+      "evidence": "your name, email address, including business email addresses, employment history, current job title and department, phone numbers, and social networking URLs",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.apollo.io/privacy-policy/remove",
+      "evidence": "To opt-out, please enter your Business Email Address. ... we will retain the email address you enter solely for purposes of storing and respecting your opt-out preference.",
+      "supports": [
+        "formUrl",
+        "identifiers",
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

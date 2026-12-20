@@ -1,0 +1,119 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "familytreenow",
+  "name": "FamilyTreeNow",
+  "legalName": "Family Tree Now, LLC",
+  "website": "https://www.familytreenow.com",
+  "categories": [
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "US"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "FamilyTreeNow is a free genealogy website whose searches show current and past addresses, phone numbers and other contact information as well as possible relatives and associates. Its operator Family Tree Now, LLC is a registered data broker.",
+    "de": "FamilyTreeNow ist eine kostenlose Genealogie-Website, deren Suche aktuelle und frühere Adressen, Telefonnummern und weitere Kontaktdaten sowie mögliche Verwandte und Bekannte anzeigt. Betreiberin ist Family Tree Now, LLC, ein registrierter Datenhändler."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "relatives"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.familytreenow.com/privacy",
+    "postal": "Family Tree Now, LLC, 1915 21st St., Sacramento, CA 95811, USA",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "email-confirmation",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy page links the opt-out tool under How to delete. The tool asks for an email address, a search by first and last name and a click on Opt Out This Record, followed by a verification link in an email titled Please complete your opt out request. The California data broker registry lists support@familytreenow.com as general contact address, but no policy text naming it for rights requests could be read. An opt-out does not stop the site from collecting the data again later.",
+      "de": "Die Datenschutzseite verlinkt das Opt-out-Tool unter How to delete. Das Tool fragt nach einer E-Mail-Adresse, einer Suche nach Vor- und Nachname und einem Klick auf Opt Out This Record, danach folgt ein Bestätigungslink in einer E-Mail mit dem Betreff Please complete your opt out request. Das kalifornische Datenhändlerregister nennt support@familytreenow.com als allgemeine Kontaktadresse, ein Richtlinientext, der sie für Betroffenenanfragen nennt, ließ sich jedoch nicht lesen. Ein Opt-out hindert die Seite nicht daran, die Daten später erneut zu sammeln."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry2025.csv",
+      "evidence": "Data broker name: Family Tree Now, LLC ... https://www.familytreenow.com ... support@familytreenow.com ... https://www.familytreenow.com/privacy",
+      "supports": [
+        "exists",
+        "jurisdictions",
+        "formUrl",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry2025.csv",
+      "evidence": "1915 21st St. ... Sacramento ... CA ... 95811",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.security.org/data-removal/opt-out/family-tree-now/",
+      "evidence": "FamilyTreeNow is a genealogy website, much like an off-brand Ancestry.com",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.security.org/data-removal/opt-out/family-tree-now/",
+      "evidence": "current and past addresses, phone numbers, and other contact information ... possible relatives and associates",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.security.org/data-removal/opt-out/family-tree-now/",
+      "evidence": "the link to the opt-out tool under “How to delete.” ... your first and last name",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.security.org/data-removal/opt-out/family-tree-now/",
+      "evidence": "Please complete your opt out request",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.security.org/data-removal/opt-out/family-tree-now/",
+      "evidence": "doesn’t prevent the site from gathering your information again in the future",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

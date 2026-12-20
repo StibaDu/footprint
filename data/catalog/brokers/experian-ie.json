@@ -1,0 +1,113 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "experian-ie",
+  "name": "Experian Ireland",
+  "legalName": "Experian Ireland Limited",
+  "website": "https://www.experian.ie",
+  "categories": [
+    "business-information",
+    "credit-bureau"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "IE"
+  ],
+  "headquarters": "IE",
+  "summary": {
+    "en": "Experian Ireland Limited is a credit reference agency that provides business credit information. It holds identifiers such as names, dates of birth and current and previous addresses of people linked to businesses, drawn from public sources including the Companies Registration Office, plus court judgment and bankruptcy data from public registers.",
+    "de": "Experian Ireland Limited ist eine Kreditauskunftei für Wirtschaftsinformationen. Sie speichert Identifikationsdaten wie Namen, Geburtsdaten sowie aktuelle und frühere Anschriften von Personen mit Unternehmensbezug aus öffentlichen Quellen wie dem Companies Registration Office sowie Daten zu Gerichtsurteilen und Insolvenzen aus öffentlichen Registern."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address",
+    "companyRoles",
+    "creditData"
+  ],
+  "removal": {
+    "email": "dpoireland@experian.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://bi.experian.ie/dsar/dsar_web.aspx",
+    "postal": "Experian Ireland Limited, 2 Cumberland Place, Fenian Street, Dublin 2, D02 HY05, Ireland",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "birthDate"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Experian Ireland says an objection to a credit reference agency does not automatically lead to deletion. It does not hold lender account data, which sits with the Central Bank's Central Credit Register. Access requests can also be made with its online DSAR form.",
+      "de": "Experian Ireland weist darauf hin, dass ein Widerspruch bei einer Kreditauskunftei nicht automatisch zur Löschung führt. Kontodaten von Kreditgebern liegen nicht bei Experian, sondern im Central Credit Register der Zentralbank. Auskunftsanträge sind auch über das Online-DSAR-Formular möglich."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.experian.ie/legal/privacy-policy",
+      "evidence": "feel free to contact our office on +353-1-8469200 or dpoireland@experian.com.",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.ie/legal/privacy-policy",
+      "evidence": "we mean Experian Ireland Limited.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.ie/legal/information-notice",
+      "evidence": "public data sources on people and businesses, including from the Companies Registration Office",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.ie/legal/information-notice",
+      "evidence": "You have the right to lodge an objection about the processing of your personal data to a CRA.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.ie/legal/information-notice",
+      "evidence": "2 Cumberland Place, Fenian Street, Dublin 2, D02 HY05, Ireland.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.ie/legal/data-subject-acess-request/index",
+      "evidence": "Should you wish to receive a copy",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

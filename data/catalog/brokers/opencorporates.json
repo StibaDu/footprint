@@ -1,0 +1,103 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "opencorporates",
+  "name": "OpenCorporates",
+  "legalName": "OpenCorporates Ltd",
+  "website": "https://opencorporates.com",
+  "categories": [
+    "business-information",
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "GB",
+    "EU"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "OpenCorporates publishes a database of companies built from official company registers such as Companies House and other public records. For company officers and other related people it shows names, addresses, partial or full dates of birth, occupations, nationalities and their roles in companies.",
+    "de": "OpenCorporates veröffentlicht eine Unternehmensdatenbank aus amtlichen Handelsregistern wie dem Companies House und weiteren öffentlichen Quellen. Zu Organmitgliedern und anderen verbundenen Personen zeigt sie Namen, Anschriften, teilweise oder vollständige Geburtsdaten, Berufe, Staatsangehörigkeiten und ihre Rollen in Unternehmen."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "birthDate",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://opencorporates.atlassian.net/servicedesk/customer/portal/4/group/17",
+    "postal": "OpenCorporates Ltd, Aston House, Cornwall Avenue, London, N3 1LF, United Kingdom",
+    "identifiers": [
+      "name",
+      "profileUrl"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "OpenCorporates publishes no privacy email: redaction requests go through its service desk and must include the relevant URLs, the person's position in the company and the reasons. Only the person concerned or their legal representative may ask. Conditions and exceptions apply because the data comes from official registers.",
+      "de": "OpenCorporates nennt keine Datenschutz-E-Mail: Schwärzungsanträge laufen über den Service Desk und müssen die betroffenen URLs, die Position der Person im Unternehmen und die Gründe enthalten. Antragsberechtigt sind nur die betroffene Person oder ihr rechtlicher Vertreter. Weil die Daten aus amtlichen Registern stammen, gelten Bedingungen und Ausnahmen."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://opencorporates.com/public-records-privacy-policy/",
+      "evidence": "name; address; unique identifier; partial or full date of birth; occupation; nationality;",
+      "supports": [
+        "exists",
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://opencorporates.com/public-records-privacy-policy/",
+      "evidence": "Official company registers (such as Companies House in the UK);",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://opencorporates.com/public-records-privacy-policy/",
+      "evidence": "requests for redaction of personal information must be made by the individual concerned or their legal representatives",
+      "supports": [
+        "agents",
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://opencorporates.com/public-records-privacy-policy/",
+      "evidence": "we may seek to verify this information",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://opencorporates.com/public-records-privacy-policy/",
+      "evidence": "OpenCorporates Ltd, Aston House, Cornwall Avenue, London, N3 1LF, United Kingdom",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

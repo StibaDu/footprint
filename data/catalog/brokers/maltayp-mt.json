@@ -1,0 +1,94 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "maltayp-mt",
+  "name": "MaltaYP",
+  "legalName": "Global Business Directory LLC",
+  "website": "https://www.maltayp.com",
+  "categories": [
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "MT"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "MaltaYP is an online business directory for Malta, run by the US company Global Business Directory LLC. Its listings show business names, addresses, phone numbers, email addresses, photos and staff details collected from users, business owners and publicly available sources.",
+    "de": "MaltaYP ist ein Online-Branchenverzeichnis für Malta, das von der US-Firma Global Business Directory LLC betrieben wird. Die Einträge zeigen Firmennamen, Anschriften, Telefonnummern, E-Mail-Adressen, Fotos und Angaben zu Mitarbeitenden, die von Nutzern, Inhabern und aus öffentlich zugänglichen Quellen stammen."
+  },
+  "dataCategories": [
+    "name",
+    "phone",
+    "email",
+    "address"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.maltayp.com/contact-us",
+    "postal": "Global Business Directory LLC, 5830 E 2nd St, Ste 7000 #17602, Casper, Wyoming 82609, US",
+    "identifiers": [
+      "name",
+      "email",
+      "profileUrl"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy names no email address and sends privacy requests to the contact form. The form needs a name, a reply email, a company name and a message; for removal MaltaYP asks for the exact listing URL and the phone number, email, address or other detail to remove. It may ask the requester to confirm the listing before removing it.",
+      "de": "Die Datenschutzerklärung nennt keine E-Mail-Adresse und verweist Datenschutzanfragen an das Kontaktformular. Das Formular verlangt Name, Antwort-E-Mail, Firmenname und eine Nachricht; für die Entfernung bittet MaltaYP um die genaue URL des Eintrags und die zu entfernende Telefonnummer, E-Mail-Adresse, Anschrift oder sonstige Angabe. Vor der Entfernung kann MaltaYP um eine Bestätigung des Eintrags bitten."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.maltayp.com/privacy-policy",
+      "evidence": "For privacy questions, requests, or complaints, please contact us through our Contact us page.",
+      "supports": [
+        "exists",
+        "email",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.maltayp.com/privacy-policy",
+      "evidence": "Business listing data: business name, address, phone numbers, email, website, opening hours, photos, description, products, services, and staff details ... publicly available sources",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.maltayp.com/contact-us",
+      "evidence": "identify the exact phone number, email, address or other detail you want removed. ... We may ask you to confirm the listing before removing it.",
+      "supports": [
+        "formUrl",
+        "identifiers",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.maltayp.com/contact-us",
+      "evidence": "United States Office: 5830 E 2nd St, Ste 7000 #17602, Casper, Wyoming 82609, US",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

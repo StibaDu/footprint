@@ -1,0 +1,98 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "infocredit-cy",
+  "name": "Infocredit Group",
+  "legalName": "Infocredit Group Ltd",
+  "website": "https://infocreditgroup.com",
+  "categories": [
+    "business-information",
+    "credit-bureau"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "CY"
+  ],
+  "headquarters": "CY",
+  "summary": {
+    "en": "Infocredit Group Ltd in Nicosia provides credit reports, credit scoring, KYC and AML checks and debt recovery. For credit reports it collects data on the directors, secretaries and shareholders of companies, payment records, charges, negative information and bankruptcies from public registers and other sources.",
+    "de": "Die Infocredit Group Ltd in Nikosia bietet Kreditberichte, Bonitätsbewertungen, KYC- und AML-Prüfungen sowie Inkasso an. Für Kreditberichte erhebt sie Daten über Direktoren, Sekretäre und Gesellschafter von Unternehmen, Zahlungsdaten, Belastungen, Negativinformationen und Insolvenzen aus öffentlichen Registern und anderen Quellen."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles",
+    "creditData"
+  ],
+  "removal": {
+    "email": "dpo@infocreditgroup.com",
+    "emailLanguages": [
+      "en",
+      "el"
+    ],
+    "formUrl": "https://infocreditgroup.com/company/access-your-data",
+    "postal": "Infocredit Group Ltd, 5a Philippou Chatzigeorgiou Str., Nicosia, Cyprus",
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests can go through the online form on the 'Access Your Data' page or to the data protection officer at dpo@infocreditgroup.com; Infocredit asks requesters to verify their identity. Erasure covers data no longer needed for their purpose, and Infocredit may keep data it must hold by law; credit risk data is kept for five years from the last update.",
+      "de": "Anträge können über das Onlineformular auf der Seite 'Access Your Data' oder an den Datenschutzbeauftragten unter dpo@infocreditgroup.com gehen; Infocredit verlangt eine Bestätigung der Identität. Die Löschung betrifft Daten, die für ihren Zweck nicht mehr nötig sind, gesetzlich vorgeschriebene Daten kann Infocredit behalten; Kreditrisikodaten werden fünf Jahre ab der letzten Aktualisierung gespeichert."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://infocreditgroup.com/company/privacy-policy",
+      "evidence": "Infocredit Group Ltd ... 5a Philippou Chatzigeorgiou Str., Nicosia, Cyprus ... Updated: September 1st, 2025",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://infocreditgroup.com/company/privacy-policy",
+      "evidence": "Data Protection Officer contact details ... Dpo@infocreditgroup.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://infocreditgroup.com/company/privacy-policy",
+      "evidence": "we collect information on the physical entities associated as directors, secretary and shareholders of companies. ... Payment records and Charges ... Negative information and bankruptcies",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://infocreditgroup.com/company/privacy-policy",
+      "evidence": "Public sector information (e.g. Company Registrars and Official Receiver) ... the erasure of data that are no longer necessary in relation to the purposes for which they are processed. ... 5 years from last update",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://infocreditgroup.com/company/access-your-data",
+      "evidence": "you can submit your request using the form below. ... we will ask you to verify your identity and to provide other details",
+      "supports": [
+        "formUrl",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

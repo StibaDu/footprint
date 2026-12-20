@@ -1,0 +1,148 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "pharow-fr",
+  "name": "Pharow",
+  "legalName": "Pharow SAS",
+  "website": "https://www.pharow.com",
+  "categories": [
+    "b2b-contacts",
+    "data-enrichment"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Pharow is a French B2B prospecting platform that combines company and decision-maker data from official registers, company publications and professional profiles. For its users it retrieves prospects' work emails, LinkedIn profiles and phone numbers on demand, partly through contact data providers.",
+    "de": "Pharow ist eine französische B2B-Plattform für die Kundenakquise, die Unternehmens- und Entscheiderdaten aus amtlichen Registern, Unternehmensveröffentlichungen und beruflichen Profilen zusammenführt. Für ihre Nutzer ermittelt sie bei Bedarf berufliche E-Mail-Adressen, LinkedIn-Profile und Telefonnummern von Interessenten, teils über Kontaktdatenanbieter."
+  },
+  "dataCategories": [
+    "name",
+    "employer",
+    "workEmail",
+    "phone",
+    "socialProfiles",
+    "photos"
+  ],
+  "removal": {
+    "email": "dpo@pharow.com",
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": null,
+    "postal": null,
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "workEmail",
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "Pharow sends rights requests to its DPO at dpo@pharow.com and answers within one month. A person can ask to be put on Pharow's blacklist, after which no Pharow user finds them in searches. Data that customers already exported stays in their own campaigns and CRM, and Pharow tells customers to remove the person there after a deletion request. Representatives are not mentioned.",
+      "de": "Pharow leitet Betroffenenanträge an den Datenschutzbeauftragten unter dpo@pharow.com und antwortet innerhalb eines Monats. Eine Person kann verlangen, auf die schwarze Liste von Pharow gesetzt zu werden, danach findet sie kein Pharow-Nutzer mehr in der Suche. Bereits exportierte Daten bleiben in den Kampagnen und im CRM der Kunden, Pharow fordert Kunden nach einem Löschantrag auf, die Person dort zu entfernen. Vertreter werden nicht erwähnt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.pharow.com/rgpd",
+      "evidence": "Écrivez au DPO de Pharow : dpo@pharow.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pharow.com/rgpd",
+      "evidence": "demander l’accès à vos données, leur correction, leur effacement ou vous opposer à leur traitement.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pharow.com/rgpd",
+      "evidence": "plus aucun utilisateur ne vous trouvera",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pharow.com/politique-de-confidentialite",
+      "evidence": "vous pouvez demander à Pharow de mettre vos données sur une liste noire",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pharow.com/politique-de-confidentialite",
+      "evidence": "Si vous êtes un prospect démarché par les clients de Pharow, cette Politique s'adresse également à vous.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pharow.com/rgpd",
+      "evidence": "Registres officiels, publications des entreprises, profils professionnels, fournisseurs de coordonnées",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pharow.com/rgpd",
+      "evidence": "Obtenez les emails professionnels, les LinkedIn et les numéros de téléphone de vos prospects.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pharow.com/rgpd",
+      "evidence": "Pharow répond sous un mois (trois mois si la demande est complexe).",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pharow.com/politique-de-confidentialite",
+      "evidence": "PHAROW SAS, qui gère le site www.pharow.com",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pharow.com/rgpd",
+      "evidence": "© Pharow 2026. Créé à Paris",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

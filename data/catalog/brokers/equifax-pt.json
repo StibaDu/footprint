@@ -1,0 +1,105 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "equifax-pt",
+  "name": "Equifax Portugal",
+  "legalName": "Credinformações, Informações de Crédito, Lda.",
+  "website": "https://www.equifax.pt",
+  "categories": [
+    "business-information",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "PT"
+  ],
+  "headquarters": "PT",
+  "summary": {
+    "en": "Equifax Portugal, run by Credinformações, supplies business and credit information in Portugal. It may buy data on sole traders from third-party companies, including names, phone numbers, postal and email addresses, employer, sector and position.",
+    "de": "Equifax Portugal, betrieben von Credinformações, liefert in Portugal Wirtschafts- und Kreditinformationen. Das Unternehmen kann Daten über Einzelunternehmer bei Drittfirmen einkaufen, darunter Namen, Telefonnummern, Post- und E-Mail-Adressen, Arbeitgeber, Branche und Position."
+  },
+  "dataCategories": [
+    "name",
+    "phone",
+    "address",
+    "email",
+    "employer",
+    "jobTitle"
+  ],
+  "removal": {
+    "email": "sac@equifax.pt",
+    "emailLanguages": [
+      "pt"
+    ],
+    "formUrl": null,
+    "postal": "Credinformações, Informações de Crédito, Lda., Rua Domingos Sequeira 27, 3º J, 1350-119 Lisboa, Portugal",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "email",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The request should name the right being exercised and include proof of identity.",
+      "de": "Der Antrag soll das ausgeübte Recht nennen und einen Identitätsnachweis enthalten."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.equifax.pt/legal/politica-de-privacidade/",
+      "evidence": "O Utilizador poderá exercer os seus direitos contactando a Credinformações através do endereço sac@equifax.pt",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.equifax.pt/legal/politica-de-privacidade/",
+      "evidence": "com o NIPC: 503 482 960, e com sede na Rua Domingos Sequeira, nº 27 - 3º J - 1350-119 Lisboa.",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.equifax.pt/legal/politica-de-privacidade/",
+      "evidence": "a Credinformações poderá adquirir dados relativos a empresários individuais através de empresas terceiras",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.equifax.pt/legal/politica-de-privacidade/",
+      "evidence": "Dados de identificação: nomes e apelidos. Contactos: número de telefone, endereço postal, endereço de correio eletrónico. Informações profissionais: nome da empresa em que presta serviços, setor, cargo",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.equifax.pt/",
+      "evidence": "Aumentamos a sua capacidade de tomar decisões informadas e eficazes em todas as fases do ciclo de vida do cliente.",
+      "supports": [
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,130 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "outra-uk",
+  "name": "Outra",
+  "legalName": "Outra Limited",
+  "website": "https://outra.co.uk",
+  "categories": [
+    "data-enrichment",
+    "address-trading"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Outra Limited provides data and technology solutions built on UK property data from public property, land registry, planning and local area sources, enriched with socio-demographic and lifestyle data. It shares this property data with third parties, including marketing service providers under licence, for their own marketing, and says it does not contain names or email addresses.",
+    "de": "Outra Limited bietet Daten- und Technologielösungen auf Basis britischer Immobiliendaten aus öffentlichen Immobilien-, Grundbuch-, Planungs- und Gebietsquellen, angereichert mit soziodemografischen und Lifestyle-Daten. Es gibt diese Immobiliendaten an Dritte weiter, darunter lizenzierte Marketingdienstleister, für deren eigenes Marketing, und gibt an, dass sie keine Namen oder E-Mail-Adressen enthalten."
+  },
+  "dataCategories": [
+    "address",
+    "interests"
+  ],
+  "removal": {
+    "email": "info@outra.co.uk",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Outra Limited, One Sovereign Quay, Leeds, LS1 4AG, United Kingdom",
+    "identifiers": [
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy names info@outra.co.uk for all rights requests and says Outra may ask for ID. Its property data is keyed to addresses rather than names, so a request should give the property address. For data it handles for clients, Outra acts as a processor and requests belong with the client.",
+      "de": "Die Datenschutzerklärung nennt info@outra.co.uk für alle Betroffenenanfragen und sagt, dass Outra einen Ausweis verlangen kann. Die Immobiliendaten sind an Adressen statt an Namen gebunden, eine Anfrage sollte also die Wohnadresse nennen. Für Daten, die Outra im Auftrag von Kunden verarbeitet, ist es Auftragsverarbeiter, Anfragen gehören dann zum Kunden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://outra.co.uk/privacy-policy",
+      "evidence": "If you wish to exercise any of the above rights, please contact us at info@outra.co.uk and we will respond accordingly.",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://outra.co.uk/privacy-policy",
+      "evidence": "We are Outra Limited (\"Outra\"), a company providing data and technology solutions.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://outra.co.uk/privacy-policy",
+      "evidence": "One Sovereign Quay, Leeds, United Kingdom, LS1 4AG.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://outra.co.uk/privacy-policy",
+      "evidence": "enriched with extensive socio-demographic and lifestyle data",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://outra.co.uk/privacy-policy",
+      "evidence": "publicly available property, land registry, planning consent and local area level data providers",
+      "supports": [
+        "summary",
+        "jurisdictions",
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://outra.co.uk/privacy-policy",
+      "evidence": "with third party organisations for their own marketing and other business-related purposes",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://outra.co.uk/privacy-policy",
+      "evidence": "does not contain personal information such as name, email address",
+      "supports": [
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://outra.co.uk/privacy-policy",
+      "evidence": "you may be asked for ID to confirm your identity.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

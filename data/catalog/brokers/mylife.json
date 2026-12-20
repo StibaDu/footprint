@@ -1,0 +1,103 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "mylife",
+  "name": "MyLife",
+  "legalName": "Insightbridge LLC",
+  "website": "https://www.mylife.com",
+  "categories": [
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "US"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "MyLife, previously Reunion.com, is a people search site that compiles information from public records into personal profiles with a reputation score. It is operated by Insightbridge LLC, a registered data broker.",
+    "de": "MyLife, früher Reunion.com, ist eine Personensuchseite, die Informationen aus öffentlichen Registern zu Personenprofilen mit einem Reputationswert zusammenführt. Betreiber ist Insightbridge LLC, ein registrierter Datenhändler."
+  },
+  "dataCategories": [],
+  "removal": {
+    "email": "membersupport@mylife.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": null,
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "email"
+    ],
+    "agents": "unclear",
+    "identityCheck": "email-confirmation",
+    "suppressionList": null,
+    "notes": {
+      "en": "MyLife's FAQ asks for a written request to membersupport@mylife.com to remove a reputation profile; the same address is the contact in the California data broker registry. MyLife sends a verification code by email before it processes a removal. Data may come back when the databases are updated, so repeat checks help.",
+      "de": "Laut FAQ von MyLife ist für die Entfernung eines Reputationsprofils eine schriftliche Anfrage an membersupport@mylife.com nötig, dieselbe Adresse ist im kalifornischen Datenhändlerregister als Kontakt eingetragen. Vor der Bearbeitung schickt MyLife einen Bestätigungscode per E-Mail. Daten können nach Aktualisierungen der Datenbank zurückkehren, wiederholte Prüfungen helfen daher."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry2025.csv",
+      "evidence": "Data broker name: Insightbridge LLC ... Doing Business As (DBA), if applicable: MyLife ... https://www.mylife.com/ ... membersupport@mylife.com",
+      "supports": [
+        "exists",
+        "email",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.security.org/data-removal/opt-out/mylife/",
+      "evidence": "MyLife, previously Reunion.com, is a people search site that purportedly helps people find information about other people.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.security.org/data-removal/opt-out/mylife/",
+      "evidence": "send an email... to membersupport@mylife.com with a written request.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.security.org/data-removal/opt-out/mylife/",
+      "evidence": "Give MyLife your first and last name and your email address.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.security.org/data-removal/opt-out/mylife/",
+      "evidence": "MyLife will send you an email with a verification code before it processes your request.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.security.org/data-removal/opt-out/mylife/",
+      "evidence": "Depending on how often MyLife updates its databases, your data could be back in a month…or a day.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,163 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "favikon-fr",
+  "name": "Favikon",
+  "legalName": "MOOJITO SAS",
+  "website": "https://www.favikon.com",
+  "categories": [
+    "professional-directory",
+    "data-enrichment"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Favikon, run by the French company MOOJITO SAS, is an influencer marketing platform that analyses and scores more than 10 million creators, using publicly available information on professional content creators that third party data providers collect from social media platforms.",
+    "de": "Favikon, betrieben von der französischen MOOJITO SAS, ist eine Influencer Marketing Plattform, die mehr als 10 Millionen Creator analysiert und bewertet. Sie nutzt öffentlich verfügbare Informationen über professionelle Content Creator, die Drittanbieter von Daten auf Social Media Plattformen sammeln."
+  },
+  "dataCategories": [
+    "name",
+    "socialProfiles",
+    "photos",
+    "email"
+  ],
+  "removal": {
+    "email": "privacy@favikon.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "MOOJITO SAS, 14 Avenue du Général de Gaulle, 94160 Saint-Mandé, France",
+    "identifiers": [
+      "profileUrl"
+    ],
+    "optionalIdentifiers": [
+      "name",
+      "email"
+    ],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": true,
+    "notes": {
+      "en": "Creators can opt out of being indexed by email with the subject Creator Opt-Out Request. The policy asks every request for proof of identity, the details of the request and, for creator data, the username or handle and the platform name. Opt-outs are kept on a suppression list indefinitely.",
+      "de": "Creator können der Indexierung per E-Mail mit dem Betreff Creator Opt-Out Request widersprechen. Die Erklärung verlangt bei jedem Antrag einen Identitätsnachweis, die Einzelheiten des Anliegens und bei Creator Daten den Nutzernamen und die Plattform. Opt-outs werden unbefristet auf einer Sperrliste geführt."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.favikon.com/privacy-policy",
+      "evidence": "If you are a Creator and wish to opt out of having your profile indexed on our Platform: privacy@favikon.com with subject line \"Creator Opt-Out Request\"",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.favikon.com/privacy-policy",
+      "evidence": "Proof of identity (to verify the request relates to your data)",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.favikon.com/privacy-policy",
+      "evidence": "For Creator data: your username/handle and platform name",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.favikon.com/privacy-policy",
+      "evidence": "We collect ONLY publicly available information from professional content creators who present themselves as influencers or KOLs engaged in commercial activities.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.favikon.com/privacy-policy",
+      "evidence": "Third-party data providers use automated tools to collect public information from social media platforms",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.favikon.com/privacy-policy",
+      "evidence": "Profile name, username/handle, profile picture",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.favikon.com/privacy-policy",
+      "evidence": "Public contact information (email, website links)",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.favikon.com/privacy-policy",
+      "evidence": "Suppression lists (to honor opt-outs): Retained indefinitely",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.favikon.com/privacy-policy",
+      "evidence": "14 Avenue du Général de Gaulle, 94160 Saint-Mandé, France",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.favikon.com/privacy-policy",
+      "evidence": "MOOJITO SAS is a company registered in France.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.favikon.com/",
+      "evidence": "10M+ creators analysed and scored",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.favikon.com/",
+      "evidence": "Built to EU privacy law, with deletion on request",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

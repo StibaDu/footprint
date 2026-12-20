@@ -1,0 +1,131 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "juicebox",
+  "name": "Juicebox",
+  "legalName": "Juicebox App, Inc.",
+  "website": "https://juicebox.ai",
+  "categories": [
+    "professional-directory",
+    "people-search"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "CH",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Juicebox is a recruiting search engine that collects professional information about people from profiles, resumes and CVs published online and from data partners, and shows it to customers in search results.",
+    "de": "Juicebox ist eine Recruiting-Suchmaschine, die berufliche Informationen über Personen aus online veröffentlichten Profilen, Lebensläufen und von Datenpartnern sammelt und Kunden in Suchergebnissen anzeigt."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "employer",
+    "location"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://juicebox.ai/privacy-center",
+    "postal": "Juicebox App, Inc., 77 Federal St, Fl 2, San Francisco, CA 94107, USA",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "email",
+      "profileUrl"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Juicebox asks people to try its privacy center first. Agents need a written document signed by both the person and the agent. EU representative: Osano International Compliance Services Limited, Dublin; UK representative: Osano UK Compliance LTD, Belfast.",
+      "de": "Juicebox bittet, zuerst das Privacy Center zu nutzen. Bevollmächtigte brauchen ein von beiden Seiten unterschriebenes Dokument. EU-Vertreter: Osano International Compliance Services Limited, Dublin; UK-Vertreter: Osano UK Compliance LTD, Belfast."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://juicebox.ai/privacy",
+      "evidence": "Appeals may be submitted to privacy@juicebox.ai with the subject line",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://juicebox.ai/privacy",
+      "evidence": "To request removal from our database, and to remove your information from our search results that we display to customers,",
+      "supports": [
+        "formUrl",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://juicebox.ai/privacy",
+      "evidence": "If you have a profile, resume, or CV on a website, we and our data partners may collect information about your professional qualifications",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://juicebox.ai/privacy",
+      "evidence": "geographic location information (e.g., city, state, or country)",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://juicebox.ai/privacy",
+      "evidence": "To designate an agent, please provide a written and signed document by both you and the agent",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://juicebox.ai/privacy",
+      "evidence": "We may ask for specific information from you to help us verify your identity.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://juicebox.ai/privacy",
+      "evidence": "If you are a resident of the EU, UK, and Switzerland, you have the right to complain to a data protection authority",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://juicebox.ai/privacy",
+      "evidence": "Juicebox is the entity responsible for the processing of personal information under this Privacy Policy",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

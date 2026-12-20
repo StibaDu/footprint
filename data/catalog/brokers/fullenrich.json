@@ -1,0 +1,116 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "fullenrich",
+  "name": "FullEnrich",
+  "legalName": "FullEnrich Corp",
+  "website": "https://fullenrich.com",
+  "categories": [
+    "b2b-contacts",
+    "data-enrichment"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "FullEnrich offers waterfall enrichment, a search database of professionals and a reverse email lookup that finds a contact's professional information from an email address. It is the controller for the search database and the reverse lookup.",
+    "de": "FullEnrich bietet eine Kaskaden-Anreicherung von Kontaktdaten, eine Suchdatenbank mit Berufstätigen und eine Rückwärtssuche, die zu einer E-Mail-Adresse berufliche Angaben findet. Für die Suchdatenbank und die Rückwärtssuche ist FullEnrich Verantwortlicher."
+  },
+  "dataCategories": [
+    "name",
+    "socialProfiles",
+    "jobTitle",
+    "employer",
+    "location",
+    "email"
+  ],
+  "removal": {
+    "email": "support@fullenrich.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://dsar.fullenrich.com/",
+    "postal": "FullEnrich Corp, 28 Geary St, STE 650, Suite #346, San Francisco, CA 94108, United States",
+    "identifiers": [
+      "email",
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "name",
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "email-confirmation",
+    "suppressionList": true,
+    "notes": {
+      "en": "The privacy policy names support@fullenrich.com for rights requests. The request portal offers access, deletion, correction, restriction and opt-out, requires an email address, a phone number and a country, and verifies both email and phone. FullEnrich keeps a list of processing refusals and adds people to an opt-out list. For waterfall enrichment on behalf of customers FullEnrich is only a processor, so that data has another controller. Agents are not mentioned.",
+      "de": "Die Datenschutzerklärung nennt support@fullenrich.com für Betroffenenanträge. Das Antragsportal bietet Auskunft, Löschung, Berichtigung, Einschränkung und Opt-out, verlangt E-Mail-Adresse, Telefonnummer und Land und prüft E-Mail und Telefon. FullEnrich führt eine Liste der Verarbeitungswidersprüche und setzt Personen auf eine Opt-out-Liste. Bei der Kaskaden-Anreicherung im Kundenauftrag ist FullEnrich nur Auftragsverarbeiter, diese Daten haben einen anderen Verantwortlichen. Vertreter werden nicht erwähnt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://fullenrich.com/privacy-policy",
+      "evidence": "To exercise these rights, simply contact FullEnrich at: support@fullenrich.com",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://fullenrich.com/privacy-policy",
+      "evidence": "For Search and Reverse Email Lookup, FullEnrich acts as an independent data controller ... find a contact's professional information using their email address",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://fullenrich.com/privacy-policy",
+      "evidence": "name, first name, professional network url, job title, company name, seniority, function, location ... Email address, Name, Professional network url, Data available in the Search database",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://fullenrich.com/privacy-policy",
+      "evidence": "FullEnrich Corp, headquartered at 28 Geary St, STE 650, Suite #346, San Francisco, CA 94108, United States",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://fullenrich.com/privacy-policy",
+      "evidence": "Legitimate interests in maintaining a list of processing refusals ... It is also possible to file a complaint with the CNIL.",
+      "supports": [
+        "suppressionList",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://dsar.fullenrich.com/",
+      "evidence": "We use dual verification (email + phone) to ensure only you can submit this request. ... We'll add you to our opt-out list and stop selling or sharing your information.",
+      "supports": [
+        "formUrl",
+        "identifiers",
+        "identityCheck",
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

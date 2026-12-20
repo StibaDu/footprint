@@ -1,0 +1,127 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "criteo-eu",
+  "name": "Criteo",
+  "legalName": null,
+  "website": "https://www.criteo.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Criteo is an advertising technology company that processes pseudonymous identifiers such as cookie IDs, device advertising IDs and hashed emails, together with products viewed or purchased, IP addresses and coarse location, to serve and measure advertising for advertisers and publishers.",
+    "de": "Criteo ist ein Werbetechnologieunternehmen, das pseudonyme Kennungen wie Cookie-IDs, Werbe-IDs von Geräten und gehashte E-Mail-Adressen zusammen mit angesehenen oder gekauften Produkten, IP-Adressen und ungefährem Standort verarbeitet, um Werbung für Werbetreibende und Publisher auszuspielen und zu messen."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "purchaseData",
+    "location"
+  ],
+  "removal": {
+    "email": "dpo@criteo.com",
+    "emailLanguages": [
+      "en",
+      "fr"
+    ],
+    "formUrl": "https://www.criteo.com/privacy/your-rights/",
+    "postal": "Criteo, Data Protection Office, 32 rue Blanche, 75009 Paris, France",
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "accepted",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The rights page sends erasure and objection requests to Criteo's contact form and access requests to dpo@criteo.com; the privacy policy also names the Data Protection Officer at that address. Data is held under pseudonymous identifiers, so the Criteo cookie ID or the device advertising ID is needed to find it. Disabling Criteo services in each browser or in device settings is a separate route. Authorised agents and identity checks are described in the section for US residents.",
+      "de": "Die Rechteseite leitet Lösch- und Widerspruchsanfragen an Criteos Kontaktformular und Auskunftsanfragen an dpo@criteo.com; auch die Datenschutzerklärung nennt den Datenschutzbeauftragten unter dieser Adresse. Die Daten liegen unter pseudonymen Kennungen vor, daher werden die Criteo-Cookie-ID oder die Werbe-ID des Geräts zum Auffinden benötigt. Das Abschalten der Criteo-Dienste im jeweiligen Browser oder in den Geräteeinstellungen ist ein gesonderter Weg. Bevollmächtigte und Identitätsprüfung sind im Abschnitt für US-Einwohner beschrieben."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.criteo.com/privacy/your-rights/",
+      "evidence": "To exercise this right, please send us an email at dpo@criteo.com.",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.criteo.com/privacy/your-rights/",
+      "evidence": "You can exercise your right to be forgotten (article 17 of the GDPR). ... To exercise this right, please complete our contact form here.",
+      "supports": [
+        "formUrl",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.criteo.com/privacy/",
+      "evidence": "you can contact our Data Protection Officer by email at dpo [at] criteo.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.criteo.com/privacy/",
+      "evidence": "Data Protection Office ... 32 rue Blanche 75009 Paris France",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.criteo.com/privacy/",
+      "evidence": "Device identifier: Advertising identifier of your device, including smartphone, tablet, or connected TV",
+      "supports": [
+        "identifiers",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.criteo.com/privacy/",
+      "evidence": "Products viewed, put in a shopping cart or purchased on an advertiser's website or app",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.criteo.com/privacy/",
+      "evidence": "Information about your coarse location (country, region, or city) derived from your IP address.",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.criteo.com/privacy/",
+      "evidence": "You may exercise your rights directly or through an authorized agent. ... We may need to verify your identity before processing your request.",
+      "supports": [
+        "agents",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

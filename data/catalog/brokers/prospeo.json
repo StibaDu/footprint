@@ -1,0 +1,134 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "prospeo",
+  "name": "Prospeo",
+  "legalName": "Defastra Tech Inc.",
+  "website": "https://prospeo.io",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB"
+  ],
+  "headquarters": "CA",
+  "summary": {
+    "en": "Prospeo, operated by Defastra Tech Inc., runs a B2B dataset of professional profiles that its users access through a web app, API, Chrome extension and CSV enrichment tools. Profiles can include work email addresses, phone numbers and social network URLs.",
+    "de": "Prospeo, betrieben von Defastra Tech Inc., führt einen B2B-Datenbestand mit Berufsprofilen, auf den Nutzer über Web-App, API, Chrome-Erweiterung und CSV-Anreicherung zugreifen. Profile können berufliche E-Mail-Adressen, Telefonnummern und Social-Media-Profiladressen enthalten."
+  },
+  "dataCategories": [
+    "workEmail",
+    "phone",
+    "socialProfiles"
+  ],
+  "removal": {
+    "email": "privacy@prospeo.io",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://prospeo.io/optout",
+    "postal": "Defastra Tech Inc., 1102-20 Eglinton Ave W, Toronto, ON M4R 1K8, Canada",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "phone",
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "email-confirmation",
+    "suppressionList": true,
+    "notes": {
+      "en": "The opt-out form needs the work email to remove and accepts an optional phone number and social network URL. Prospeo sends a confirmation email and text message, and the opt-out completes after the person clicks the link. The terms and privacy policy also name privacy@prospeo.io for rights requests, and the profile is removed from the active dataset after verification. Prospeo adds the person to a permanent suppression list and keeps only hashed data needed to honor the opt-out. The site renders its legal pages in the browser, so policy facts come from search snippets.",
+      "de": "Das Opt-out-Formular verlangt die zu entfernende berufliche E-Mail-Adresse und nimmt optional Telefonnummer und Social-Media-Profiladresse an. Prospeo schickt eine Bestätigungs-E-Mail und eine SMS, und das Opt-out wird nach dem Klick auf den Link wirksam. Nutzungsbedingungen und Datenschutzrichtlinie nennen außerdem privacy@prospeo.io für Betroffenenanfragen, und das Profil wird nach einer Prüfung aus dem aktiven Datenbestand entfernt. Prospeo setzt die Person auf eine dauerhafte Sperrliste und behält nur gehashte Angaben, die zur Beachtung des Opt-outs nötig sind. Die Website zeigt ihre Rechtstexte nur im Browser an, daher stammen die Angaben aus der Richtlinie aus Suchergebnis-Auszügen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://help.prospeo.io/en/article/how-do-i-opt-out-my-data-from-prospeo-nmxb4f/",
+      "evidence": "Your profile is removed from Prospeo's active database and will no longer be available to Prospeo users. ... You are added to a permanent suppression list, which prevents your information from being re-added in the future.",
+      "supports": [
+        "exists",
+        "suppressionList",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://help.prospeo.io/en/article/how-do-i-opt-out-my-data-from-prospeo-nmxb4f/",
+      "evidence": "We retain only the minimum information needed to honor your opt-out (stored in a hashed, irretrievable format).",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://help.prospeo.io/en/article/how-do-i-opt-out-my-data-from-prospeo-nmxb4f/",
+      "evidence": "https://prospeo.io/optout ... (required) ... the + and country code with no dashes or spaces ... You will receive a confirmation email and text message to confirm your opt out ... Once verified, your information is immediately removed from our active database.",
+      "supports": [
+        "formUrl",
+        "identifiers",
+        "identityCheck",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.prospeo.io/terms-of-service",
+      "evidence": "exercise rights via our public workflow (opt-out form; privacy@prospeo.io)",
+      "supports": [
+        "email",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.prospeo.io/privacy-policy",
+      "evidence": "This Privacy Policy explains how Defastra Tech Inc. (doing business as \"Prospeo\") collects, uses, shares, and protects personal data across our web app, API, Chrome extension, and CSV enrichment tools.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.prospeo.io/privacy-policy",
+      "evidence": "1102-20 Eglinton Ave W, Toronto, ON M4R 1K8, Canada",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.prospeo.io/privacy-policy",
+      "evidence": "after verification we remove your profile from our active dataset ... maintains a suppression record (e.g., business email/phone) solely to honor your request and prevent re-addition",
+      "supports": [
+        "suppressionList",
+        "identityCheck",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.prospeo.io/privacy-policy",
+      "evidence": "For EU/UK personal data we use SCCs (and the UK Addendum)",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

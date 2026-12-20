@@ -1,0 +1,101 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "callapp",
+  "name": "CallApp",
+  "legalName": "CallApp Software Ltd.",
+  "website": "https://www.callapp.com",
+  "categories": [
+    "phone-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": null,
+  "summary": {
+    "en": "CallApp is a caller ID app. For the phone numbers in its users' contacts it collects names, phone numbers, email addresses and information from public sources including third party social networks, to identify who is calling.",
+    "de": "CallApp ist eine App zur Anruferkennung. Zu den Telefonnummern in den Kontakten ihrer Nutzer erhebt sie Namen, Telefonnummern, E-Mail-Adressen und Informationen aus öffentlichen Quellen einschließlich sozialer Netzwerke, um Anrufer zu identifizieren."
+  },
+  "dataCategories": [
+    "name",
+    "phone",
+    "email",
+    "socialProfiles"
+  ],
+  "removal": {
+    "email": "dpo@callapp.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.callapp.com/unlist",
+    "postal": null,
+    "identifiers": [
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "email"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "A number can be removed on the Unlist page. The data protection officer is at dpo@callapp.com and the EU representative at eurep@callapp.com. CallApp verifies some requests with a mechanism based on email address and phone number.",
+      "de": "Eine Nummer lässt sich auf der Unlist-Seite entfernen. Der Datenschutzbeauftragte ist unter dpo@callapp.com erreichbar, der EU-Vertreter unter eurep@callapp.com. CallApp prüft manche Anfragen mit einem Verfahren über E-Mail-Adresse und Telefonnummer."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://callapp.com/privacy-policy/",
+      "evidence": "You may reach him/ her at: dpo@callapp.com.",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://callapp.com/privacy-policy/",
+      "evidence": "Our representative in Europe may be contacted at: eurep@callapp.com.",
+      "supports": [
+        "email",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://callapp.com/privacy-policy/",
+      "evidence": "by logging onto the \"Unlist\" page on CallApp's website – https://www.callapp.com/unlist.",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://callapp.com/privacy-policy/",
+      "evidence": "names, phone number, emails and information from Public Resources including Third Party Social Networks",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://callapp.com/privacy-policy/",
+      "evidence": "we have a verification mechanism that uses email address and phone number to verify your identity.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,125 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "singlespot-fr",
+  "name": "Singlespot",
+  "legalName": "Singlespot SAS",
+  "website": "https://www.singlespot.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Singlespot collects precise smartphone location data and advertising IDs through an SDK in partner apps, infers places visited, home and work locations, travel mode and interests, and supplies this panel data to clients such as advertisers, agencies and ad platforms.",
+    "de": "Singlespot sammelt über ein SDK in Partner Apps genaue Standortdaten und Werbe IDs von Smartphones, leitet daraus besuchte Orte, Wohn und Arbeitsort, Fortbewegungsart und Interessen ab und liefert diese Paneldaten an Kunden wie Werbetreibende, Agenturen und Werbeplattformen."
+  },
+  "dataCategories": [
+    "location",
+    "deviceIds",
+    "interests"
+  ],
+  "removal": {
+    "email": "privacy@singlespot.com",
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": null,
+    "postal": "Singlespot SAS, 4 rue Jules Lefebvre, 75009 Paris, France",
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Singlespot holds no directly identifying data and may ask for the phone's advertising ID (IDFA or GAID) to find the data. Consent can also be withdrawn in the settings of the partner app. The DPO is reachable at dpo@singlespot.com.",
+      "de": "Singlespot speichert keine direkt identifizierenden Daten und kann die Werbe ID des Telefons (IDFA oder GAID) verlangen, um die Daten zu finden. Die Einwilligung kann auch in den Einstellungen der Partner App widerrufen werden. Der Datenschutzbeauftragte ist unter dpo@singlespot.com erreichbar."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.singlespot.com/privacy_policy.html",
+      "evidence": "Adressez votre demande à privacy@singlespot.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.singlespot.com/privacy_policy.html",
+      "evidence": "Vous pouvez aussi contacter notre délégué à la protection des données : dpo@singlespot.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.singlespot.com/privacy_policy.html",
+      "evidence": "Singlespot SAS (SIREN 809 644 347, siège social au 4 rue Jules Lefebvre, 75009 Paris, ci-après « Singlespot »)",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.singlespot.com/privacy_policy.html",
+      "evidence": "la géolocalisation précise (latitude et longitude) de votre téléphone et l'heure de chaque relevé",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.singlespot.com/privacy_policy.html",
+      "evidence": "l'identifiant publicitaire de votre téléphone (IDFA sur iOS, GAID sur Android)",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.singlespot.com/privacy_policy.html",
+      "evidence": "Singlespot déduit vos déplacements, les lieux que vous visitez, votre lieu de domicile et de travail, votre mode de déplacement et vos centres d'intérêt.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.singlespot.com/privacy_policy.html",
+      "evidence": "pourrons vous demander l'identifiant publicitaire de votre téléphone pour retrouver les données qui vous concernent",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.singlespot.com/privacy_policy.html",
+      "evidence": "Panel : nos Clients, dont la liste est disponible sur notre page Destinataires et sous-traitants.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

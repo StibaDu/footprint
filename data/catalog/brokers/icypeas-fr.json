@@ -1,0 +1,149 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "icypeas-fr",
+  "name": "Icypeas",
+  "legalName": null,
+  "website": "https://www.icypeas.com",
+  "categories": [
+    "b2b-contacts",
+    "data-enrichment"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "CH",
+    "US-CA"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Icypeas is a Paris based B2B data tool that finds and verifies work email addresses and provides contact data on professionals, which it says it collects from open sources and an external data provider.",
+    "de": "Icypeas ist ein B2B Datenwerkzeug aus Paris, das geschäftliche E-Mail-Adressen findet und prüft und Kontaktdaten zu Berufstätigen liefert, die es nach eigenen Angaben aus offenen Quellen und von einem externen Datenlieferanten bezieht."
+  },
+  "dataCategories": [
+    "name",
+    "workEmail",
+    "phone",
+    "employer"
+  ],
+  "removal": {
+    "email": "dpo@icypeas.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.icypeas.com/opt-out",
+    "postal": "Icypeas, 31 rue Victor Massé, 75009 Paris, France",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "After an opt-out Icypeas keeps the submitted details only in hashed form so that the profile is not output to customers again.",
+      "de": "Nach einem Opt-out behält Icypeas die übermittelten Angaben nur gehasht, damit das Profil nicht erneut an Kunden ausgegeben wird."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.icypeas.com/opt-out",
+      "evidence": "dpo@icypeas.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.icypeas.com/opt-out",
+      "evidence": "We will then remove your profile from our services",
+      "supports": [
+        "formUrl",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.icypeas.com/opt-out",
+      "evidence": "retain the information you provide only in a hashed, unreadable form",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.icypeas.com/opt-out",
+      "evidence": "the GDPR and other European data protection laws grant individuals in the EEA, the UK, and Switzerland",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.icypeas.com/opt-out",
+      "evidence": "Under the CCPA, California residents have the right to opt out of the “sale” of their business information.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.icypeas.com/legal/gdpr-statement",
+      "evidence": "We produce this contact data by collecting it from open sources.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.icypeas.com/legal/gdpr-statement",
+      "evidence": "Email address, phone number, full name, company name, firmographics, technographics.",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.icypeas.com/legal/gdpr-statement",
+      "evidence": "We operate and are established in Paris, France.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.icypeas.com/legal/gdpr-statement",
+      "evidence": "31 rue Victor Massé, Paris 75009, France",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.icypeas.com/legal/privacy-policy",
+      "evidence": "We will keep your information in order to suppress it from being output to our customers.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

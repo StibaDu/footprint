@@ -1,0 +1,115 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "herold-at",
+  "name": "HEROLD",
+  "legalName": "HEROLD Business Data GmbH",
+  "website": "https://www.herold.at",
+  "categories": [
+    "address-trading",
+    "phone-directory",
+    "b2b-contacts"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "AT"
+  ],
+  "headquarters": "AT",
+  "summary": {
+    "en": "HEROLD Business Data operates herold.at and, as an address publisher and direct marketing company, processes names, addresses, email addresses, phone numbers and contact person details from its own data research for direct marketing. Its Data Solutions unit sells B2B addresses, company data and a phone book API.",
+    "de": "HEROLD Business Data betreibt herold.at und verarbeitet als Adressverlag und Direktmarketingunternehmen Namen, Anschriften, E-Mail-Adressen, Telefonnummern und Angaben zu Kontaktpersonen aus der eigenen Datenrecherche für Direktwerbung. Der Bereich Data Solutions verkauft B2B-Adressen, Firmendaten und eine Telefonbuch-API."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "email",
+    "phone"
+  ],
+  "removal": {
+    "email": "datenschutz@herold.at",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "HEROLD Business Data GmbH, Datenschutzredaktion, Canettistraße 5, 1100 Wien, Österreich",
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "The HEROLD privacy team (Datenschutzredaktion) always asks for proof of identity, such as a passport or driving licence copy, for correction, deletion, restriction and objection requests. After a withdrawal the data are deleted or anonymised unless another legal basis requires storage. HEROLD states that as an address publisher it must honour deletion requests and the WKO Robinson list.",
+      "de": "Die HEROLD-Datenschutzredaktion fordert bei Berichtigungs-, Lösch- und Einschränkungsansuchen sowie bei Widersprüchen immer einen Identitätsnachweis an, etwa eine Reisepass- oder Führerscheinkopie. Nach einem Widerruf werden die Daten gelöscht oder anonymisiert, sofern keine andere Rechtsgrundlage eine Speicherung erfordert. HEROLD erklärt, als Adressverlag Löschanfragen und die Robinsonliste der WKO berücksichtigen zu müssen."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.herold.at/datenschutzerklaerung/",
+      "evidence": "HEROLD Business Data GmbH Canettistraße 5 A-1100 Wien",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.herold.at/datenschutzerklaerung/",
+      "evidence": "Der Widerruf ist jederzeit mit Wirkung für die Zukunft möglich, insbesondere per E‑Mail an datenschutz@herold.at.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.herold.at/datenschutzerklaerung/",
+      "evidence": "die Datenschutzredaktion bei Berichtigungsansuchen, Löschungsansuchen, Ansuchen auf Einschränkung der Verarbeitung, Widersprüchen ... immer einen Identitätsnachweis (Reisepasskopie, Führerscheinkopie, bei Unternehmen Firmenbuchauszug) anfordert",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.herold.at/datenschutzerklaerung/",
+      "evidence": "Zu den verarbeiteten personenbezogenen Daten zählen insbesondere Name beziehungsweise Firma, Anrede, akademischer Grad, Adresse oder Sitz, E‑Mail‑Adresse, Telefonnummer sowie Angaben zu Kontaktpersonen.",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.herold.at/datenschutzerklaerung/",
+      "evidence": "Herold verarbeitet personenbezogene Daten, die im Rahmen der Herold Datenrecherche, bei der Vertragsanbahnung, ... zu Zwecken der Direktwerbung sowie der Kundenkommunikation.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.herold.at/datenschutzerklaerung/",
+      "evidence": "Nach einem Widerruf werden die betroffenen Daten gelöscht oder anonymisiert, sofern keine andere rechtliche Grundlage oder gesetzliche Verpflichtung eine weitere Speicherung erforderlich macht.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://datasolutions.herold.at/kontaktformular/",
+      "evidence": "Da HEROLD als Adressverlag und Direkt-Marketing-Unternehmen verpflichtet ist, Löschanfragen bzw. die Robinsonliste zu berücksichtigen, ... B2B Adressen aus Deutschland, Europa und der ganzen Welt beschaffen.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

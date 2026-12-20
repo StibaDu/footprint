@@ -1,0 +1,80 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "rejestr-io-pl",
+  "name": "Rejestr.io",
+  "legalName": "Fundacja Moje Państwo",
+  "website": "https://rejestr.io",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "PL"
+  ],
+  "headquarters": "PL",
+  "summary": {
+    "en": "Rejestr.io, run by the Warsaw foundation Fundacja Moje Państwo, is a web portal with APIs that prepares data on companies and on people and their company connections from Polish public registers. It states that it is not an official register.",
+    "de": "Rejestr.io, betrieben von der Warschauer Stiftung Fundacja Moje Państwo, ist ein Webportal mit Schnittstellen, das Daten zu Unternehmen sowie zu Personen und ihren Unternehmensverbindungen aus polnischen öffentlichen Registern aufbereitet. Es erklärt, kein amtliches Register zu sein."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "portal@rejestr.io",
+    "emailLanguages": [
+      "pl"
+    ],
+    "formUrl": null,
+    "postal": "Fundacja Moje Państwo, ul. Nowogrodzka 25/37, 00-511 Warszawa, Poland",
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy could not be re-read on 2026-12-06 because rejestr.io answers WebFetch with HTTP 403; search results show that the policy names an email address for deletion requests, but the address is obscured in the indexed text. According to the earlier research it is portal@rejestr.io, and Rejestr.io may ask for proof of identity or of authority to act while asking people not to send unnecessary ID copies. Removal in the portal affects only its own data set, not the public registers.",
+      "de": "Die Datenschutzerklärung ließ sich am 2026-12-06 nicht erneut lesen, weil rejestr.io WebFetch mit HTTP 403 beantwortet; Suchergebnisse zeigen, dass die Erklärung eine E-Mail-Adresse für Löschanträge nennt, die im indexierten Text aber verborgen ist. Nach der früheren Recherche ist es portal@rejestr.io, und Rejestr.io kann Nachweise zur Person oder zur Vertretungsbefugnis verlangen, bittet aber darum, keine unnötigen Ausweiskopien zu schicken. Eine Entfernung im Portal betrifft nur dessen eigenen Datenbestand, nicht die öffentlichen Register."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://rejestr.io/dokumenty/versions/33",
+      "evidence": "Administrator ... Fundacja Moje Państwo z siedzibą w Warszawie przy ul. Nowogrodzkiej 25/37 00-511 Warszawa (KRS: 0000359730). ... Użytkownik może usunąć konto lub zwrócić się o usunięcie danych na adres [email protected].",
+      "supports": [
+        "exists",
+        "postal",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://rejestr.io/regulamin/polityka-prywatnosci",
+      "evidence": "[not read: robots.txt allows Claude-User here, but the page answered HTTP 403; prototype facts on portal@rejestr.io and identity or authority checks kept]",
+      "supports": [
+        "email",
+        "identityCheck",
+        "agents",
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://rejestr.io/dokumenty/versions/36",
+      "evidence": "[web search result summary, page answers HTTP 403] the service covers a web portal along with official APIs and an MCP interface, and it is not an official register or official publisher",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "unverified"
+}

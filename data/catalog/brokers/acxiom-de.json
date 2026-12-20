@@ -1,0 +1,213 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "acxiom-de",
+  "name": "Acxiom Deutschland",
+  "legalName": "Acxiom Deutschland GmbH",
+  "website": "https://www.acxiom.de",
+  "categories": [
+    "address-trading",
+    "data-enrichment",
+    "b2b-contacts"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "Acxiom Deutschland runs a German consumer database and a business database with names, postal addresses, contact data, year of birth and the names and positions of senior company contacts. Its clients receive the data for cleaning and enriching their own records and for postal and online advertising.",
+    "de": "Acxiom Deutschland betreibt eine deutsche Verbraucher- und eine Firmendatenbank mit Namen, Postanschriften, Kontaktdaten, Geburtsjahr sowie Namen und Positionen von Ansprechpartnern der ersten Führungsebene. Kunden erhalten die Daten zur Bereinigung und Anreicherung eigener Bestände sowie für postalische und Online-Werbung."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "birthDate",
+    "jobTitle",
+    "employer"
+  ],
+  "removal": {
+    "email": "datenschutz@acxiom.com",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": "https://www.acxiom.de/datenschutzanfragen/",
+    "postal": "Acxiom Deutschland GmbH, Datenschutz, Speicherstraße 57-59, 60327 Frankfurt am Main, Germany",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "birthDate"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "Acxiom routes German requests to its online form, which only appears after consenting to Adobe Marketo cookies. Objections may also be sent informally by post. The current notice names Dr. Sachiko Scheuing as data protection officer but shows her email only in obfuscated form; Acxiom's German policy of May 2018 gave datenschutz@acxiom.com for her, and Acxiom still lists that address for Austria and Switzerland. After an objection Acxiom records a blocking note (Sperrvermerk) and informs recipients. Client mailings already under way can still arrive for a while.",
+      "de": "Acxiom leitet deutsche Anfragen auf sein Online-Formular, das erst nach Einwilligung in Cookies von Adobe Marketo erscheint. Widersprüche sind auch formlos per Post möglich. Die aktuellen Hinweise nennen Dr. Sachiko Scheuing als Datenschutzbeauftragte, zeigen ihre E-Mail-Adresse aber nur verschleiert an. Die deutsche Richtlinie von Mai 2018 nannte für sie datenschutz@acxiom.com, und Acxiom führt diese Adresse weiterhin für Österreich und die Schweiz. Nach einem Widerspruch setzt Acxiom einen Sperrvermerk und informiert die Empfänger. Bereits laufende Werbesendungen von Kunden können noch einige Zeit eintreffen."
+    },
+    "formRecipe": {
+      "url": "https://www.acxiom.de/datenschutzanfragen/",
+      "hosts": [
+        "acxiom.de"
+      ],
+      "replies": "us",
+      "steps": [
+        {
+          "action": "select",
+          "selector": "#mktoForm_1503 select[name=\"mKTODEBusinessInquiry\"]",
+          "option": "Nein"
+        },
+        {
+          "action": "select",
+          "selector": "#mktoForm_1503 select[name=\"mKTODEPersonalInquiry\"]",
+          "option": "Ja"
+        },
+        {
+          "action": "fill",
+          "selector": "#mktoForm_1503 input[name=\"FirstName\"]",
+          "value": "name.given"
+        },
+        {
+          "action": "fill",
+          "selector": "#mktoForm_1503 input[name=\"LastName\"]",
+          "value": "name.family"
+        },
+        {
+          "action": "fill",
+          "selector": "#mktoForm_1503 input[name=\"Email\"]",
+          "value": "agent.email"
+        },
+        {
+          "action": "fill",
+          "selector": "#mktoForm_1503 input[name=\"mKTOConsumerStreetAddress\"]",
+          "value": "address.street"
+        },
+        {
+          "action": "fill",
+          "selector": "#mktoForm_1503 input[name=\"mKTOConsumerCity\"]",
+          "value": "address.city"
+        },
+        {
+          "action": "fill",
+          "selector": "#mktoForm_1503 input[name=\"mKTOConsumerZipCode\"]",
+          "value": "address.postalCode"
+        },
+        {
+          "action": "fill",
+          "selector": "#mktoForm_1503 textarea[name=\"Contact_Form_Product_Interests__c\"]",
+          "value": "request.text"
+        },
+        {
+          "action": "choose",
+          "selector": "#mktoForm_1503 input[name=\"mKTODEThirdPartyOptIn\"]"
+        },
+        {
+          "action": "submit",
+          "selector": "#mktoForm_1503 button[type=\"submit\"]"
+        }
+      ],
+      "success": {
+        "response": "leadCapture/save",
+        "text": [
+          "hiermit bestätigen wir Ihnen den Eingang Ihrer Datenschutzanfrage"
+        ]
+      },
+      "checkedAt": "2026-12-09"
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.acxiom.de/datenschutz/datenschutzinformationen-fuer-verbraucher-und-firmendatenbank/",
+      "evidence": "Die betriebliche Datenschutzbeauftragte von Acxiom ist Frau Dr. Sachiko Scheuing",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.acxiom.de/datenschutz/datenschutzinformationen-fuer-verbraucher-und-firmendatenbank/",
+      "evidence": "Der Widerspruch kann formfrei erfolgen an: Acxiom Deutschland GmbH, Speicherstraße 57-59",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.acxiom.de/datenschutz/datenschutzinformationen-fuer-verbraucher-und-firmendatenbank/",
+      "evidence": "Anrede/Geschlecht (ggf. abgeleitet aus Vornamen), akademischer Titel, Name, Anschrift, Kontaktdaten, Geburtsjahr",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.acxiom.de/datenschutz/datenschutzinformationen-fuer-verbraucher-und-firmendatenbank/",
+      "evidence": "Unsere Firmendatenbank umfasst folgende Informationen: ... Name und Position von Ansprechpartnern der ersten Führungsebene",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.acxiom.de/datenschutz/datenschutzinformationen-fuer-verbraucher-und-firmendatenbank/",
+      "evidence": "Sollte dies der Fall sein, setzen wir den Widerspruch („Sperrvermerk“) um.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.acxiom.de/datenschutz/datenschutzinformationen-fuer-verbraucher-und-firmendatenbank/",
+      "evidence": "Empfänger von personenbezogenen Daten aus unserer Verbraucher- oder Firmendatenbank sind unsere Kunden.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.acxiom.de/wp-content/uploads/2018/05/Datenschutzrichtlinie-Acxiom-Stand-Mai-2018.pdf",
+      "evidence": "Unsere Datenschutzbeauftragte ist Frau Dr. Sachiko Scheuing, Martin-Behaim-Str. 12, 63263 Neu-Isenburg bzw. datenschutz@acxiom.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.acxiom.com/privacy/us/consumer-instructions/",
+      "evidence": "Austria or Switzerland ... Datenschutz@acxiom.com ... Germany ... Germany Opt Out Request",
+      "supports": [
+        "email",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.acxiom.de/datenschutzanfragen/",
+      "evidence": "Es ist möglich, dass Sie einige Zeit nach Ihrem Widerspruch bei uns noch Werbeschreiben unserer Kunden erhalten",
+      "supports": [
+        "formUrl",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

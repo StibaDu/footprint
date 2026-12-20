@@ -1,0 +1,100 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "pkt-pl",
+  "name": "PKT.pl",
+  "legalName": "WeNet Group S.A. and WeNet sp. z o.o. (joint controllers)",
+  "website": "https://www.pkt.pl",
+  "categories": [
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "PL"
+  ],
+  "headquarters": "PL",
+  "summary": {
+    "en": "PKT.pl is an online directory of businesses in Poland run by the WeNet group. It processes identification and contact data such as names, phone numbers and email addresses taken from public registers and publicly available sources such as websites.",
+    "de": "PKT.pl ist ein Online-Firmenverzeichnis für Polen, betrieben von der WeNet-Gruppe. Es verarbeitet Identifikations- und Kontaktdaten wie Namen, Telefonnummern und E-Mail-Adressen aus öffentlichen Registern und öffentlich zugänglichen Quellen wie Websites."
+  },
+  "dataCategories": [
+    "name",
+    "phone",
+    "email"
+  ],
+  "removal": {
+    "email": "iod@wenet.pl",
+    "emailLanguages": [
+      "pl"
+    ],
+    "formUrl": null,
+    "postal": "WeNet Group S.A., ul. Postępu 14, 02-676 Warszawa, Poland",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl",
+      "phone",
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Same controllers and data protection officer mailbox as Panorama Firm. The notice says rights can be exercised against each of the two controllers.",
+      "de": "Gleiche Verantwortliche und gleiches Postfach des Datenschutzbeauftragten wie bei Panorama Firm. Laut Hinweis können die Rechte gegenüber jedem der beiden Verantwortlichen geltend gemacht werden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.pkt.pl/klauzula-informacyjna",
+      "evidence": "może Pani/Pan skontaktować się pod adresem poczty elektronicznej: iod@wenet.pl",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pkt.pl/klauzula-informacyjna",
+      "evidence": "podstawowe dane identyfikacyjne (np. imię i nazwisko), dane kontaktowe (np. numer telefonu, adres e-mail)",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pkt.pl/klauzula-informacyjna",
+      "evidence": "Państwa dane osobowe pochodzić będą z publicznych rejestrów, ze źródeł publicznie dostępnych (np. strona internetowa)",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pkt.pl/klauzula-informacyjna",
+      "evidence": "w celach związanych z funkcjonowaniem i utrzymywaniem serwisu www.pkt.pl",
+      "supports": [
+        "exists",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.pkt.pl/klauzula-informacyjna",
+      "evidence": "WeNet Group S.A. z siedzibą w Warszawie, mieszcząca się przy ul. Postępu 14, 02-676 Warszawa",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

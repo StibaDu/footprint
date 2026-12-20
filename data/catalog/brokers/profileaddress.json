@@ -1,0 +1,126 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "profileaddress",
+  "name": "DPIT",
+  "legalName": "DPIT GmbH",
+  "website": "https://dp-it.at",
+  "categories": [
+    "address-trading",
+    "data-enrichment"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "AT"
+  ],
+  "headquarters": "AT",
+  "summary": {
+    "en": "DPIT GmbH in Vienna compiles names, postal addresses, years and dates of birth and marketing classifications from its own research and purchased customer and prospect files, passes them to its contract partners, and offers address database management and validation.",
+    "de": "Die DPIT GmbH in Wien führt Namen, Postanschriften, Geburtsjahre und Geburtsdaten sowie Marketingklassifikationen aus eigener Recherche und zugekauften Kunden- und Interessentendateien zusammen, gibt sie an ihre Vertragspartner weiter und bietet Verwaltung und Validierung von Adressdatenbanken an."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "birthDate"
+  ],
+  "removal": {
+    "email": "auskunft@dp-it.at",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": "https://dp-it.at/auskunft/",
+    "postal": "DPIT GmbH, Mariahilfer Straße 117 Top 19, 1060 Wien, Österreich",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "Requests go to auskunft@dp-it.at, which is also the data protection officer's address, or to the web form. For access DPIT asks for name (including birth name if relevant) and current address. An advertising objection puts the address on DPIT's advertising objection list, and persons on the Robinson list receive no advertising from DPIT.",
+      "de": "Anfragen gehen an auskunft@dp-it.at, zugleich die Adresse des Datenschutzbeauftragten, oder über das Webformular. Für eine Auskunft fragt DPIT nach Name (gegebenenfalls Geburtsname) und aktueller Anschrift. Ein Werbewiderspruch führt zur Speicherung der Adresse in der Werbewiderspruchsliste von DPIT, Personen auf der Robinsonliste erhalten keine Werbung von DPIT."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://dp-it.at/datenschutz/",
+      "evidence": "DPIT GmbH („DPIT“) ... 1060 Wien, Mariahilfer Straße 117 Top 19",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://dp-it.at/datenschutz/",
+      "evidence": "Bitte verwenden Sie dafür die E-Mail-Adresse auskunft@dp-it.at",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://dp-it.at/datenschutz/",
+      "evidence": "Vorname, Nachname, Anrede, Straße, Hausnummer, PLZ, Ort ... Geburtsjahr, Geburtsdatum",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://dp-it.at/datenschutz/",
+      "evidence": "Personenbezogene Daten wurden von uns persönlich recherchiert ... Zukäufen von anderen Kunden- und Interessentendateisysteme ... Empfänger in Bezug auf die in Z 3.1 genannten Verarbeitungen sind die Vertragspartner der DPIT.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://dp-it.at/datenschutz/",
+      "evidence": "Name (ggf. Geburtsname), Vorname(n) ... Aktuelle Anschrift (Straße, Hausnummer, Postleitzahl und Ort)",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://dp-it.at/datenschutz/",
+      "evidence": "Liegt uns Ihr Widerspruch vor, speichern wir Ihre Adresse in unserer Werbewiderspruchsliste",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://dp-it.at/datenschutz/",
+      "evidence": "Webformular: Auskunft",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://dp-it.at/",
+      "evidence": "Analyse und Verwaltung von Adress-Datenbanken und der Kommunikation mit Zielgruppen. ... Mit umfangreichen Referenzdaten korrigieren wir fehlerhafte Adressen und Kontaktdaten.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

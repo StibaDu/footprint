@@ -1,0 +1,99 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "semasio-de",
+  "name": "Semasio",
+  "legalName": "Semasio GmbH",
+  "website": "https://www.semasio.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "Semasio GmbH runs an advertising targeting platform that processes online identifiers such as cookie IDs, mobile advertising IDs and IP addresses together with browsing and interest data, demographics and inferences such as general location. It states that it does not use names or home addresses.",
+    "de": "Die Semasio GmbH betreibt eine Plattform für zielgerichtete Werbung, die Online-Kennungen wie Cookie-IDs, mobile Werbe-IDs und IP-Adressen zusammen mit Surf- und Interessendaten, demografischen Angaben und Ableitungen wie dem ungefähren Standort verarbeitet. Namen oder Wohnadressen nutzt sie nach eigenen Angaben nicht."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "interests",
+    "location"
+  ],
+  "removal": {
+    "email": "privacy@semasio.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.semasio.com/legal/privacy-choices",
+    "postal": null,
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests are matched through cookies, so the opt-out has to be made in the Privacy Center in each browser or device. Semasio accepts agents with a signed authorization but says it cannot process agent requests without access to the cookies on the person's devices.",
+      "de": "Anfragen werden über Cookies zugeordnet, daher muss der Opt-out im Privacy Center in jedem Browser oder Gerät erfolgen. Semasio akzeptiert Bevollmächtigte mit unterschriebener Vollmacht, kann deren Anfragen aber nach eigenen Angaben ohne Zugriff auf die Cookies auf den Geräten der Person nicht bearbeiten."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.semasio.com/semasio-privacy-policy",
+      "evidence": "If you have any questions or concerns regarding your information, please contact privacy@semasio.com.",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.semasio.com/semasio-privacy-policy",
+      "evidence": "through providing us with a signed written authorization or a copy of a legally sufficient power of attorney ... we are unable to process requests made through designated agents who do not have access to cookies on your devices.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.semasio.com/semasio-privacy-policy",
+      "evidence": "If you are based in the European Union (EU) or the United Kingdom, the controller of your personal data is Semasio GmbH.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.semasio.com/semasio-privacy-policy",
+      "evidence": "The Services do not utilize directly identifiable data such as your name, home address, phone number, or government",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.semasio.com/semasio-privacy-policy",
+      "evidence": "we likewise may require that you verify your own identity, depending on the type of request you make.",
+      "supports": [
+        "identityCheck",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

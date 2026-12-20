@@ -1,0 +1,116 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "endole-uk",
+  "name": "Endole",
+  "legalName": "Endole Limited",
+  "website": "https://www.endole.co.uk",
+  "categories": [
+    "business-information",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Endole provides UK business intelligence for risk checks, sales leads and marketing lists. It holds data on individuals such as directors, people with significant control and shareholders from sources like Companies House, and B2B contact data such as job titles and workplace phone numbers.",
+    "de": "Endole bietet britische Wirtschaftsinformationen für Risikoprüfungen, Vertriebskontakte und Marketinglisten. Das Unternehmen speichert Daten zu Personen wie Geschäftsführern, wirtschaftlich Berechtigten und Gesellschaftern aus Quellen wie dem Companies House sowie B2B-Kontaktdaten wie Berufsbezeichnungen und geschäftliche Telefonnummern."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "companyRoles",
+    "jobTitle",
+    "phone",
+    "workEmail",
+    "address"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.endole.co.uk/help/contact-us/?opt-out=1",
+    "postal": null,
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "workEmail",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "Endole publishes no privacy email and offers no phone support for privacy matters: requests go through its opt-out form or online contact form. An opt-out adds the person to an internal suppression list for enriched contact details. Official Companies House data follows statutory rules and is not removed this way.",
+      "de": "Endole nennt keine Datenschutz-E-Mail und bietet keinen Telefonsupport für Datenschutzfragen: Anfragen laufen über das Widerspruchsformular oder das Online-Kontaktformular. Ein Widerspruch setzt die Person auf eine interne Sperrliste für angereicherte Kontaktdaten. Amtliche Daten aus dem Companies House folgen gesetzlichen Regeln und werden so nicht entfernt."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.endole.co.uk/help/privacy-policy/",
+      "evidence": "Endole Limited (Company Registration No. 9346879), the data controller of your personal data.",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.endole.co.uk/help/privacy-policy/",
+      "evidence": "Submitting an opt-out request will result in your details being added to an internal suppression list",
+      "supports": [
+        "suppressionList",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.endole.co.uk/help/privacy-policy/",
+      "evidence": "have an absolute right to object to the processing and display",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.endole.co.uk/help/privacy-policy/",
+      "evidence": "Companies House, the Registry Trust (Ministry of Justice) and the TSO Gazette",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.endole.co.uk/help/privacy-policy/",
+      "evidence": "can include professional contact details, job titles, workplace phone numbers",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.endole.co.uk/",
+      "evidence": "real-time UK business intelligence",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

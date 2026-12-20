@@ -1,0 +1,130 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "bpost-data-supply-be",
+  "name": "bpost Data Supply",
+  "legalName": "bpost SA",
+  "website": "https://www.bpost.be",
+  "categories": [
+    "marketing-lists",
+    "address-trading"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "BE"
+  ],
+  "headquarters": "BE",
+  "summary": {
+    "en": "bpost, the Belgian postal operator, offers advertisers address files and audiences from its SelectPost database, with consumer profiles based on more than 1500 lifestyle and socio-demographic criteria. The Data Supply profiling is based on consent given in SelectPost questionnaires.",
+    "de": "bpost, der belgische Postbetreiber, bietet Werbetreibenden Adressdateien und Zielgruppen aus seiner SelectPost Datenbank an, mit Verbraucherprofilen nach mehr als 1500 Lebensstil und soziodemografischen Kriterien. Die Profilbildung für Data Supply beruht auf einer Einwilligung in SelectPost Fragebögen."
+  },
+  "dataCategories": [
+    "address",
+    "interests"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "fr",
+      "nl",
+      "en"
+    ],
+    "formUrl": "https://www.bpost.be/fr/formulaires/donnees_personnelles/step1",
+    "postal": "bpost, À l'attention du Data Protection Office, Boulevard Anspach 1 boîte 1, 1000 Bruxelles, Belgium",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "email"
+    ],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "bpost publishes no email for rights requests: they go through the web form or by post, with full contact details and a means to verify identity. The consent level, including Data Supply, can also be changed in the privacy dashboard at myprivacy.bpost.be.",
+      "de": "bpost nennt keine E-Mail für Betroffenenanfragen. Sie laufen über das Webformular oder per Post, mit vollständigen Kontaktdaten und einem Mittel zur Identitätsprüfung. Die Einwilligungsstufe, auch Data Supply, lässt sich zudem im Datenschutz Dashboard unter myprivacy.bpost.be ändern."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.bpost.be/fr/privacy",
+      "evidence": "Le responsable du traitement est bpost SA, société anonyme de droit public, dont le siège social est situé Boulevard Anspach 1 boîte 1, 1000 Bruxelles, BE 0214.596.464.",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bpost.be/fr/privacy",
+      "evidence": "En ligne via le formulaire web approprié",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bpost.be/fr/privacy",
+      "evidence": "Par courrier à l'adresse suivante : bpost, À l’attention du Data Protection Office, Boulevard Anspach 1 boîte 1, 1000 Bruxelles.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bpost.be/fr/privacy",
+      "evidence": "Pour des raisons de sécurité, nous vous demandons d’accompagner vos demandes de vos coordonnées complètes ainsi que d’un moyen permettant de vérifier votre identité",
+      "supports": [
+        "identityCheck",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bpost.be/fr/privacy",
+      "evidence": "Si vous choisissez ce niveau, vous nous donnez votre consentement pour établir un profil à partir des informations que vous nous avez fournies, ainsi que le cas échéant,",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bpost.be/fr/privacy",
+      "evidence": "À ce jour, le niveau Data Supply ne s’applique qu’aux données collectées dans le cadre de nos questionnaires SelectPost.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bpost.be/en/data-supply",
+      "evidence": "Consumer profiles based on more than 1500 lifestyle and socio-demographic criteria.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.bpost.be/en/data-supply",
+      "evidence": "SelectPost: Address file in top form.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

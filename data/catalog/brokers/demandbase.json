@@ -1,0 +1,131 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "demandbase",
+  "name": "Demandbase",
+  "legalName": "Demandbase, Inc.",
+  "website": "https://www.demandbase.com",
+  "categories": [
+    "b2b-contacts",
+    "ad-tech",
+    "data-enrichment"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Demandbase provides B2B marketing, advertising and sales data and receives professional contact details, including mobile phone numbers, from public sources, data brokers, partners and the digital advertising bidstream.",
+    "de": "Demandbase bietet B2B-Marketing-, Werbe- und Vertriebsdaten an und erhält berufliche Kontaktdaten einschließlich Mobilnummern aus öffentlichen Quellen, von Datenhändlern, Partnern und aus dem Bidstream der Online-Werbung."
+  },
+  "dataCategories": [
+    "name",
+    "workEmail",
+    "phone"
+  ],
+  "removal": {
+    "email": "dpo@demandbase.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.demandbase.com/privacy-center.html?ketch_preferences_tab=rightsTab",
+    "postal": "Demandbase, Inc., Attn: Privacy, 222 2nd Street, 24th Floor, San Francisco, CA 94105, USA",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "name",
+      "phone"
+    ],
+    "agents": "accepted",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Demandbase names its Data Protection Officer for concerns about the exercise of rights. General privacy questions go to privacy@demandbase.com. EU residents can also write to GDPRrepresentative@demandbase.com.",
+      "de": "Demandbase nennt seinen Datenschutzbeauftragten für Anliegen zur Ausübung der Rechte. Allgemeine Datenschutzfragen gehen an privacy@demandbase.com. Personen in der EU können auch GDPRrepresentative@demandbase.com schreiben."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.demandbase.com/privacy/",
+      "evidence": "To contact our Data Protection Officer, please email dpo@demandbase.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.demandbase.com/privacy/",
+      "evidence": "If you have concerns regarding your personal data or the exercise of your rights,",
+      "supports": [
+        "email",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.demandbase.com/privacy/",
+      "evidence": "To exercise your privacy rights, please use this privacy rights request form",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.demandbase.com/privacy/",
+      "evidence": "Such third party data may include professional/business contact details (including mobile phone numbers),",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.demandbase.com/privacy/",
+      "evidence": "We will verify your identity when needed to comply with your request",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.demandbase.com/privacy/",
+      "evidence": "designate an authorized agent to exercise these rights on your behalf.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.demandbase.com/privacy/",
+      "evidence": "Demandbase has appointed an EU Representative to act on our behalf and serve as a direct contact",
+      "supports": [
+        "jurisdictions",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.demandbase.com/privacy/",
+      "evidence": "Demandbase, Inc. Attn: Privacy 222 2nd Street 24th Floor San Francisco, CA 94105 USA",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

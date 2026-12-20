@@ -1,0 +1,129 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "eyeota",
+  "name": "Eyeota",
+  "legalName": "Eyeota Pte Ltd",
+  "website": "https://www.eyeota.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "other",
+  "summary": {
+    "en": "Eyeota, a Dun & Bradstreet company, is an audience technology platform that builds interest and demographic segments linked to cookie IDs, mobile advertising IDs and hashed email addresses for targeted advertising.",
+    "de": "Eyeota, ein Unternehmen von Dun & Bradstreet, ist eine Plattform für Zielgruppendaten, die Interessen- und demografische Segmente zu Cookie-IDs, mobilen Werbe-IDs und gehashten E-Mail-Adressen für zielgerichtete Werbung bildet."
+  },
+  "dataCategories": [
+    "interests",
+    "deviceIds",
+    "location",
+    "email"
+  ],
+  "removal": {
+    "email": "privacy@eyeota.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.eyeota.com/data-subject-request",
+    "postal": "Eyeota Pte Ltd, 31 Hong Kong Street #03-01, Singapore 059670, Singapore",
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "advertisingId"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "The request form offers access, deletion and a separate objection to the use of a hashed version of the person's email address; an opted-out hashed email is kept in an opt-out database. Browser opt-out works with a cookie at ps.eyeota.net/opt-out, mobile IDs through device settings. The GDPR representative for the EU and UK is EUDPO@dnb.com. Signed written permission for agents is described only in the U.S. section.",
+      "de": "Das Antragsformular bietet Auskunft, Löschung und einen gesonderten Widerspruch gegen die Nutzung einer gehashten Fassung der eigenen E-Mail-Adresse; ein abgemeldeter E-Mail-Hash wird in einer Opt-out-Datenbank geführt. Der Browser-Widerspruch läuft über ein Cookie unter ps.eyeota.net/opt-out, mobile Kennungen über die Geräteeinstellungen. Der DSGVO-Vertreter für EU und Vereinigtes Königreich ist EUDPO@dnb.com. Eine unterschriebene Vollmacht für Vertreter beschreibt nur der US-Abschnitt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.eyeota.com/eyeota-privacy-policy",
+      "evidence": "You can also email Eyeota at privacy@eyeota.com with any questions or queries you have regarding your data.",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.eyeota.com/eyeota-privacy-policy",
+      "evidence": "Eyeota is an audience technology platform. ... As a Dun & Bradstreet company, Eyeota's privacy practices",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.eyeota.com/eyeota-privacy-policy",
+      "evidence": "demographic information such as gender, age, and income range ... Hashed Email Addresses (HEMs) are encrypted email addresses",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.eyeota.com/eyeota-privacy-policy",
+      "evidence": "we will place your HEM into an opt-out database",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.eyeota.com/eyeota-privacy-policy",
+      "evidence": "Eyeota's Article 27 GDPR representative for both the European Union and the United Kingdom may be reached at EUDPO@dnb.com.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.eyeota.com/eyeota-privacy-policy",
+      "evidence": "We may take reasonable steps to verify your request. ... the agent must present signed written permission to act on your behalf",
+      "supports": [
+        "identityCheck",
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.eyeota.com/eyeota-privacy-policy",
+      "evidence": "31 Hong Kong Street #03-01, Singapore, 059670.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.eyeota.com/data-subject-request",
+      "evidence": "ask that Eyeota delete your data ... request that Eyeota not use a hashed version of your email address.",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

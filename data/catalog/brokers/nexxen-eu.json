@@ -1,0 +1,127 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "nexxen-eu",
+  "name": "Nexxen",
+  "legalName": "Nexxen International Ltd.",
+  "website": "https://nexxen.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB"
+  ],
+  "headquarters": "other",
+  "summary": {
+    "en": "Nexxen runs an advertising platform. It processes device data and identifiers, including hashed email addresses, together with browsing and interaction data, general location, ad interactions, viewing data and inferred preferences.",
+    "de": "Nexxen betreibt eine Werbeplattform. Dabei verarbeitet Nexxen Gerätedaten und Kennungen, darunter gehashte E-Mail-Adressen, zusammen mit Surf- und Interaktionsdaten, ungefähren Standortdaten, Anzeigeninteraktionen, Sehdaten und abgeleiteten Vorlieben."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "email",
+    "location",
+    "interests"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://nexxen.com/privacy-data-subject-rights-request/",
+    "postal": null,
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "advertisingId"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Nexxen takes rights requests and opt-outs through its Privacy Center and its current policies publish no email address for them. The policy names an EU and UK Data Protection Officer without direct contact details. Browser or device based opt-outs are applied in near real time where technically feasible.",
+      "de": "Nexxen nimmt Betroffenenanfragen und Opt-outs über sein Privacy Center entgegen, die aktuellen Richtlinien nennen dafür keine E-Mail-Adresse. Die Richtlinie nennt einen Datenschutzbeauftragten für EU und Vereinigtes Königreich ohne direkte Kontaktdaten. Browser- oder gerätebasierte Opt-outs werden, soweit technisch möglich, nahezu in Echtzeit umgesetzt."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://nexxen.com/privacy-policy/",
+      "evidence": "Nexxen’s corporate headquarters are located at 82 Yigal Alon St., 13th Floor, Tel Aviv 6789124, Israel.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://nexxen.com/privacy-policy/",
+      "evidence": "Device data, identifiers, browsing and interaction data, general location data, ad interactions, viewing data.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://nexxen.com/privacy-policy/",
+      "evidence": "hashed or obfuscated user identifiers (e.g., UUIDs, hashed email) ... user preferences, patterns, click and video interactions",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://nexxen.com/privacy-policy/",
+      "evidence": "EU and UK Data Protection Officer: Nexxen Data Protection Officer",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://nexxen.com/website-privacy-policy/",
+      "evidence": "If you would like to submit a data rights requests please visits our Privacy Center",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://nexxen.com/privacy-policy/",
+      "evidence": "designate an authorized agent to make requests to exercise your rights. ... a signed written authorization or a copy of a validly executed power of attorney.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://nexxen.com/privacy-policy/",
+      "evidence": "we will verify your identity in part by requesting or automatically capturing certain information. ... you may need to provide your email address.",
+      "supports": [
+        "identityCheck",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://nexxen.com/privacy-policy/",
+      "evidence": "Where technically feasible, browser or device-based opt-outs are applied in real time or near real time.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,99 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "blis-uk",
+  "name": "Blis",
+  "legalName": "Blis Global Ltd",
+  "website": "https://blis.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Blis is a location based advertising company. It links data such as location coordinates and historic location data from advertising bid requests to pseudonymous identifiers of a device, such as cookies or mobile advertising IDs.",
+    "de": "Blis ist ein Unternehmen für standortbezogene Werbung. Es verknüpft Daten wie Standortkoordinaten und historische Standortdaten aus Werbe-Gebotsanfragen mit pseudonymen Gerätekennungen wie Cookies oder mobilen Werbe-IDs."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "location"
+  ],
+  "removal": {
+    "email": "privacy@blis.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Blis Global Ltd, 85 Great Portland Street, London W1W 7LT, United Kingdom",
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Blis Global Ltd, the parent company, is the controller for data held by the Blis group and takes rights requests at privacy@blis.com. Its data is keyed to cookies and mobile advertising IDs, so a request should include the advertising ID of the device concerned. Blis' policy pages load their text dynamically and could only be checked through search results.",
+      "de": "Blis Global Ltd ist als Muttergesellschaft für die Daten der Blis-Gruppe verantwortlich und nimmt Betroffenenanfragen unter privacy@blis.com entgegen. Die Daten hängen an Cookies und mobilen Werbe-IDs, eine Anfrage sollte daher die Werbe-ID des betroffenen Geräts enthalten. Die Richtlinienseiten von Blis laden ihren Text dynamisch und ließen sich nur über Suchergebnisse prüfen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://blis.com/blis-privacy-policy-for-online-advertising-and-related-uses/",
+      "evidence": "If you wish to exercise any of the above rights, please contact us at privacy@blis.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://blis.com/blis-privacy-policy-for-online-advertising-and-related-uses/",
+      "evidence": "Blis Global Ltd, the parent company, is the controller of any personal data held about you by the Blis group",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://blis.com/blis-privacy-policy-for-online-advertising-and-related-uses/",
+      "evidence": "associated with one or more pseudonymous identifiers linked to your device, such as cookies or Mobile Advertising IDs",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://blis.com/wp-content/uploads/2018/11/Blis-Privacy-policy_30_Nov-1.pdf",
+      "evidence": "much of our device tracking comes from advertising bid requests and information associated with device IDs in bid requests",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://ico.org.uk/ESDWebPages/Entry/ZA113120",
+      "evidence": "Blis Global Ltd ... ZA113120 ... 85 Great Portland Street London W1W 7LT ... 22 April 2027 ... BlisMedia",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

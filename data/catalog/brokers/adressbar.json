@@ -1,0 +1,133 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "adressbar",
+  "name": "adressbar.de",
+  "legalName": "Fabian Wolf Data Services",
+  "website": "https://adressbar.de",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "adressbar.de sells business address lists compiled from public directories and registers. Records can include the company name, managing directors, postal address, phone, fax, website and email.",
+    "de": "adressbar.de verkauft Firmenadresslisten, die aus öffentlichen Verzeichnissen und Registern zusammengestellt werden. Datensätze können Firmenname, Geschäftsführung, Anschrift, Telefon, Fax, Website und E-Mail enthalten."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles",
+    "employer",
+    "address",
+    "phone",
+    "workEmail"
+  ],
+  "removal": {
+    "email": "datenschutz@adressbar.de",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": "https://adressbar.de/datenschutz-anfrage/",
+    "postal": "Fabian Wolf Data Services, Brehmstraße 3, 40239 Düsseldorf, Germany",
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "name",
+      "address",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy request center first asks for the request type (access, or objection and erasure) and an email address that must be confirmed. adressbar.de reserves the right to ask for suitable identification after a request. The controller publishes datenschutz@adressbar.de, and the external data protection officer is Dr. Sebastian Kraska, IITR Datenschutz GmbH (email@iitr.de).",
+      "de": "Das Datenschutz-Anfrage-Center fragt zuerst den Anfragetyp ab (Auskunft oder Widerspruch und Löschung) und verlangt eine E-Mail-Adresse, die bestätigt werden muss. adressbar.de behält sich vor, nach einem Antrag eine geeignete Identifizierung zu verlangen. Der Verantwortliche nennt datenschutz@adressbar.de, externer Datenschutzbeauftragter ist Dr. Sebastian Kraska, IITR Datenschutz GmbH (email@iitr.de)."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://adressbar.de/datenschutz-anfrage/",
+      "evidence": "Verantwortlicher für die Datenverarbeitung ist: Fabian Wolf Data Services, Brehmstraße 3, 40239 Düsseldorf, ... Deutschland, +49 211 96665650, datenschutz@adressbar.de",
+      "supports": [
+        "email",
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://adressbar.de/datenschutz-anfrage/",
+      "evidence": "Dr. Sebastian Kraska, IITR Datenschutz GmbH, Marienplatz 2, 80331 München, Deutschland, +49 89 18917360, email@iitr.de",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://adressbar.de/datenschutz-anfrage/",
+      "evidence": "nennen Sie uns im ersten Schritt Ihren Anfrage Typ und bestätigen Sie Ihre E-Mail Adresse.",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://adressbar.de/datenschutz-anfrage/",
+      "evidence": "Wählen Sie Ihren Anfrage Typ aus: ... Auskunftsrecht ... Widerspruch/Löschung",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://adressbar.de/haeufige-fragen/",
+      "evidence": "Wir bitten um Ihr Verständnis dass wir nach Ihrem Antrag berechtigt sind ggf. eine geeignete Identifizierung von Ihnen zu verlangen.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://adressbar.de/haeufige-fragen/",
+      "evidence": "Wir stehen Ihnen jederzeit für eine Auskunft sowie eine Berichtigung oder einen Widerspruch/Löschung über evtl. verarbeitete Daten von Ihnen oder Ihrer Firma zur Verfügung.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://adressbar.de/haeufige-fragen/",
+      "evidence": "Alle Adressen und Daten werden aus verschiedenen legalen und öffentlichen Verzeichnissen",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://adressbar.de/haeufige-fragen/",
+      "evidence": "Firmentitel ... Geschäftsführung/Briefanrede (je nach Verfügbarkeit) ... Straße/Hausnummer/Adresszusatz ... Telefon/Fax/Webseite/E-Mail (je nach Verfügbarkeit)",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

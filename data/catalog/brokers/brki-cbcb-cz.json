@@ -1,0 +1,157 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "brki-cbcb-cz",
+  "name": "BRKI · Bankovní registr klientských informací",
+  "legalName": "CBCB Czech Banking Credit Bureau, a.s. (operator; the participating banks are joint controllers)",
+  "website": "https://cbcb.cz",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "CZ"
+  ],
+  "headquarters": "CZ",
+  "summary": {
+    "en": "BRKI is the Czech banks' shared register of client credit information, operated by CBCB with the banks as joint controllers. It holds identification data such as names, birth dates, birth numbers and addresses together with loan applications and data on credit obligations and their repayment.",
+    "de": "BRKI ist das gemeinsame Kreditinformationsregister der tschechischen Banken, betrieben von CBCB mit den Banken als gemeinsam Verantwortlichen. Es enthält Identifikationsdaten wie Namen, Geburtsdaten, Geburtsnummern und Adressen sowie Kreditanträge und Daten zu Kreditverpflichtungen und deren Rückzahlung."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address",
+    "creditData"
+  ],
+  "removal": {
+    "email": "klient@crif.com",
+    "emailLanguages": [
+      "cs"
+    ],
+    "formUrl": null,
+    "postal": "CRIF - Czech Credit Bureau, a.s., Klientské centrum, Štětkova 1638/18, 140 00 Praha 4, Czech Republic",
+    "identifiers": [
+      "name",
+      "birthDate"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Rights are handled by the client centre that CRIF runs for BRKI. E-mail requests must carry a qualified electronic signature, and there are power of attorney forms for representatives. CBCB states that no GDPR ground for objection applies and that erasure is only possible once the retention period (four years after the credit relationship ends) is exceeded.",
+      "de": "Die Rechte werden über das von CRIF für BRKI betriebene Kundenzentrum bearbeitet. E-Mail-Anträge brauchen eine qualifizierte elektronische Signatur, für Vertreter gibt es Vollmachtsformulare. CBCB erklärt, dass kein DSGVO-Widerspruchsgrund greift und eine Löschung erst nach Ablauf der Speicherfrist (vier Jahre nach Ende des Kreditverhältnisses) möglich ist."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://cbcb.cz/gdpr/",
+      "evidence": "společnými správci údajů v BRKI jsou banky.",
+      "supports": [
+        "exists",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cbcb.cz/gdpr/",
+      "evidence": "jméno, příjmení, datum narození, rodné číslo, adresa",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cbcb.cz/gdpr/",
+      "evidence": "údaje o finančních závazcích klienta z úvěrových smluv s bankami",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cbcb.cz/gdpr/",
+      "evidence": "Svá práva můžete uplatnit v Klientském centru provozovaném společností CRIF.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cbcb.cz/gdpr/",
+      "evidence": "není dán žádný z důvodů v GDPR pro vznesení námitky.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cbcb.cz/gdpr/",
+      "evidence": "vznikne podle GDPR právo na výmaz pouze v případě, že by byla překročena lhůta zpracování.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://kolikmam.cz/klientske-centrum",
+      "evidence": "klient@crif.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://kolikmam.cz/klientske-centrum",
+      "evidence": "elektronické žádosti podepsané pomocí zaručeného elektronického podpisu s certifikátem",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://kolikmam.cz/klientske-centrum",
+      "evidence": "Plná moc k žádosti o výpis (FO)",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://kolikmam.cz/klientske-centrum",
+      "evidence": "Štětkova 1638/18,",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://kolikmam.cz/klientske-centrum",
+      "evidence": "Provozovatelem Klientského centra je CRIF.",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

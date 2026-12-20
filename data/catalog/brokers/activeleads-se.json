@@ -1,0 +1,103 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "activeleads-se",
+  "name": "Active Leads",
+  "legalName": "Active Leads AB",
+  "website": "https://www.activeleads.se",
+  "categories": [
+    "marketing-lists",
+    "b2b-contacts"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "SE"
+  ],
+  "headquarters": "SE",
+  "summary": {
+    "en": "Active Leads is a Stockholm lead generation company that supplies consumer and business leads and telemarketing lists to client companies for telemarketing, email and postal marketing.",
+    "de": "Active Leads ist ein Stockholmer Unternehmen für Leadgenerierung, das Firmenkunden Verbraucher- und Geschäftskontakte sowie Telefonmarketinglisten für Telefon-, E-Mail- und Postwerbung liefert."
+  },
+  "dataCategories": [
+    "phone",
+    "email"
+  ],
+  "removal": {
+    "email": "privacy@activeleads.se",
+    "emailLanguages": [
+      "sv",
+      "en"
+    ],
+    "formUrl": "https://www.activeleads.se/copy-of-om-oss?lang=en",
+    "postal": "Active Leads AB, Västmannagatan 66, 113 25 Stockholm, Sweden",
+    "identifiers": [
+      "name",
+      "email",
+      "phone"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "The removal page is aimed at people who received sales calls: it offers a removal form and names privacy@activeleads.se for further questions. After removal the email address and phone number are put on a blacklist so that they are not used again.",
+      "de": "Die Löschseite richtet sich an Personen, die Werbeanrufe erhalten haben: Sie bietet ein Löschformular und nennt privacy@activeleads.se für weitere Fragen. Nach der Löschung kommen E-Mail-Adresse und Telefonnummer auf eine Sperrliste, damit sie nicht erneut verwendet werden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.activeleads.se/copy-of-om-oss?lang=en",
+      "evidence": "You can also email us at privacy@activeleads.se if you have other questions.",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.activeleads.se/copy-of-om-oss?lang=en",
+      "evidence": "Have you received phone calls and would you like to be removed from our database? ... Please fill out the form below and we will remove your data.",
+      "supports": [
+        "formUrl",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.activeleads.se/copy-of-om-oss?lang=en",
+      "evidence": "...your email and phone number will be placed on our blacklist...",
+      "supports": [
+        "suppressionList",
+        "identifiers",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.activeleads.se/copy-of-om-oss?lang=en",
+      "evidence": "Active Leads AB ... Västmannagatan 66, 113 25 Stockholm",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.activeleads.se/?lang=en",
+      "evidence": "We can provide both freshly registered co-reg/co-spons leads and telemarketing lists. ... Whether you need segmentation of the size of the company, number of employees, turnover, industry",
+      "supports": [
+        "summary",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

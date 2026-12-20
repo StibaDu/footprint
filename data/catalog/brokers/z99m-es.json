@@ -1,0 +1,119 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "z99m-es",
+  "name": "Z99M",
+  "legalName": "Z99M Digital Consulting, S.L.",
+  "website": "https://z99m.com",
+  "categories": [
+    "marketing-lists"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "ES"
+  ],
+  "headquarters": "ES",
+  "summary": {
+    "en": "Z99M Digital Consulting collects personal data through online prize draw entry forms and offers marketing databases segmented by mobile and landline number, postal address and email. It passes data to companies in sectors such as finance, insurance, telecoms and energy so that they can contact the people concerned.",
+    "de": "Z99M Digital Consulting erhebt personenbezogene Daten über Teilnahmeformulare für Online-Gewinnspiele und bietet Marketingdatenbanken an, segmentiert nach Mobil- und Festnetznummer, Postanschrift und E-Mail. Die Daten gibt das Unternehmen an Firmen etwa aus Finanzen, Versicherung, Telekommunikation und Energie weiter, damit diese die Betroffenen kontaktieren können."
+  },
+  "dataCategories": [
+    "name",
+    "email",
+    "phone",
+    "address"
+  ],
+  "removal": {
+    "email": "privacidad@z99m.com",
+    "emailLanguages": [
+      "es"
+    ],
+    "formUrl": "https://www.gran-sorteo.com/unsubscribe.php",
+    "postal": "Z99M Digital Consulting, S.L., Carretera de Coín 45, 29140 Churriana, Málaga, Spain",
+    "identifiers": [
+      "email",
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Z99M asks for an identity document with every rights request. Its data protection officer is dpo@z99m.com. The unsubscribe page on gran-sorteo.com stops marketing messages; companies that already received the data need their own request.",
+      "de": "Z99M verlangt bei jedem Antrag ein Ausweisdokument. Der Datenschutzbeauftragte ist unter dpo@z99m.com erreichbar. Die Abmeldeseite auf gran-sorteo.com beendet Werbenachrichten; Firmen, die die Daten bereits erhalten haben, brauchen einen eigenen Antrag."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://z99m.com/politica-de-privacidad/",
+      "evidence": "a la dirección privacidad@z99m.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://z99m.com/politica-de-privacidad/",
+      "evidence": "debiendo acreditar en cualquier caso su identidad mediante documento identificativo.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://z99m.com/politica-de-privacidad/",
+      "evidence": "Z99M Digital Consulting, S.L. con NIF B06916977 y dirección en Carretera de Coín 45, 29140 Churriana, Málaga.",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://z99m.com/politica-de-privacidad/",
+      "evidence": "Los datos los obtenemos a través de los formularios de participación en el sorteo",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://z99m.com/politica-de-privacidad/",
+      "evidence": "con la finalidad que puedan ponerse en contacto con usted.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://z99m.com/",
+      "evidence": "ofrecemos bases de datos segmentadas por teléfono móvil, teléfono fijo, dirección postal, correo electrónico",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://z99m.com/",
+      "evidence": "Baja de usuario: https://www.gran-sorteo.com/unsubscribe.php",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

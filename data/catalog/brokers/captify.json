@@ -1,0 +1,125 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "captify",
+  "name": "Captify",
+  "legalName": "Captify Technologies Limited",
+  "website": "https://captifytechnologies.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "GB",
+    "EU"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Captify runs a search intelligence engine for programmatic advertising and insights. It collects cookie IDs, other persistent IDs, IP addresses, search terms and device types through publisher partners and derives inferences about behaviour, preferences and attitudes to show more relevant ads.",
+    "de": "Captify betreibt eine Search-Intelligence-Engine für programmatische Werbung und Analysen. Über Publisher-Partner erhebt das Unternehmen Cookie-IDs, weitere dauerhafte Kennungen, IP-Adressen, Suchbegriffe und Gerätetypen und leitet daraus Annahmen über Verhalten, Vorlieben und Einstellungen ab, um relevantere Werbung auszuspielen."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "interests"
+  ],
+  "removal": {
+    "email": "privacy@captify.co.uk",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.youronlinechoices.com/uk/your-ad-choices",
+    "postal": "Captify Technologies Ltd, 5 Langley Street, London WC2H 9JA, United Kingdom",
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Captify needs the unique ID of the relevant cookie to locate data, so a request without it may not match a profile. Its opt-out sets a cookie in the browser. Agents need written proof of permission and Captify may verify the person's identity directly.",
+      "de": "Captify braucht die eindeutige ID des betreffenden Cookies, um Daten zu finden, ohne sie lässt sich ein Profil eventuell nicht zuordnen. Der Opt-out setzt ein Cookie im Browser. Bevollmächtigte brauchen einen schriftlichen Nachweis, und Captify kann die Identität der Person direkt prüfen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://captifytechnologies.com/privacy-policy/",
+      "evidence": "[privacy@captify.co.uk](mailto:privacy@captify.co.uk)",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://captifytechnologies.com/privacy-policy/",
+      "evidence": "You can designate an authorized agent to submit requests on your behalf.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://captifytechnologies.com/privacy-policy/",
+      "evidence": "Our Search Intelligence engine powers programmatic advertising and insights",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://captifytechnologies.com/privacy-policy/",
+      "evidence": "Inferences, including inferred trends, behaviours, preferences, attitudes and sentiment based on collected data.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://captifytechnologies.com/privacy-policy/",
+      "evidence": "the unique ID of the relevant cookie",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://captifytechnologies.com/privacy-policy/",
+      "evidence": "may require specific information from you for the limited purpose",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://captifytechnologies.com/privacy-policy/",
+      "evidence": "https://www.youronlinechoices.com/uk/your-ad-choices",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://captifytechnologies.com/privacy-policy/",
+      "evidence": "refers to Captify Technologies Limited, (registered in England with company number 07620174)",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

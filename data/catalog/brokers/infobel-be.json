@@ -1,0 +1,98 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "infobel-be",
+  "name": "Infobel",
+  "legalName": "Infobel SA",
+  "website": "https://www.infobel.com",
+  "categories": [
+    "phone-directory",
+    "company-directory",
+    "b2b-contacts"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "BE",
+    "FR"
+  ],
+  "headquarters": "BE",
+  "summary": {
+    "en": "Infobel SA (formerly Kapitol SA) in Brussels runs the Infobel online telephone directories with private and business listings and sells B2B data through Infobel Pro.",
+    "de": "Die Infobel SA (früher Kapitol SA) in Brüssel betreibt die Online-Telefonverzeichnisse von Infobel mit Privat- und Firmeneinträgen und verkauft B2B-Daten über Infobel Pro."
+  },
+  "dataCategories": [
+    "name",
+    "phone"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "fr",
+      "nl",
+      "en"
+    ],
+    "formUrl": "https://dpo.infobel.com/",
+    "postal": "DPO, INFOBEL S.A., Chaussée de St Job 506, 1180 Brussels, Belgium",
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Infobel takes access, correction and deletion requests through its DPO form at dpo.infobel.com or by post to its data protection officer in Brussels; deletion is subject to conditions. Its current privacy policy names no e-mail address, and the earlier page that named dpo@infobel.com no longer exists. In 2024 the Belgian data protection authority noted three ways to request erasure. www.infobel.com excludes Anthropic's crawlers in its robots.txt, so its pages were not read.",
+      "de": "Infobel nimmt Anträge auf Auskunft, Berichtigung und Löschung über das DPO-Formular unter dpo.infobel.com oder per Post an den Datenschutzbeauftragten in Brüssel entgegen; die Löschung ist an Bedingungen geknüpft. Die aktuelle Datenschutzerklärung nennt keine E-Mail-Adresse, und die frühere Seite mit dpo@infobel.com gibt es nicht mehr. Die belgische Datenschutzbehörde stellte 2024 drei Wege für Löschanträge fest. www.infobel.com schließt die Crawler von Anthropic in seiner robots.txt aus, deshalb wurden diese Seiten nicht gelesen."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.infobelpro.com/privacy",
+      "evidence": "For any questions or requests regarding this Privacy Policy or your personal data, please contact our Data Protection Officer: ... Online form: dpo.infobel.com",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.infobelpro.com/privacy",
+      "evidence": "DPO ... INFOBEL S.A. Chaussée de St Job 506 1180 Brussels, Belgium",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.infobelpro.com/privacy",
+      "evidence": "This Policy is established by INFOBEL SA, registered office at 1180 Uccle, Chaussée De Saint-Job 506",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.edpb.europa.eu/news/belgian-sa-rejects-a-complaint-against-an-online-telephone-directory_en",
+      "evidence": "KAPITOL S.A. (new name: INFOBEL S.A.), controller name anonymised in the decision sent to the EDPB ... data subjects have three ways to request data erasure ... Date of final decision: 26 June 2024",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.infobel.com/fr/france/Landing/PersonalDataProtection",
+      "evidence": "[not read: robots.txt disallows ClaudeBot and anthropic-ai on www.infobel.com, and no snippet of this page was found]",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-09",
+  "verification": "partial"
+}

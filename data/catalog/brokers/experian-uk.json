@@ -1,0 +1,121 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "experian-uk",
+  "name": "Experian UK",
+  "legalName": "Experian Limited",
+  "website": "https://www.experian.co.uk",
+  "categories": [
+    "credit-bureau",
+    "marketing-lists",
+    "data-enrichment"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Experian Limited is a UK credit reference agency. Its Experian Marketing Services business compiles consumer contact data such as name, postal address, email address and mobile number, plus dates of birth and modelled household profiles, which it uses to help clients with their marketing.",
+    "de": "Experian Limited ist eine britische Kreditauskunftei. Der Geschäftsbereich Experian Marketing Services stellt Kontaktdaten von Verbrauchern wie Name, Postanschrift, E-Mail-Adresse und Mobilnummer sowie Geburtsdaten und modellierte Haushaltsprofile zusammen und nutzt sie für das Marketing seiner Kunden."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "email",
+    "phone",
+    "birthDate",
+    "creditData",
+    "interests"
+  ],
+  "removal": {
+    "email": "uk.dpo@experian.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.experianmarketingservices.digital/OptOut/OptOut",
+    "postal": "The Data Protection Officer, c/o Experian Customer Service Team, Experian Ltd, PO Box 8000, Nottingham NG80 7WF, United Kingdom",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "birthDate",
+      "email"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "Experian keeps a minimal suppression record after a marketing opt-out and rebuilds its marketing database monthly, so the data is fully removed at the next build. Requests by a third party need a signed and dated letter from the person and a copy of an official ID. Credit reference data is handled separately from marketing data.",
+      "de": "Experian behält nach einem Marketing-Widerspruch einen minimalen Sperreintrag und baut die Marketingdatenbank monatlich neu auf, sodass die Daten beim nächsten Aufbau vollständig entfernt sind. Anfragen durch Dritte brauchen ein unterschriebenes und datiertes Schreiben der Person und eine Kopie eines amtlichen Ausweises. Kreditauskunftsdaten werden getrennt von Marketingdaten behandelt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.experian.co.uk/privacy/consumer-information-portal/data-rights/your-rights/",
+      "evidence": "then please contact our Data Protection Officer (DPO) by email at uk.dpo@experian.com",
+      "supports": [
+        "exists",
+        "email",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.co.uk/privacy/consumer-information-portal/data-rights/your-rights/",
+      "evidence": "we will, in the first instance, hold the minimum amount of personal data necessary on our suppression file",
+      "supports": [
+        "suppressionList",
+        "formUrl",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.co.uk/privacy/consumer-information-portal/summary",
+      "evidence": "name, postal address, email address, mobile phone number",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.co.uk/privacy/consumer-information-portal/summary",
+      "evidence": "We process personal data to allow us to create products and services that help our clients improve their marketing",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.co.uk/consumer/data-access/thirdparty.html",
+      "evidence": "A signed and dated letter from the person whose data you'd like to access.",
+      "supports": [
+        "agents",
+        "identityCheck",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.experian.co.uk/consumer/dsar/privacy.html",
+      "evidence": "When we refer to ‘Experian’ in this Privacy Policy, we mean Experian Limited.",
+      "supports": [
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

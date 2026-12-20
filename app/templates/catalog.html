@@ -1,0 +1,149 @@
+{% extends "base.html" %}
+{% block title %}Broker catalog{% endblock %}
+{% block heading %}Data broker catalog{% endblock %}
+{% block subheading %}<p class="subheading">Choose brokers you want to hear from you. Each selection becomes a draft removal request; nothing is sent until you review and approve it. The catalog is filtered to Germany and EU-focused brokers by default.</p>{% endblock %}
+{% block actions %}
+<a class="btn" href="/requests?status=draft">Open drafts{% if draft_count %} ({{ draft_count }}){% endif %}</a>
+{% endblock %}
+
+{% block content %}
+<div class="catalog-head">
+  <div class="catalog-stats">
+    <span class="pill pill-green">{{ stats.de }} focused on Germany</span>
+    <span class="pill pill-blue">{{ stats.eu }} relevant to DE / EU residents</span>
+    <span class="pill pill-gray">{{ stats.email_all }} with verified email overall</span>
+  </div>
+  <span class="pill pill-amber pill-wrap">Catalog: Tarnblau, Apache-2.0. Entries checked 6 to 9 Dec 2026.</span>
+</div>
+
+<form class="card card-pad card-soft mb-16" method="get" action="/catalog">
+  <div class="filter-bar">
+    <div class="field">
+      <label for="cat-q">Search</label>
+      <input id="cat-q" name="q" type="text" value="{{ args.q }}" placeholder="Name, category, country…">
+    </div>
+    <div class="field narrow">
+      <label for="cat-scope">Relevance</label>
+      <select id="cat-scope" name="scope">
+        <option value="de" {% if args.scope == 'de' %}selected{% endif %}>Germany + EU</option>
+        <option value="de_only" {% if args.scope == 'de_only' %}selected{% endif %}>Focused on Germany</option>
+        <option value="email" {% if args.scope == 'email' %}selected{% endif %}>Has an email contact</option>
+        <option value="all" {% if args.scope == 'all' %}selected{% endif %}>Entire catalog</option>
+      </select>
+    </div>
+    <div class="field narrow">
+      <label for="cat-category">Category</label>
+      <select id="cat-category" name="category">
+        <option value="">All categories</option>
+        {% for c in categories %}<option value="{{ c }}" {% if args.category == c %}selected{% endif %}>{{ c.replace('-', ' ')|title }}</option>{% endfor %}
+      </select>
+    </div>
+    <div class="field narrow">
+      <label for="cat-auto">Channel</label>
+      <select id="cat-auto" name="automation">
+        <option value="">Any channel</option>
+        <option value="email" {% if args.automation == 'email' %}selected{% endif %}>Email-ready</option>
+        <option value="assisted" {% if args.automation == 'assisted' %}selected{% endif %}>Form / manual</option>
+      </select>
+    </div>
+    <div class="field narrow" style="flex:0 1 auto;">
+      <span class="field-label">Options</span>
+      <label class="check-pill"><input type="checkbox" name="email_only" value="1" {% if args.email_only %}checked{% endif %}> Email only</label>
+      <label class="check-pill"><input type="checkbox" name="include_credit" value="1" {% if args.include_credit != '0' %}checked{% endif %}> Credit agencies</label>
+    </div>
+    <button class="btn btn-primary" type="submit">Apply</button>
+    <a class="btn btn-ghost" href="/catalog">Reset</a>
+  </div>
+</form>
+
+<form method="post" action="/catalog/queue" id="catalog-form">
+  <div class="row-between mb-12">
+    <div class="row">
+      <label class="check-row" for="select-all-brokers">
+        <input type="checkbox" id="select-all-brokers" data-check-all="broker_ids" data-scope="#broker-list">
+        <span><strong>Select all on this page</strong> <span class="muted small">({{ brokers|length }} shown)</span></span>
+      </label>
+      <span class="pill pill-gray"><span data-selected-count="broker_ids">0</span> selected</span>
+    </div>
+    <span class="muted small">Showing {{ (page - 1) * 48 + 1 if total else 0 }} to {{ [(page * 48), total]|min }} of {{ total }} brokers</span>
+  </div>
+
+  <div class="callout callout-warn mb-16">
+    <div><strong>Review before selecting credit agencies and B2B data providers.</strong> Credit bureaus (e.g. SCHUFA, Creditreform) may hold data under legal obligations and cannot delete everything. You can still send a GDPR request asking them to erase what is not legally required and explain any retention. Phone and business directories may only need an objection to publication.</div>
+  </div>
+
+  {% if brokers %}
+  <div class="broker-grid" id="broker-list">
+    {% for b in brokers %}
+    {% set q = b.queued %}
+    {% set blocked = q and q.status not in ('verified_removed', 'rejected', 'closed') %}
+    <article class="broker-card {% if blocked %}queued{% endif %}">
+      <div class="broker-head">
+        <input class="broker-check" type="checkbox" name="broker_ids" value="{{ b.id }}" aria-label="Select {{ b.name }}" {% if blocked %}disabled{% endif %}>
+        <div class="grow">
+          <div class="broker-name">{{ b.name }}</div>
+          {% if b.legal_name and b.legal_name != b.name %}<div class="broker-legal">{{ b.legal_name }}</div>{% endif %}
+        </div>
+        {% if q %}
+          {% if blocked %}
+          <a class="pill pill-blue" href="/requests/{{ q.id }}" style="text-decoration:none;">{{ q.status|status_label }} (#{{ q.id }})</a>
+          {% else %}
+          <span class="pill pill-gray">Previously removed</span>
+          {% endif %}
+        {% endif %}
+      </div>
+
+      <div class="broker-badges">
+        {% if b.in_de %}<span class="pill pill-green">DE focus</span>{% elif b.in_eu %}<span class="pill pill-blue">EU</span>{% endif %}
+        {% if b.has_email %}<span class="pill pill-green">Email contact</span>{% else %}<span class="pill pill-amber">Form / manual</span>{% endif %}
+        {% if b.is_credit %}<span class="pill pill-red">Credit bureau, read note</span>{% endif %}
+        {% for c in b.categories[:2] %}<span class="pill pill-gray">{{ c.replace('-', ' ')|title }}</span>{% endfor %}
+      </div>
+
+      <p class="broker-summary">{{ b.summary }}</p>
+
+      <div class="broker-contact">
+        {% if b.email %}
+        <div><span class="muted">Privacy email:</span> <a href="mailto:{{ b.email }}">{{ b.email }}</a></div>
+        {% else %}
+        <div class="muted">No verified privacy email. A removal letter and link will be prepared for manual submission.</div>
+        {% endif %}
+        {% if b.identity_check == 'may-request-id' %}<div class="tiny muted">May ask for proof of identity. Footprint will flag that as an action, not upload ID automatically.</div>{% endif %}
+      </div>
+
+      <div class="broker-meta">
+        {% if b.form_url %}<a href="{{ b.form_url }}" target="_blank" rel="noopener noreferrer nofollow">Opt-out page</a>{% endif %}
+        {% if b.website %}<a href="{{ b.website }}" target="_blank" rel="noopener noreferrer nofollow">Website</a>{% endif %}
+        {% if b.verified_at %}<span>Checked {{ b.verified_at }}</span>{% endif %}
+        {% set ns = namespace(url='') %}
+        {% for s in b.sources %}{% if not ns.url and s.url %}{% set ns.url = s.url %}{% endif %}{% endfor %}
+        {% if ns.url %}<a href="{{ ns.url }}" target="_blank" rel="noopener noreferrer nofollow">Source</a>{% endif %}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="card empty">
+    <h3>No brokers match these filters</h3>
+    <p>Try widening the relevance scope or clearing the search.</p>
+    <a class="btn" href="/catalog">Reset filters</a>
+  </div>
+  {% endif %}
+
+  <div class="bulk-bar">
+    <div>
+      <strong><span data-selected-count="broker_ids">0</span> broker(s) selected</strong>
+      <div class="small muted">Creates draft requests only. No email is sent from this page.</div>
+    </div>
+    <button class="btn btn-primary" type="submit" {% if not brokers %}disabled{% endif %}>Create draft requests</button>
+  </div>
+</form>
+
+{% if pages > 1 %}
+<nav class="pagination" aria-label="Catalog pages">
+  {% if page > 1 %}<a class="btn btn-sm" href="{{ page_url(page - 1) }}">Previous page</a>{% endif %}
+  <span>Page {{ page }} of {{ pages }}</span>
+  {% if page < pages %}<a class="btn btn-sm" href="{{ page_url(page + 1) }}">Next page</a>{% endif %}
+</nav>
+{% endif %}
+{% endblock %}

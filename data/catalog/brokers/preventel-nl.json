@@ -1,0 +1,106 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "preventel-nl",
+  "name": "Preventel",
+  "legalName": "Stichting Preventel",
+  "website": "https://www.preventel.nl",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "NL"
+  ],
+  "headquarters": "NL",
+  "summary": {
+    "en": "Preventel is a foundation of Dutch telecom providers that keeps a register of customers with payment arrears, including name, date of birth, nationality, home and email address, ID document number, IBAN and phone number, which participating providers consult to check the creditworthiness of prospective customers.",
+    "de": "Preventel ist eine Stiftung niederländischer Telekommunikationsanbieter, die ein Register von Kunden mit Zahlungsrückständen führt, mit Name, Geburtsdatum, Staatsangehörigkeit, Wohn- und E-Mail-Adresse, Ausweisnummer, IBAN und Telefonnummer, das teilnehmende Anbieter zur Bonitätsprüfung neuer Kunden abfragen."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address",
+    "email",
+    "phone",
+    "creditData"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "nl"
+    ],
+    "formUrl": "https://www.preventel.nl/inzageverzoeken-bezwaren",
+    "postal": null,
+    "identifiers": [
+      "name",
+      "birthDate",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "email",
+      "phone"
+    ],
+    "agents": "not-accepted",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Access and objection requests are filed via the website with an iDIN bank login, or with a signed form and supporting documents by post. Preventel says only the person may see their own data. Registrations are deleted once the payment arrears are cleared.",
+      "de": "Auskunfts- und Widerspruchsanträge laufen über die Website mit iDIN-Bankanmeldung oder per unterschriebenem Formular mit Belegen per Post. Laut Preventel darf nur die betroffene Person ihre Daten einsehen. Einträge werden gelöscht, sobald der Zahlungsrückstand beglichen ist."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.preventel.nl/privacy-statement",
+      "evidence": "Het betreft enkel identificerende gegevens, zoals uw naam (achternaam, voornaam/-letters), geboortedatum, nationaliteit,",
+      "supports": [
+        "dataCategories",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.preventel.nl/privacy-statement",
+      "evidence": "Preventel deelt uw gegevens alleen met de deelnemende telecomaanbieders.",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.preventel.nl/privacy-statement",
+      "evidence": "Verzoeken om inzage of bezwaren kunt u via de website indienen.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.preventel.nl/privacy-statement",
+      "evidence": "Omdat u alleen uw eigen gegevens mag inzien, is Preventel verplicht uw identiteit vast te stellen.",
+      "supports": [
+        "agents",
+        "identityCheck",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.preventel.nl/privacy-statement",
+      "evidence": "Uw gegevens worden niet langer bewaard dan nodig en verwijderd zodra de betaalachterstand is ingelopen.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

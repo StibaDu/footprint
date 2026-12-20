@@ -1,0 +1,138 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "ecometrie-annuaires-fr",
+  "name": "Tel.fr / Annuaire Inversé France",
+  "legalName": "Ecometrie SAS",
+  "website": "https://www.tel.fr",
+  "categories": [
+    "phone-directory",
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Ecometrie publishes Tel.fr, a French online directory of professionals and private individuals with a reverse phone lookup, and Annuaire Inversé France, a reverse lookup that identifies the holder of a phone number. Both sites share one opposition form.",
+    "de": "Ecometrie betreibt Tel.fr, ein französisches Online-Verzeichnis für Gewerbetreibende und Privatpersonen mit Rückwärtssuche, und Annuaire Inversé France, eine Rückwärtssuche, die den Inhaber einer Telefonnummer ermittelt. Beide Seiten nutzen ein gemeinsames Widerspruchsformular."
+  },
+  "dataCategories": [
+    "name",
+    "phone",
+    "address"
+  ],
+  "removal": {
+    "email": "dpo@bjinvest-group.com",
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": "https://www.tel.fr/opposition",
+    "postal": "Ecometrie, DPO, 244 route de Seysses, 31100 Toulouse, France",
+    "identifiers": [
+      "name",
+      "address",
+      "phone"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "accepted",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "Tel.fr and annuaire-inverse-france.com were shut down: since December 2026 every page answers HTTP 410 and the start page says the service has been permanently decommissioned. The Tel.fr privacy policy names the DPO of Ecometrie in Toulouse with the address dpo@bjinvest-group.com. The shared opposition form at tel.fr/opposition removes a number from Tel.fr and Annuaire Inversé France, asks for the line holder's name, address and number and accepts the holder or a duly mandated person. Ecometrie keeps people who opposed on a list without time limit so their data is not republished. Only a request to one's telecom operator stops the number from being passed to directories in general. In December 2026 the TLS certificate of www.tel.fr had expired, so browsers may show a warning.",
+      "de": "Tel.fr und annuaire-inverse-france.com wurden eingestellt: Seit Dezember 2026 antworten alle Seiten mit HTTP 410, und die Startseite meldet, dass der Dienst dauerhaft abgeschaltet ist. Die Datenschutzerklärung von Tel.fr nennt den Datenschutzbeauftragten von Ecometrie in Toulouse mit der Adresse dpo@bjinvest-group.com. Das gemeinsame Widerspruchsformular unter tel.fr/opposition entfernt eine Nummer aus Tel.fr und Annuaire Inversé France, fragt Name, Anschrift und Nummer des Anschlussinhabers ab und akzeptiert den Inhaber oder eine ordnungsgemäß bevollmächtigte Person. Ecometrie führt Personen nach einem Widerspruch zeitlich unbegrenzt auf einer Liste, damit ihre Daten nicht erneut veröffentlicht werden. Nur ein Antrag beim eigenen Telefonanbieter verhindert die Weitergabe an Verzeichnisse allgemein. Im Dezember 2026 war das TLS-Zertifikat von www.tel.fr abgelaufen, Browser können daher eine Warnung zeigen."
+    }
+  },
+  "automation": "unsupported",
+  "status": "defunct",
+  "sources": [
+    {
+      "url": "https://www.tel.fr/",
+      "evidence": "Service Shut Down This service has been permanently decommissioned.",
+      "supports": [
+        "defunct"
+      ],
+      "checkedAt": "2026-12-18",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.tel.fr/corporate/politique-confidentialite",
+      "evidence": "Ecométrie - DPO 244, route de Seysses 31100 Toulouse ... dpo@bjinvest-group.com",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.tel.fr/corporate/politique-confidentialite",
+      "evidence": "Les individus ayant exercé leur droit d'opposition sont enregistrés dans une liste qui est conservée sans limitation de durée pour assurer l'impossibilité de republier les données personnelles ultérieurement.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.tel.fr/corporate/politique-confidentialite",
+      "evidence": "Le responsable de traitement du site est la société ECOMETRIE dont le siège social est situé : 244, route de Seysses - 31100 Toulouse.",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.tel.fr/opposition",
+      "evidence": "Tel.fr : Formulaire de contact - Demande d'opposition",
+      "supports": [
+        "formUrl",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.tel.fr/opposition",
+      "evidence": "dûment mandaté",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.annuaire-inverse-france.com/aide/questions_reponses",
+      "evidence": "En indiquant votre numéro dans ce formulaire : https://www.annuaire-inverse-france.com/opposition, vous rendrez toute identification à partir de votre numéro impossible.",
+      "supports": [
+        "identifiers",
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://tel.fr/annuaire-inverse/search",
+      "evidence": "Annuaire inversé - A qui appartient ce numéro - Tel.fr",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.tel.fr/robots.txt",
+      "evidence": "curl: (60) SSL certificate problem: certificate has expired",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-18",
+  "verification": "partial"
+}

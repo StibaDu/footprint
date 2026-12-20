@@ -1,0 +1,138 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "mediaposte-fr",
+  "name": "MEDIAPOSTE",
+  "legalName": "MEDIAPOSTE",
+  "website": "https://www.mediaposte.fr",
+  "categories": [
+    "address-trading",
+    "marketing-lists"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "MEDIAPOSTE, a subsidiary of La Poste, rents personal data collected by partner collectors and data brokers to advertisers for prospecting and loyalty campaigns. The data include names, postal addresses, phone numbers and email addresses.",
+    "de": "MEDIAPOSTE, eine Tochter von La Poste, vermietet personenbezogene Daten, die Partner und Datenhändler erhoben haben, an Werbetreibende für Akquise- und Kundenbindungskampagnen. Dazu gehören Namen, Postanschriften, Telefonnummern und E-Mail-Adressen."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "email"
+  ],
+  "removal": {
+    "email": "exercicedesdroits@mediaposte.fr",
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": "https://donneespersonnelles.mdpe.fr/",
+    "postal": "MEDIAPOSTE, DPO, 111 Boulevard Brune, Case postale D432, 75618 Paris Cedex 14, France",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "email",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "Requests go to exercicedesdroits@mediaposte.fr with first name, surname and postal address, or through the online form. When an erasure request reaches MEDIAPOSTE directly, it does not delete the data but marks it as opposed and forwards the deletion request to the partners that collected or brokered it. The opposition is kept in a suppression database for at least three years so the person stays excluded from new campaigns. The charter (version of 18 May 2026) does not mention representatives.",
+      "de": "Anträge gehen an exercicedesdroits@mediaposte.fr mit Vorname, Nachname und Postanschrift oder über das Onlineformular. Geht ein Löschantrag direkt bei MEDIAPOSTE ein, löscht MEDIAPOSTE die Daten nicht, sondern setzt sie auf Widerspruch und leitet den Löschwunsch an die Partner weiter, die sie erhoben oder vermittelt haben. Der Widerspruch bleibt mindestens drei Jahre in einer Sperrdatei, damit die Person von neuen Kampagnen ausgeschlossen bleibt. Die Charta (Fassung vom 18. Mai 2026) erwähnt keine Vertreter."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.mediaposte.fr/charte-dinformation/",
+      "evidence": "en écrivant à l’adresse exercicedesdroits@mediaposte.fr, en précisant votre nom, prénom et adresse",
+      "supports": [
+        "email",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mediaposte.fr/charte-dinformation/",
+      "evidence": "Ces droits peuvent être exercés via le formulaire",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mediaposte.fr/charte-dinformation/",
+      "evidence": "nous ne supprimons pas vos informations mais procédons à une mise en opposition",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mediaposte.fr/charte-dinformation/",
+      "evidence": "Constitution d’une base repoussoir afin de vous exclure durablement de toute nouvelle opération de prospection",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mediaposte.fr/charte-dinformation/",
+      "evidence": "Les informations permettant de prendre en compte votre opposition sont conservées au minimum 3 ans.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mediaposte.fr/charte-dinformation/",
+      "evidence": "louer les données collectées à destination de ses Partenaires Annonceurs",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mediaposte.fr/charte-dinformation/",
+      "evidence": "Nom ... Prénom ... Adresse postale ... Numéro de téléphone ... Adresse électronique",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mediaposte.fr/charte-dinformation/",
+      "evidence": "111, Boulevard Brune Case postale D432 75618 Paris Cedex 14",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.mediaposte.fr/charte-dinformation/",
+      "evidence": "Version du 18/05/2026",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

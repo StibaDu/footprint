@@ -1,0 +1,144 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "clearbit",
+  "name": "Clearbit (HubSpot Breeze Intelligence)",
+  "legalName": "HubSpot, Inc.",
+  "website": "https://clearbit.com",
+  "categories": [
+    "data-enrichment",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "CH",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Clearbit, now part of HubSpot, compiles business contact and professional data from public sources, third party providers and customers' enrichment use into a commercial dataset of professionals used for data enrichment.",
+    "de": "Clearbit, inzwischen Teil von HubSpot, stellt Geschäftskontakt- und Berufsdaten aus öffentlichen Quellen, von Drittanbietern und aus der Anreicherung durch Kunden zu einem kommerziellen Datensatz über Berufstätige zusammen, der zur Datenanreicherung dient."
+  },
+  "dataCategories": [
+    "name",
+    "workEmail",
+    "phone",
+    "address",
+    "jobTitle",
+    "employer",
+    "socialProfiles"
+  ],
+  "removal": {
+    "email": "privacy@hubspot.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.hubspot.com/hubspot-privacy-preferences",
+    "postal": "Clearbit, c/o HubSpot, Inc., ATTN: Privacy Team, 2 Canal Park, Cambridge, MA 02141, USA",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "HubSpot asks authorized agents to confirm their identity and authority. It may keep a record of the request so that the data stays deleted.",
+      "de": "HubSpot verlangt von Bevollmächtigten, Identität und Vollmacht nachzuweisen. Es kann einen Eintrag über den Antrag behalten, damit die Daten gelöscht bleiben."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://clearbit.com/privacy",
+      "evidence": "For EU, UK, and Swiss individuals, HubSpot, Inc. is the controller of your personal information.",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://clearbit.com/privacy",
+      "evidence": "You can also email us at privacy@hubspot.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://clearbit.com/privacy",
+      "evidence": "You will be required to verify your identity before we fulfill your request.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://clearbit.com/privacy",
+      "evidence": "Such information could include identifiers, such as name, title, department company name, company's officers,",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://clearbit.com/privacy",
+      "evidence": "business and/or cell phone numbers, fax number, office address, email addresses",
+      "supports": [
+        "dataCategories",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.hubspot.com/privacy-policy",
+      "evidence": "To opt out and delete your personal data from our commercial dataset of professionals, please fill out",
+      "supports": [
+        "formUrl",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.hubspot.com/privacy-policy",
+      "evidence": "We will require authorized agents to confirm their identity and authority, in accordance with applicable laws.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://legal.hubspot.com/privacy-policy",
+      "evidence": "including publicly available sources, third party providers, and customers who use our enrichment products.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://clearbit.com/ccpa",
+      "evidence": "We may retain a record of the request for the purpose of ensuring that the consumer’s personal information remains deleted",
+      "supports": [
+        "suppressionList",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

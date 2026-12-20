@@ -1,0 +1,138 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "marketscan-uk",
+  "name": "MarketScan",
+  "legalName": "Marketscan Data Solutions Ltd",
+  "website": "https://www.marketscan.co.uk",
+  "categories": [
+    "b2b-contacts",
+    "marketing-lists"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Marketscan Data Solutions Ltd licenses its Megabase database of UK business records for marketing, including company names and postal addresses and business contact information such as name, job title and email address. The data is licensed from Dun and Bradstreet and Corpdata and supplied to customers and authorised resellers.",
+    "de": "Marketscan Data Solutions Ltd lizenziert seine Megabase-Datenbank mit britischen Firmendatensätzen für Marketingzwecke, darunter Firmennamen und Postanschriften sowie geschäftliche Kontaktdaten wie Name, Position und E-Mail-Adresse. Die Daten stammen in Lizenz von Dun and Bradstreet und Corpdata und gehen an Kunden und autorisierte Wiederverkäufer."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "workEmail",
+    "employer",
+    "address"
+  ],
+  "removal": {
+    "email": "dataprotection@marketscan.co.uk",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Marketscan Data Solutions Ltd, Enterprise Centre, Terminus Road, Chichester, PO19 8FY, United Kingdom",
+    "identifiers": [
+      "name",
+      "workEmail"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests go to the Data Protection Officer by email, and MarketScan asks to allow up to 28 days for a response. It may ask for specific information such as a certified passport copy to confirm identity. Its contact records are licensed from Dun and Bradstreet and Corpdata, which hold the source data.",
+      "de": "Anfragen gehen per E-Mail an den Datenschutzbeauftragten, MarketScan bittet um bis zu 28 Tage für eine Antwort. Zur Identitätsprüfung kann es bestimmte Angaben wie eine beglaubigte Passkopie verlangen. Die Kontaktdatensätze stammen in Lizenz von Dun and Bradstreet und Corpdata, die die Quelldaten halten."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.marketscan.co.uk/privacy-policy/",
+      "evidence": "Original URL: https://www.marketscan.co.uk/privacy-policy/dataprotection@marketscan.co.uk",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.marketscan.co.uk/privacy-policy/",
+      "evidence": "please contact the Data Protection Officer by clicking this link",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.marketscan.co.uk/privacy-policy/",
+      "evidence": "Marketscan Data Solutions Ltd is a “data controller” for the purposes of this Privacy Policy.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.marketscan.co.uk/privacy-policy/",
+      "evidence": "Enterprise Centre, Terminus Road, Chichester, PO19 8FY",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.marketscan.co.uk/privacy-policy/",
+      "evidence": "The information we licence is for marketing purposes and includes company name, company postal address,",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.marketscan.co.uk/privacy-policy/",
+      "evidence": "business contact information such as name, job title and email address",
+      "supports": [
+        "dataCategories",
+        "identifiers",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.marketscan.co.uk/privacy-policy/",
+      "evidence": "is licensed from our partners: Dun and Bradstreet Ltd and Corpdata Ltd",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.marketscan.co.uk/privacy-policy/",
+      "evidence": "we licence information to authorised resellers and third party businesses for reselling.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.marketscan.co.uk/privacy-policy/",
+      "evidence": "We may need to request specific information from you, such as a certified copy of your passport,",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,120 @@
+{% extends "base.html" %}
+{% block title %}Identity profile{% endblock %}
+{% block heading %}Your identity profile{% endblock %}
+{% block subheading %}<p class="subheading">These details are used to match public records and to fill in removal requests. They never leave this Mac except inside the requests you approve.</p>{% endblock %}
+{% block actions %}{% if profile %}<a class="btn" href="/">Back to overview</a>{% else %}<a class="btn" href="/welcome">How it works</a>{% endif %}{% endblock %}
+
+{% block content %}
+{% if not profile %}
+<div class="onboarding-note">
+  <span class="pill pill-amber">First step</span>
+  <p>Start with your identity details. Everything here is encrypted on this Mac, and you can change it later. <a href="/welcome#how-it-works">See how Footprint works</a>.</p>
+</div>
+{% endif %}
+<div class="grid grid-main-side">
+  <form class="card card-pad" method="post" action="/profile">
+    <div class="section-head">
+      <div>
+        <h2>Who should be removed?</h2>
+      </div>
+      <span class="pill pill-green">Encrypted at rest</span>
+    </div>
+
+    <div class="form-grid">
+      <div class="field span-2">
+        <label for="full_name">Full legal name</label>
+        <input id="full_name" name="full_name" type="text" required autocomplete="name" value="{{ profile.full_name or '' }}" placeholder="e.g. Erika Mustermann">
+        <span class="help">Use the name that appears in official records. Use aliases below for maiden names, short forms, or common misspellings.</span>
+      </div>
+      <div class="field">
+        <label for="aliases">Other names / spellings</label>
+        <textarea id="aliases" name="aliases" rows="2" placeholder="One per line">{{ (profile.aliases or [])|join('\n') }}</textarea>
+        <span class="help">Optional. Each alias can trigger extra matching; use only names you actually use.</span>
+      </div>
+      <div class="field">
+        <label for="date_of_birth">Date of birth</label>
+        <input id="date_of_birth" name="date_of_birth" type="date" value="{{ profile.date_of_birth or '' }}">
+        <span class="help">Optional and not disclosed unless you enable it below. Helps distinguish you from namesakes.</span>
+      </div>
+      <div class="field span-2">
+        <label for="emails">Email addresses</label>
+        <textarea id="emails" name="emails" rows="3" placeholder="you@example.de">{{ (profile.emails or [])|join('\n') }}</textarea>
+        <span class="help">One per line. Add old addresses you want removed too. The sending mailbox is added automatically to replies.{% if mac_emails %} Found in Apple Mail on this Mac: {{ mac_emails|join(', ') }}.{% endif %}</span>
+      </div>
+      <div class="field">
+        <label for="phones">Phone numbers</label>
+        <textarea id="phones" name="phones" rows="3" placeholder="+49 ...">{{ (profile.phones or [])|join('\n') }}</textarea>
+        <span class="help">Optional. Needed mainly for phone directories.</span>
+      </div>
+      <div class="field">
+        <label for="city">City</label>
+        <input id="city" name="city" type="text" value="{{ profile.city or '' }}" placeholder="e.g. Berlin">
+        <span class="help">Optional. Gives recipients a little more context for matching.</span>
+      </div>
+      <div class="field span-2">
+        <label for="addresses">Postal address(es)</label>
+        <textarea id="addresses" name="addresses" rows="3" placeholder="Street and number, postcode city, country">{{ (profile.addresses or [])|join('\n') }}</textarea>
+        <span class="help">One address per line. German address brokers often need a postal address to find your record. Old addresses can be added too.</span>
+      </div>
+      <div class="field span-2">
+        <span class="field-label">Automation</span>
+        <label class="check-row" for="auto_send_removal">
+          <input id="auto_send_removal" name="auto_send_removal" type="checkbox" value="1" {% if profile.auto_send_removal %}checked{% endif %}>
+          <span>Auto-send removal requests when I click <strong>Remove</strong>, but only for email-ready targets and only from my connected mailbox.</span>
+        </label>
+        <span class="help">Off by default. Clicking Remove counts as your approval. Requests that need a form, CAPTCHA, postal letter or ID check still become manual tasks. Without a connected mailbox nothing is sent automatically.</span>
+      </div>
+    </div>
+
+    <hr class="divider">
+    <div class="form-grid">
+      <div class="field">
+        <label for="language">Fallback letter language</label>
+        <select id="language" name="language">
+          <option value="de" {% if (profile.language or 'de') == 'de' %}selected{% endif %}>German</option>
+          <option value="en" {% if profile.language == 'en' %}selected{% endif %}>English</option>
+          <option value="ja" {% if profile.language == 'ja' %}selected{% endif %}>Japanese</option>
+        </select>
+        <span class="help">Letters are matched to the target automatically: German brokers and .de/.at/.ch sites get German; .jp domains, Japanese pages and Japanese subjects get Japanese; other targets get English when detected. This setting is only the fallback when the target language cannot be determined.</span>
+      </div>
+      <div class="field">
+        <span class="field-label">Sensitive detail disclosure</span>
+        <label class="check-row" for="disclose_dob">
+          <input id="disclose_dob" name="disclose_dob" type="checkbox" value="1" {% if profile.disclose_dob %}checked{% endif %}>
+          <span>Include my date of birth in broker requests that list it as a matching identifier.</span>
+        </label>
+        <span class="help">Leave off unless a broker refuses to match you without it. You can add it later to a specific draft.</span>
+      </div>
+    </div>
+
+    <div class="row mt-24">
+      <button class="btn btn-primary" type="submit">Save encrypted profile</button>
+      <a class="btn btn-ghost" href="/">Cancel</a>
+    </div>
+  </form>
+
+  <aside class="stack">
+    <section class="card card-pad card-soft">
+      <h3>What each request reveals</h3>
+      <ul class="small muted" style="margin:10px 0 0; padding-left:18px; line-height:1.7;">
+        <li><strong>Broker removals:</strong> name and email; address or phone only when the broker's own guidance lists them as matching identifiers.</li>
+        <li><strong>Custom website removals:</strong> name, email, and the URL concerned. Date of birth is never included automatically.</li>
+        <li><strong>Account deletion:</strong> name and the email address(es) on the account; no postal address or date of birth.</li>
+        <li><strong>Date of birth:</strong> only included if you enable the checkbox and the broker explicitly lists it.</li>
+      </ul>
+    </section>
+    <section class="callout callout-green">
+      <div>
+        <strong>How storage works</strong>
+        <p class="mt-8">Your profile and letter bodies are encrypted with a key stored in your macOS Keychain (<span class="mono">com.footprint.vault</span>). The database sits in <span class="mono">~/Library/Application Support/Footprint</span>. Back up both if you migrate Macs.</p>
+      </div>
+    </section>
+    <section class="callout callout-warn">
+      <div>
+        <strong>One name per profile</strong>
+        <p class="mt-8">Footprint is built for one person. Run a separate data folder for a partner or family member, and only request removal of your own data.</p>
+      </div>
+    </section>
+  </aside>
+</div>
+{% endblock %}

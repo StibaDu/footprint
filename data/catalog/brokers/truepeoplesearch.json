@@ -1,0 +1,119 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "truepeoplesearch",
+  "name": "TruePeopleSearch",
+  "legalName": "Free Data Services, LLC",
+  "website": "https://www.truepeoplesearch.com",
+  "categories": [
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "US"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "TruePeopleSearch, operated by Free Data Services, LLC, gathers publicly available personal information and makes it free to view online as people search listings.",
+    "de": "TruePeopleSearch wird von Free Data Services, LLC betrieben, sammelt öffentlich verfügbare personenbezogene Daten und stellt sie als Personensuch-Einträge kostenlos online."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "email",
+    "relatives"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.truepeoplesearch.com/removal",
+    "postal": null,
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "profileUrl"
+    ],
+    "agents": "not-accepted",
+    "identityCheck": "email-confirmation",
+    "suppressionList": null,
+    "notes": {
+      "en": "The removal form asks the person to find their own listing, enter an email address and confirm that they are the subject of the record. The request only takes effect after clicking the link in the confirmation email. The California data broker registry lists support@truepeoplesearch.com as general contact address, but no privacy policy text naming it for rights requests could be read. According to DuckDuckGo's guide, a removal also reaches related sites such as SmartBackgroundChecks, and records may come back when data is refreshed.",
+      "de": "Im Entfernungsformular sucht die Person ihren eigenen Eintrag, gibt eine E-Mail-Adresse an und bestätigt, dass sie die betroffene Person ist. Die Anfrage wird erst wirksam, wenn der Link in der Bestätigungs-E-Mail angeklickt wird. Das kalifornische Datenhändlerregister nennt support@truepeoplesearch.com als allgemeine Kontaktadresse, ein Datenschutztext, der sie für Betroffenenanfragen nennt, ließ sich jedoch nicht lesen. Laut der Anleitung von DuckDuckGo wirkt eine Entfernung auch auf verbundene Seiten wie SmartBackgroundChecks, und Einträge können nach einer Datenaktualisierung zurückkehren."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry2025.csv",
+      "evidence": "Data broker name: Free Data Services, LLC ... Doing Business As (DBA), if applicable: TruePeopleSearch ... https://www.truepeoplesearch.com ... support@truepeoplesearch.com",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://duckduckgo.com/duckduckgo-help-pages/truepeoplesearch-removal",
+      "evidence": "TruePeopleSearch is a data broker that gathers publicly available personal information and makes it free to view online.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://duckduckgo.com/duckduckgo-help-pages/truepeoplesearch-removal",
+      "evidence": "Names, addresses, phone numbers, email addresses, relatives, associates, and more.",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://duckduckgo.com/duckduckgo-help-pages/truepeoplesearch-removal",
+      "evidence": "https://www.truepeoplesearch.com/removal ... Enter your email address into the “Email” box.",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://duckduckgo.com/duckduckgo-help-pages/truepeoplesearch-removal",
+      "evidence": "By checking this box I agree that I am the subject of the record I am requesting to be removed",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://duckduckgo.com/duckduckgo-help-pages/truepeoplesearch-removal",
+      "evidence": "Please complete your removal request. ... Click the link, which will bring up a page that says",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://duckduckgo.com/duckduckgo-help-pages/truepeoplesearch-removal",
+      "evidence": "related sites including SmartBackgroundChecks and others connected to the same data network.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

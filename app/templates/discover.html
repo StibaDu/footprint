@@ -1,0 +1,182 @@
+{% extends "base.html" %}
+{% block title %}Discover{% endblock %}
+{% block heading %}Discover where you appear{% endblock %}
+{% block subheading %}<p class="subheading">Use as many sources as you like. Mailbox scans read only message headers (from Apple Mail on this Mac or a connected IMAP mailbox), breach checks send selected addresses to XposedOrNot's free API, custom URLs are fetched only when you submit them, and broker page scans stop at a bot check.</p>{% endblock %}
+{% block actions %}
+<a class="btn" href="/inbox">Open decision inbox{% if inbox_count %} ({{ inbox_count }}){% endif %}</a>
+{% endblock %}
+
+{% block content %}
+<div id="run-panel" class="run-panel" hidden>
+  <div class="run-head">
+    <div><span class="run-status" id="run-status">Starting…</span> <strong id="run-title"></strong></div>
+    <a class="btn btn-sm" id="run-reload" href="/discover" hidden>Reload page to see new findings</a>
+  </div>
+  <div class="run-summary" id="run-summary"></div>
+  <pre class="run-log" id="run-log"></pre>
+</div>
+
+<div class="discover-grid mt-16">
+  <article class="card action-card">
+    <div class="row-between">
+      <span class="pill pill-green">Mailbox scan</span>
+      {% if has_mac %}<span class="pill pill-green">Apple Mail: {{ mac_accounts|length }} account(s)</span>
+      {% elif has_mailbox %}<span class="pill pill-green">IMAP mailbox connected</span>
+      {% else %}<span class="pill pill-amber">Mailbox needed</span>{% endif %}
+    </div>
+    <h3>Which accounts hold your email?</h3>
+    <p>Reads only the <span class="mono">From</span>, <span class="mono">Subject</span> and <span class="mono">Date</span> headers of your inbox, groups them by sender domain, and turns each service into a decision for you. Message bodies are never read for this scan.</p>
+    {% if mac_error and not has_mac %}
+    <div class="callout callout-warn"><div><strong>Apple Mail is not readable yet:</strong> {{ mac_error }}</div></div>
+    {% endif %}
+    {% if has_mac %}
+    <div class="row">
+      <span class="small muted">Accounts found:</span>
+      {% for account in mac_accounts %}<span class="pill pill-gray pill-wrap">{{ account.email }}</span>{% endfor %}
+    </div>
+    {% endif %}
+    {% if has_mac or has_mailbox %}
+    <form class="run-form card-foot" id="mail-scan-form">
+      {% if has_mac and has_mailbox %}
+      <div class="field">
+        <label for="mail-source">Read from</label>
+        <select id="mail-source" name="source">
+          <option value="mac" selected>Apple Mail on this Mac</option>
+          <option value="imap">Connected IMAP mailbox</option>
+        </select>
+      </div>
+      {% elif has_mac %}
+      <input type="hidden" name="source" value="mac">
+      {% else %}
+      <input type="hidden" name="source" value="imap">
+      {% endif %}
+      <div class="row mt-12">
+        <div class="field" style="flex:1 1 150px;">
+          <label for="scan-months">Look back</label>
+          <select id="scan-months" name="months">
+            <option value="6">6 months</option>
+            <option value="12" selected>12 months</option>
+            <option value="24">24 months</option>
+            <option value="60">5 years</option>
+          </select>
+        </div>
+        <button class="btn btn-primary" type="button" style="align-self:flex-end;" data-run-url="/api/runs/mail-scan" data-run-title="Scanning inbox for accounts">Scan inbox</button>
+      </div>
+      <div class="row mt-12">
+        <button class="btn btn-sm" type="button" data-run-url="/api/runs/reply-sync" data-run-title="Checking inbox for request replies">Check replies to sent requests</button>
+      </div>
+      <p class="small muted">{% if has_mac %}Apple Mail's local index is read in place, read-only. Nothing is marked read, moved, or deleted.{% else %}Opens INBOX read-only over IMAP. Nothing is marked read, moved, or deleted.{% endif %}</p>
+    </form>
+    {% else %}
+    <div class="card-foot">
+      <a class="btn btn-primary" href="/mailbox">Connect a mailbox</a>
+      <p class="small muted mt-8">Use the accounts already in Apple Mail on this Mac, or connect a dedicated IMAP mailbox. Without either, use the manual methods below.</p>
+    </div>
+    {% endif %}
+  </article>
+
+  <article class="card action-card">
+    <div class="row-between">
+      <span class="pill pill-red">Breach check</span>
+      <span class="pill pill-green">Free, no key</span>
+    </div>
+    <h3>Has an email appeared in a data breach?</h3>
+    <p>Checks the selected email addresses against XposedOrNot's free public breach index. Selected addresses are sent to <span class="mono">api.xposedornot.com</span>; no account or API key is needed. Breaches are not removal targets: each finding shows which data was exposed and asks you to change that password and mark it handled.</p>
+    {% if emails and has_profile %}
+    <form class="run-form card-foot">
+      <span class="field-label">Emails to check</span>
+      <div class="row mt-8">
+        {% for email in emails %}<label class="check-pill"><input type="checkbox" name="emails" value="{{ email }}" checked> {{ email }}</label>{% endfor %}
+      </div>
+      <div class="row mt-12">
+        <button class="btn btn-primary" type="button" data-run-url="/api/runs/breach-check" data-run-title="Checking breaches via XposedOrNot">Check breaches</button>
+        <span class="small muted">Free, no API key. One request per selected email.</span>
+      </div>
+    </form>
+    {% elif not has_profile %}
+    <div class="card-foot">
+      <a class="btn btn-primary" href="/profile">Set up your profile</a>
+      <p class="small muted mt-8">Create your identity profile first, then come back to check breaches.</p>
+    </div>
+    {% else %}
+    <div class="card-foot"><p class="small muted">Add an email address to your profile or connect Apple Mail first.</p></div>
+    {% endif %}
+  </article>
+
+  <article class="card action-card">
+    <div class="row-between">
+      <span class="pill pill-violet">Public page scan</span>
+      <span class="pill pill-amber">Experimental</span>
+    </div>
+    <h3>Scan public broker search pages</h3>
+    <p>Opens each configured public search page once in headless Chrome using your profile name. If a site shows a CAPTCHA, blocks automated access, or returns nothing, Footprint reports that honestly instead of guessing. No bot checks are bypassed.</p>
+    <div class="url-list">
+      {% for r in recipes %}
+      <div class="url-row">
+        <div><strong class="small">{{ r.name }}</strong><div class="tiny muted">Public search page</div></div>
+        <a class="btn btn-xs" href="{{ r.website }}" target="_blank" rel="noopener noreferrer nofollow">Open site</a>
+      </div>
+      {% endfor %}
+    </div>
+    <div class="card-foot">
+      <button class="btn btn-primary" type="button" data-run-url="/api/runs/broker-scan" data-run-title="Scanning public broker search pages">Run public page scan</button>
+      <p class="small muted mt-8">Search pages change often. The email queue in the catalog does not depend on this scan.</p>
+    </div>
+  </article>
+
+  <article class="card action-card">
+    <div class="row-between">
+      <span class="pill pill-blue">Custom URL</span>
+      <span class="pill pill-gray">You choose the page</span>
+    </div>
+    <h3>Add a page that lists you</h3>
+    <p>Paste the exact URL of a profile, directory entry, or page with your data. Footprint fetches it once, looks for your name, email, phone or address, and tries to find the site’s privacy email or contact page.</p>
+    <form class="card-foot" method="post" action="/discover/custom">
+      <div class="field">
+        <label for="custom-url">Public URL</label>
+        <input id="custom-url" name="url" type="url" required placeholder="https://example.de/profile/erika-mustermann" autocomplete="off">
+        <span class="help">Only public web pages. Local and private network addresses are blocked. Pages behind a login must be handled manually.</span>
+      </div>
+      <div class="row mt-12">
+        <button class="btn btn-primary" type="submit">Analyze &amp; add to inbox</button>
+      </div>
+    </form>
+  </article>
+</div>
+
+<section class="card card-pad mt-24">
+  <div class="section-head">
+    <div>
+      <h2>Recent discovery runs</h2>
+    </div>
+    <span class="muted small">Runs stay in this local database</span>
+  </div>
+  {% if runs %}
+  <div class="receipt-list">
+    {% for run in runs %}
+    <details class="receipt">
+      <summary>
+        <div>
+          <strong>{{ run.kind.replace('_', ' ')|title }}</strong>
+          <span class="muted small">, started {{ run.started_at|fmt_dt }}</span>
+        </div>
+        <div class="row">
+          <span class="pill {% if run.status == 'done' %}pill-green{% elif run.status == 'error' %}pill-red{% else %}pill-amber{% endif %}">{{ run.status|title }}</span>
+          {% if run.finished_at %}<span class="muted tiny">{{ run.finished_at|fmt_dt }}</span>{% endif %}
+        </div>
+      </summary>
+      <p class="small mt-12">{{ run.summary or 'No summary recorded.' }}</p>
+      {% if run.log %}
+      <details class="disclosure"><summary>Show log ({{ run.log|length }} lines)</summary><pre class="run-log">{{ run.log|join('\n') }}</pre></details>
+      {% endif %}
+    </details>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="empty">
+    <h3>No discovery runs yet</h3>
+    <p>Connect a mailbox, add a URL, or run a public page scan. Completed runs and their logs will show up here.</p>
+  </div>
+  {% endif %}
+</section>
+{% endblock %}

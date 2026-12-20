@@ -1,0 +1,107 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "wiza",
+  "name": "Wiza",
+  "legalName": "Wiza, Inc.",
+  "website": "https://wiza.co",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "CH",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Wiza describes itself as a B2B data provider that lets businesses extract and enrich professional contact information, and as a B2B prospecting platform with more than 850 million contacts.",
+    "de": "Wiza beschreibt sich als B2B-Datenanbieter, mit dem Unternehmen berufliche Kontaktinformationen gewinnen und anreichern können, und als B2B-Akquiseplattform mit mehr als 850 Millionen Kontakten."
+  },
+  "dataCategories": [
+    "workEmail",
+    "phone"
+  ],
+  "removal": {
+    "email": "optout@wiza.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://wiza.co/optout-contact-info",
+    "postal": null,
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Wiza's privacy policy calls the opt-out form at wiza.co/optout-contact-info the easiest way to exercise privacy rights and gives optout@wiza.com for questions or concerns. According to Wiza's help center, copies of personal data, removal from the public directory and opting out of contact transmission go through its Privacy Center. An agent needs written and signed permission, and Wiza may collect additional information to verify identity. Name the contact record and the wanted outcome in the request.",
+      "de": "Die Datenschutzerklärung von Wiza nennt das Opt-out-Formular unter wiza.co/optout-contact-info als einfachsten Weg zur Ausübung der Datenschutzrechte und gibt optout@wiza.com für Fragen oder Anliegen an. Laut dem Hilfecenter von Wiza laufen Datenkopien, die Entfernung aus dem öffentlichen Verzeichnis und der Widerspruch gegen die Weitergabe von Kontaktdaten über das Privacy Center. Bevollmächtigte brauchen eine schriftliche und unterschriebene Erlaubnis, und Wiza kann zusätzliche Angaben zur Identitätsprüfung verlangen. Im Antrag den Kontaktdatensatz und das gewünschte Ergebnis nennen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://wiza.co/privacy",
+      "evidence": "If you still have any questions or concerns, please contact us at optout@wiza.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://wiza.co/privacy",
+      "evidence": "The easiest way to exercise your rights is by visiting https://wiza.co/optout-contact-info, or by contacting us.",
+      "supports": [
+        "formUrl",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://wiza.co/privacy",
+      "evidence": "If you submit the request through an authorized agent, we may need to collect additional information to verify your identity before processing your request and the agent will need to provide a written and signed permission from you to submit such.",
+      "supports": [
+        "agents",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://wiza.co/privacy",
+      "evidence": "a B2B data provider that enables businesses to extract and enrich professional contact information",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://help.wiza.co/en/articles/16531908-wiza-trust-center",
+      "evidence": "To request a copy of your personal data, remove your profile from Wiza's public directory, or opt out of Wiza transmitting your contact information, visit the Wiza Privacy Center.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://trust.wiza.co/",
+      "evidence": "the most accurate B2B prospecting platform on the market, with 850M+ contacts, verified in real time ... Published Mon, Aug 24, 2026",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

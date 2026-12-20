@@ -1,0 +1,79 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "racius-pt",
+  "name": "Racius",
+  "legalName": null,
+  "website": "https://www.racius.com",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "PT"
+  ],
+  "headquarters": "PT",
+  "summary": {
+    "en": "Racius is a Portuguese financial and corporate information service whose company pages include the names of natural persons linked to registered companies. It takes its data from public sources, mainly the Ministry of Justice and the Ministry of Finance.",
+    "de": "Racius ist ein portugiesischer Dienst für Finanz- und Unternehmensinformationen, dessen Firmenseiten die Namen natürlicher Personen mit Bezug zu eingetragenen Unternehmen enthalten. Die Daten stammen aus öffentlichen Quellen, vor allem vom Justiz- und vom Finanzministerium."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "info+dpo@racius.com",
+    "emailLanguages": [
+      "pt"
+    ],
+    "formUrl": null,
+    "postal": null,
+    "identifiers": [],
+    "optionalIdentifiers": [
+      "name",
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The data protection officer is reachable at info+dpo@racius.com. Racius accepts requests for permanent deletion when the legal requirements are met and may keep data needed for legal obligations; because the company data come from public registers, removal may be limited and the source register stays unchanged. Deleting a Racius user account is a separate step.",
+      "de": "Der Datenschutzbeauftragte ist unter info+dpo@racius.com erreichbar. Racius nimmt Anträge auf endgültige Löschung an, wenn die gesetzlichen Voraussetzungen vorliegen, und kann Daten behalten, die für gesetzliche Pflichten nötig sind; da die Unternehmensdaten aus öffentlichen Registern stammen, kann die Entfernung begrenzt sein, und das Quellregister bleibt unverändert. Das Löschen eines Racius-Nutzerkontos ist ein eigener Vorgang."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.racius.com/rgpd/",
+      "evidence": "[web search result, page answers WebFetch with HTTP 403] para questões de privacidade, o encarregado de proteção de dados é indicado em info+dpo@racius.com ... Sempre que verificados os requisitos legais, poderá solicitar a eliminação definitiva dos dados que forneceu à Nex.",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.racius.com/politica-de-privacidade/",
+      "evidence": "[web search result, page not fetched] os dados vêm de fontes públicas, nomeadamente do Ministério da Justiça e do Ministério das Finanças ... inclui os nomes das pessoas singulares ligadas às empresas registadas",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.racius.com/rgpd/",
+      "evidence": "[web search result, page answers WebFetch with HTTP 403] Poderá, a qualquer momento, eliminar a sua conta Racius, perdendo, no entanto, o acesso à mesma.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

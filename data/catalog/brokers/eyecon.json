@@ -1,0 +1,110 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "eyecon",
+  "name": "Eyecon",
+  "legalName": "Instabridge Sweden AB",
+  "website": "https://www.eyecon-app.com",
+  "categories": [
+    "phone-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB"
+  ],
+  "headquarters": "SE",
+  "summary": {
+    "en": "Eyecon is a caller ID app. It processes phone numbers, names, photos and labels from its users' address books and information from public sources that links phone numbers to individuals or organisations, and shows names for numbers to other users.",
+    "de": "Eyecon ist eine App zur Anruferkennung. Sie verarbeitet Telefonnummern, Namen, Fotos und Bezeichnungen aus den Adressbüchern ihrer Nutzer sowie Informationen aus öffentlichen Quellen, die Telefonnummern Personen oder Organisationen zuordnen, und zeigt anderen Nutzern Namen zu Nummern an."
+  },
+  "dataCategories": [
+    "name",
+    "phone",
+    "photos"
+  ],
+  "removal": {
+    "email": "privacy@instabridge.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Instabridge Sweden AB, Box 190, 101 23 Stockholm, Schweden",
+    "identifiers": [
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "accepted",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "A person can have their number removed from Eyecon Caller ID so that it is no longer visible to other users. Eyecon may ask for additional information to verify identity and locate the data. The support address is support@eyecon-app.com.",
+      "de": "Eine Person kann ihre Nummer aus Eyecon Caller ID entfernen lassen, sodass sie für andere Nutzer nicht mehr sichtbar ist. Eyecon kann zusätzliche Informationen zur Identitätsprüfung und zum Auffinden der Daten anfordern. Die Support-Adresse ist support@eyecon-app.com."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.eyecon-app.com/privacy-policy/",
+      "evidence": "Privacy contact: [email protected]",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.eyecon-app.com/privacy-policy/",
+      "evidence": "remove your number from Eyecon Caller ID so that it is no longer visible to other users",
+      "supports": [
+        "identifiers",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.eyecon-app.com/privacy-policy/",
+      "evidence": "phone numbers, names, photos, and labels contained in your address book",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.eyecon-app.com/privacy-policy/",
+      "evidence": "use an authorized agent to submit requests on your behalf where permitted by law",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.eyecon-app.com/privacy-policy/",
+      "evidence": "We may request additional information to verify your identity and locate your data.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.eyecon-app.com/privacy-policy/",
+      "evidence": "EU/EEA General Data Protection Regulation (GDPR)/UK GDPR ... Instabridge Sweden AB ... Box 190 ... 101 23 Stockholm",
+      "supports": [
+        "jurisdictions",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

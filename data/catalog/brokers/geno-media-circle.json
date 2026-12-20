@@ -1,0 +1,116 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "geno-media-circle",
+  "name": "Geno Media Circle",
+  "legalName": "Geno Media Circle GmbH",
+  "website": "https://www.geno-media-circle.de",
+  "categories": [
+    "marketing-lists"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "Geno Media Circle offers lead generation for new customer acquisition and runs surveys, sweepstakes and promotions. Participant data intended for third parties is passed to advertising companies, marketing companies, call centres and sponsors of promotions.",
+    "de": "Geno Media Circle bietet Leadgenerierung für die Neukundengewinnung an und veranstaltet Umfragen, Gewinnspiele und Promotionen. Für Dritte vorgesehene Teilnehmerdaten gehen an Werbeunternehmen, Marketingunternehmen, Callcenter und Sponsoren von Werbeaktionen."
+  },
+  "dataCategories": [],
+  "removal": {
+    "email": "info@geno-media-circle.de",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "Geno Media Circle GmbH, Spitalerstraße 16, 20095 Hamburg, Germany",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "email",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy asks for requests to info@geno-media-circle.de with the subject AUSÜBUNG DER RECHTE, or by letter. A request must contain the date, the full name, the subject of the request and a postal address for the reply. The data protection officer is reachable at datenschutz@geno-media-circle.de. Recipients of participant data can be located outside the EEA.",
+      "de": "Die Datenschutzerklärung verlangt Anträge an info@geno-media-circle.de mit dem Betreff „AUSÜBUNG DER RECHTE“ oder per Brief. Ein Antrag muss Datum, vollständigen Namen, Betreff und eine Postanschrift für die Antwort enthalten. Der Datenschutzbeauftragte ist unter datenschutz@geno-media-circle.de erreichbar. Empfänger der Teilnehmerdaten können ihren Sitz außerhalb des EWR haben."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.geno-media-circle.de/datenschutz.php",
+      "evidence": "Sie können Ihre Rechte ausüben, indem Sie sich direkt und kostenlos an die folgende e-Mail-Adresse wenden: info@geno-media-circle.de, mit dem Betreff \"AUSÜBUNG DER RECHTE\", oder per Schreiben an die folgende Anschrift:",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.geno-media-circle.de/datenschutz.php",
+      "evidence": "Ihr Antrag muss das Datum, ihren vollständigen Namen, sowie den Betreff des Antrags und die Postanschrift für Rückschriften enthalten.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.geno-media-circle.de/datenschutz.php",
+      "evidence": "Kontakt-E-Mail-Adresse des Datenschutz-Beauftragten: datenschutz@geno-media-circle.de",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.geno-media-circle.de/datenschutz.php",
+      "evidence": "Geno Media Circle GmbH, Spitalerstraße 16, D-20095 Hamburg",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.geno-media-circle.de/datenschutz.php",
+      "evidence": "Die generierten Daten, die vorgesehen sind für die Übertragung an Drittunternehmen und Organisationen, die an der Durchführung von Werbeaktionen interessiert sind, werden weitergegeben an:",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.geno-media-circle.de/datenschutz.php",
+      "evidence": "ZWECK 1: Die Verwaltung der Umfrage- und Gewinnspielteilnehmer und von Geno Media Circle GmbH organisierten Promotionen und Werbeaktionen.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.geno-media-circle.de/",
+      "evidence": "Wir bieten Ihnen unsere langjährige Erfahrung für Ihre Neukundengewinnung durch gezielte Leadgenerierung.",
+      "supports": [
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

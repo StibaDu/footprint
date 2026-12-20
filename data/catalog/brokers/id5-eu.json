@@ -1,0 +1,129 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "id5-eu",
+  "name": "ID5",
+  "legalName": "ID5 Technology Limited",
+  "website": "https://id5.io",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "ID5 provides identity solutions for digital advertising: its platform generates a unique pseudonymous ID that lets publishers and advertisers recognize browsers and devices over time, based on cookie IDs, IP addresses, mobile advertising IDs, browser information and hashed emails.",
+    "de": "ID5 bietet Identitätslösungen für digitale Werbung: Seine Plattform erzeugt eine eindeutige pseudonyme Kennung, mit der Publisher und Werbetreibende Browser und Geräte über längere Zeit wiedererkennen, auf Grundlage von Cookie-IDs, IP-Adressen, mobilen Werbe-IDs, Browserangaben und gehashten E-Mail-Adressen."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "email"
+  ],
+  "removal": {
+    "email": "privacy@id5.io",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://id5-sync.com/privacy",
+    "postal": "ID5 Technology Ltd, 8 Devonshire Square, 6th Floor, London EC2M 4YJ, United Kingdom",
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "advertisingId"
+    ],
+    "agents": "unclear",
+    "identityCheck": "none",
+    "suppressionList": true,
+    "notes": {
+      "en": "Residents of European jurisdictions can exercise access, erasure, objection and other rights through the preference center or by email to privacy@id5.io. The email opt-out hashes the address, matches it against hashed emails and adds it to a suppression list; opt-out requests tied to a cookie or hashed email are honored without further proof of identity. The EU representative is ID5 Technology SAS in Lille. Signed written permission for agents is described only in the U.S. section.",
+      "de": "Personen aus europäischen Rechtsordnungen können Auskunft, Löschung, Widerspruch und weitere Rechte über das Präferenzcenter oder per E-Mail an privacy@id5.io ausüben. Das E-Mail-Opt-out hasht die Adresse, gleicht sie mit gehashten E-Mail-Adressen ab und setzt sie auf eine Sperrliste; Opt-outs zu einem Cookie oder E-Mail-Hash werden ohne weiteren Identitätsnachweis umgesetzt. EU-Vertreter ist die ID5 Technology SAS in Lille. Eine unterschriebene Vollmacht für Vertreter beschreibt nur der US-Abschnitt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://id5.io/legal/agreements/v4.4%20ID5%20Platform%20Privacy%20Policy%2020261019.pdf",
+      "evidence": "If you are a data subject of a European Jurisdiction, you have the right to ... You may exercise these rights via our Privacy Preference Center or by emailing us at privacy@id5.io.",
+      "supports": [
+        "exists",
+        "email",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://id5.io/legal/agreements/v4.4%20ID5%20Platform%20Privacy%20Policy%2020261019.pdf",
+      "evidence": "Our technology platform enables publishers and advertisers to more effectively recognize browsers and other devices over time by generating a unique, pseudonymous ID.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://id5.io/legal/agreements/v4.4%20ID5%20Platform%20Privacy%20Policy%2020261019.pdf",
+      "evidence": "cookie IDs, IP addresses, mobile advertising IDs, browser information, and hashed emails. We do not collect directly identifiable data like your name or address",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://id5.io/legal/agreements/v4.4%20ID5%20Platform%20Privacy%20Policy%2020261019.pdf",
+      "evidence": "We will hash your email address to match it against hashed emails in our systems and add it to a suppression list.",
+      "supports": [
+        "suppressionList",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://id5.io/legal/agreements/v4.4%20ID5%20Platform%20Privacy%20Policy%2020261019.pdf",
+      "evidence": "we will honor all requests associated with the signals you provide (such as your browser cookie or a hashed email address) without requiring further proof of identity.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://id5.io/legal/agreements/v4.4%20ID5%20Platform%20Privacy%20Policy%2020261019.pdf",
+      "evidence": "Your authorized agent will need to provide us with a copy of a written permission that is signed by you.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://id5.io/legal/agreements/v4.4%20ID5%20Platform%20Privacy%20Policy%2020261019.pdf",
+      "evidence": "ID5 Technology Ltd: 8 Devonshire Square, 6th Floor, London EC2M 4YJ, United Kingdom. ... ID5 is registered as a data broker in the State of California.",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://id5.io/trust/privacy-policy",
+      "evidence": "Opt Out and DSAR Portal ... Please contact us at privacy@id5.io or 1-888-821-2911.",
+      "supports": [
+        "formUrl",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

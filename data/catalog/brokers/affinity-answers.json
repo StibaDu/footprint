@@ -1,0 +1,100 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "affinity-answers",
+  "name": "Affinity Answers",
+  "legalName": "Affinity Answers Corporation",
+  "website": "https://www.affinityanswers.com",
+  "categories": [
+    "ad-tech",
+    "data-enrichment"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Affinity Answers Corporation works on brand advertising effectiveness and measurement. It collects e-mail and postal addresses, IP addresses and the general location derived from them, and shares information with marketing partners such as Amazon Advertising.",
+    "de": "Die Affinity Answers Corporation arbeitet an Wirksamkeit und Messung von Markenwerbung. Sie erhebt E-Mail- und Postanschriften, IP-Adressen und den daraus abgeleiteten ungefähren Standort und gibt Informationen an Marketingpartner wie Amazon Advertising weiter."
+  },
+  "dataCategories": [
+    "email",
+    "address",
+    "deviceIds",
+    "location"
+  ],
+  "removal": {
+    "email": "dataprivacy@affinityanswers.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": null,
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests go to dataprivacy@affinityanswers.com or through the Your Privacy Choices web form; the data protection officer is reachable at dpo@affinityanswers.com. The policy grants EEA and UK residents their GDPR rights and says data is processed in the United States.",
+      "de": "Anfragen gehen an dataprivacy@affinityanswers.com oder über das Webformular Your Privacy Choices; der Datenschutzbeauftragte ist unter dpo@affinityanswers.com erreichbar. Die Erklärung räumt Personen aus dem EWR und dem Vereinigten Königreich ihre Rechte nach der DSGVO ein und sagt, dass die Daten in den USA verarbeitet werden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.affinityanswers.com/privacy-policy/",
+      "evidence": "At Affinity Answers Corporation (“ Affinity Answers ”, “ Us ”, “ We ”, “ Our ”), our mission is to improve marketing through brand advertising effectiveness, measurement, and improvement.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.affinityanswers.com/privacy-policy/",
+      "evidence": "Email address ... Postal address ... IP addresses and general geographic locations derived from IP addresses. ... we partner with Amazon Advertising LLC.",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.affinityanswers.com/privacy-policy/",
+      "evidence": "Deletion. You may request that we delete any personal information about you, unless we are required by contract or law to retain it. ... To exercise your rights, please visit our ‘ Your Privacy Choices ’ webform or email us at dataprivacy@affinityanswers.com .",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.affinityanswers.com/privacy-policy/",
+      "evidence": "Residents of the United Kingdom (“ UK ”) and European Economic Area (“ EEA ”) are afforded certain privacy rights and protections regarding their personal data ... Affinity Answers is operated in the United States",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.affinityanswers.com/privacy-policy/",
+      "evidence": "If you are a resident of the EU, UK, or certain US states such as California",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-09",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-09",
+  "verification": "verified"
+}

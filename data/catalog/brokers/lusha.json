@@ -1,0 +1,131 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "lusha",
+  "name": "Lusha",
+  "legalName": "Lusha Systems Inc.",
+  "website": "https://www.lusha.com",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Lusha runs a B2B database of business contact information that helps sales, marketing and HR professionals find and verify contacts. Records include names, employer, job title, email address, phone numbers, country, professional social media URL and profile picture.",
+    "de": "Lusha betreibt eine B2B-Datenbank mit geschäftlichen Kontaktdaten, mit der Vertriebs-, Marketing- und Personalfachleute Kontakte finden und prüfen. Die Einträge umfassen Namen, Arbeitgeber, Funktion, E-Mail-Adresse, Telefonnummern, Land, berufliches Social-Media-Profil und Profilbild."
+  },
+  "dataCategories": [
+    "name",
+    "employer",
+    "jobTitle",
+    "workEmail",
+    "phone",
+    "location",
+    "socialProfiles",
+    "photos"
+  ],
+  "removal": {
+    "email": "privacy@lusha.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.lusha.com/privacy-center/request-removal/",
+    "postal": null,
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "accepted",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "Lusha's help center offers the Removal Form or the Privacy Team at privacy@lusha.com, which also handles removal of several records. The privacy notice hides its email addresses behind a script, so the help center is the readable source. Lusha may ask for an identification process before acting and keeps a suppression list so that opt-outs are respected. The notice allows a person authorized to act on the consumer's behalf to make a request (California section). Lusha Systems Inc. and Lusha Systems Ltd. are joint controllers for contact data.",
+      "de": "Das Hilfecenter von Lusha nennt das Entfernungsformular oder das Privacy Team unter privacy@lusha.com, das auch die Entfernung mehrerer Einträge übernimmt. Der Datenschutzhinweis verbirgt seine E-Mail-Adressen hinter einem Skript, daher ist das Hilfecenter die lesbare Quelle. Lusha kann vor der Bearbeitung ein Identifizierungsverfahren verlangen und führt eine Sperrliste, damit Widersprüche beachtet werden. Laut Hinweis darf auch eine bevollmächtigte Person den Antrag stellen (kalifornischer Abschnitt). Lusha Systems Inc. und Lusha Systems Ltd. sind gemeinsam Verantwortliche für Kontaktdaten."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://docs.lusha.com/user-guide/privacy-and-compliance/how-to-remove-your-details-from-lusha",
+      "evidence": "Go to Lusha's Removal Form. ... Bulk removal via the form is not currently available. ... If you'd prefer we handle the removal for you, contact the Privacy Team directly at privacy@lusha.com.",
+      "supports": [
+        "email",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://docs.lusha.com/user-guide/privacy-and-compliance/what-are-my-rights-as-a-data-subject",
+      "evidence": "Contact the Privacy Team at privacy@lusha.com. ... You may need to complete an identification process before your request can be fulfilled.",
+      "supports": [
+        "email",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lusha.com/legal/privacy-notice/",
+      "evidence": "If you are a Contact or Visitor, Lusha Systems Inc. and Lusha Systems Ltd. (a company incorporated in Israel ... with registered address at 132 Derech Menachem Begin,Tel Aviv 6701101) are joint controllers of your Data.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lusha.com/legal/privacy-notice/",
+      "evidence": "Lusha helps business customers (e.g. HR professionals, B2B professionals, sales professionals) validate, verify ... and find business contact information of relevant Contacts ... (as defined below) retained in Lusha’s B2B database.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lusha.com/legal/privacy-notice/",
+      "evidence": "Full name ... Organization Name, Job title ... Email address, Phone numbers, Country, State, Professional social media URL ... Picture associated with your professional profile",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lusha.com/legal/privacy-notice/",
+      "evidence": "we maintain a suppression list which may include personal data, for the sole purpose of ensuring that opt-out requests are respected",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lusha.com/legal/privacy-notice/",
+      "evidence": "Only you or a person authorized to act on your behalf may make a consumer request related to your personal information. ... Before completing your request, we will need to verify your identity.",
+      "supports": [
+        "agents",
+        "identityCheck",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.lusha.com/legal/privacy-notice/",
+      "evidence": "Erasure of your Data: you may request the erasure of your Data, e.g. if you object to the processing of your Data. ... have therefore appointed Prighter Group ... with its local partners as our privacy representative.",
+      "supports": [
+        "jurisdictions",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

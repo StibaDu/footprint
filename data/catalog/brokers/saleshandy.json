@@ -1,0 +1,148 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "saleshandy",
+  "name": "Saleshandy",
+  "legalName": "IKIGAI INFOTECH LLP",
+  "website": "https://www.saleshandy.com",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB"
+  ],
+  "headquarters": "other",
+  "summary": {
+    "en": "Saleshandy, a sales outreach platform, offers a Lead Finder database with professional contact information such as names, job titles, company details, business email addresses and mobile numbers, collected from public sources, licensed third party providers and enrichment.",
+    "de": "Saleshandy, eine Plattform für Vertriebsansprache, bietet mit Lead Finder eine Datenbank mit beruflichen Kontaktdaten wie Namen, Positionen, Firmenangaben, geschäftlichen E-Mail-Adressen und Mobilnummern aus öffentlichen Quellen, von lizenzierten Drittanbietern und aus Anreicherung."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "employer",
+    "workEmail",
+    "phone"
+  ],
+  "removal": {
+    "email": "privacy@saleshandy.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "IKIGAI INFOTECH LLP, 502, 503 Dwarkesh Business Hub, Opp. Visamo Society, Visat Gandhinagar Highway, Motera, Chandkheda, Ahmedabad, Gujarat 382424, India",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "name",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Removal from the Lead Finder database is requested by email to the DPO address. EU representative: Ametros Ltd, Cork; UK representative: Ametros Group Ltd, Hereford (gdpr@ametrosgroup.com).",
+      "de": "Die Entfernung aus der Lead-Finder-Datenbank wird per E-Mail an die Adresse des Datenschutzbeauftragten beantragt. EU-Vertreter: Ametros Ltd, Cork; UK-Vertreter: Ametros Group Ltd, Hereford (gdpr@ametrosgroup.com)."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.saleshandy.com/privacy-policy/",
+      "evidence": "To exercise any of these rights, please contact us at privacy@saleshandy.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.saleshandy.com/privacy-policy/",
+      "evidence": "You may contact our Data Protection Officer (DPO) at privacy@saleshandy.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.saleshandy.com/privacy-policy/",
+      "evidence": "Saleshandy is operated by IKIGAI INFOTECH LLP, which is the \"Data Controller\" for GDPR and UK-GDPR purposes.",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.saleshandy.com/privacy-policy/",
+      "evidence": "professional contact information such as names, job titles, company details",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.saleshandy.com/privacy-policy/",
+      "evidence": "business email addresses, and mobile numbers",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.saleshandy.com/privacy-policy/",
+      "evidence": "This data is collected from publicly available sources, licensed third-party providers, and lawful enrichment processes",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.saleshandy.com/privacy-policy/",
+      "evidence": "just reach out to us at privacy@saleshandy.com",
+      "supports": [
+        "email",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.saleshandy.com/privacy-policy/",
+      "evidence": "Please note, we may need to verify your identity before processing these requests",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.saleshandy.com/privacy-policy/",
+      "evidence": "Ametros Ltd, Commerce House, Washington Street West, Cork, Ireland",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.saleshandy.com/privacy-policy/",
+      "evidence": "502, 503 Dwarkesh Business Hub, Opp. Visamo Society, Visat Gandhinagar Highway, Motera, Chandkheda, Ahmedabad, Gujarat 382424",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

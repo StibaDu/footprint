@@ -1,0 +1,143 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "twentyci-uk",
+  "name": "TwentyCi",
+  "legalName": null,
+  "website": "https://www.twentyci.co.uk",
+  "categories": [
+    "marketing-lists",
+    "address-trading"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "TwentyCi is a UK residential property data and analytics company that collects data about the home moving process and property attributes. It turns events such as moving home or home improvements into purchase triggers for advertisers and their agencies, which use names and addresses to personalise direct marketing.",
+    "de": "TwentyCi ist ein britisches Daten- und Analyseunternehmen für Wohnimmobilien, das Daten über Umzüge und Immobilienmerkmale sammelt. Es macht Ereignisse wie einen Umzug oder Renovierungen zu Kaufauslösern für Werbetreibende und ihre Agenturen, die Namen und Adressen zur Personalisierung von Direktwerbung nutzen."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "email"
+  ],
+  "removal": {
+    "email": "dataprotection@twentyci.co.uk",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.twentyci.co.uk/opt-out/",
+    "postal": "TwentyCi, 8 Whittle Court, Knowlhill, Milton Keynes, MK5 8FT, United Kingdom",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "email",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "TwentyCi keeps suppression information indefinitely so that opted out people stay excluded. When the data came from a third-party supplier, it passes the suppression request on to that supplier. It also supplies property triggers to Sky TV for direct marketing and tailored TV advertising.",
+      "de": "TwentyCi bewahrt Sperrinformationen unbefristet auf, damit Personen nach einem Widerspruch ausgeschlossen bleiben. Stammen die Daten von einem Drittanbieter, leitet TwentyCi die Sperranfrage an diesen weiter. Außerdem liefert es Immobilien-Auslöser an Sky TV für Direktwerbung und zielgerichtete TV-Werbung."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.twentyci.co.uk/data-privacy-policy/",
+      "evidence": "For most of these rights, you can email us via dataprotection@twentyci.co.uk,",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.twentyci.co.uk/data-privacy-policy/",
+      "evidence": "You can exercise this right by filling in this form",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.twentyci.co.uk/data-privacy-policy/",
+      "evidence": "Suppression information is kept indefinitely",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.twentyci.co.uk/data-privacy-policy/",
+      "evidence": "TwentyCi is a UK residential property data and analytics company that provides intelligence which act as purchase triggers",
+      "supports": [
+        "exists",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.twentyci.co.uk/data-privacy-policy/",
+      "evidence": "We collect data relevant to the home moving process and property attributes",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.twentyci.co.uk/data-privacy-policy/",
+      "evidence": "our clients use your name so that they may personalise their Direct Marketing",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.twentyci.co.uk/data-privacy-policy/",
+      "evidence": "store your information such as name, address, telephone number and / or email address",
+      "supports": [
+        "identifiers",
+        "suppressionList",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.twentyci.co.uk/data-privacy-policy/",
+      "evidence": "We provide property triggers to Sky TV",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.twentyci.co.uk/privacy-policy",
+      "evidence": "our registered address is 8 Whittle Court, Knowlhill, Milton Keynes, MK5 8FT",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

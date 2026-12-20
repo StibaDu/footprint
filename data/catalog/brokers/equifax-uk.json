@@ -1,0 +1,120 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "equifax-uk",
+  "name": "Equifax UK",
+  "legalName": "Equifax Limited",
+  "website": "https://www.equifax.co.uk",
+  "categories": [
+    "credit-bureau",
+    "marketing-lists"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Equifax Limited is one of the UK credit reference agencies regulated by the Financial Conduct Authority. It holds identification data such as names, addresses and dates of birth together with credit and court data, and also uses some of this data to support its customers' marketing activities.",
+    "de": "Equifax Limited ist eine der britischen Kreditauskunfteien unter Aufsicht der Financial Conduct Authority. Sie speichert Identifikationsdaten wie Namen, Anschriften und Geburtsdaten zusammen mit Kredit- und Gerichtsdaten und nutzt einen Teil dieser Daten auch für die Marketingaktivitäten ihrer Kunden."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "birthDate",
+    "creditData"
+  ],
+  "removal": {
+    "email": "ukdpo@equifax.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.equifax.co.uk/ask",
+    "postal": "Equifax Limited, Data Protection Officer, PO Box 10036, Leicester, LE3 4FS, United Kingdom",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "birthDate"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Equifax says people may object to the use of their data for marketing by contacting it through the details in section 1 of its information notice. Credit reference data used for lending decisions is usually kept for the statutory retention periods, so an objection mainly stops marketing use.",
+      "de": "Equifax gibt an, dass man der Nutzung seiner Daten für Marketing über die Kontaktdaten in Abschnitt 1 der Informationsmitteilung widersprechen kann. Kreditauskunftsdaten für Kreditentscheidungen werden in der Regel für die vorgesehenen Fristen gespeichert, ein Widerspruch beendet daher vor allem die Marketingnutzung."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://equifax.co.uk/privacy-hub/ein",
+      "evidence": "Email: UKDPO@equifax.com",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://equifax.co.uk/privacy-hub/ein",
+      "evidence": "Post: Equifax Limited, Data Protection Officer, PO Box 10036, Leicester, LE3 4FS.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://equifax.co.uk/privacy-hub/ein",
+      "evidence": "Equifax will use some of the data it holds about you to assist customers with their marketing activities.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://equifax.co.uk/privacy-hub/ein",
+      "evidence": "As one of the UK's biggest CRAs, we are regulated by the Financial Conduct Authority",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://equifax.co.uk/privacy-hub/ein",
+      "evidence": "Identification data, like names and addresses, is kept only for as long as we need to keep it.",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://equifax.co.uk/privacy-hub/ein",
+      "evidence": "You may withdraw your consent or object to your personal data being used for marketing activities",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://equifax.co.uk/privacy-hub/faqs",
+      "evidence": "Equifax’s DPO can be contacted via ukdpo@equifax.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

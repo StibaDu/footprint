@@ -1,0 +1,70 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "malta-credit-bureau-mt",
+  "name": "Malta Credit Bureau",
+  "legalName": "Malta Credit Bureau Limited",
+  "website": "https://www.mcb.mt",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "MT"
+  ],
+  "headquarters": "MT",
+  "summary": {
+    "en": "Malta Credit Bureau Limited is a credit reference agency licensed by the Central Bank of Malta since August 2023. Licensed credit reference agencies in Malta issue credit scores on request, including to credit institutions.",
+    "de": "Die Malta Credit Bureau Limited ist eine seit August 2023 von der Zentralbank Maltas lizenzierte Kreditauskunftei. Lizenzierte Auskunfteien in Malta erstellen auf Anfrage Kreditscores, auch für Kreditinstitute."
+  },
+  "dataCategories": [
+    "creditData"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Malta Credit Bureau Limited, Mdina Bastions, Block D, Office 1, Triq Michael Bonniċi, Ħaż-Żebbuġ ZBG 1870, Malta",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "No privacy contact could be confirmed because the company website returned server errors. The postal address and the general contact info@mcb.mt come from the Central Bank of Malta register.",
+      "de": "Ein Datenschutzkontakt ließ sich nicht bestätigen, weil die Website des Unternehmens Serverfehler lieferte. Die Postanschrift und der allgemeine Kontakt info@mcb.mt stammen aus dem Register der Zentralbank Maltas."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.centralbankmalta.org/malta-credit-bureau-ltd",
+      "evidence": "Malta Credit Bureau Limited. Licence number: 07/6046. Address: Mdina Bastions, Block D, Office 1, Triq Michael Bonniċi, Ħaż-Żebbuġ, ZBG 1870. Email: info@mcb.mt. Date of licence: 2 August 2023",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.centralbankmalta.org/credit-reference-agencies",
+      "evidence": "Credit Reference Agencies (CRAs) issue credit scores on request by natural and legal persons, including credit institutions.",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

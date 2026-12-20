@@ -1,0 +1,106 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "pirs-si",
+  "name": "PIRS · Poslovni informator Republike Slovenije",
+  "legalName": "Slovenska knjiga, d. o. o.",
+  "website": "https://pirs.si",
+  "categories": [
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "SI"
+  ],
+  "headquarters": "SI",
+  "summary": {
+    "en": "PIRS is a Slovenian business directory run by Slovenska knjiga that provides business information and search for companies, products and services. It processes names, functions and contacts of company representatives and contact persons taken from the Slovenian Business Register, the court register and other public official records.",
+    "de": "PIRS ist ein slowenisches Firmenverzeichnis von Slovenska knjiga, das Wirtschaftsinformationen und eine Suche nach Firmen, Produkten und Dienstleistungen bietet. Es verarbeitet Namen, Funktionen und Kontakte von Firmenvertretern und Kontaktpersonen aus dem slowenischen Unternehmensregister, dem Gerichtsregister und anderen öffentlichen amtlichen Verzeichnissen."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "sl"
+    ],
+    "formUrl": null,
+    "postal": "Slovenska knjiga, d. o. o., Stegne 3, 1000 Ljubljana, Slovenia",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy page asks for the subject line 'Varstvo osebnih podatkov' on data protection requests, but the e-mail addresses on the site are hidden by an obfuscation script, so only the controller's postal address could be confirmed. PIRS may ask for reasonable proof of identity.",
+      "de": "Die Datenschutzseite verlangt den Betreff 'Varstvo osebnih podatkov' für Datenschutzanfragen, die E-Mail-Adressen der Website sind aber durch ein Verschleierungsskript verborgen, daher konnte nur die Postanschrift des Verantwortlichen bestätigt werden. PIRS kann einen angemessenen Identitätsnachweis verlangen."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://pirs.si/",
+      "evidence": "Pametnejša pot do slovenskih podjetij, izdelkov in storitev.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://pirs.si/zasebnost",
+      "evidence": "Namen je zagotavljanje poslovnih informacij, iskanja in povezovanja uporabnikov s poslovnimi subjekti.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://pirs.si/zasebnost",
+      "evidence": "iz Poslovnega registra Slovenije, sodnega registra in drugih javno dostopnih uradnih evidenc,",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://pirs.si/zasebnost",
+      "evidence": "ime, funkcijo in kontakt zastopnika ali kontaktne osebe,",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://pirs.si/zasebnost",
+      "evidence": "Stegne 3, 1000 Ljubljana",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://pirs.si/zasebnost",
+      "evidence": "Zaradi varnosti lahko pred izvedbo zahtevamo razumno preveritev identitete ali upravičenosti.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

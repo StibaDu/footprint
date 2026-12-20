@@ -1,0 +1,130 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "creditinfo-eesti-ee",
+  "name": "Creditinfo Eesti (Maksehäireregister)",
+  "legalName": "AS Creditinfo Eesti",
+  "website": "https://creditinfo.ee",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EE"
+  ],
+  "headquarters": "EE",
+  "summary": {
+    "en": "AS Creditinfo Eesti runs the Estonian payment default register. Contractual clients report payment defaults, and Creditinfo passes them on to data recipients with a justified need to assess creditworthiness; it also prepares credit assessments.",
+    "de": "AS Creditinfo Eesti betreibt das estnische Register für Zahlungsstörungen. Vertragskunden melden Zahlungsausfälle, und Creditinfo gibt sie an Empfänger mit berechtigtem Bedarf zur Bonitätsprüfung weiter. Außerdem erstellt das Unternehmen Kreditbewertungen."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "creditData"
+  ],
+  "removal": {
+    "email": "andmekaitse@creditinfo.ee",
+    "emailLanguages": [
+      "et",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "AS Creditinfo Eesti, Tatari 1, 10116 Tallinn, Estonia",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "email"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "The data processing principles of 22.09.2026 direct rights requests to andmekaitse@creditinfo.ee in a form that allows identification, or to the My Creditinfo portal, and name a data protection specialist at dataprotection@creditinfo.ee. Complaints about a register entry go to tugi@creditinfo.ee or the portal and must name the disputed entry, the scope, the reasons and the request; email complaints from private persons must be digitally signed, and a representative must attach an authorization. Creditinfo recommends contacting the creditor first, and resolved defaults stay public for no longer than five years.",
+      "de": "Die Datenschutzgrundsätze vom 22.09.2026 verweisen Anträge an andmekaitse@creditinfo.ee in einer Form, die eine Identifizierung erlaubt, oder an das Portal My Creditinfo, und nennen eine Datenschutzfachkraft unter dataprotection@creditinfo.ee. Beschwerden zu einem Registereintrag gehen an tugi@creditinfo.ee oder über das Portal und müssen den beanstandeten Eintrag, den Umfang, die Gründe und den Antrag nennen. E-Mail-Beschwerden von Privatpersonen müssen digital signiert sein, und eine Vertretung muss eine Vollmacht beifügen. Creditinfo empfiehlt, zuerst den Gläubiger zu kontaktieren, und erledigte Zahlungsstörungen bleiben höchstens fünf Jahre öffentlich."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://web.creditinfo.ee/doc/personal_data_processing_principles_220926.pdf",
+      "evidence": "To exercise their rights, the Data Subject can contact Creditinfo by sending their inquiry, request or complaint to the e-mail address andmekaitse@creditinfo.ee in a form that allows the Data Subject to be identified or using My Creditinfo portal.",
+      "supports": [
+        "email",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://web.creditinfo.ee/doc/personal_data_processing_principles_220926.pdf",
+      "evidence": "Creditinfo has appointed a data protection specialist, contact details: e-mail address dataprotection@creditinfo.ee; postal address Tatari 1, 10116 Tallinn; tel. +372 665 9600.",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://web.creditinfo.ee/doc/personal_data_processing_principles_220926.pdf",
+      "evidence": "AS CREDITINFO EESTI (Creditinfo), registry code 10256137, address Tatari 1, 10116 Tallinn, Estonia",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://web.creditinfo.ee/doc/personal_data_processing_principles_220926.pdf",
+      "evidence": "Payment defaults are reported to Creditinfo by contractual clients.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://web.creditinfo.ee/doc/personal_data_processing_principles_220926.pdf",
+      "evidence": "the name, personal identification number or date of birth of the Data Subject concerning the payment default;",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://web.creditinfo.ee/doc/personal_data_processing_principles_220926.pdf",
+      "evidence": "Creditinfo publishes payment default information no later than 5 years after the end of the breach of obligation.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://creditinfo.ee/en/avoid-debts/payment-default-register/complaints-resolving-regarding-debts/",
+      "evidence": "In the case of an authorized representative of an individual, an authorization must be appended to the complaint.",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://creditinfo.ee/en/avoid-debts/payment-default-register/complaints-resolving-regarding-debts/",
+      "evidence": "necessary to digitally sign the application in the case of private persons",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

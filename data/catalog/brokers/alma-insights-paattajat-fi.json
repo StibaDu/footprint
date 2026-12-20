@@ -1,0 +1,113 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "alma-insights-paattajat-fi",
+  "name": "Alma Insights · Päättäjät",
+  "legalName": "Alma Media Oyj",
+  "website": "https://www.almainsights.fi",
+  "categories": [
+    "b2b-contacts",
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "FI"
+  ],
+  "headquarters": "FI",
+  "summary": {
+    "en": "Alma Insights, part of Alma Media, runs the Päättäjät decision-maker database with names, titles, employers, areas of responsibility and contact details of people in Finnish companies, compiled from data producers and public sources and disclosed for targeted campaigns.",
+    "de": "Alma Insights, Teil von Alma Media, betreibt die Entscheiderdatenbank Päättäjät mit Namen, Titeln, Arbeitgebern, Verantwortungsbereichen und Kontaktdaten von Personen in finnischen Unternehmen, zusammengestellt aus Datenlieferanten und öffentlichen Quellen und für zielgerichtete Kampagnen weitergegeben."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "employer",
+    "workEmail",
+    "phone"
+  ],
+  "removal": {
+    "email": "tietosuoja@almamedia.fi",
+    "emailLanguages": [
+      "fi"
+    ],
+    "formUrl": "https://www.vismasignforms.com/form/998683bc-1ce1-432a-b01a-1818bebfd7e8",
+    "postal": "Alma Media Oyj, Tietosuoja/Laki, Alvar Aallon katu 3 C, 00100 Helsinki, Finland",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "workEmail",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Alma asks requesters to verify their identity; people without an Alma account can use the electronic data request form. Objection is possible against processing based on legitimate interest. For data passed on directly from authority sources, rectification or deletion requests must go to the authority. The email is published as tietosuoja(at)almamedia.fi.",
+      "de": "Alma verlangt eine Identitätsprüfung; Personen ohne Alma-Konto nutzen das elektronische Anfrageformular. Gegen Verarbeitungen auf Grundlage berechtigter Interessen ist Widerspruch möglich. Für Daten, die direkt aus Behördenquellen stammen, sind Berichtigungs- oder Löschanträge an die Behörde zu richten. Die E-Mail-Adresse ist als tietosuoja(at)almamedia.fi veröffentlicht."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.almamedia.fi/tietosuoja/",
+      "evidence": "pyydämme ystävällisesti lähettämään palautetta sähköpostitse osoitteeseen: tietosuoja(at)almamedia.fi",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.almamedia.fi/tietosuoja/",
+      "evidence": "Päättäjät -tietokannan tiedot, kuten henkilön nimi ja titteli, henkilön edustama yritys ja sen taustatiedot ... henkilön operatiivinen ja/tai hankinnallinen vastuualue (ns. asemavaltuutus) sekä yhteystiedot",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.almamedia.fi/tietosuoja/",
+      "evidence": "Päättäjät -tietokannan tietoja luovutetaan kohdennettuun kampanjakäyttöön",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.almamedia.fi/tietosuoja/",
+      "evidence": "Alma Media Oyj, Tietosuoja/Laki, Alvar Aallon katu 3 C, 00100 Helsinki.",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.almamedia.fi/tietosuoja/",
+      "evidence": "Pyydämme oikeuksiesi käyttämiseksi todentamaan henkilöllisyytesi.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.almamedia.fi/tietosuoja/",
+      "evidence": "Tietopyyntölomakkeella pyydettyjä tietoja ei ole pakko toimittaa,",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,76 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "doctoralia-es",
+  "name": "Doctoralia",
+  "legalName": "Doctoralia Internet S.L.",
+  "website": "https://www.doctoralia.es",
+  "categories": [
+    "professional-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "ES"
+  ],
+  "headquarters": "ES",
+  "summary": {
+    "en": "Doctoralia, part of the Docplanner group, runs a Spanish platform for finding healthcare professionals and booking appointments. Its privacy policy covers both account holders and professionals who appear in its professionals platform.",
+    "de": "Doctoralia aus der Docplanner-Gruppe betreibt eine spanische Plattform, auf der man Gesundheitsfachleute findet und Termine bucht. Die Datenschutzerklärung gilt sowohl für Kontoinhaber als auch für Fachleute, die auf der Plattform für Fachleute aufgeführt sind."
+  },
+  "dataCategories": [],
+  "removal": {
+    "email": "dpdes@docplanner.com",
+    "emailLanguages": [
+      "es"
+    ],
+    "formUrl": null,
+    "postal": "Doctoralia Internet S.L., C/ Josep Pla 2, Edificio B2, 13º, 08019 Barcelona, Spain",
+    "identifiers": [
+      "name",
+      "profileUrl"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "dpdes@docplanner.com is the mailbox of the data protection officer. Rights requests can also be sent to contacto-es@doctoralia.es. The profile URL helps to find a listing.",
+      "de": "dpdes@docplanner.com ist das Postfach des Datenschutzbeauftragten. Anträge können auch an contacto-es@doctoralia.es gehen. Die Profil-URL hilft, einen Eintrag zu finden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://pro.doctoralia.es/hubfs/ES%20Customer%20Marketing%20assets/Terms%20%26%20Conditions%20First%20Class%20Promoci%C3%B3n%20de%20Verano%202026%20%5B50%25%20Off%5D.pdf",
+      "evidence": "Podrán ejercer los derechos antes mencionados a través del correo electrónico contacto-es@doctoralia.es, o a través del buzón del Delegado de Protección de Datos: dpdes@docplanner.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://pro.doctoralia.es/hubfs/ES%20Customer%20Marketing%20assets/Terms%20%26%20Conditions%20First%20Class%20Promoci%C3%B3n%20de%20Verano%202026%20%5B50%25%20Off%5D.pdf",
+      "evidence": "Doctoralia Internet S.L., con domicilio en C/ Josep Pla 2, Edificio B2, 13º, Barcelona, España 08019, y CIF B62834981",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.doctoralia.es/privacidad",
+      "evidence": "explica cómo tratamos tus datos personales cuando (i) utilizas nuestro sitio web https://www.doctoralia.es/; o (ii) tienes una cuenta o apareces incluido en nuestra Plataforma de Profesionales",
+      "supports": [
+        "summary",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

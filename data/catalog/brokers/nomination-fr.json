@@ -1,0 +1,144 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "nomination-fr",
+  "name": "Nomination",
+  "legalName": "Nomination",
+  "website": "https://www.nomination.fr",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Nomination compiles professional data on decision-makers at major French companies and French subsidiaries of foreign groups, such as function, work email, direct phone and career history. Clients subscribed to its portal use the database for prospecting and marketing campaigns.",
+    "de": "Nomination sammelt berufliche Daten über Entscheider großer französischer Unternehmen und französischer Töchter ausländischer Konzerne, etwa Funktion, berufliche E-Mail-Adresse, Durchwahl und Werdegang. Kunden mit Zugang zum Portal nutzen die Datenbank für Akquise und Marketingkampagnen."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "employer",
+    "workEmail",
+    "phone",
+    "address",
+    "birthDate",
+    "photos",
+    "interests",
+    "email"
+  ],
+  "removal": {
+    "email": "privacy@nomination.fr",
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": "https://www.nomination.fr/etes-vous-dans-nomination/",
+    "postal": "Nomination, 111 rue du Château des Rentiers, 75013 Paris, France",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "email-confirmation",
+    "suppressionList": null,
+    "notes": {
+      "en": "Decision-makers can write to Nomination's DPO at privacy@nomination.fr. On the page 'Êtes-vous dans Nomination ?' they enter their work email and receive a link to their record, which the policy says lets them check, complete or delete it. Nomination also emails each newly qualified decision-maker a summary with a link to correct or delete the profile, and keeps the data for three years after the last contact. Representatives are not mentioned.",
+      "de": "Entscheider können sich an den Datenschutzbeauftragten unter privacy@nomination.fr wenden. Auf der Seite „Êtes-vous dans Nomination ?“ geben sie ihre berufliche E-Mail-Adresse ein und erhalten einen Link zu ihrem Eintrag, den sie laut Richtlinie prüfen, ergänzen oder löschen können. Nomination schickt neu erfassten Entscheidern außerdem eine Übersicht mit Link zum Berichtigen oder Löschen des Profils und speichert die Daten drei Jahre ab dem letzten Kontakt. Vertreter werden nicht erwähnt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.nomination.fr/wp-content/uploads/2026/10/Politique-de-confidentialite-et-protection-des-donnees-a-caractere-personnel-2026.pdf",
+      "evidence": "NOMINATION a désigné Kim MOUNIAMA en qualité de Délégué à la Protection des Données (DPO). Ses coordonnées : privacy@nomination.fr",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nomination.fr/wp-content/uploads/2026/10/Politique-de-confidentialite-et-protection-des-donnees-a-caractere-personnel-2026.pdf",
+      "evidence": "Les décideurs suivis par NOMINATION ont également la possibilité d’accéder à tout moment à leurs données personnelles pour les vérifier, les compléter, les supprimer",
+      "supports": [
+        "formUrl",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nomination.fr/wp-content/uploads/2026/10/Politique-de-confidentialite-et-protection-des-donnees-a-caractere-personnel-2026.pdf",
+      "evidence": "et en renseignant leur email professionnel. Ils recevront par retour un lien vers leurs données personnelles collectées par NOMINATION.",
+      "supports": [
+        "identifiers",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nomination.fr/wp-content/uploads/2026/10/Politique-de-confidentialite-et-protection-des-donnees-a-caractere-personnel-2026.pdf",
+      "evidence": "permet de pouvoir avoir accès à une page de modification/rectification de ses données, et permet également de supprimer sa fiche de la base NOMINATION",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nomination.fr/wp-content/uploads/2026/10/Politique-de-confidentialite-et-protection-des-donnees-a-caractere-personnel-2026.pdf",
+      "evidence": "NOMINATION collecte des données professionnelles sur les décideurs des principales entreprises françaises et des filiales françaises de groupes étrangers.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nomination.fr/wp-content/uploads/2026/10/Politique-de-confidentialite-et-protection-des-donnees-a-caractere-personnel-2026.pdf",
+      "evidence": "Servir les Clients et partenaires de NOMINATION, abonnés au portail de consultation de la base des décideurs ... Réaliser des campagnes marketing pour NOMINATION, ses Clients et ses partenaires",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nomination.fr/wp-content/uploads/2026/10/Politique-de-confidentialite-et-protection-des-donnees-a-caractere-personnel-2026.pdf",
+      "evidence": "Fonction ... Entreprise ... Email professionnel ... Téléphone direct professionnel ... Adresse postale professionnelle ... Date de naissance ... Photo ... Hobbies ... Téléphone mobile ... Email personnel",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nomination.fr/etes-vous-dans-nomination/",
+      "evidence": "saisir ci-dessous votre e-mail professionnel (uniquement) :",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.nomination.fr/protection-des-donnees-personnelles/",
+      "evidence": "immatriculée au registre du commerce et des sociétés de Paris sous le numéro 443 218 003 ... Date de la dernière mise à jour : 27/07/2026",
+      "supports": [
+        "exists",
+        "jurisdictions",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

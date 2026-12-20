@@ -1,0 +1,145 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "adressmonster",
+  "name": "AdressMonster",
+  "legalName": "G.I.G. OOD",
+  "website": "https://adressmonster.de",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "DE",
+    "AT",
+    "CH"
+  ],
+  "headquarters": "BG",
+  "summary": {
+    "en": "AdressMonster sells more than 2 million B2B company addresses from Germany, Austria and Switzerland, compiled from public sources such as business and phone directories, map services, registers and company websites. Records can include a contact person's name, business phone number and email address.",
+    "de": "AdressMonster verkauft über 2 Millionen B2B-Firmenadressen aus Deutschland, Österreich und der Schweiz, zusammengestellt aus öffentlichen Quellen wie Branchen- und Telefonverzeichnissen, Kartendiensten, Registern und Firmenwebsites. Datensätze können Namen eines Ansprechpartners, geschäftliche Telefonnummer und E-Mail-Adresse enthalten."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "workEmail",
+    "employer"
+  ],
+  "removal": {
+    "email": "datenschutz@adressmonster.de",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": "https://adressmonster.de/dsgvo",
+    "postal": "G.I.G. OOD, Maragidik-Straße Nr. 19, 8000 Burgas, Bulgaria",
+    "identifiers": [
+      "name",
+      "address",
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "email-confirmation",
+    "suppressionList": true,
+    "notes": {
+      "en": "The privacy policy says an informal message to datenschutz@adressmonster.de is enough. The DSGVO form asks for name, postcode, town and email, optionally company name, street and website, and only counts the request after the person clicks a confirmation link sent by email. Blocked records are kept with a blocking note, so they are neither sold again after later data updates nor delivered through the API.",
+      "de": "Laut Datenschutzerklärung genügt eine formlose Nachricht an datenschutz@adressmonster.de. Das DSGVO-Formular verlangt Name, Postleitzahl, Ort und E-Mail, optional Firmenname, Straße und Website, und wertet die Anfrage erst nach Klick auf einen per E-Mail versandten Bestätigungslink. Gesperrte Datensätze bleiben mit Sperrvermerk erhalten, damit sie nach späteren Aktualisierungen weder erneut verkauft noch über die Schnittstelle ausgeliefert werden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://adressmonster.de/datenschutz",
+      "evidence": "Eine formlose Nachricht an datenschutz@adressmonster.de genügt.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://adressmonster.de/datenschutz",
+      "evidence": "G.I.G. OOD ... Maragidik-Straße Nr. 19 ... 8000 Burgas, Bulgarien ... E-Mail: datenschutz@adressmonster.de",
+      "supports": [
+        "email",
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://adressmonster.de/datenschutz",
+      "evidence": "Firmenname, Anschrift, Bundesland, Landkreis und Land, geschäftliche Telefonnummer, E-Mail-Adresse und Internetseite, Branche, Unternehmensgröße und Rechtsform sowie Anrede, Vor- und Nachname eines Ansprechpartners.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://adressmonster.de/datenschutz",
+      "evidence": "Die Daten stammen aus öffentlich zugänglichen Quellen: Branchen- und Telefonverzeichnisse, Kartendienste,",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://adressmonster.de/datenschutz",
+      "evidence": "Gesperrte Datensätze behalten wir mit einem Sperrvermerk, ... Sie werden weder verkauft noch über unsere Schnittstelle ausgeliefert.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://adressmonster.de/dsgvo",
+      "evidence": "Nach dem Absenden erhalten Sie eine E-Mail mit einem Bestätigungslink.",
+      "supports": [
+        "identityCheck",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://adressmonster.de/dsgvo",
+      "evidence": "Auskunft nach Art. 15 DSGVO ... Zusätzlich Löschung nach Art. 17 DSGVO",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://adressmonster.de/dsgvo",
+      "evidence": "betroffene Personen oder Unternehmensvertreter jederzeit über das nachstehende Formular",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://adressmonster.de/",
+      "evidence": "2+ Mio. B2B-Firmenadressen mit geprüfter Website aus Deutschland, Österreich und der Schweiz.",
+      "supports": [
+        "summary",
+        "jurisdictions",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

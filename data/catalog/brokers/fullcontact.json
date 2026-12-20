@@ -1,0 +1,154 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "fullcontact",
+  "name": "FullContact",
+  "legalName": "J2 Martech Corp",
+  "website": "https://www.fullcontact.com",
+  "categories": [
+    "data-enrichment",
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "FullContact, part of Ziff Davis, runs an identity resolution service that links names, email addresses, phone numbers, postal addresses, social media handles, employer and job title data and mobile ad IDs, sourced from data brokers, data partners, public sources and website trackers.",
+    "de": "FullContact, Teil von Ziff Davis, betreibt einen Dienst zur Identitätsauflösung, der Namen, E-Mail-Adressen, Telefonnummern, Postanschriften, Social-Media-Kennungen, Arbeitgeber und Positionen sowie mobile Werbe-IDs verknüpft, die von Datenhändlern, Datenpartnern, aus öffentlichen Quellen und Website-Trackern stammen."
+  },
+  "dataCategories": [
+    "name",
+    "email",
+    "phone",
+    "address",
+    "socialProfiles",
+    "employer",
+    "jobTitle",
+    "deviceIds",
+    "location"
+  ],
+  "removal": {
+    "email": "privacy@fullcontact.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://platform.fullcontact.com/your-privacy-choices",
+    "postal": "Ziff Davis, Inc., Attention: Legal Department, 360 Park Avenue South, 17th Floor, New York, NY 10010, USA",
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "name",
+      "phone",
+      "address"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Agents need signed, written permission and the person may have to verify their identity directly. FullContact's DPO is registered with the Irish Data Protection Commission and can be reached at dpo@ziffdavis.com.",
+      "de": "Bevollmächtigte brauchen eine unterschriebene schriftliche Erlaubnis, und die Person muss ihre Identität eventuell selbst bestätigen. Der Datenschutzbeauftragte von FullContact ist bei der irischen Datenschutzbehörde gemeldet und unter dpo@ziffdavis.com erreichbar."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.fullcontact.com/privacy/privacy-policy/",
+      "evidence": "by emailing us at privacy@fullcontact.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.fullcontact.com/privacy/privacy-policy/",
+      "evidence": "such as email address (plain text and hashed), phone number, social media handles, name, postal address, and mobile ad IDs.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.fullcontact.com/privacy/privacy-policy/",
+      "evidence": "employer, job title, social media profile information",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.fullcontact.com/privacy/privacy-policy/",
+      "evidence": "If you would like to opt out of the sale or sharing of your data, you can do so via our",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.fullcontact.com/privacy/privacy-policy/",
+      "evidence": "a signed, written permission from the consumer to act on your behalf",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.fullcontact.com/privacy/privacy-policy/",
+      "evidence": "we may need to ask for specific information from you to help us confirm your identity",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.fullcontact.com/privacy/privacy-policy/",
+      "evidence": "We have registered our DPO with the Irish Data Protection Commission.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.fullcontact.com/privacy/privacy-policy/",
+      "evidence": "the processing of Personal Data received from the European Union and the United Kingdom",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.fullcontact.com/privacy/privacy-policy/",
+      "evidence": "360 Park Avenue South, 17th Floor",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry.csv",
+      "evidence": "J2 Martech Corp",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

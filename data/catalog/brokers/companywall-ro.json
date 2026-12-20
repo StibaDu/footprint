@@ -1,0 +1,158 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "companywall-ro",
+  "name": "CompanyWall Romania",
+  "legalName": "CompanyWall S.R.L.",
+  "website": "https://www.companywall.ro",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "RO"
+  ],
+  "headquarters": "RO",
+  "summary": {
+    "en": "CompanyWall Romania is a business information platform for checking companies' financial data, persons and ownership structures. It makes personal data such as names, functions (owner, legal representative, associate), professional addresses, email addresses and phone numbers available to its users and the general public, collected from public registers and other public sources.",
+    "de": "CompanyWall Romania ist eine Wirtschaftsinformationsplattform zur Prüfung von Finanzdaten, Personen und Eigentümerstrukturen von Firmen. Sie macht personenbezogene Daten wie Namen, Funktionen (Inhaber, gesetzlicher Vertreter, Gesellschafter), Geschäftsadressen, E-Mail-Adressen und Telefonnummern für ihre Nutzer und die Öffentlichkeit zugänglich, gesammelt aus öffentlichen Registern und anderen öffentlichen Quellen."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "email",
+    "phone",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "gdpr@companywall.ro",
+    "emailLanguages": [
+      "ro"
+    ],
+    "formUrl": null,
+    "postal": "CompanyWall S.R.L., Str. Nicolae Filipescu nr. 39-41, Et. 4, Sectorul 2, București, Romania",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "email",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Sister site of CompanyWall Croatia and Slovenia. The privacy notice says people may object to some uses of their data and may request erasure from CompanyWall's databases, subject to any remaining legal basis; for register data it asks people to contact the competent authority first before requesting rectification.",
+      "de": "Schwesterseite von CompanyWall Kroatien und Slowenien. Laut Datenschutzhinweis können Betroffene bestimmten Nutzungen widersprechen und die Löschung aus den Datenbanken verlangen, vorbehaltlich einer fortbestehenden Rechtsgrundlage; bei Registerdaten sollen sie sich vor einem Berichtigungsantrag zuerst an die zuständige Behörde wenden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.companywall.ro/",
+      "evidence": "CompanyWall Business, o platformă de business pentru verificarea datelor financiare esențiale",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companywall.ro/",
+      "evidence": "Persoane și structură de proprietate",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companywall.ro/confidentialitate",
+      "evidence": "prin e-mail la adresa: GDPR@COMPANYWALL.RO",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companywall.ro/confidentialitate",
+      "evidence": "Et. 4, Sectorul 2, București, România, CUI: 52665406,",
+      "supports": [
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companywall.ro/confidentialitate",
+      "evidence": "Datele cu caracter personal sunt disponibile utilizatorilor serviciilor noastre și publicului larg care accesează portalul",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companywall.ro/confidentialitate",
+      "evidence": "funcția sau calitatea (titular, reprezentant legal, asociat etc.)",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companywall.ro/confidentialitate",
+      "evidence": "din surse publice accesibile, cum ar fi informații din registre publice",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companywall.ro/confidentialitate",
+      "evidence": "adresă și sediu profesional",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companywall.ro/confidentialitate",
+      "evidence": "adresă de e-mail",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companywall.ro/confidentialitate",
+      "evidence": "număr de telefon",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.companywall.ro/confidentialitate",
+      "evidence": "Aveți dreptul de a solicita ștergerea datelor dumneavoastră personale din bazele noastre de date",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

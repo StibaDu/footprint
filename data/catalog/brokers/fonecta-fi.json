@@ -1,0 +1,142 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "fonecta-fi",
+  "name": "Fonecta",
+  "legalName": "Fonecta Oy",
+  "website": "https://www.fonecta.fi",
+  "categories": [
+    "b2b-contacts",
+    "phone-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "FI"
+  ],
+  "headquarters": "FI",
+  "summary": {
+    "en": "Fonecta Oy runs the Finder service with company information and a decision-maker register holding names, roles and contact details. Finder users and customers of its target group tool receive this data for individual searches and for sales and marketing lists.",
+    "de": "Die Fonecta Oy betreibt den Dienst Finder mit Unternehmensinformationen und einem Entscheiderregister mit Namen, Funktionen und Kontaktdaten. Finder-Nutzer und Kunden des Zielgruppenwerkzeugs erhalten diese Daten für Einzelsuchen sowie für Vertriebs- und Marketinglisten."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "email",
+    "jobTitle",
+    "employer",
+    "interests"
+  ],
+  "removal": {
+    "email": "tietosuoja@fonecta.com",
+    "emailLanguages": [
+      "fi"
+    ],
+    "formUrl": null,
+    "postal": "Fonecta Oy, PL 6, 00521 Helsinki, Finland",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "phone",
+      "email"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "Fonecta's data protection officer handles rights requests at tietosuoja@fonecta.com, and Fonecta may ask for additional information to confirm the requester's identity. If a person refuses marketing, Fonecta keeps a record of the refusal so that it can be honoured. Customers of the Finder target group tool act as independent controllers for data already disclosed to them. Phone directory entries come from the operators' subscriber database, so changes there go through one's own telecom operator.",
+      "de": "Der Datenschutzbeauftragte von Fonecta bearbeitet Betroffenenanträge unter tietosuoja@fonecta.com, und Fonecta kann zusätzliche Angaben zur Identitätsprüfung verlangen. Lehnt eine Person Werbung ab, speichert Fonecta einen Sperrvermerk, damit die Ablehnung eingehalten wird. Kunden des Finder-Zielgruppenwerkzeugs sind für bereits übermittelte Daten selbst verantwortlich. Telefonbucheinträge stammen aus der Teilnehmerdatenbank der Anbieter, Änderungen dort laufen daher über den eigenen Telefonanbieter."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://tuki.fonecta.com/tietosuojaseloste",
+      "evidence": "Rekisteröity voi ottaa yhteyttä Fonectan tietosuojavastaavaan ... lähettämällä sähköpostin osoitteeseen tietosuoja@fonecta.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://tuki.fonecta.com/tietosuojaseloste",
+      "evidence": "voimme pyytää toimittamaan lisätiedot, jotka ovat tarpeen henkilöllisyyden varmistamiseksi.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://tuki.fonecta.com/tietosuojaseloste",
+      "evidence": "Mikäli rekisteröity kieltäytyy markkinoinnista, eikä muuta käsittelyperustetta ole, säilytetään tieto kiellosta",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://tuki.fonecta.com/tietosuojaseloste",
+      "evidence": "Päättäjärekisteri sisältää tietoja, jotka koskevat rekisteröidyn tehtäviä, asemaa tai toimintaa elinkeinoelämässä tai julkisessa tehtävässä",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://tuki.fonecta.com/tietosuojaseloste",
+      "evidence": "Lisäksi rekisteristä luovutetaan tietoja Finder-palvelun Kohderyhmätyökalun kautta niille Fonectan asiakkaille, jotka ovat",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://tuki.fonecta.com/tietosuojaseloste",
+      "evidence": "Rekisterin sisältämät perustiedot ovat tilaajan yhteystietoja eli nimi, osoite, puhelinnumero sekä operaattorin nimi.",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://tuki.fonecta.com/tietosuojaseloste",
+      "evidence": "tulee hänen ottaa yhteyttä omaan teleoperaattoriinsa asiakaspalveluun",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://tuki.fonecta.com/tietosuojaseloste",
+      "evidence": "Fonecta Oy (y-tunnus 3193814-9) ... PL 6, 00521 Helsinki",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://tuki.fonecta.com/mista-finderin-tiedot-tulevat",
+      "evidence": "Yritysten perustiedot päivitetään YTJ:n rekisteristä, minkä lisäksi yritykset voivat itse päivittää osan tiedoista",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,114 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "lexisnexis-risk-uk",
+  "name": "LexisNexis Risk Solutions UK · Tracesmart",
+  "legalName": "Tracesmart Limited",
+  "website": "https://risk.lexisnexis.co.uk",
+  "categories": [
+    "background-check",
+    "data-enrichment"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Tracesmart Limited, trading as LexisNexis Risk Solutions in the UK, provides consumer data and identity, risk and trace solutions. Its web based tools such as TraceIQ are used for tracing people, identity verification and fraud prevention and draw on UK consumer records including electoral roll and telephone data.",
+    "de": "Tracesmart Limited, im Vereinigten Königreich unter LexisNexis Risk Solutions tätig, bietet Verbraucherdaten sowie Identitäts-, Risiko- und Ermittlungslösungen. Webbasierte Werkzeuge wie TraceIQ dienen der Personenermittlung, Identitätsprüfung und Betrugsprävention und stützen sich auf britische Verbraucherdaten einschließlich Wählerverzeichnis- und Telefondaten."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "birthDate"
+  ],
+  "removal": {
+    "email": "dpo@lexisnexisrisk.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Data Protection Officer, LexisNexis Risk Solutions, Global Reach, Dunleavy Drive, Cardiff, CF11 0SN, United Kingdom",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "birthDate",
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The LexisNexis Risk Solutions websites block automated reading, so the privacy contact was confirmed through the ICO registration of Tracesmart Limited. Much of the tracing data comes from public sources such as the electoral roll, so removal there and at the source matter too.",
+      "de": "Die Websites von LexisNexis Risk Solutions sperren automatisiertes Lesen, daher wurde der Datenschutzkontakt über die ICO-Registrierung der Tracesmart Limited bestätigt. Viele Ermittlungsdaten stammen aus öffentlichen Quellen wie dem Wählerverzeichnis, daher ist auch ein Widerspruch an der Quelle wichtig."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://ico.org.uk/ESDWebPages/RegistrationCertificate/Z708281X",
+      "evidence": "Tracesmart Limited Global Reach Dunleavy Drive Cardiff CF11 0SN ... Data Protection Officer LexisNexis Risk Solutions Global Reach Dunleavy Drive Cardiff CF11 0SN Email: dpo@lexisnexisrisk.com",
+      "supports": [
+        "exists",
+        "email",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.relx.com/media/press-releases/archive/01-04-2014",
+      "evidence": "provider of consumer data and identity, risk and trace solutions",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.relx.com/media/press-releases/archive/01-04-2014",
+      "evidence": "delivering web-based software for tracing, identity verification/fraud prevention",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://risk.lexisnexis.co.uk/test-page/legal-notices",
+      "evidence": "Tracesmart Limited is now a LexisNexis® company and operates under the trading name of LexisNexis®.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://assets.applytosupply.digitalmarketplace.service.gov.uk/g-cloud-14/documents/711997/329708237727153-service-definition-document-2024-05-01-1057.pdf",
+      "evidence": "The Phone Match database comprises millions of landline and mobile telephone numbers, which are sourced from a variety of data sources.",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://risk.lexisnexis.co.uk/about-us/press-room/press-release/uk-2014-07-04-traceiq-incorporates-electoral-roll",
+      "evidence": "Electoral roll data is used to help establish key pieces of information about the subject of their tracing and investigation activity",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

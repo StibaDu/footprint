@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>{% block title %}{{ app_name }}{% endblock %} · {{ app_name }}</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="/" aria-label="Footprint home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 36 36" width="34" height="34" fill="none">
+          <rect class="mark-bg" x="4" y="4" width="28" height="28" rx="7"/>
+          <path class="mark-leaf" d="M12 23c0-7 4.5-11 12-11 0 7.5-4 12-11 12"/>
+          <path class="mark-stem" d="M11 25c3-5 6.5-8 11-10" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span>
+        <strong>{{ app_name }}</strong>
+        <small>{{ app_tagline }}</small>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Main navigation">
+      <a class="nav-link {% if current_path == '/' %}active{% endif %}" href="/">
+        <svg class="nav-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="5.5" height="5.5" rx="1"/><rect x="11.5" y="3" width="5.5" height="5.5" rx="1"/><rect x="3" y="11.5" width="5.5" height="5.5" rx="1"/><rect x="11.5" y="11.5" width="5.5" height="5.5" rx="1"/></svg><span>Overview</span>
+      </a>
+      <a class="nav-link {% if current_path.startswith('/inbox') %}active{% endif %}" href="/inbox">
+        <svg class="nav-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="7"/><circle cx="10" cy="10" r="2" fill="currentColor" stroke="none"/></svg><span>Decision inbox</span>
+        {% if inbox_count %}<span class="nav-badge">{{ inbox_count }}</span>{% endif %}
+      </a>
+      <a class="nav-link {% if current_path.startswith('/requests') %}active{% endif %}" href="/requests">
+        <svg class="nav-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 15 15 5M8 5h7v7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Requests</span>
+        {% if draft_count %}<span class="nav-badge warn">{{ draft_count }}</span>{% endif %}
+      </a>
+      <div class="nav-divider">Find exposures</div>
+      <a class="nav-link {% if current_path.startswith('/discover') %}active{% endif %}" href="/discover">
+        <svg class="nav-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="9" cy="9" r="5.5"/><path d="m13 13 4 4" stroke-linecap="round"/></svg><span>Discover</span>
+      </a>
+      <a class="nav-link {% if current_path.startswith('/catalog') %}active{% endif %}" href="/catalog">
+        <svg class="nav-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 5h12M4 10h12M4 15h8" stroke-linecap="round"/></svg><span>Broker catalog</span>
+      </a>
+      <a class="nav-link {% if current_path.startswith('/mailbox') %}active{% endif %}" href="/mailbox">
+        <svg class="nav-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="4.5" width="14" height="11" rx="2"/><path d="m3.8 6 6.2 4.8L16.2 6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Mailbox &amp; settings</span>
+      </a>
+      <div class="nav-divider">Your data</div>
+      <a class="nav-link {% if current_path.startswith('/profile') %}active{% endif %}" href="/profile">
+        <svg class="nav-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="7.5" r="3.2"/><path d="M4 16.5c.8-3 3.1-4.6 6-4.6s5.2 1.6 6 4.6" stroke-linecap="round"/></svg><span>Identity profile</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-foot">
+      <div class="local-card">
+        <div>
+          <strong>Local &amp; encrypted</strong>
+          <p>Runs on this Mac only. Nothing is sent unless you approve it.</p>
+        </div>
+      </div>
+      <div class="sidebar-links">
+        <a href="/welcome">How it works</a>
+        <a href="/export.json">Export JSON</a>
+        <a href="/export.csv">Requests CSV</a>
+      </div>
+    </div>
+  </aside>
+
+  <div class="main-wrap">
+    <header class="topbar">
+      <div>
+        <h1>{% block heading %}{{ app_name }}{% endblock %}</h1>
+        {% block subheading %}{% endblock %}
+      </div>
+      <div class="topbar-actions">{% block actions %}{% endblock %}</div>
+    </header>
+
+    {% if msg %}
+    <div class="flash flash-ok" role="status"><span>✓</span><p>{{ msg }}</p></div>
+    {% endif %}
+    {% if err %}
+    <div class="flash flash-err" role="alert"><span>!</span><p>{{ err }}</p></div>
+    {% endif %}
+
+    <main class="content" id="main-content">
+      {% block content %}{% endblock %}
+    </main>
+    <footer class="footer">
+      <p>{{ app_name }} is a local personal tool, not a law firm. It sends erasure requests in your name only when you approve them. Legal information is general, not legal advice.</p>
+    </footer>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/static/app.js" defer></script>
+</body>
+</html>

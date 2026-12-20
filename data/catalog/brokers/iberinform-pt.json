@@ -1,0 +1,108 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "iberinform-pt",
+  "name": "Iberinform Portugal",
+  "legalName": "Iberinform Internacional S.A., Sucursal em Portugal",
+  "website": "https://www.iberinform.pt",
+  "categories": [
+    "business-information",
+    "marketing-lists"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "PT"
+  ],
+  "headquarters": "ES",
+  "summary": {
+    "en": "Iberinform Portugal, the Portuguese branch of Iberinform Internacional, processes contact and identification data of people linked to a business activity, such as directors, partners and managers. It draws on commercial registers, official bulletins and data suppliers for its business information and marketing services.",
+    "de": "Iberinform Portugal, die portugiesische Niederlassung der Iberinform Internacional, verarbeitet Kontakt- und Identifikationsdaten von Personen mit Bezug zu einer Geschäftstätigkeit, etwa Geschäftsführern, Gesellschaftern und Direktoren. Quellen sind Handelsregister, Amtsblätter und Datenlieferanten für Wirtschaftsauskünfte und Marketing."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "infoprotecaodados@iberinform.pt",
+    "emailLanguages": [
+      "pt"
+    ],
+    "formUrl": "https://iberinform.pt/gdpr-data-request-form",
+    "postal": "Iberinform Internacional S.A., Sucursal em Portugal, Av. Columbano Bordalo Pinheiro 75, 7º andar, Fração 7.04, Edifício Pórtico, 1070-061 Lisboa, Portugal",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "workEmail"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests can also be sent through the online form. The data protection officer of the Atradius group can be reached at dpo@atradius.com.",
+      "de": "Anträge sind auch über das Onlineformular möglich. Der Datenschutzbeauftragte der Atradius-Gruppe ist unter dpo@atradius.com erreichbar."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.iberinform.pt/declara--o-de-privacidade-rgpd",
+      "evidence": "infoprotecaodados@iberinform.pt",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.iberinform.pt/declara--o-de-privacidade-rgpd",
+      "evidence": "https://iberinform.pt/gdpr-data-request-form",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.iberinform.pt/declara--o-de-privacidade-rgpd",
+      "evidence": "Processamos dados de contato e identificação diretamente relacionados com a atividade comercial ou profissional que exerçam (como por exemplo, administrador, sócio, diretor)",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.iberinform.pt/declara--o-de-privacidade-rgpd",
+      "evidence": "Publicações, Registos e Organismos Públicos (Registo Comercial, Boletins Oficiais, Depósitos de Contas,",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.iberinform.pt/declara--o-de-privacidade-rgpd",
+      "evidence": "Registada na Conservatória do Registo Comercial de Lisboa com o NIF 980 683 823",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.iberinform.pt/aviso-legal",
+      "evidence": "Columbano Bordalo Pinheiro, nº 75 - 7º andar - Fração 7.04, Edifício Pórtico, 1070-061, Lisboa ou para o email geral@iberinform.pt.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

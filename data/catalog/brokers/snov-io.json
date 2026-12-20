@@ -1,0 +1,137 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "snov-io",
+  "name": "Snov.io",
+  "legalName": "Snovio Inc.",
+  "website": "https://snov.io",
+  "categories": [
+    "b2b-contacts",
+    "data-enrichment"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "Snov.io runs an email finder and sales outreach platform. It collects and processes business contact data about prospects, such as names, corporate email addresses and approximate location, from public sources and from its customers.",
+    "de": "Snov.io betreibt eine Plattform zur E-Mail-Suche und Vertriebsansprache. Das Unternehmen sammelt und verarbeitet geschäftliche Kontaktdaten von potenziellen Kunden, etwa Namen, geschäftliche E-Mail-Adressen und den ungefähren Standort, aus öffentlichen Quellen und von seinen Kunden."
+  },
+  "dataCategories": [
+    "name",
+    "workEmail",
+    "location"
+  ],
+  "removal": {
+    "email": "snovio_dpo@snov.io",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://app.snov.io/clear-email/",
+    "postal": "Snovio Inc., 251 Little Falls Drive, Wilmington, DE 19808, USA",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Requests can also go to help@snov.io. The Clear from list form removes an email address from the database and search results once the address is confirmed. Snovio has appointed Privacity GmbH as its EU representative under Article 27 GDPR.",
+      "de": "Anfragen können auch an help@snov.io gehen. Das Formular Clear from list entfernt eine E-Mail-Adresse aus der Datenbank und den Suchergebnissen, sobald die Adresse bestätigt ist. Snovio hat die Privacity GmbH als EU-Vertreter nach Artikel 27 DSGVO benannt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://snov.io/privacy-policy",
+      "evidence": "by sending a request to Snovio via email help@snov.io, snovio_dpo@snov.io",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://snov.io/privacy-policy",
+      "evidence": "by using Snovio's Clear from list feature (https://app.snov.io/clear-email/), which works as follows",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://snov.io/privacy-policy",
+      "evidence": "once the request is submitted through the dedicated form and the email is confirmed, we will remove the email from our database and ensure it no longer appears in search results",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://snov.io/privacy-policy",
+      "evidence": "We collect and process third-party personal data (mainly information related to data subject’s business interests",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://snov.io/privacy-policy",
+      "evidence": "Such information may include email address and/or first name, last name, corporate email, location (not precise)",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://snov.io/privacy-policy",
+      "evidence": "Our address: 251 Little Falls Drive, Wilmington, DE 19808, USA",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://snov.io/privacy-policy",
+      "evidence": "Snovio Inc. has appointed Privacity GmbH as its EU/EEA representative pursuant to Article 27 GDPR.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://snov.io/privacy-policy",
+      "evidence": "Please, note that we may need to confirm your identity to process your requests",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://snov.io/privacy-policy",
+      "evidence": "California residents’ rights",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

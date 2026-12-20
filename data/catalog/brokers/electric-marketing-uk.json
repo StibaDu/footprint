@@ -1,0 +1,132 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "electric-marketing-uk",
+  "name": "Electric Marketing",
+  "legalName": "Electric Marketing Ltd",
+  "website": "https://www.electricmarketing.co.uk",
+  "categories": [
+    "b2b-contacts",
+    "marketing-lists"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Electric Marketing Ltd compiles UK business mailing lists with names and job titles of senior managers and directors, company addresses, landline telephone numbers and corporate email addresses, gathered from publicly available sources and from the companies themselves. Its clients use the data for business-to-business marketing.",
+    "de": "Electric Marketing Ltd stellt britische Firmen-Adresslisten mit Namen und Positionen von leitenden Angestellten und Geschäftsführern, Firmenadressen, Festnetznummern und geschäftlichen E-Mail-Adressen zusammen, die aus öffentlich zugänglichen Quellen und direkt von den Unternehmen stammen. Die Kunden nutzen die Daten für B2B-Marketing."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "phone",
+    "workEmail",
+    "employer",
+    "address"
+  ],
+  "removal": {
+    "email": "compliance@electricmarketing.co.uk",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "Electric Marketing Ltd, 22 John Street, London, WC1N 2BY, United Kingdom",
+    "identifiers": [
+      "name",
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "Electric Marketing says requests to remove or amend data are handled promptly, but it may keep the information for suppression purposes. Contact details are deleted from the database when a person leaves their role.",
+      "de": "Electric Marketing gibt an, Lösch- und Änderungsanfragen zügig zu bearbeiten, kann die Angaben aber für Sperrzwecke behalten. Kontaktdaten werden gelöscht, wenn eine Person ihre Position verlässt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.electricmarketing.co.uk/privacy",
+      "evidence": "Email: compliance@electricmarketing.co.uk",
+      "supports": [
+        "exists",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.electricmarketing.co.uk/privacy",
+      "evidence": "Electric Marketing Ltd | 22 John St | London | WC1N 2BY",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.electricmarketing.co.uk/privacy",
+      "evidence": "The data collected is limited to names of senior managers and directors, their job titles",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.electricmarketing.co.uk/privacy",
+      "evidence": "company landline telephone numbers and corporate email addresses",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.electricmarketing.co.uk/privacy",
+      "evidence": "The data is gathered from publicly available sources and directly from the companies concerned.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.electricmarketing.co.uk/privacy",
+      "evidence": "to be used by Electric Marketing's clients for business-to-business marketing",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.electricmarketing.co.uk/privacy",
+      "evidence": "the information may still be used for suppression purposes",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.electricmarketing.co.uk/data-protection",
+      "evidence": "All lists are screened against the Corporate Telephone Preference Service.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

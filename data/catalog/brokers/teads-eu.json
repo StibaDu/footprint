@@ -1,0 +1,150 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "teads-eu",
+  "name": "Teads",
+  "legalName": "Teads UK Limited",
+  "website": "https://www.teads.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU",
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Teads is an advertising platform that processes cookies, device IDs, IP addresses and online activity of people on partner websites and apps to serve targeted ads; it says it does not process names, email or postal addresses.",
+    "de": "Teads ist eine Werbeplattform, die Cookies, Geräte IDs, IP-Adressen und Online Aktivitäten von Personen auf Partnerwebsites und Apps verarbeitet, um gezielte Werbung auszuspielen. Namen, E-Mail- oder Postadressen verarbeitet Teads nach eigenen Angaben nicht."
+  },
+  "dataCategories": [
+    "deviceIds",
+    "interests",
+    "location"
+  ],
+  "removal": {
+    "email": "privacy@teads.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.teads.com/teads-user-rights-form/",
+    "postal": "Teads UK Limited, 70 New Oxford Street, 3rd Floor, London WC1A 1EU, United Kingdom",
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "To find the data Teads needs the cookie ID, or the connected device ID for TV. The DPO is reachable at dpo@teads.com. Data subjects can also exercise their rights with the advertisers and publishers Teads works with.",
+      "de": "Um die Daten zu finden, braucht Teads die Cookie ID oder bei Fernsehern die Geräte ID. Der Datenschutzbeauftragte ist unter dpo@teads.com erreichbar. Betroffene können ihre Rechte auch bei den Werbetreibenden und Publishern ausüben, mit denen Teads zusammenarbeitet."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://privacy-policy.teads.com/",
+      "evidence": "If you wish to exercise any of these rights or have any questions, please email privacy@teads.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy-policy.teads.com/",
+      "evidence": "you may also contact our Data Protection Officer at dpo@teads.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy-policy.teads.com/",
+      "evidence": "Teads UK Limited is the controller of your data.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy-policy.teads.com/",
+      "evidence": "For the purpose of data protection laws in the UK and European Territories",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy-policy.teads.com/",
+      "evidence": "We process your data such as cookies, device IDs, IP addresses",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy-policy.teads.com/",
+      "evidence": "general location such as country or city",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy-policy.teads.com/",
+      "evidence": "We process your Personal Data so that we can serve interesting ads or content to you.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy-policy.teads.com/",
+      "evidence": "We do not process traditional personal data such as your name, email or address.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy-policy.teads.com/",
+      "evidence": "in order to provide you with your data we will need your “cookie ID”",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy-policy.teads.com/",
+      "evidence": "Teads User Rights Form",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://privacy-policy.teads.com/",
+      "evidence": "70 New Oxford Street, 3rd Floor",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

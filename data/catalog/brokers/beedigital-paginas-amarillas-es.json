@@ -1,0 +1,110 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "beedigital-paginas-amarillas-es",
+  "name": "Páginas Amarillas",
+  "legalName": "Beedigital AI, SAU",
+  "website": "https://www.paginasamarillas.es",
+  "categories": [
+    "company-directory",
+    "professional-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "ES"
+  ],
+  "headquarters": "ES",
+  "summary": {
+    "en": "Beedigital runs the Spanish business directory Páginas Amarillas and publishes in its directories the personal data of traders, entrepreneurs and professionals. It also holds an authorisation to publish an electronic telephone directory.",
+    "de": "Beedigital betreibt das spanische Branchenverzeichnis Páginas Amarillas und veröffentlicht in seinen Verzeichnissen personenbezogene Daten von Händlern, Unternehmern und Freiberuflern. Das Unternehmen hat außerdem eine Zulassung für ein elektronisches Telefonverzeichnis."
+  },
+  "dataCategories": [
+    "name",
+    "phone"
+  ],
+  "removal": {
+    "email": "protecciondatos@beedigital.es",
+    "emailLanguages": [
+      "es"
+    ],
+    "formUrl": null,
+    "postal": null,
+    "identifiers": [
+      "name",
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "id-required",
+    "suppressionList": null,
+    "notes": {
+      "en": "Beedigital asks for a copy of the DNI or another valid identity document with each written rights request. Its data protection officer can be reached at dpd@beedigital.es.",
+      "de": "Beedigital verlangt bei jedem schriftlichen Antrag eine Kopie des DNI oder eines anderen gültigen Ausweisdokuments. Der Datenschutzbeauftragte ist unter dpd@beedigital.es erreichbar."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.beedigital.es/legal-condiciones/",
+      "evidence": "a la dirección electrónica protecciondatos@beedigital.es",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.beedigital.es/legal-condiciones/",
+      "evidence": "una copia de su DNI o documento válido en derecho que acredite su identidad",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.beedigital.es/legal-condiciones/",
+      "evidence": "publicará los datos personales del usuario en su condición de comerciante, empresario y profesional",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.beedigital.es/legal-condiciones/",
+      "evidence": "Cuando el usuario utiliza el servicio de alta online en paginasamarillas.es, Beedigital tratará sus datos personales",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.beedigital.es/legal-condiciones/",
+      "evidence": "El titular y prestador de servicios de la sociedad de la información de este sitio web es Beedigital AI, SAU",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.beedigital.es/legal-condiciones/",
+      "evidence": "para la edición de una guía telefónica electrónica",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

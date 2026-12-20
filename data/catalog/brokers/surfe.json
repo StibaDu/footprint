@@ -1,0 +1,153 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "surfe",
+  "name": "Surfe",
+  "legalName": "Growster SAS",
+  "website": "https://www.surfe.com",
+  "categories": [
+    "data-enrichment",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Surfe, published by the French company Growster SAS, buys and compiles business contact data such as names, business emails, phone numbers, job titles, company names and professional social media profiles from public sources and third party data providers, and supplies it to customers for B2B sales and marketing.",
+    "de": "Surfe, herausgegeben von dem französischen Unternehmen Growster SAS, kauft und sammelt geschäftliche Kontaktdaten wie Namen, geschäftliche E-Mail-Adressen, Telefonnummern, Berufsbezeichnungen, Firmennamen und berufliche Social-Media-Profile aus öffentlichen Quellen und von Drittanbietern und liefert sie Kunden für B2B-Vertrieb und Marketing."
+  },
+  "dataCategories": [
+    "name",
+    "workEmail",
+    "phone",
+    "jobTitle",
+    "employer",
+    "socialProfiles",
+    "address"
+  ],
+  "removal": {
+    "email": "support@surfe.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.surfe.com/opt-out",
+    "postal": "Growster SAS (Surfe), 17 allée des Gassets, 77700 Serris, France",
+    "identifiers": [
+      "name",
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "phone",
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "The privacy policy names support@surfe.com for exercising GDPR rights and links the opt-out form, which requires name and email and takes phone number and LinkedIn URL as optional matching aids. The legal notice also lists dpo@surfe.com as the data protection contact. The opt-out page says the details are used to identify the person and keep the records suppressed. Agents and identity checks are not addressed.",
+      "de": "Die Datenschutzerklärung nennt support@surfe.com für die Ausübung der DSGVO-Rechte und verweist auf das Opt-out-Formular, das Name und E-Mail-Adresse verlangt und Telefonnummer und LinkedIn-URL als freiwillige Zuordnungshilfen annimmt. Das Impressum nennt zusätzlich dpo@surfe.com als Datenschutzkontakt. Laut Opt-out-Seite dienen die Angaben dazu, die Person zu identifizieren und ihre Einträge gesperrt zu halten. Zu Bevollmächtigten und Identitätsprüfung sagt der Anbieter nichts."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.surfe.com/privacy-policy",
+      "evidence": "These rights can be exercised by contacting us at the following email address: support@surfe.com.",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.surfe.com/privacy-policy",
+      "evidence": "Surfe purchases and compiles business contact data from publicly available sources and third-party data providers.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.surfe.com/privacy-policy",
+      "evidence": "Name ... Business email address ... Business phone number ... Job title and company name ... Professional social media profiles ... Office address",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.surfe.com/privacy-policy",
+      "evidence": "EU General Data Protection Regulation (GDPR) or other relevant international data protection laws. ... Updated February 17, 2026",
+      "supports": [
+        "jurisdictions",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.surfe.com/opt-out",
+      "evidence": "Your name and email are required; your phone number and LinkedIn URL are optional.",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.surfe.com/opt-out",
+      "evidence": "We need these details to accurately identify you and ensure your records are suppressed.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.surfe.com/opt-out",
+      "evidence": "Surfe processes business contact data (name, job title, email address, company name, phone number)",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.surfe.com/legal-notice",
+      "evidence": "The surfe.com website is edited by Growster SAS (Surfe), Société par Actions Simplifiée. ... 17 allée des Gassets, 77700 Serris, France ... RCS Meaux, number 882 838 295",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.surfe.com/legal-notice",
+      "evidence": "Data protection: dpo@surfe.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.surfe.com/data",
+      "evidence": "Surfe aggregates licensed data and publicly available web information",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

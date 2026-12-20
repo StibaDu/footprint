@@ -1,0 +1,94 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "11880-de",
+  "name": "11880.com",
+  "legalName": "11880 Internet Services AG",
+  "website": "https://www.11880.com",
+  "categories": [
+    "phone-directory",
+    "company-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "11880.com is a German online directory with a business search, a people search for private persons and a telephone directory. Person entries come from Deutsche Telekom AG under section 47 TKG, and further data comes from public sources such as the commercial register, websites and press articles.",
+    "de": "11880.com ist ein deutsches Online-Verzeichnis mit Firmensuche, Personensuche nach Privatpersonen und Telefonbuch. Personeneinträge stammen von der Deutschen Telekom AG nach § 47 TKG, weitere Daten aus öffentlichen Quellen wie Handelsregister, Websites und Presseartikeln."
+  },
+  "dataCategories": [
+    "name",
+    "phone",
+    "address"
+  ],
+  "removal": {
+    "email": "datenschutz.solutions@11880.com",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "11880 Internet Services AG, Baumstraße 23, 45128 Essen, Deutschland",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "phone"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy asks for objections by email to datenschutz.solutions@11880.com. The data protection officer of the 11880 group is at the same Essen address and can be reached at bdsb@11880.com.",
+      "de": "Die Datenschutzerklärung bittet um Widersprüche per E-Mail an datenschutz.solutions@11880.com. Der Datenschutzbeauftragte der 11880 Gruppe sitzt unter derselben Essener Anschrift und ist unter bdsb@11880.com erreichbar."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://unternehmen.11880.com/datenschutz",
+      "evidence": "Der Widerspruch kann formfrei erfolgen und sollte per E-Mail gerichtet werden an [mailto:datenschutz.solutions@11880.com]",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://unternehmen.11880.com/datenschutz",
+      "evidence": "Die Kontaktdaten unseres Datenschutzbeauftragten lauten: Datenschutzbeauftragter 11880 Gruppe, Baumstraße 23, 45128 Essen [email protected]",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://unternehmen.11880.com/datenschutz",
+      "evidence": "Ferner erhalten wir von der Deutschen Telekom AG gemäß § 47 TKG Daten von Personen",
+      "supports": [
+        "dataCategories",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.11880.com/",
+      "evidence": "Auch bei der Personensuche sind wir für Sie da ... sodass Sie deutschlandweit gezielt nach Privatpersonen suchen können",
+      "supports": [
+        "exists",
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

@@ -1,0 +1,107 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "adform-eu",
+  "name": "Adform",
+  "legalName": "Adform A/S",
+  "website": "https://site.adform.com",
+  "categories": [
+    "ad-tech"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "DK",
+  "summary": {
+    "en": "Adform operates an advertising technology platform. It controls personal data linked to its advertising platform cookie identifier (cookie ID) and lets people request access to or erasure of that data.",
+    "de": "Adform betreibt eine Werbetechnologie-Plattform. Das Unternehmen verantwortet personenbezogene Daten, die mit der Cookie-Kennung seiner Werbeplattform (Cookie ID) verknüpft sind, und ermöglicht Auskunft und Löschung dieser Daten."
+  },
+  "dataCategories": [
+    "deviceIds"
+  ],
+  "removal": {
+    "email": "dpo@adform.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://site.adform.com/privacy-center/platform-privacy/rights-to-insights/",
+    "postal": "Adform A/S, Attn: Data Protection, Silkegade 3B, 1113 Copenhagen, Denmark",
+    "identifiers": [
+      "advertisingId"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Adform handles platform requests by the Adform cookie ID, so the request should include the cookie ID of the browser concerned. Adform's rights page asks for requests to the Data Protection Officer and may ask for a copy of an identity document together with the right being exercised.",
+      "de": "Adform bearbeitet Anfragen zur Werbeplattform anhand der Adform-Cookie-ID, die Anfrage sollte daher die Cookie-ID des betroffenen Browsers enthalten. Die Rechteseite von Adform bittet um Anfragen an den Datenschutzbeauftragten und kann eine Kopie eines Ausweisdokuments zusammen mit dem ausgeübten Recht verlangen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://site.adform.com/privacy-center/data-subject-rights",
+      "evidence": "You can request provision of Adform controlled personal data concerning your Adform's advertising platform Cookie Identifier (Cookie ID).",
+      "supports": [
+        "exists",
+        "summary",
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://site.adform.com/privacy-center/data-subject-rights",
+      "evidence": "You can request erasure of Adform controlled personal data concerning your Adform's advertising platform cookie identifier.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://site.adform.com/privacy-center/corporate-privacy/data-subject-rights",
+      "evidence": "Please address your request to dpo[at]adform.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://site.adform.com/privacy-center/corporate-privacy/data-subject-rights",
+      "evidence": "please send a digital copy (photo or scan) of your identity document and specify the data subject right you want to exercise.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://www.datarequests.org/company/adform",
+      "evidence": "Adform A/S / Attn: Data Protection / Silkegade 3B / 1113 Copenhagen / Denmark ... dpo@adform.com",
+      "supports": [
+        "exists",
+        "postal",
+        "email",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.datarequests.org/company/adform",
+      "evidence": "https://site.adform.com/privacy-center/platform-privacy/rights-to-insights/",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

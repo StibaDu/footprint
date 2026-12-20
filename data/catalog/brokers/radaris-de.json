@@ -1,0 +1,108 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "radaris-de",
+  "name": "Radaris.de",
+  "legalName": null,
+  "website": "https://radaris.de",
+  "categories": [
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE",
+    "AT",
+    "CH"
+  ],
+  "headquarters": null,
+  "summary": {
+    "en": "Radaris.de is the German language version of the Radaris people search engine. It advertises current addresses, phone numbers, email addresses and family tree information about people worldwide, compiled from public records, data brokers and business partners.",
+    "de": "Radaris.de ist die deutschsprachige Version der Personensuchmaschine Radaris. Sie wirbt mit aktuellen Adressen, Telefonnummern, E-Mail-Adressen und Stammbauminformationen über Personen weltweit, zusammengetragen aus öffentlichen Registern, von Datenhändlern und Geschäftspartnern."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "email",
+    "relatives"
+  ],
+  "removal": {
+    "email": "removals@radaris.de",
+    "emailLanguages": [
+      "de",
+      "en"
+    ],
+    "formUrl": "https://radaris.de/control-privacy",
+    "postal": null,
+    "identifiers": [
+      "name",
+      "address",
+      "profileUrl",
+      "email",
+      "phone"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "A removal request needs full legal name, current address, the profile URL and a working email address and phone number. Radaris refuses hashed, randomized or system generated email addresses. Agents must send a power of attorney, a signed authorization or a copy of the person's ID to removals@radaris.de.",
+      "de": "Ein Löschantrag braucht vollständigen Namen, aktuelle Adresse, die Profil-URL sowie eine funktionierende E-Mail-Adresse und Telefonnummer. Radaris lehnt gehashte, zufällige oder systemgenerierte E-Mail-Adressen ab. Bevollmächtigte müssen eine Vollmacht, eine unterschriebene Ermächtigung oder eine Ausweiskopie der Person an removals@radaris.de senden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://radaris.de/page/Privacy",
+      "evidence": "All required documentation must be sent to [email protected].",
+      "supports": [
+        "email",
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://radaris.de/page/Privacy",
+      "evidence": "Before Radaris can process such a request, both your identity and the agent's authority to act for you must be verified.",
+      "supports": [
+        "agents",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://radaris.de/page/Privacy",
+      "evidence": "Full legal name (First, Middle, Last); Current physical address; The specific profile page URL on Radaris.com ... A valid, functional email address and telephone number.",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://radaris.de/page/Privacy",
+      "evidence": "Submitting an opt-out request will also initiate the removal of your personal profile from Radaris search results.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://radaris.de/",
+      "evidence": "eine kostenlose Personensuchmaschine ... aktuelle Adressen, Telefonnummern, Einträge im Strafregister",
+      "supports": [
+        "exists",
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

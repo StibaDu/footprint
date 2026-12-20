@@ -1,0 +1,158 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "emailmovers-uk",
+  "name": "Emailmovers",
+  "legalName": "Emailmovers Limited",
+  "website": "https://emailmovers.com",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "GB"
+  ],
+  "headquarters": "GB",
+  "summary": {
+    "en": "Emailmovers Limited compiles a UK business contact database with names, job titles, business email addresses, phone numbers, postal addresses and professional profile links from the public register of UK companies and their officers and other sources. UK businesses license the data through its MyDataHub platform or its team, and it also licenses the data to credit reference and business information companies.",
+    "de": "Emailmovers Limited stellt eine britische Geschäftskontaktdatenbank mit Namen, Positionen, geschäftlichen E-Mail-Adressen, Telefonnummern, Postanschriften und Links zu Berufsprofilen aus dem öffentlichen Register britischer Unternehmen und ihrer Organmitglieder sowie weiteren Quellen zusammen. Britische Unternehmen lizenzieren die Daten über die Plattform MyDataHub oder das Vertriebsteam, außerdem lizenziert es die Daten an Kreditauskunfteien und Wirtschaftsinformationsdienste."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "workEmail",
+    "phone",
+    "address",
+    "socialProfiles"
+  ],
+  "removal": {
+    "email": "compliance@emailmovers.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://emailmovers.com/unsubscribe/",
+    "postal": "Emailmovers Limited, 33-35 Exchange Street, Driffield YO25 6LL, United Kingdom",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "Emailmovers asks people to write from the address they want removed or to name that address. It keeps unsubscribed addresses on a master suppression list instead of deleting them, so they do not come back. Its privacy page shows contact emails only in obfuscated form; the compliance address is the one the company gives for removals in its California data broker registration and review replies.",
+      "de": "Emailmovers bittet darum, von der zu entfernenden Adresse zu schreiben oder diese zu nennen. Abgemeldete Adressen kommen auf eine zentrale Sperrliste statt gelöscht zu werden, damit sie nicht zurückkehren. Die Datenschutzseite zeigt Kontakt-E-Mails nur verschleiert; die Compliance-Adresse nennt das Unternehmen für Löschungen in seiner kalifornischen Data-Broker-Registrierung und in Antworten auf Bewertungen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://oag.ca.gov/data-broker/registration/576600",
+      "evidence": "Do Not Sell My Information email - compliance@emailmovers.com",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://uk.trustpilot.com/review/www.emailmovers.com?page=4",
+      "evidence": "reach out to us directly at compliance@emailmovers.com for prompt removal",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://emailmovers.com/privacy/",
+      "evidence": "Published by Emailmovers Limited, company 05046417, registered office 33-35 Exchange Street, Driffield YO25 6LL.",
+      "supports": [
+        "exists",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://emailmovers.com/privacy/",
+      "evidence": "your name, job title, job function and level of seniority;",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://emailmovers.com/privacy/",
+      "evidence": "the address of your public professional profile, such as LinkedIn",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://emailmovers.com/privacy/",
+      "evidence": "UK businesses that license your details through MyDataHub or from our team.",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://emailmovers.com/privacy/",
+      "evidence": "We license our data to credit reference and business information companies, and to a data supplier's count platform.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://emailmovers.com/privacy/",
+      "evidence": "An official public register of UK companies and their officers",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://emailmovers.com/privacy/",
+      "evidence": "When you unsubscribe, your email address goes on our master suppression list.",
+      "supports": [
+        "suppressionList",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://emailmovers.com/privacy/",
+      "evidence": "We may ask you to confirm who you are before we act.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://emailmovers.com/unsubscribe/",
+      "evidence": "Email us from the address you want removed and we will stop emailing you and remove you from the data we supply.",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

@@ -1,0 +1,92 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "verifiera-se",
+  "name": "Verifiera",
+  "legalName": "Verifiera AB",
+  "website": "https://www.verifiera.se",
+  "categories": [
+    "background-check",
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "SE"
+  ],
+  "headquarters": "SE",
+  "summary": {
+    "en": "Verifiera describes itself as a Swedish legal news agency that offers a searchable archive of public documents such as judgments and decisions from Swedish courts and prosecution authorities, used among other things for background checks.",
+    "de": "Verifiera beschreibt sich als schwedische Rechtsnachrichtenagentur mit einem durchsuchbaren Archiv öffentlicher Dokumente wie Urteilen und Entscheidungen schwedischer Gerichte und Staatsanwaltschaften, das unter anderem für Hintergrundprüfungen genutzt wird."
+  },
+  "dataCategories": [
+    "name",
+    "address"
+  ],
+  "removal": {
+    "email": "kundtjanst@verifiera.se",
+    "emailLanguages": [
+      "sv"
+    ],
+    "formUrl": null,
+    "postal": "Verifiera AB, Box 24247, 104 51 Stockholm, Sweden",
+    "identifiers": [
+      "name",
+      "birthDate"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Verifiera holds a Swedish publishing certificate and states in its FAQ that no changes are made to the information in the public documents, so removal of court records may be refused. Its privacy policy names kundtjanst@verifiera.se for data protection rights.",
+      "de": "Verifiera hat ein schwedisches Utgivningsbevis und erklärt in den FAQ, dass an den Angaben in den öffentlichen Dokumenten nichts geändert wird; die Entfernung von Gerichtsdokumenten kann daher abgelehnt werden. Die Datenschutzerklärung nennt kundtjanst@verifiera.se für Betroffenenrechte."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.verifiera.se/integritetspolicy/",
+      "evidence": "E-mail: kundtjanst@verifiera.se",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.verifiera.se/",
+      "evidence": "Verifiera AB (org. no. 556926-3394), Box 24247, 104 51 Stockholm",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.verifiera.se/faq/",
+      "evidence": "såsom domar och beslut från Sveriges samtliga domstolar och åklagarmyndigheter ... som ett viktigt verktyg i bakgrundskontroller ... Några förändringar av de uppgifter som förekommer i de offentliga handlingarna sker inte",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.imy.se/globalassets/dokument/beslut/2022/beslut-tillsyn-verifiera.pdf",
+      "evidence": "Vid personsökning finns särskilda sökfält för ”Namn”, ”Personnummer”, ”Ort/Adress” och ”Fritext sök”.",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "unknown"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

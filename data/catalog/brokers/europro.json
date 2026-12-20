@@ -1,0 +1,133 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "europro",
+  "name": "EURO-PRO",
+  "legalName": "EURO-PRO Gesellschaft für Data Processing mbH",
+  "website": "https://www.europro.de",
+  "categories": [
+    "credit-bureau",
+    "data-enrichment"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "EURO-PRO is a German business credit agency that gives authorised recipients new and updated addresses of people (address tracing) and assessments of creditworthiness, mainly where a claim is at risk of default. It also processes data for identity checks, fraud and money laundering prevention and age verification.",
+    "de": "EURO-PRO ist eine deutsche Wirtschaftsauskunftei, die berechtigten Empfängern neue und aktualisierte Anschriften von Personen (Anschriftenermittlung) sowie Bonitätsbeurteilungen liefert, vor allem bei drohendem Forderungsausfall. Daneben verarbeitet EURO-PRO Daten zur Identitätsprüfung, Betrugs- und Geldwäscheprävention und Altersprüfung."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address",
+    "email",
+    "phone",
+    "employer",
+    "creditData"
+  ],
+  "removal": {
+    "email": "datenschutz@europro.de",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "EURO-PRO Gesellschaft für Data Processing mbH, Abteilung Datenschutz, Lindenhof 1-3, 61279 Grävenwiesbach, Germany",
+    "identifiers": [
+      "name",
+      "birthDate",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "An objection under Art. 21(1) GDPR needs grounds from the person's particular situation that can be shown clearly, for example a stay in a women's shelter, and can be made informally to the postal address. The data protection officer is reachable at datenschutz@europro.de or by post (Abteilung Datenschutz). Data copies are sent by post only. EURO-PRO obtains credit scores from CRIF GmbH and may pass data to CRIF for credit or address checks.",
+      "de": "Ein Widerspruch nach Art. 21 Abs. 1 DSGVO braucht Gründe aus der besonderen Situation der Person, die sich zweifelsfrei darlegen lassen, etwa ein Aufenthalt im Frauenhaus, und ist formfrei an die Postanschrift möglich. Der Datenschutzbeauftragte ist unter datenschutz@europro.de oder per Post (Abteilung Datenschutz) erreichbar. Datenkopien werden nur per Post versandt. EURO-PRO bezieht Wahrscheinlichkeitswerte von der CRIF GmbH und kann Daten zur Bonitäts- oder Adressprüfung an CRIF übermitteln."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.europro.de/wp-content/uploads/2024/08/Information-nach-Art.-14-EU-DSGVO.pdf",
+      "evidence": "Der betriebliche Datenschutzbeauftragte der EURO-PRO Gesellschaft für Data Processing mbH ist unter der o. g. Anschrift, zu Hd. Abteilung Datenschutz oder per E-Mail unter datenschutz@europro.de erreichbar.",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.europro.de/wp-content/uploads/2024/08/Information-nach-Art.-14-EU-DSGVO.pdf",
+      "evidence": "EURO-PRO Gesellschaft für Data Processing mbH, Lindenhof 1-3, 61279 Grävenwiesbach, Tel.: +49 (0)6086/ 3988-0.",
+      "supports": [
+        "postal",
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.europro.de/wp-content/uploads/2024/08/Information-nach-Art.-14-EU-DSGVO.pdf",
+      "evidence": "Die EURO-PRO verarbeitet personenbezogene Daten, um berechtigten Empfängern im Rahmen einer Anschriftenermittlung neue und aktualisierte Anschriften sowie eine Beurteilung der Kreditwürdigkeit von natürlichen und juristischen Personen zu geben.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.europro.de/wp-content/uploads/2024/08/Information-nach-Art.-14-EU-DSGVO.pdf",
+      "evidence": "Vorname, Geburtsdatum, Geburtsort, Anschrift, frühere Anschriften, gesetzliche Vertreter, Familienstand, Staatsangehörigkeit, E-Mail-Adresse, Telefonnummer",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.europro.de/wp-content/uploads/2024/08/Information-nach-Art.-14-EU-DSGVO.pdf",
+      "evidence": "Bonitätsdaten (Forderungen, Einträge ins Schuldnerregister, Insolvenzdaten, Wahrscheinlichkeitswerte) ... Ermittlung des Arbeitgebers oder Leistungsträgern, Kraftfahrzeugdaten",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.europro.de/wp-content/uploads/2024/08/Information-nach-Art.-14-EU-DSGVO.pdf",
+      "evidence": "Der Widerspruch kann formfrei erfolgen und ist zu richten an die EURO-PRO Gesellschaft für Data Processing mbH, Lindenhof 1 - 3, 61279 Grävenwiesbach.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.europro.de/faq-zum-informationsschreiben-nach-artikel-14-dsgvo/index.html",
+      "evidence": "sind wir als EURO-PRO verpflichtet, Sie als betroffene Personen gemäß Art. 14 DSGVO zu informieren.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.europro.de/faq-zum-informationsschreiben-nach-artikel-14-dsgvo/index.html",
+      "evidence": "Sie können eine kostenlose Selbstauskunft (Datenkopie) postalisch oder online beantragen.",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

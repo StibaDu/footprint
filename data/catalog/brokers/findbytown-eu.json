@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "findbytown-eu",
+  "name": "findbytown",
+  "legalName": "YOOBOOST SAS",
+  "website": "https://findbytown.com",
+  "categories": [
+    "b2b-contacts",
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "findbytown is a French service that sells access to company profiles and published professional contacts such as name, role, business email address and phone number, covering businesses in all EU member states.",
+    "de": "findbytown ist ein französischer Dienst, der Zugang zu Firmenprofilen und veröffentlichten beruflichen Kontakten wie Name, Funktion, geschäftlicher E-Mail-Adresse und Telefonnummer verkauft und Unternehmen aus allen EU-Mitgliedstaaten führt."
+  },
+  "dataCategories": [
+    "name",
+    "jobTitle",
+    "workEmail",
+    "phone"
+  ],
+  "removal": {
+    "email": "contact@findbytown.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://findbytown.com/en/remove-my-business",
+    "postal": null,
+    "identifiers": [],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": true,
+    "notes": {
+      "en": "Listed people can object to the use of their professional contact data by email. The form route hides a company entry and needs the company domain plus an email address at that domain; the confirmation link is valid for 48 hours, and without such an address proof of the link to the company can be sent by email. According to the prototype research, a blocklist stops objecting people or companies from being added again in later imports. Not re-checked on 2026-12-06.",
+      "de": "Gelistete Personen können der Verwendung ihrer beruflichen Kontaktdaten per E-Mail widersprechen. Der Formularweg blendet einen Firmeneintrag aus und verlangt die Firmendomain und eine E-Mail-Adresse an dieser Domain; der Bestätigungslink gilt 48 Stunden, ohne eine solche Adresse kann ein Nachweis des Bezugs zur Firma per E-Mail eingereicht werden. Laut der Prototyp-Recherche verhindert eine Sperrliste, dass widersprechende Personen oder Unternehmen bei einem späteren Import erneut aufgenommen werden. Am 2026-12-06 nicht erneut geprüft."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://findbytown.com/en/legal/privacy",
+      "evidence": "[not read: robots.txt disallows ClaudeBot and anthropic-ai for / on this host, and web search returned no snippet of this page]",
+      "supports": [
+        "exists",
+        "email",
+        "suppressionList",
+        "jurisdictions",
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://findbytown.com/en/remove-my-business",
+      "evidence": "[not read: robots.txt disallows ClaudeBot and anthropic-ai for / on this host; prototype facts kept]",
+      "supports": [
+        "formUrl",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://findbytown.com/en/help/remove-my-business",
+      "evidence": "[not read: robots.txt disallows ClaudeBot and anthropic-ai for / on this host; prototype facts kept]",
+      "supports": [
+        "agents"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "unverified"
+}

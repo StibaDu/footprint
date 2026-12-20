@@ -1,0 +1,80 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "termene-ro",
+  "name": "Termene.ro",
+  "legalName": "TERMENE JUST S.R.L.",
+  "website": "https://termene.ro",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "RO"
+  ],
+  "headquarters": "RO",
+  "summary": {
+    "en": "Termene.ro is a Romanian company information service that compiles data on companies and on the people linked to them, such as shareholders, administrators and legal representatives from the trade register ONRC, holders of sole proprietorships from ANAF, and parties to court cases from the courts portal and other public sources.",
+    "de": "Termene.ro ist ein rumänischer Dienst für Unternehmensinformationen, der Daten über Unternehmen und mit ihnen verbundene Personen zusammenführt, etwa Gesellschafter, Geschäftsführer und gesetzliche Vertreter aus dem Handelsregister ONRC, Inhaber von Einzelunternehmen aus ANAF und Prozessbeteiligte aus dem Gerichtsportal und weiteren öffentlichen Quellen."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles"
+  ],
+  "removal": {
+    "email": "dataprotection@termene.ro",
+    "emailLanguages": [
+      "ro"
+    ],
+    "formUrl": null,
+    "postal": "TERMENE JUST S.R.L., Str. Nicolae Titulescu nr. 32, Ploiești, Județul Prahova, Romania",
+    "identifiers": [],
+    "optionalIdentifiers": [
+      "name"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "Rights requests go to dataprotection@termene.ro, which also reaches the external data protection officer; Termene may ask for specific information to confirm identity. It keeps data on legal representatives, administrators, shareholders and associates in line with the source registers and admits deletion requests only in justified cases under the GDPR; the policy (revised July 2026) argues that data on natural persons associated with legal entities in public sources is not subject to the GDPR. Marketing objections are also handled by email.",
+      "de": "Betroffenenanträge gehen an dataprotection@termene.ro, worüber auch der externe Datenschutzbeauftragte erreichbar ist; Termene kann zur Identitätsbestätigung bestimmte Angaben verlangen. Daten über gesetzliche Vertreter, Geschäftsführer, Gesellschafter und Aktionäre hält Termene im Einklang mit den Quellregistern und lässt Löschanträge nur in begründeten Fällen nach der DSGVO zu; die Richtlinie (Stand Juli 2026) vertritt die Ansicht, dass Daten über natürliche Personen mit Bezug zu juristischen Personen in öffentlichen Quellen nicht der DSGVO unterliegen. Widersprüche gegen Marketing werden ebenfalls per E-Mail bearbeitet."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://suport.termene.ro/ro/knowledge/politica-de-confidentialitate",
+      "evidence": "puteți trimite un email DPO-ului nostru la adresa electronică dataprotection@termene.ro ... cu precizarea ca este posibil să vă solicităm informații specifice dvs. pentru a vă ajuta ne confirmați identitatea",
+      "supports": [
+        "exists",
+        "email",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://suport.termene.ro/ro/knowledge/politica-de-confidentialitate",
+      "evidence": "cu excepția situației în care sunt admise cereri de ștergere în cazuri justificate, conform Regulamentului ... datele referitoare la persoanele fizice asociate cu persoane juridice în surse publice nu sunt supuse",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://suport.termene.ro/ro/knowledge/politica-de-confidentialitate",
+      "evidence": "asociați, acționari și administratori ... părți și alți participanți la proces ... cu sediul social în Ploiești, Str. Nicolae Titulescu, nr. 32, Județul Prahova",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

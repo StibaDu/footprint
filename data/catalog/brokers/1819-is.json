@@ -1,0 +1,98 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "1819-is",
+  "name": "1819",
+  "legalName": "Nýr valkostur ehf.",
+  "website": "https://1819.is",
+  "categories": [
+    "phone-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "IS"
+  ],
+  "headquarters": "IS",
+  "summary": {
+    "en": "1819 runs an Icelandic directory enquiry service and online directory of individuals, companies and service providers, based on subscriber data that telephone companies hand over to 1819.",
+    "de": "1819 betreibt in Island eine Telefonauskunft und ein Online-Verzeichnis von Privatpersonen, Unternehmen und Dienstleistern auf Grundlage von Teilnehmerdaten, die Telefongesellschaften an 1819 übergeben."
+  },
+  "dataCategories": [
+    "name",
+    "phone",
+    "address"
+  ],
+  "removal": {
+    "email": "1819@1819.is",
+    "emailLanguages": [
+      "is"
+    ],
+    "formUrl": null,
+    "postal": "1819, Akralind 6, 201 Kópavogur, Iceland",
+    "identifiers": [
+      "name",
+      "phone"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy names 1819@1819.is for access, rectification, erasure and objection requests. Listings can also be edited or deleted after logging in to Mitt 1819, and subscribers have the right to be unlisted in the number and address directory.",
+      "de": "Die Datenschutzerklärung nennt 1819@1819.is für Auskunft, Berichtigung, Löschung und Widerspruch. Einträge lassen sich auch nach Anmeldung bei Mitt 1819 ändern oder löschen, und Teilnehmer haben das Recht, nicht im Nummern- und Adressverzeichnis zu stehen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://1819.is/um/fyrirtaekid/personuverndarstefna/",
+      "evidence": "getur óskað eftir eftirfarandi upplýsingum með því að senda skriflega fyrirspurn á 1819@1819.is",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://1819.is/um/fyrirtaekid/medferd-personuupplysinga/",
+      "evidence": "1819, Nýr valkostur ehf ábyrgðaraðili í skilningi laga um persónuvernd og meðferð persónuupplýsinga, nr. 90/2018",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://1819.is/um/fyrirtaekid/medferd-personuupplysinga/",
+      "evidence": "símfélög hafa í sínum fórum og láta af hendi til 1819 vegna þeirrar þjónustu sem 1819 veitir",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://1819.is/um/fyrirtaekid/medferd-personuupplysinga/",
+      "evidence": "rétt notanda til að vera óskráður í gagnagrunn númera- og vistfangaskrá",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://1819.is/um/fyrirtaekid/medferd-personuupplysinga/",
+      "evidence": "1819 - Akralind 6 - 201 Kópavogur - Sími: 546-1819 - 1819@1819.is",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

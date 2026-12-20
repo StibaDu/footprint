@@ -1,0 +1,117 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "windaten",
+  "name": "WIN DATEN",
+  "legalName": "WINDATEN, Inhaber Boris Winkler",
+  "website": "https://win-daten.de",
+  "categories": [
+    "b2b-contacts",
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "DE"
+  ],
+  "headquarters": "DE",
+  "summary": {
+    "en": "WIN DATEN supplies checked and confirmed information about companies in Germany, such as industry, company size, address, contact details and email address, as well as building, geo and event data for data driven marketing.",
+    "de": "WIN DATEN liefert geprüfte und bestätigte Informationen über Firmen in Deutschland wie Branche, Firmengröße, Adresse, Kontaktdaten und E-Mail-Adresse sowie Gebäude-, Geo- und Eventdaten für datengetriebenes Marketing."
+  },
+  "dataCategories": [
+    "address",
+    "workEmail"
+  ],
+  "removal": {
+    "email": "info@win-daten.de",
+    "emailLanguages": [
+      "de"
+    ],
+    "formUrl": null,
+    "postal": "WINDATEN, Inhaber Boris Winkler, Sonnenbergstraße 18, 71723 Großbottwar",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "workEmail"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy names info@win-daten.de as the contact of both the controller and the data protection officer. It states that erasure requests are carried out without delay and that objections can be sent directly to WINDATEN. The imprint gives Sonnenbergstraße 18 as the legal address and Nelkenstraße 2 in Großbottwar as the contact address.",
+      "de": "Die Datenschutzerklärung nennt info@win-daten.de als Kontakt des Verantwortlichen und des Datenschutzbeauftragten. Laut Erklärung wird Löschverlangen unverzüglich nachgekommen, und Widersprüche können direkt an WINDATEN gehen. Das Impressum nennt die Sonnenbergstraße 18 als Anschrift nach § 5 TMG und die Nelkenstraße 2 in Großbottwar als Kontaktadresse."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://win-daten.de/datenschutz",
+      "evidence": "2. Name und Anschrift des Datenschutzbeauftragten Dr. Ulrich Kahle WINDATEN Sonnenbergstraße 18 71723 Großbottwar Deutschland Tel.: +49 7148 1637171 E-Mail: info@win-daten.de",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://win-daten.de/datenschutz",
+      "evidence": "Firma WINDATEN wird veranlassen, dass dem Löschverlangen unverzüglich nachgekommen wird.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://win-daten.de/datenschutz",
+      "evidence": "Zur Ausübung des Rechts auf Widerspruch kann sich die betroffene Person direkt an Firma WINDATEN wenden.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://win-daten.de/",
+      "evidence": "WIN DATEN liefert hoch aktuelle, geprüfte und bestätigte Informationen über Firmen in Deutschland.",
+      "supports": [
+        "exists",
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://win-daten.de/",
+      "evidence": "Smarte Informationen für Data Driven Marketing.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://win-daten.de/",
+      "evidence": "Branche, Firmengröße, Adresse, Kontaktdaten, Email-Adresse",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://win-daten.de/impressum",
+      "evidence": "Sonnenbergstraße 18 71723 Großbottwar",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

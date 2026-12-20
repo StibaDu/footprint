@@ -1,0 +1,126 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "hireez",
+  "name": "hireEZ",
+  "legalName": "HireTeamMate, Inc.",
+  "website": "https://hireez.com",
+  "categories": [
+    "professional-directory",
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "US-CA"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "hireEZ is a recruiting platform that builds a talent database about passive candidates, with names, contact details, location, education, work experience and social media profiles, and shares this professional information with companies.",
+    "de": "hireEZ ist eine Recruiting-Plattform, die eine Talentdatenbank über passive Kandidaten mit Namen, Kontaktdaten, Wohnort, Ausbildung, Berufserfahrung und Social-Media-Profilen aufbaut und diese beruflichen Informationen an Unternehmen weitergibt."
+  },
+  "dataCategories": [
+    "name",
+    "email",
+    "phone",
+    "location",
+    "employer",
+    "jobTitle",
+    "socialProfiles",
+    "photos"
+  ],
+  "removal": {
+    "email": "privacy@hireez.com",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://app.hireez.com/ownyourdata",
+    "postal": null,
+    "identifiers": [
+      "email"
+    ],
+    "optionalIdentifiers": [
+      "name",
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "hireEZ says it acts as controller for its own talent database and runs a request portal for data subjects. The email address comes from its California data broker registration.",
+      "de": "hireEZ gibt an, für die eigene Talentdatenbank Verantwortlicher zu sein, und betreibt ein Antragsportal für Betroffene. Die E-Mail-Adresse stammt aus der Registrierung als Datenhändler in Kalifornien."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry.csv",
+      "evidence": "privacy@hireez.com",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry.csv",
+      "evidence": "https://app.hireez.com/ownyourdata",
+      "supports": [
+        "formUrl",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://hireez.com/gdpr/",
+      "evidence": "to build and maintain its Talent Database hireEZ collects the following data about passive candidates:",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://hireez.com/gdpr/",
+      "evidence": "hireEZ provides a portal on our website where data subjects can submit requests to exercise their rights",
+      "supports": [
+        "formUrl",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://hireez.com/gdpr/",
+      "evidence": "hireEZ is primarily a \"data processor\" and in limited situations a \"data controller\" under GDPR",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://hireez.com/gdpr/",
+      "evidence": "Right to be Forgotten - the right to have one's personal data erased or removed",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://hireez.com/ccpa/",
+      "evidence": "We gather and share your professional personal information with companies",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

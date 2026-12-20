@@ -1,0 +1,142 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "quicklead",
+  "name": "Quicklead",
+  "legalName": "Quicklead Technology Private Limited",
+  "website": "https://quicklead.io",
+  "categories": [
+    "b2b-contacts"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB"
+  ],
+  "headquarters": "other",
+  "summary": {
+    "en": "Quicklead offers LinkedIn outreach tools and maintains an Email Finder database that maps LinkedIn profile URLs to work email addresses, in some records also a business phone number and the employer's domain. The data is compiled from publicly accessible professional sources and licensed business contact data providers.",
+    "de": "Quicklead bietet Werkzeuge für LinkedIn-Akquise und führt eine Email-Finder-Datenbank, die LinkedIn-Profiladressen beruflichen E-Mail-Adressen zuordnet, in manchen Einträgen auch einer geschäftlichen Telefonnummer und der Domain des Arbeitgebers. Die Daten stammen aus öffentlich zugänglichen beruflichen Quellen und von lizenzierten Anbietern geschäftlicher Kontaktdaten."
+  },
+  "dataCategories": [
+    "workEmail",
+    "phone",
+    "socialProfiles",
+    "employer"
+  ],
+  "removal": {
+    "email": "info@quicklead.io",
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://gdpr.euverify.com/verify/cd54c8c6-16fd-45b5-a28f-5c3b7259ff77",
+    "postal": "Euverify Limited (EU representative of Quicklead), Unit 3D North Point House, North Point Business Park, New Mallow Road, Cork T23 AT2P, Ireland",
+    "identifiers": [
+      "workEmail"
+    ],
+    "optionalIdentifiers": [
+      "phone",
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "Prospects ask for removal from the Email Finder database by email with the subject \"Removal request\" and give the email address, phone number or LinkedIn profile URL to remove. Quicklead deletes the record, adds a hash of the identifiers to a permanent suppression list and confirms in writing within one month. Every email address on Quicklead's pages is hidden behind script obfuscation, so the prototype address info@quicklead.io could not be confirmed as the privacy contact on 2026-12-06. The EU and UK representative Euverify runs a portal for access and deletion requests. Agents of U.S. residents need written and signed permission, and nothing is stated for the EU. Outreach that Quicklead customers send from their own LinkedIn accounts is controlled by those customers.",
+      "de": "Betroffene beantragen die Entfernung aus der Email-Finder-Datenbank per E-Mail mit dem Betreff \"Removal request\" und nennen die zu entfernende E-Mail-Adresse, Telefonnummer oder LinkedIn-Profiladresse. Quicklead löscht den Eintrag, nimmt einen Hash der Kennungen in eine dauerhafte Sperrliste auf und bestätigt die Löschung innerhalb eines Monats schriftlich. Alle E-Mail-Adressen auf den Seiten von Quicklead sind hinter einer Skript-Verschleierung verborgen, daher ließ sich die Adresse info@quicklead.io aus der Vorrecherche am 2026-12-06 nicht als Datenschutzkontakt bestätigen. Der Vertreter in EU und Vereinigtem Königreich, Euverify, betreibt ein Portal für Auskunfts- und Löschanträge. Vertreter von US-Bewohnern brauchen eine schriftliche, unterschriebene Erlaubnis, für die EU ist nichts angegeben. Für Nachrichten, die Kunden von Quicklead über ihre eigenen LinkedIn-Konten senden, sind diese Kunden verantwortlich."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://quicklead.io/prospect-privacy",
+      "evidence": "Quicklead maintains a business contact database that maps a LinkedIn profile URL to a work email ... Quicklead is the controller of this database.",
+      "supports": [
+        "exists",
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://quicklead.io/prospect-privacy",
+      "evidence": "Removal request ... Include the email address, phone number or LinkedIn profile URL you want gone ... We confirm in writing when it is done, within one month at the latest.",
+      "supports": [
+        "identifiers",
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://quicklead.io/prospect-privacy",
+      "evidence": "We add a hash of your identifiers to a permanent suppression list, so a later data refresh cannot reintroduce you.",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://quicklead.io/privacy-policy",
+      "evidence": "you may email us at [email protected]",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://quicklead.io/privacy-policy",
+      "evidence": "To submit a Data Subject Access Request (DSAR), data deletion request, or any other GDPR-related inquiry,",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://quicklead.io/privacy-policy",
+      "evidence": "Quicklead Technology Private Limited is established in India. ... EU Representative: Euverify Limited (Ireland), Unit 3D North Point House, North Point Business Park, New Mallow Road, Cork T23 AT2P, Ireland ... UK Representative: Euverify Ltd (UK)",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://quicklead.io/privacy-policy",
+      "evidence": "the agent will need to provide a written and signed permission from you to submit such request on your behalf. ... We may ask you to verify your identity first.",
+      "supports": [
+        "agents",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://quicklead.io/privacy-policy",
+      "evidence": "Business contact information compiled from publicly accessible professional sources",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://quicklead.io/gdpr",
+      "evidence": "If you want to be removed from our own Email Finder database, use the removal form. ... LinkedIn profile URL, work email, in some records a business phone number and company domain",
+      "supports": [
+        "dataCategories",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "unverified"
+}

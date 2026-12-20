@@ -1,0 +1,104 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "erif-big-pl",
+  "name": "ERIF BIG",
+  "legalName": "ERIF Biuro Informacji Gospodarczej S.A.",
+  "website": "https://erif.pl",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "PL"
+  ],
+  "headquarters": "PL",
+  "summary": {
+    "en": "ERIF BIG is a Polish economic information bureau that receives debt information from creditors under contracts and discloses this economic information about consumers and companies under the Polish act on access to economic information.",
+    "de": "ERIF BIG ist ein polnisches Büro für Wirtschaftsinformationen, das von Gläubigern vertraglich Schuldeninformationen erhält und diese Wirtschaftsinformationen über Verbraucher und Unternehmen nach dem polnischen Gesetz über den Zugang zu Wirtschaftsinformationen weitergibt."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "email",
+    "creditData"
+  ],
+  "removal": {
+    "email": "bok@erif.pl",
+    "emailLanguages": [
+      "pl"
+    ],
+    "formUrl": "https://erif.pl/wp-content/uploads/formularz-wniesienia-sprzeciwu.pdf",
+    "postal": "ERIF BIG S.A., Al. Jerozolimskie 100, 00-807 Warszawa, Poland",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "email"
+    ],
+    "agents": "accepted-with-signed-mandate",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "GDPR requests go by email to bok@erif.pl or by post; the data protection officer is dpo@erif.pl. The general GDPR objection does not apply to economic information: to have a specific debt entry updated or deleted, send the objection form with name, PESEL, postal address, creditor, amount, legal title and evidence to reklamacje@erif.pl or by post. A representative attaches a copy of the power of attorney, which may be a scan or photo for email. ERIF decides within 30 days, at most 45, and may suspend disclosure of the entry meanwhile.",
+      "de": "DSGVO-Anträge gehen per E-Mail an bok@erif.pl oder per Post; der Datenschutzbeauftragte ist unter dpo@erif.pl erreichbar. Der allgemeine DSGVO-Widerspruch gilt nicht für Wirtschaftsinformationen: Um einen konkreten Schuldeneintrag aktualisieren oder löschen zu lassen, wird das Widerspruchsformular mit Name, PESEL, Postanschrift, Gläubiger, Betrag, Rechtsgrund und Belegen an reklamacje@erif.pl oder per Post geschickt. Eine Vertretung legt eine Kopie der Vollmacht bei, bei E-Mail genügt ein Scan oder Foto. ERIF entscheidet innerhalb von 30 Tagen, höchstens 45, und kann die Weitergabe des Eintrags in dieser Zeit aussetzen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://erif.pl/wp-content/uploads/formularz-wniesienia-sprzeciwu.pdf",
+      "evidence": "Jak zgłosić żądanie: wysyłając wiadomość e-mail na adres: bok@erif.pl ... Kontakt do inspektora danych osobowych e-mail: dpo@erif.pl",
+      "supports": [
+        "exists",
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://erif.pl/wp-content/uploads/formularz-wniesienia-sprzeciwu.pdf",
+      "evidence": "a) pocztą elektroniczną na adres: reklamacje@erif.pl lub b) pocztą tradycyjną na adres: ERIF BIG S.A., Al. Jerozolimskie 100, 00-807 Warszawa 2. Jeżeli wnosisz sprzeciw jako pełnomocnik, załącz kopię pełnomocnictwa. W przypadku wysyłki pocztą elektroniczną może to być skan lub zdjęcie.",
+      "supports": [
+        "formUrl",
+        "agents",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://erif.pl/wp-content/uploads/formularz-wniesienia-sprzeciwu.pdf",
+      "evidence": "imię i nazwisko/nazwa firmy PESEL/NIP adres pocztowy e-mail ... nazwa wierzyciela kwota i waluta tytuł prawny",
+      "supports": [
+        "identifiers",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://erif.pl/wp-content/uploads/formularz-wniesienia-sprzeciwu.pdf",
+      "evidence": "Twoje dane otrzymaliśmy bezpośrednio od Ciebie ... lub od Wierzyciela w związku z umową na udostępnianie informacji gospodarczych zawartą pomiędzy nami a Wierzycielem.",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://erif.pl/dokumenty-linia/konsumenci/",
+      "evidence": "Regulamin Obsługi Konsumenta ... Regulamin Zarządzania Danymi",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

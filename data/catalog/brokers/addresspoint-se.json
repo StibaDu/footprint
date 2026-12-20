@@ -1,0 +1,111 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "addresspoint-se",
+  "name": "Svensk Adressändring · AddressPoint",
+  "legalName": "AddressPoint AB",
+  "website": "https://www.adressandring.se",
+  "categories": [
+    "address-trading"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "SE"
+  ],
+  "headquarters": "SE",
+  "summary": {
+    "en": "Svensk Adressändring, owned by PostNord and Citymail, collects address changes in Sweden and keeps postal operators' address data up to date; its sister company AddressPoint passes updated address information to partner companies, including to trusted partners so they can update existing customer registers whether or not the person asked for it.",
+    "de": "Svensk Adressändring, im Besitz von PostNord und Citymail, sammelt Adressänderungen in Schweden und hält die Adressdaten der Postbetreiber aktuell; die Schwestergesellschaft AddressPoint gibt aktualisierte Adressdaten an Partnerunternehmen weiter, auch an vertraute Partner zur Aktualisierung bestehender Kundenregister, unabhängig davon, ob die Person das verlangt hat."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "email"
+  ],
+  "removal": {
+    "email": "dpo@adressandring.se",
+    "emailLanguages": [
+      "sv"
+    ],
+    "formUrl": null,
+    "postal": "Svensk Adressändring AB / AddressPoint AB, Landsvägen 37, 172 63 Sundbyberg, Sweden",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [
+      "phone",
+      "email"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "AddressPoint shares the personal identity number and moving date with trusted partners to update their existing customer registers, based on legitimate interest; partners who do not have the person as a customer must delete the data. Objections to processing based on legitimate interest and to direct marketing go to dpo@adressandring.se, which serves both companies.",
+      "de": "AddressPoint gibt Personennummer und Umzugsdatum auf Grundlage berechtigter Interessen an vertraute Partner zur Aktualisierung bestehender Kundenregister weiter; Partner, bei denen die Person kein Kunde ist, müssen die Daten löschen. Widersprüche gegen Verarbeitung aus berechtigtem Interesse und gegen Direktmarketing gehen an dpo@adressandring.se, zuständig für beide Gesellschaften."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.adressandring.se/publicfiles/integritetspolicy.pdf",
+      "evidence": "Om du har frågor rörande något av Bolagens behandling av personuppgifter eller vill göra rättigheter gällande är du välkommen att kontakta Bolagen via e-post på dpo@adressandring.se",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.adressandring.se/publicfiles/integritetspolicy.pdf",
+      "evidence": "delar AddressPoint också dina uppgifter till vissa betrodda samarbetspartners som AddressPoint har avtal med för att möjliggöra för dessa samarbetspartners att uppdatera sina befintliga kundregister. Detta sker oavsett om du begärt det eller ej.",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.adressandring.se/publicfiles/integritetspolicy.pdf",
+      "evidence": "Svensk Adressändring AB (org. nr: 556476-3562) (”Svensk Adressändring”) och AddressPoint AB (org. nr: 556587-5597) (”AddressPoint”)",
+      "supports": [
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.adressandring.se/publicfiles/integritetspolicy.pdf",
+      "evidence": "AddressPoint tillhandahåller tjänster som innebär att AddressPoint förmedlar din uppdaterade adressinformation till samarbetspartners (företag, föreningar och andra) ... Kontaktuppgifter (namn, telefonnummer, e-postadress)",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.adressandring.se/publicfiles/integritetspolicy.pdf",
+      "evidence": "Adress: Svensk Adressändring AB / AddressPoint AB Landsvägen 37 172 63 Sundbyberg, Stockholm",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.adressandring.se/",
+      "evidence": "samlar in adressändringar från privatpersoner och företag i hela landet",
+      "supports": [
+        "summary",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

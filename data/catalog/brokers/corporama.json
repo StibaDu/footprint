@@ -1,0 +1,91 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "corporama",
+  "name": "Corporama",
+  "legalName": "Corporama SAS",
+  "website": "https://corporama.com",
+  "categories": [
+    "b2b-contacts",
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "FR"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Corporama is a French B2B prospecting platform with legal information, contacts and news on French companies. It sells company exports and prospect email files to sales teams.",
+    "de": "Corporama ist eine französische B2B-Plattform für die Kundenakquise mit rechtlichen Angaben, Kontakten und Nachrichten zu französischen Unternehmen. Sie verkauft Firmenexporte und E-Mail-Dateien von Interessenten an Vertriebsteams."
+  },
+  "dataCategories": [
+    "name",
+    "workEmail",
+    "employer"
+  ],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "fr"
+    ],
+    "formUrl": "https://corporama.com/gdpr",
+    "postal": null,
+    "identifiers": [],
+    "optionalIdentifiers": [
+      "name",
+      "workEmail"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Corporama's GDPR page offers a form to exercise the rights of access, rectification and erasure for personal data in its information system. No privacy or DPO email address appeared in search results. Corporama says its prospect email files carry a transparency notice and an opt-out option. Its robots.txt blocks ClaudeBot, so this entry rests on search results.",
+      "de": "Die DSGVO-Seite von Corporama bietet ein Formular für Auskunft, Berichtigung und Löschung personenbezogener Daten im eigenen Informationssystem. Eine Datenschutz- oder DPO-E-Mail-Adresse tauchte in den Suchergebnissen nicht auf. Laut Corporama enthalten die E-Mail-Dateien für die Akquise einen Transparenzhinweis und eine Abmeldemöglichkeit. Die robots.txt sperrt ClaudeBot, dieser Eintrag beruht daher auf Suchergebnissen."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://corporama.com/gdpr",
+      "evidence": "vous pouvez, grâce à ce formulaire, faire valoir votre droit d'accès, de rectification, d'effacement de vos données personnelles",
+      "supports": [
+        "formUrl",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://corporama.com/fr/societe/corporama/521286443",
+      "evidence": "Société CORPORAMA à ISSY-LES-MOULINEAUX, 92130 (SIREN 521286443) : infos légales, contacts et actualités sur Corporama",
+      "supports": [
+        "exists",
+        "jurisdictions",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://corporama.com/offers/data",
+      "evidence": "Prospection B2B intelligente : accédez à vos futurs clients - Corporama",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://corporama.com/offers/emails",
+      "evidence": "respectent strictement le cadre légal de la prospection B2B",
+      "supports": [
+        "summary",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

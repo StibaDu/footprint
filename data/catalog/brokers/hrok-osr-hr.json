@@ -1,0 +1,111 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "hrok-osr-hr",
+  "name": "Hrok · OSR",
+  "legalName": "Hrok d.o.o.",
+  "website": "https://www.hrok.hr",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "HR"
+  ],
+  "headquarters": "HR",
+  "summary": {
+    "en": "Hrok operates OSR, a Croatian system through which participating credit and financial institutions process and exchange data on current and settled monetary obligations of natural persons.",
+    "de": "Hrok betreibt OSR, ein kroatisches System, über das teilnehmende Kredit- und Finanzinstitute Daten über bestehende und abgeschlossene Zahlungsverpflichtungen natürlicher Personen verarbeiten und austauschen."
+  },
+  "dataCategories": [
+    "name",
+    "creditData"
+  ],
+  "removal": {
+    "email": "szp@hrok.hr",
+    "emailLanguages": [
+      "hr"
+    ],
+    "formUrl": "https://www.hrok.hr/osr-korisnici/prituzbe",
+    "postal": "Hrok d.o.o., Službenik za zaštitu podataka, Ulica Filipa Vukasovića 1, 10000 Zagreb, Croatia",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address",
+      "email"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The privacy policy names the data protection officer at szp@hrok.hr as the channel for data subject rights; Hrok establishes the identity of each requester first. Complaints about wrong OSR entries go by web form, podrska@hrok.hr or post and need name, OIB, the reporting institution, the unique obligation reference and the disputed data; the reporting institution checks and corrects the entry. OSR data is deleted automatically after four years. Access to OSR data through Hrok by post needs a signature certified by a Croatian notary.",
+      "de": "Die Datenschutzerklärung nennt den Datenschutzbeauftragten unter szp@hrok.hr als Kanal für Betroffenenrechte; Hrok stellt zuerst die Identität jedes Antragstellers fest. Beschwerden über falsche OSR-Einträge gehen per Webformular, an podrska@hrok.hr oder per Post und brauchen Namen, OIB, das meldende Institut, die eindeutige Kennung der Verpflichtung und die beanstandeten Angaben; das meldende Institut prüft und berichtigt den Eintrag. OSR-Daten werden nach vier Jahren automatisch gelöscht. Für eine Auskunft über OSR-Daten über Hrok per Post muss die Unterschrift bei einem kroatischen Notar beglaubigt sein."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.hrok.hr/politika-privatnosti",
+      "evidence": "Kontakt adresa službenika za zaštitu podataka: szp@hrok.hr",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.hrok.hr/politika-privatnosti",
+      "evidence": "Način komunikacije kako možete ostvariti svoja prava kao ispitanik je:",
+      "supports": [
+        "email",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.hrok.hr/politika-privatnosti",
+      "evidence": "Prije pristupa podacima za svaki ćemo zahtjev utvrditi identitet podnositelja zahtjeva i opravdanost samog zahtjeva.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.hrok.hr/politika-privatnosti",
+      "evidence": "OSR sustav je sustav obrade i razmjene podataka o postojećim novčanim obvezama",
+      "supports": [
+        "summary",
+        "dataCategories",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.hrok.hr/politika-privatnosti",
+      "evidence": "Podaci u OSR sustavu se čuvaju četiri (4) godine, nakon čega se automatski brišu.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.hrok.hr/osr-korisnici/prituzbe",
+      "evidence": "podrska@hrok.hr ... Hrok d.o.o., Ulica Filipa Vukasovića 1, 10000 Zagreb ... jedinstvenu oznaku novčane obveze",
+      "supports": [
+        "formUrl",
+        "identifiers",
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

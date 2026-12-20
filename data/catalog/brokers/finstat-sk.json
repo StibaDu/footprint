@@ -1,0 +1,136 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "finstat-sk",
+  "name": "FinStat",
+  "legalName": "FinStat, s. r. o.",
+  "website": "https://finstat.sk",
+  "categories": [
+    "business-information"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "SK"
+  ],
+  "headquarters": "SK",
+  "summary": {
+    "en": "FinStat is a Slovak provider of financial and legal data on companies, sole traders and organisations, drawn mainly from official registers and financial statements. Paid tiers add data such as persons in companies, executions, payment orders, court decisions and liens, plus tools to identify beneficial owners and politically exposed persons.",
+    "de": "FinStat ist ein slowakischer Anbieter von Finanz- und Rechtsdaten zu Unternehmen, Einzelunternehmern und Organisationen, die überwiegend aus amtlichen Registern und Jahresabschlüssen stammen. Bezahlte Pakete enthalten zusätzlich Angaben wie Personen in Unternehmen, Zwangsvollstreckungen, Zahlungsbefehle, Gerichtsentscheidungen und Pfandrechte sowie Werkzeuge zur Ermittlung wirtschaftlicher Eigentümer und politisch exponierter Personen."
+  },
+  "dataCategories": [
+    "name",
+    "companyRoles",
+    "creditData"
+  ],
+  "removal": {
+    "email": "podnety@finstat.sk",
+    "emailLanguages": [
+      "sk"
+    ],
+    "formUrl": "https://finstat.sk/ochrana-osobnych-udajov/pre-dotknute-osoby",
+    "postal": "FinStat, s. r. o., Plynárenská 7/B, 821 09 Bratislava, Slovakia",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "FinStat processes personal data of natural persons taken from official state registers on the basis of legitimate interest and describes the right to object in its privacy notice. Its data protection officer is DataWitch s. r. o., reachable at dpo@finstat.sk (named in the customer notice); the cookie policy and the customer notice also name podnety@finstat.sk for rights requests. A web form on the data subject page asks where the data appears on FinStat and why its publication is harmful, so the FinStat page URL helps. FinStat's robots.txt blocks Anthropic agents from the privacy pages, which were read from search snippets.",
+      "de": "FinStat verarbeitet personenbezogene Daten natürlicher Personen aus amtlichen staatlichen Registern auf Grundlage berechtigten Interesses und beschreibt in der Datenschutzerklärung das Widerspruchsrecht. Datenschutzbeauftragter ist DataWitch s. r. o., erreichbar unter dpo@finstat.sk (in der Kundeninformation genannt); die Cookie-Richtlinie und die Kundeninformation nennen außerdem podnety@finstat.sk für Anträge auf Betroffenenrechte. Ein Webformular auf der Seite für Betroffene fragt, wo die Daten auf FinStat erscheinen und warum ihre Veröffentlichung schadet, daher hilft die URL der FinStat-Seite. Die robots.txt von FinStat sperrt Anthropic-Agenten für die Datenschutzseiten, die über Suchergebnis-Auszüge gelesen wurden."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://finstat.sk/Kontakt",
+      "evidence": "FinStat od roku 2013 sprístupňuje verejné dáta o firmách na Slovensku ... osobné údaje fyzických osôb z oficiálnych štátnych registrov",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://finstat.sk/Kontakt",
+      "evidence": "FinStat, s. r. o. ... Plynárenská 7/B, 821 09 Bratislava ... 47 165 367 ... prevádzkovateľ webového portálu FinStat.sk",
+      "supports": [
+        "postal",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://finstat.sk/llms.txt",
+      "evidence": "FinStat.sk je slovenský poskytovateľ finančných a právnych údajov o firmách, živnostníkoch a organizáciách na Slovensku. ... Údaje pochádzajú najmä z oficiálnych registrov a účtovných závierok",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://finstat.sk/llms.txt",
+      "evidence": "Časť údajov (napr. exekúcie, osoby vo firmách, platobné rozkazy, súdne rozhodnutia, záložné práva) je dostupná len v platenej službe FinStat PREMIUM a vyšších balíkoch. ... Nástroje na identifikáciu skutočných vlastníkov firiem, politicky exponovaných osôb a osôb na sankčných zoznamoch.",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://finstat.sk/ochrana-osobnych-udajov/zodpovedna-osoba",
+      "evidence": "Zodpovedná osoba spoločnosti FinStat, s. r. o. podľa nariadenia GDPR je DataWitch s. r. o",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://finstat.sk/ochrana-osobnych-udajov/zakaznici",
+      "evidence": "elektronickou poštou na adrese podnety@finstat.sk alebo telefonicky na čísle: +421 903 531 533. [the search snippet of the same notice names DataWitch s. r. o. as DPO with the e-mail dpo@finstat.sk]",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://cz.finstat.sk/cookies",
+      "evidence": "Žiadosti o výkon práva určené Spoločnosti môžete posielať na našu elektronickú adresu: podnety@finstat.sk.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://finstat.sk/ochrana-osobnych-udajov/oznamenie-o-ochrane-osobnych-udajov",
+      "evidence": "Právo namietať proti spracúvaniu osobných údajov môže dotknutá osoba uplatniť kedykoľvek, a to z dôvodov týkajúcich sa jej konkrétnej situácie.",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    },
+    {
+      "url": "https://finstat.sk/ochrana-osobnych-udajov/pre-dotknute-osoby",
+      "evidence": "[search result only: page titled Výzva pre dotknuté osoby with a form where data subjects state where their personal data appears on FinStat and what harm its publication causes]",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "disallowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}

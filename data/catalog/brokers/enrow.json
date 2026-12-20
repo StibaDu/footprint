@@ -1,0 +1,123 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "enrow",
+  "name": "Enrow",
+  "legalName": "SCHRUTE FARMS SARL",
+  "website": "https://enrow.io",
+  "categories": [
+    "b2b-contacts",
+    "data-enrichment"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "EU",
+    "GB",
+    "CH",
+    "US-CA"
+  ],
+  "headquarters": "FR",
+  "summary": {
+    "en": "Enrow is a French professional data enrichment service for B2B prospecting that lets its clients search for professional email addresses and phone numbers of people at companies.",
+    "de": "Enrow ist ein französischer Dienst zur Anreicherung beruflicher Daten für die B2B-Akquise, mit dem Kunden berufliche E-Mail-Adressen und Telefonnummern von Beschäftigten in Unternehmen suchen."
+  },
+  "dataCategories": [
+    "name",
+    "workEmail",
+    "phone",
+    "jobTitle",
+    "employer",
+    "socialProfiles"
+  ],
+  "removal": {
+    "email": "dpo@enrow.io",
+    "emailLanguages": [
+      "en",
+      "fr"
+    ],
+    "formUrl": null,
+    "postal": "SCHRUTE FARMS / ENROW, DPO, 123 Rue De Rome, 75017 Paris, France",
+    "identifiers": [
+      "name",
+      "workEmail"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": true,
+    "notes": {
+      "en": "Enrow verifies a request with the first name, last name and professional email and may ask for additional proof of identity. After an objection or erasure the person is put on a permanent blocklist so the data is not collected again. The policy also names a rights form on the website without a direct link; representatives are not mentioned.",
+      "de": "Enrow prüft einen Antrag anhand von Vorname, Nachname und beruflicher E-Mail-Adresse und kann einen zusätzlichen Identitätsnachweis verlangen. Nach einem Widerspruch oder einer Löschung kommt die Person auf eine dauerhafte Sperrliste, damit die Daten nicht erneut erhoben werden. Die Richtlinie nennt außerdem ein Rechteformular auf der Website ohne direkten Link; Vertreter werden nicht erwähnt."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://enrow.io/en/legal/privacy-policy",
+      "evidence": "ENROW is a professional data enrichment service intended exclusively for business-to-business (B2B) commercial prospecting.",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://enrow.io/en/legal/privacy-policy",
+      "evidence": "contact our Data Protection Officer at dpo@enrow.io",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://enrow.io/en/legal/privacy-policy",
+      "evidence": "Post: SCHRUTE FARMS / ENROW ... DPO ... 123 Rue De Rome, 75017 Paris, France.",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://enrow.io/en/legal/privacy-policy",
+      "evidence": "verify the identity of the requester (name, first name, professional email) ... ENROW may request additional proof of identity where necessary",
+      "supports": [
+        "identifiers",
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://enrow.io/en/legal/privacy-policy",
+      "evidence": "any person who has exercised their right of objection shall be placed on a permanent exclusion list (blocklist)",
+      "supports": [
+        "suppressionList"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://enrow.io/en/legal/privacy-policy",
+      "evidence": "Categories of data collected: ... Professional email address; Professional telephone number; ... Job title and role ... LinkedIn profile URL",
+      "supports": [
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://enrow.io/en/legal/privacy-policy",
+      "evidence": "United Kingdom: UK GDPR (European Union (Withdrawal) Act 2018) and Data Protection Act 2018; Switzerland: the new Swiss Federal Act on Data Protection (nFADP) ... California (USA): CCPA as amended by the CPRA",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

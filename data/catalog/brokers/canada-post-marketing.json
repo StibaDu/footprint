@@ -1,0 +1,126 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "canada-post-marketing",
+  "name": "Canada Post",
+  "legalName": null,
+  "website": "https://www.canadapost-postescanada.ca",
+  "categories": [
+    "address-trading",
+    "marketing-lists"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "CA"
+  ],
+  "headquarters": "CA",
+  "summary": {
+    "en": "Canada Post keeps an Addressed Mail Marketing Address List with names and addresses of residents and businesses and makes these data files available to mailers through a third party provider, so that they can send targeted addressed marketing mail.",
+    "de": "Canada Post führt eine Adressliste für adressierte Werbepost mit Namen und Anschriften von Privatpersonen und Unternehmen und stellt diese Datendateien über einen Drittanbieter Werbetreibenden zur Verfügung, damit diese gezielt adressierte Werbepost versenden können."
+  },
+  "dataCategories": [
+    "name",
+    "address"
+  ],
+  "removal": {
+    "email": "privacy@canadapost.ca",
+    "emailLanguages": [
+      "en",
+      "fr"
+    ],
+    "formUrl": "https://www.canadapost-postescanada.ca/info/mc/personal/tools/canadacomplete/default.jsf",
+    "postal": "Canada Post, Data Products and Services, 1 Dundas Street West, 4th Floor, Toronto, ON M5G 2L5, Canada",
+    "identifiers": [
+      "name",
+      "address"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "The opt-out form needs first and last name and the full address and accepts up to three names and addresses. Everyone at the given address is removed from the Addressed Mail Marketing Address List. Removal can take up to 10 business days, and mail from campaigns already started can continue for up to 90 days. After a move the new address needs its own request. Questions about the list go to Data and Targeting Services at data.solutionscentre@postescanada.canadapost.ca; the Privacy Office answers questions about personal information at privacy@canadapost.ca. The opt-out does not stop marketing mail that does not use Canada Post lists.",
+      "de": "Das Opt-out-Formular verlangt Vor- und Nachname sowie die vollständige Anschrift und nimmt bis zu drei Namen und Anschriften an. Alle Personen unter der angegebenen Anschrift werden aus der Adressliste für adressierte Werbepost entfernt. Die Entfernung kann bis zu 10 Werktage dauern, und Post aus bereits laufenden Kampagnen kann noch bis zu 90 Tage ankommen. Nach einem Umzug braucht die neue Anschrift einen eigenen Antrag. Fragen zur Liste gehen an Data and Targeting Services unter data.solutionscentre@postescanada.canadapost.ca; das Privacy Office beantwortet Fragen zu personenbezogenen Daten unter privacy@canadapost.ca. Werbepost, die nicht auf Listen von Canada Post beruht, stoppt das Opt-out nicht."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.canadapost-postescanada.ca/info/mc/personal/tools/canadacomplete/default.jsf",
+      "evidence": "Canada Post’s Addressed Mail Marketing Address List ... Everyone at the address you enter will be removed from the Canada Post Addressed Mail Marketing Address List.",
+      "supports": [
+        "exists",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.canadapost-postescanada.ca/info/mc/personal/tools/canadacomplete/default.jsf",
+      "evidence": "First Name ... Last Name ... Address Line 1 ... Address Line 2 ... City ... Province/Territory ... Postal Code ... You can only enter up to three (3) name and addresses",
+      "supports": [
+        "identifiers",
+        "dataCategories"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.canadapost-postescanada.ca/info/mc/personal/tools/canadacomplete/default.jsf",
+      "evidence": "Canada Post makes these data files available to customers through a third-party provider,",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.canadapost-postescanada.ca/info/mc/personal/tools/canadacomplete/default.jsf",
+      "evidence": "Please email our Data and Targeting Services at data.solutionscentre@postescanada.canadapost.ca ... or write us at Data Products and Services, 1 Dundas Street West, 4th Floor, Toronto, ON, M5G 2L5",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.canadapost-postescanada.ca/info/mc/personal/tools/canadacomplete/default.jsf",
+      "evidence": "It can take up to 10 business days to remove your information. ... Because marketing campaigns may already be started, it can take up to 90 days to stop getting marketing mail",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.canadapost-postescanada.ca/cpc/en/our-company/transparency-and-trust/privacy-centre/privacy-policy/questions-or-comments.page",
+      "evidence": "If you have any concerns or questions about the way we handle your personal information, please ... privacy@canadapost.ca ... 1-866-913-2473",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.canadapost-postescanada.ca/cpc/en/our-company/transparency-and-trust/privacy-centre/privacy-policy/questions-or-comments.page",
+      "evidence": "under the Privacy Act, you also have the right to bring your concerns to the Office of the Privacy Commissioner of Canada",
+      "supports": [
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.canadapost-postescanada.ca/cpc/en/our-company/transparency-and-trust/privacy-centre/privacy-policy/controlling-your-privacy.page",
+      "evidence": "If you wish to remove your address from our marketing database, you can opt out. ... we may include your information on address lists that we make available to mailers.",
+      "supports": [
+        "summary",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

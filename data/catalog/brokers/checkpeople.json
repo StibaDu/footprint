@@ -1,0 +1,104 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "checkpeople",
+  "name": "CheckPeople",
+  "legalName": "CheckPeople, LLC",
+  "website": "https://www.checkpeople.com",
+  "categories": [
+    "people-search"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "US"
+  ],
+  "headquarters": "US",
+  "summary": {
+    "en": "CheckPeople, LLC is a registered data broker that runs a people search site which aggregates publicly available data about people.",
+    "de": "CheckPeople, LLC ist ein registrierter Datenhändler, der eine Personensuchseite betreibt, die öffentlich verfügbare Daten über Personen zusammenführt."
+  },
+  "dataCategories": [],
+  "removal": {
+    "email": null,
+    "emailLanguages": [
+      "en"
+    ],
+    "formUrl": "https://www.checkpeople.com/do-not-sell-info",
+    "postal": "CheckPeople, LLC, 111 N Orange Ave., Ste. 800, Orlando, FL 32801, USA",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "email-confirmation",
+    "suppressionList": null,
+    "notes": {
+      "en": "The Do Not Sell or Share page finds the record by name and state of residence, then asks for name and email address and sends a confirmation link that must be clicked. The California data broker registry lists operations@checkpeople.com as general contact address, but no policy text naming it for rights requests could be read. CheckPeople can create a new record at any time, so repeat checks help.",
+      "de": "Die Seite Do Not Sell or Share sucht den Datensatz über Namen und Wohnsitzstaat, fragt dann Namen und E-Mail-Adresse ab und schickt einen Bestätigungslink, der angeklickt werden muss. Das kalifornische Datenhändlerregister nennt operations@checkpeople.com als allgemeine Kontaktadresse, ein Richtlinientext, der sie für Betroffenenanfragen nennt, ließ sich jedoch nicht lesen. CheckPeople kann jederzeit einen neuen Datensatz anlegen, wiederholte Prüfungen helfen daher."
+    }
+  },
+  "automation": "assisted",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry2025.csv",
+      "evidence": "Data broker name: CheckPeople, LLC ... https://www.checkpeople.com/ ... operations@checkpeople.com ... https://www.checkpeople.com/do-not-sell-info",
+      "supports": [
+        "exists",
+        "jurisdictions",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://cppa.ca.gov/data_broker_registry/registry2025.csv",
+      "evidence": "111 N Orange Ave., Ste. 800 ... Orlando ... FL ... 32801",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.security.org/data-removal/opt-out/checkpeople/",
+      "evidence": "CheckPeople is a people search site that tries to aggregate all of your publicly available data.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.security.org/data-removal/opt-out/checkpeople/",
+      "evidence": "https://checkpeople.com/do-not-sell-info ... need to put in your name and email address.",
+      "supports": [
+        "formUrl",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.security.org/data-removal/opt-out/checkpeople/",
+      "evidence": "You'll need to verify your request by clicking the link in the confirmation email they send you.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.security.org/data-removal/opt-out/checkpeople/",
+      "evidence": "CheckPeople can create a new record of your information at any time.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

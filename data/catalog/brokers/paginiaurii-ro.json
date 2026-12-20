@@ -1,0 +1,130 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "paginiaurii-ro",
+  "name": "Pagini Aurii",
+  "legalName": "FCR Media On Line S.R.L.",
+  "website": "https://www.paginiaurii.ro",
+  "categories": [
+    "company-directory"
+  ],
+  "audience": "professionals",
+  "jurisdictions": [
+    "RO"
+  ],
+  "headquarters": "RO",
+  "summary": {
+    "en": "Pagini Aurii is a Romanian online directory of companies, searchable by name, products, services, tax ID and activity code, run by FCR Media On Line. Its privacy notice covers names, email addresses, phone numbers, job functions and addresses of company representatives, some of it received from third parties.",
+    "de": "Pagini Aurii ist ein rumänisches Online-Firmenverzeichnis, durchsuchbar nach Namen, Produkten, Leistungen, Steuernummer und Tätigkeitscode, betrieben von FCR Media On Line. Der Datenschutzhinweis umfasst Namen, E-Mail-Adressen, Telefonnummern, Funktionen und Adressen von Firmenvertretern, teils von Dritten erhalten."
+  },
+  "dataCategories": [
+    "name",
+    "email",
+    "phone",
+    "jobTitle",
+    "address"
+  ],
+  "removal": {
+    "email": "cristina.mercan@paginiaurii.ro",
+    "emailLanguages": [
+      "ro"
+    ],
+    "formUrl": null,
+    "postal": "FCR Media On Line S.R.L., DPO, Splaiul Independentei 319, Sema Parc, Pavillion OB152, Scara A, Etaj 2, 060044 Bucuresti, Romania",
+    "identifiers": [
+      "name"
+    ],
+    "optionalIdentifiers": [
+      "email",
+      "phone",
+      "profileUrl"
+    ],
+    "agents": "unclear",
+    "identityCheck": "may-request-id",
+    "suppressionList": null,
+    "notes": {
+      "en": "The published privacy contact is the personal mailbox of the named data protection officer, so it may change. FCR Media says it may ask for proof of identity.",
+      "de": "Der veröffentlichte Datenschutzkontakt ist das persönliche Postfach der benannten Datenschutzbeauftragten und kann sich ändern. FCR Media kann nach eigenen Angaben einen Identitätsnachweis verlangen."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www.paginiaurii.ro/",
+      "evidence": "Căutare după: Companii / Produse / Servicii / CUI / Cod CAEN",
+      "supports": [
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.paginiaurii.ro/",
+      "evidence": "© S.C. FCR Media On Line S.R.L., Splaiul Independentei 319, Cladirea OB 8 ( Sema Parc ), sector 6",
+      "supports": [
+        "exists",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.paginiaurii.ro/Static/GdprInfo/",
+      "evidence": "E-mail DPO:cristina.mercan@paginiaurii.ro",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.paginiaurii.ro/Static/GdprInfo/",
+      "evidence": "prin adresarea unei simple cereri către DPO-ul FCR MEDIA ON LINE S.R.L.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.paginiaurii.ro/Static/GdprInfo/",
+      "evidence": "nume şi prenume reprezentant, adresă de e-mail, număr de telefon, funcția, adresa de corespondență/adresa de domiciliu",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.paginiaurii.ro/Static/GdprInfo/",
+      "evidence": "ne-au fost furnizate de o terță parte sau la care am avut acces dintr-o altă sursă.",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.paginiaurii.ro/Static/GdprInfo/",
+      "evidence": "este foarte posibil să solicităm o dovadă a identității dumneavoastră.",
+      "supports": [
+        "identityCheck"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www.paginiaurii.ro/Static/GdprInfo/",
+      "evidence": "Splaiul Independentei 319, Sema Parc, Pavillion OB152, Scara A, Etaj 2, RO-060044, Sector 6, Bucuresti",
+      "supports": [
+        "postal"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

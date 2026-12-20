@@ -1,0 +1,122 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "fcr-media-be",
+  "name": "FCR Media Belgium",
+  "legalName": "FCR Media Belgium SA",
+  "website": "https://fcrmedia.be",
+  "categories": [
+    "phone-directory",
+    "company-directory"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "BE"
+  ],
+  "headquarters": "BE",
+  "summary": {
+    "en": "FCR Media Belgium publishes the Belgian directories Pages Blanches (private listings) and Pages d'Or (business listings), which contain names, addresses, phone numbers and email addresses from its own database, supplemented from other sources; private phone listing data is supplied by telephone operators.",
+    "de": "FCR Media Belgium gibt die belgischen Verzeichnisse Pages Blanches (Privateinträge) und Pages d'Or (Brancheneinträge) heraus, die Namen, Anschriften, Telefonnummern und E-Mail-Adressen aus der eigenen Datenbank enthalten, ergänzt um andere Quellen; die Daten privater Telefonanschlüsse liefern die Telefonanbieter."
+  },
+  "dataCategories": [
+    "name",
+    "address",
+    "phone",
+    "email"
+  ],
+  "removal": {
+    "email": "info@fcrmedia.be",
+    "emailLanguages": [
+      "fr",
+      "nl"
+    ],
+    "formUrl": "https://fcrmedia.be/fr/aide-et-contact/",
+    "postal": "FCR Media Belgium SA, Uitbreidingstraat 82, 2600 Berchem (Antwerpen), Belgium",
+    "identifiers": [
+      "name",
+      "address",
+      "phone",
+      "email"
+    ],
+    "optionalIdentifiers": [],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "Section 10 of the privacy policy lets people exercise their rights through the contact form and also by email to info@fcrmedia.be; a request should name the right concerned, and FCR confirms receipt and answers within one month. People may ask at any time to no longer appear in the Pages Blanches. Incorrect private phone listing data has to be corrected through the telephone operator, which feeds the central number database.",
+      "de": "Abschnitt 10 der Datenschutzerklärung erlaubt die Ausübung der Rechte über das Kontaktformular und zusätzlich per E-Mail an info@fcrmedia.be; die Anfrage soll das betroffene Recht nennen, FCR bestätigt den Eingang und antwortet innerhalb eines Monats. Personen können jederzeit verlangen, nicht mehr in den Pages Blanches zu erscheinen. Falsche Daten privater Telefonanschlüsse sind über den Telefonanbieter zu berichtigen, der die zentrale Nummerndatenbank speist."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://fcrmedia.be/fr/politique-de-confidentialite-fcr-media/",
+      "evidence": "FCR Media Belgium SA, ou “FCR” ... 0807.677.428. ... Uitbreidingstraat 82, 2600 Berchem",
+      "supports": [
+        "exists",
+        "postal",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://fcrmedia.be/fr/politique-de-confidentialite-fcr-media/",
+      "evidence": "10. À QUI VOUS ADRESSER EN CAS DE QUESTION OU DE PLAINTE ? ... vous pouvez exercer vos droits en remplissant un formulaire de contact ... Vous pouvez également envoyer un e-mail à info@fcrmedia.be",
+      "supports": [
+        "email",
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://fcrmedia.be/fr/politique-de-confidentialite-fcr-media/",
+      "evidence": "nom et prénom, adresse, adresse e-mail, numéro de téléphone ... Les informations que nous utilisons pour la publication des Pages Blanches et des Pages d'Or ... proviennent de notre banque de données",
+      "supports": [
+        "dataCategories",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://fcrmedia.be/fr/politique-de-confidentialite-fcr-media/",
+      "evidence": "À tout moment, vous avez le droit de ne plus apparaitre dans les Pages Blanches",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://fcrmedia.be/fr/politique-de-confidentialite-fcr-media/",
+      "evidence": "nom et prénom, adresse, entreprise, numéro de TVA et numéro d'entreprise",
+      "supports": [
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://fcrmedia.be/fr/aide-et-contact/",
+      "evidence": "Vos coordonnées seront traitées conformément à la politique de confidentialité de FCR Media.",
+      "supports": [
+        "formUrl"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://fcrmedia.be/fr/faq/modifier-vos-coordonnees-en-tant-que-particulier-sur-pagesblanches-be/",
+      "evidence": "Ces données nous sont fournies par votre opérateur téléphonique",
+      "supports": [
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "verified"
+}

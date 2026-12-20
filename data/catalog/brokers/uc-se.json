@@ -1,0 +1,106 @@
+{
+  "$schema": "../schema/broker.schema.json",
+  "id": "uc-se",
+  "name": "UC",
+  "legalName": "UC AB",
+  "website": "https://www.uc.se",
+  "categories": [
+    "credit-bureau"
+  ],
+  "audience": "consumers",
+  "jurisdictions": [
+    "SE"
+  ],
+  "headquarters": "SE",
+  "summary": {
+    "en": "UC is a Swedish credit reference agency, part of Enento Group, that keeps a credit information register on everyone registered as resident in Sweden over 15 and discloses credit reports to its customers for granting or monitoring credit.",
+    "de": "UC ist eine schwedische Kreditauskunftei der Enento Group, die ein Kreditinformationsregister über alle in Schweden gemeldeten Personen über 15 Jahre führt und Kreditauskünfte an Kunden zur Kreditvergabe oder Kreditüberwachung weitergibt."
+  },
+  "dataCategories": [
+    "name",
+    "birthDate",
+    "address",
+    "creditData",
+    "phone",
+    "employer"
+  ],
+  "removal": {
+    "email": "info@uc.se",
+    "emailLanguages": [
+      "sv",
+      "en"
+    ],
+    "formUrl": null,
+    "postal": "UC AB, Box 353, 101 27 Stockholm, Sweden",
+    "identifiers": [
+      "name",
+      "birthDate"
+    ],
+    "optionalIdentifiers": [
+      "address"
+    ],
+    "agents": "unclear",
+    "identityCheck": "unknown",
+    "suppressionList": null,
+    "notes": {
+      "en": "UC states that individuals have no right to object to processing based on the Swedish Credit Information Act, so requests mainly lead to rectification or erasure of incorrect or outdated entries. The data protection officer is reachable at dpo@enento.com.",
+      "de": "UC erklärt, dass gegen die Verarbeitung nach dem schwedischen Kreditauskunftsgesetz kein Widerspruchsrecht besteht, Anträge führen daher vor allem zur Berichtigung oder Löschung falscher oder veralteter Einträge. Der Datenschutzbeauftragte ist unter dpo@enento.com erreichbar."
+    }
+  },
+  "automation": "email",
+  "status": "active",
+  "sources": [
+    {
+      "url": "https://www1.uc.se/globalassets/pdfer/integritetspolicys/english/privacy-notice-for-individuals-over-15-years-of-age-and-registered-as-residents-in-sweden-or-have-emigrated-from-sweden.pdf",
+      "evidence": "If you want to request erasure of personal data concerning you please send an email to info@uc.se or call us at 08-670 90 00.",
+      "supports": [
+        "email",
+        "exists"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www1.uc.se/globalassets/pdfer/integritetspolicys/english/privacy-notice-for-individuals-over-15-years-of-age-and-registered-as-residents-in-sweden-or-have-emigrated-from-sweden.pdf",
+      "evidence": "Controller: UC AB, Box 353, 101 27 Stockholm, www.uc.se www.minuc.se UC AB is part of Enento Group Plc",
+      "supports": [
+        "postal",
+        "exists",
+        "summary"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www1.uc.se/globalassets/pdfer/integritetspolicys/english/privacy-notice-for-individuals-over-15-years-of-age-and-registered-as-residents-in-sweden-or-have-emigrated-from-sweden.pdf",
+      "evidence": "Personal data which is processed: ID number, Birth date, Name, Coordination number ... Registered adress ... Information of possible debt collection ... Possible information from SCB: Business ID (sole traders), Telephone number, Company address, Employment",
+      "supports": [
+        "dataCategories",
+        "identifiers"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www1.uc.se/globalassets/pdfer/integritetspolicys/english/privacy-notice-for-individuals-over-15-years-of-age-and-registered-as-residents-in-sweden-or-have-emigrated-from-sweden.pdf",
+      "evidence": "Personal credit information are disclosed based on the contract with our customers for granting or monitoring credit and for other purposes explained in Article 9 of Credit Information Act.",
+      "supports": [
+        "summary",
+        "jurisdictions"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    },
+    {
+      "url": "https://www1.uc.se/globalassets/pdfer/integritetspolicys/swedish/integritetspolicy-for-registrerade-som-svarar-till-kundnojdhetsundersokning.pdf",
+      "evidence": "UC har ett dataskyddsombud som gärna tar emot dina frågor kring personuppgifter och dataskydd. Du kan kontakta dataskyddsombudet på e-post dpo@enento.com.",
+      "supports": [
+        "email"
+      ],
+      "checkedAt": "2026-12-06",
+      "robots": "allowed"
+    }
+  ],
+  "verifiedAt": "2026-12-06",
+  "verification": "partial"
+}
