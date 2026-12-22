@@ -11,6 +11,7 @@
 {% set auto_active = profile.auto_send_removal and has_mailbox %}
 {% set qs = ('&q=' ~ filters.q|urlencode) if filters.q else '' %}
 {% set ts = ('&type=' ~ filters.type) if filters.type else '' %}
+{% set inbox_return = '/inbox?status=' ~ filters.status ~ ts ~ qs %}
 <div class="tabs" aria-label="Filter by status">
   <a class="tab {% if filters.status == 'open' %}active{% endif %}" href="/inbox?status=open{{ ts }}{{ qs }}">Open <span class="count">{{ counts.get('new', 0) + counts.get('remove', 0) }}</span></a>
   <a class="tab {% if filters.status == 'new' %}active{% endif %}" href="/inbox?status=new{{ ts }}{{ qs }}">Needs decision <span class="count">{{ counts.get('new', 0) }}</span></a>
@@ -41,6 +42,10 @@
   </div>
 </div>
 
+<form id="inbox-bulk-form" method="post" action="/inbox/bulk_decision" hidden>
+  <input type="hidden" name="return_to" value="{{ inbox_return }}">
+</form>
+
 {% if not exposures %}
 <div class="card empty">
   <h3>{% if total == 0 %}Your inbox is empty{% else %}No findings match this filter{% endif %}</h3>
@@ -49,7 +54,18 @@
   <a class="btn" href="/catalog">Open catalog</a>
 </div>
 {% else %}
-<div class="exposure-list">
+{% if actionable_count %}
+<div class="card card-soft mb-16 inbox-select-bar">
+  <div class="row-between gap-16">
+    <label class="check-row" for="inbox-select-all">
+      <input type="checkbox" id="inbox-select-all" data-check-all="exposure_ids" data-scope="#exposure-list" aria-label="Select all actionable findings in this view">
+      <span><strong>Select all in this view</strong> <span class="muted small">({{ actionable_count }} actionable)</span></span>
+    </label>
+    <span class="small muted">Tick findings below, then choose Keep or Remove in the action bar. Breaches can be marked handled, not removed by email.</span>
+  </div>
+</div>
+{% endif %}
+<div class="exposure-list" id="exposure-list">
   {% for e in exposures %}
   {% set d = e.details or {} %}
   {% set linked = linked_requests.get(e.id) %}
@@ -57,6 +73,11 @@
     <div class="exposure-top">
       <div class="grow">
         <div class="row" style="gap:7px; margin-bottom:5px;">
+          {% if e.status in ('new', 'remove', 'snoozed') %}
+          <label class="exposure-select">
+            <input type="checkbox" name="exposure_ids" value="{{ e.id }}" form="inbox-bulk-form" aria-label="Select finding: {{ e.title }}">
+          </label>
+          {% endif %}
           <span class="pill {% if e.source_type == 'broker' %}pill-violet{% elif e.source_type == 'custom' %}pill-blue{% elif e.source_type == 'account' %}pill-green{% else %}pill-red{% endif %}">{{ e.source_type|source_label }}</span>
           {% if e.status == 'new' %}<span class="pill pill-amber">Needs decision</span>
           {% elif e.status == 'keep' %}<span class="pill pill-green">Kept online</span>
@@ -197,5 +218,19 @@
   </article>
   {% endfor %}
 </div>
+{% if actionable_count %}
+<div class="bulk-bar inbox-bulk-bar" aria-label="Batch actions for selected findings">
+  <div>
+    <strong><span data-selected-count="exposure_ids">0</span> finding(s) selected</strong>
+    <div class="small muted">{% if auto_active %}Auto-send is on: email-ready selections send when you click Remove, up to 25 per batch.{% else %}Remove creates draft requests. Nothing is sent until you approve drafts under Requests.{% endif %} Account findings without a saved privacy email become manual drafts in a batch. Breaches cannot be removed by email; use Keep selected to mark them handled.</div>
+  </div>
+  <div class="row">
+    <button class="btn btn-green" type="submit" form="inbox-bulk-form" name="action" value="keep" data-requires-selection="exposure_ids" data-confirm="Keep the selected findings online? Future scans will not queue them for removal.">Keep selected</button>
+    <button class="btn btn-danger" type="submit" form="inbox-bulk-form" name="action" value="remove" data-requires-selection="exposure_ids" data-confirm="{% if auto_active %}Create and send removal requests for the selected email-ready findings? This cannot be undone.{% else %}Create draft removal requests for the selected findings? You can review every draft before sending.{% endif %}">{% if auto_active %}Remove &amp; send{% else %}Draft requests{% endif %}</button>
+    <button class="btn btn-ghost btn-sm" type="submit" form="inbox-bulk-form" name="action" value="not_mine" data-requires-selection="exposure_ids" data-confirm="Mark the selected findings as not mine?">Not mine</button>
+    <button class="btn btn-ghost btn-sm" type="submit" form="inbox-bulk-form" name="action" value="snooze" data-requires-selection="exposure_ids" data-confirm="Snooze the selected findings for 30 days?">Snooze 30 days</button>
+  </div>
+</div>
+{% endif %}
 {% endif %}
 {% endblock %}

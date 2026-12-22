@@ -386,6 +386,15 @@ input[type="checkbox"]:indeterminate::before { transform: scale(1); clip-path: i
 .tab .count { font-family: var(--font-mono); font-size: 0.76rem; font-variant-numeric: tabular-nums; opacity: 0.8; }
 .exposure-list { display: flex; flex-direction: column; gap: 16px; }
 .exposure { padding: 20px 20px; }
+.exposure.selected { border-color: var(--accent); background: var(--selected-bg); }
+.exposure-select {
+  display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto;
+  width: 24px; height: 24px; margin-left: -4px; border-radius: var(--radius-chip); cursor: pointer;
+}
+.exposure-select:hover { background: var(--paper-3); }
+.exposure-select input[type="checkbox"] { width: 17px; height: 17px; }
+.inbox-select-bar { padding: 12px 16px; }
+.inbox-select-bar .small.muted { max-width: 70ch; }
 .exposure-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
 .exposure-title { font-family: var(--font-display); font-size: 1.28rem; font-weight: var(--display-weight); letter-spacing: -0.015em; line-height: 1.2; }
 .exposure-sub { margin-top: 4px; color: var(--muted); font-size: 0.86rem; }
@@ -730,4 +739,8 @@ details.disclosure[open] summary { margin-bottom: 8px; }
   .welcome-section { padding-top: 44px; }
   .welcome-final { margin-top: 44px; }
   .welcome-cta .btn { flex: 1 1 auto; }
+  .inbox-bulk-bar { gap: 8px; }
+  .inbox-bulk-bar > div:first-child .small { display: none; }
+  .inbox-bulk-bar .row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; width: 100%; }
+  .inbox-bulk-bar .row .btn { width: 100%; min-height: 36px; padding: 6px 8px; font-size: 0.83rem; line-height: 1.2; }
 }

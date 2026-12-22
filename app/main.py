@@ -403,6 +403,7 @@ def inbox_page(request: Request, status: str = "open", type: str = "", q: str = 
         linked_requests: dict[int, dict[str, Any]] = {}
         for row in conn.execute("SELECT id, exposure_id, status FROM requests WHERE exposure_id IS NOT NULL ORDER BY id DESC").fetchall():
             linked_requests.setdefault(row["exposure_id"], {"id": row["id"], "status": row["status"]})
+    actionable_count = sum(1 for e in exposures if e["status"] in service.INBOX_ACTIONABLE_STATUSES)
     return _render(
         request,
         "inbox.html",
@@ -410,10 +411,27 @@ def inbox_page(request: Request, status: str = "open", type: str = "", q: str = 
         counts=counts,
         by_source=by_source,
         total=total,
+        actionable_count=actionable_count,
         filters={"status": status, "type": type, "q": q},
         has_mailbox=service.mail_send_ready(),
         linked_requests=linked_requests,
     )
+
+
+def _bulk_failure_summary(failures: list[dict[str, Any]]) -> str:
+    if not failures:
+        return ""
+    breaches = sum(1 for item in failures if "Breaches cannot be removed" in item["error"])
+    others = [item for item in failures if "Breaches cannot be removed" not in item["error"]]
+    parts: list[str] = []
+    if breaches:
+        parts.append(f"{breaches} breach(es) skipped: change the password, then mark them as handled. A breach cannot be removed by email.")
+    if others:
+        shown = " | ".join(f"#{item['exposure_id']}: {item['error']}" for item in others[:3])
+        if len(others) > 3:
+            shown += f" | and {len(others) - 3} more"
+        parts.append(shown)
+    return " ".join(parts)
 
 
 @app.post("/exposures/{exposure_id}/decision")
@@ -445,6 +463,81 @@ def exposure_decision(exposure_id: int, action: str = Form(...), return_to: str 
         "snooze": "Snoozed for 30 days.",
     }
     return _redirect(safe_return, msg=messages.get(result["action"], "Decision saved."))
+
+
+@app.post("/inbox/bulk_decision")
+def inbox_bulk_decision(
+    action: str = Form(...),
+    exposure_ids: list[str] = Form(default=[]),
+    return_to: str = Form("/inbox"),
+):
+    safe_return = return_to if return_to.startswith("/inbox") and not return_to.startswith("//") else "/inbox"
+    ids: list[int] = []
+    for raw_id in exposure_ids:
+        try:
+            ids.append(int(raw_id))
+        except (TypeError, ValueError):
+            continue
+    if not ids:
+        return _redirect(safe_return, err="Select at least one finding first.")
+    try:
+        outcome = service.bulk_decide_exposures(ids, action)
+    except service.ServiceError as exc:
+        return _redirect(safe_return, err=str(exc))
+
+    chosen_action = outcome["action"]
+    results = outcome["results"]
+    failures = outcome["failures"]
+    failure_text = _bulk_failure_summary(failures)
+
+    if chosen_action != "remove":
+        messages = {
+            "keep": f"Kept {len(results)} finding(s) online. Future scans will not queue them for removal.",
+            "not_mine": f"Marked {len(results)} finding(s) as not mine.",
+            "snooze": f"Snoozed {len(results)} finding(s) for 30 days.",
+        }
+        msg = messages[chosen_action] if results else ""
+        return _redirect(safe_return, msg=msg or None, err=failure_text or None)
+
+    sent = 0
+    draft_ids: list[int] = []
+    auto_errors: list[str] = []
+    for item in results:
+        request_id = item.get("request_id")
+        if not request_id:
+            continue
+        auto_sent, auto_err = service.maybe_auto_send(request_id)
+        if auto_sent:
+            sent += 1
+        else:
+            draft_ids.append(int(request_id))
+            if auto_err:
+                auto_errors.append(auto_err)
+
+    msg_parts: list[str] = []
+    if draft_ids:
+        msg_parts.append(f"{len(draft_ids)} draft request(s) ready to review. Nothing is sent until you approve them.")
+    if sent:
+        msg_parts.append(f"Auto-send is on: sent {sent} request(s) from your mailbox. Follow-ups are scheduled in 30 days.")
+    if results and not draft_ids and not sent and not auto_errors:
+        msg_parts.append(f"Prepared {len(results)} removal request(s).")
+
+    err_parts: list[str] = []
+    if failure_text:
+        err_parts.append(failure_text)
+    if auto_errors:
+        unique_errors = list(dict.fromkeys(auto_errors))
+        err_parts.append(f"Auto-send did not complete for {len(auto_errors)} draft(s), kept for review: {unique_errors[0]}")
+
+    if draft_ids:
+        target = "/requests?status=draft"
+    elif sent:
+        target = "/requests?status=active"
+    elif results:
+        target = "/requests"
+    else:
+        target = safe_return
+    return _redirect(target, msg=" ".join(msg_parts) or None, err=" ".join(err_parts) or None)
 
 
 # ---------------------------------------------------------------------------

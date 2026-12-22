@@ -49,6 +49,8 @@ REQUEST_STATUS_LABELS = {
     "failed": "Sending failed",
 }
 EXPOSURE_STATUSES = {"new", "keep", "remove", "requested", "removed", "not_mine", "snoozed"}
+INBOX_ACTIONABLE_STATUSES = {"new", "remove", "snoozed"}
+AUTO_SEND_BATCH_LIMIT = 25
 SOURCE_LABELS = {
     "broker": "Data broker",
     "custom": "Website / custom URL",
@@ -429,8 +431,12 @@ def delete_draft_request(request_id: int) -> dict[str, Any]:
     return {"request_id": request_id, "exposure_restored": restored}
 
 
-def decide_exposure(exposure_id: int, action: str) -> dict[str, Any]:
-    """Apply Keep / Remove / Not mine / Snooze. Returns {'exposure_id', 'request_id', 'action'}."""
+def decide_exposure(exposure_id: int, action: str, *, discover_contact: bool = True) -> dict[str, Any]:
+    """Apply Keep / Remove / Not mine / Snooze. Returns {'exposure_id', 'request_id', 'action'}.
+
+    discover_contact=False skips the live website lookup for account findings, so batch
+    actions stay fast; accounts without a saved privacy email become manual drafts.
+    """
     action = (action or "").strip().lower()
     if action not in {"keep", "remove", "not_mine", "snooze"}:
         raise ServiceError("Unknown decision.")
@@ -469,7 +475,7 @@ def decide_exposure(exposure_id: int, action: str) -> dict[str, Any]:
                 request_id = existing_id
             else:
                 details = dict(exposure.get("details") or {})
-                if source_type == "account" and not details.get("privacy_email"):
+                if source_type == "account" and not details.get("privacy_email") and discover_contact:
                     website = details.get("settings_url") or f"https://{exposure['source_id']}"
                     try:
                         analysis = scanner.analyze_custom_url(website, profile)
@@ -512,6 +518,50 @@ def decide_exposure(exposure_id: int, action: str) -> dict[str, Any]:
             (now, exposure_id),
         )
     return {"exposure_id": exposure_id, "request_id": request_id, "action": "remove"}
+
+
+def bulk_decide_exposures(exposure_ids: list[int], action: str) -> dict[str, Any]:
+    """Apply one decision to several inbox findings, collecting per-item failures.
+
+    Returns {"action", "results": [decision, ...], "failures": [{"exposure_id", "error"}, ...]}.
+    Successful items commit individually so one blocked finding does not undo the rest.
+    """
+    action = (action or "").strip().lower()
+    if action not in {"keep", "remove", "not_mine", "snooze"}:
+        raise ServiceError("Unknown decision.")
+    unique_ids: list[int] = []
+    seen: set[int] = set()
+    for exposure_id in exposure_ids:
+        if exposure_id not in seen:
+            seen.add(exposure_id)
+            unique_ids.append(exposure_id)
+    if not unique_ids:
+        raise ServiceError("Select at least one finding.")
+    profile = get_profile()
+    if not profile:
+        raise ServiceError("Create your identity profile first.")
+
+    if action == "remove" and profile.get("auto_send_removal") and mail_send_ready():
+        with get_conn() as conn:
+            removable = 0
+            for exposure_id in unique_ids:
+                exposure = get_exposure(conn, exposure_id)
+                if exposure and exposure["source_type"] != "breach":
+                    removable += 1
+        if removable > AUTO_SEND_BATCH_LIMIT:
+            raise ServiceError(
+                f"Auto-send supports at most {AUTO_SEND_BATCH_LIMIT} requests per batch. "
+                "Select fewer findings, or turn auto-send off to create drafts for all of them."
+            )
+
+    results: list[dict[str, Any]] = []
+    failures: list[dict[str, Any]] = []
+    for exposure_id in unique_ids:
+        try:
+            results.append(decide_exposure(exposure_id, action, discover_contact=False))
+        except Exception as exc:
+            failures.append({"exposure_id": exposure_id, "error": str(exc)})
+    return {"action": action, "results": results, "failures": failures}
 
 
 def maybe_auto_send(request_id: int) -> tuple[bool, str]:

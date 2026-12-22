@@ -16,7 +16,7 @@ The app ships with **no profile and no personal data**. On first launch it opens
 ## What it does
 
 - **Broker catalog:** 465 curated data broker records from the open-source Tarnblau catalog. 179 are relevant to Germany/EU residents, 48 are focused on Germany, and 167 of the regional entries have a verified privacy email. Each record keeps its source links, checked date, legal categories, required identifiers, and ID-check notes.
-- **Decision inbox:** Every broker listing, custom URL, mailbox account finding, and breach waits for your decision: **Keep**, **Remove**, **Not mine**, or **Snooze**. Kept items stay kept across later scans.
+- **Decision inbox:** Every broker listing, custom URL, mailbox account finding, and breach waits for your decision: **Keep**, **Remove**, **Not mine**, or **Snooze**. Kept items stay kept across later scans. For batch triage, tick individual findings or **Select all in this view**, then use the sticky action bar to keep, draft, mark not mine, or snooze several at once: **Keep selected**, **Draft requests** (or **Remove & send** when auto-send is on, up to 25 per batch), **Not mine**, and **Snooze 30 days**. Batch Remove skips breaches, which can instead be marked handled with Keep selected, and uses saved contact details only so it stays fast; account findings without a saved privacy email become manual drafts.
 - **GDPR requests (German, English, Japanese):**
   - Data brokers: erasure request in German, English, or Japanese citing Art. 17, Art. 21(2), and Art. 19 GDPR. Address, phone, and date of birth are included only where the broker lists them as matching identifiers and you allow it.
   - Custom websites: fetches the public page, looks for your identifiers, tries to find the site's privacy email/contact page, and drafts an erasure request.
@@ -55,7 +55,7 @@ On first launch, Footprint opens the start screen at `/` (also available at `/we
    - Optionally run the experimental public broker-page scan.
 4. **Broker catalog:** pick brokers and click **Create draft requests**. This creates drafts only.
 5. **Requests:** open each draft, check the recipient and letter, then **Approve & send**. Requests with no verified email, or to sites that require forms/ID checks, become manual tasks with links and copyable letters. Drafts can be deleted individually (on the draft page or row) or in bulk from the Requests page; sent and active requests stay as case history.
-6. **Decision inbox:** for findings, choose **Keep online** or **Remove → draft request**. By default nothing is sent from the inbox until you approve the draft; if you enabled **Auto-send when I click Remove**, email-ready removals are sent as soon as you click Remove.
+6. **Decision inbox:** for findings, choose **Keep online** or **Remove → draft request** on each card. For several findings at once, tick their checkboxes (or **Select all in this view**) and use **Keep selected**, **Draft requests**, **Not mine**, or **Snooze 30 days** in the action bar. By default nothing is sent from the inbox until you approve drafts; if you enabled **Auto-send when I click Remove**, email-ready removals send when you click Remove or **Remove & send**.
 7. Re-check **Overview** for due follow-ups and re-checks. Connect a mailbox to let the app check replies automatically every six hours while running.
 
 ### Trying it safely
@@ -117,7 +117,7 @@ uv sync
 uv run pytest -q
 ```
 
-The suite covers the start screen, profile and catalog counts, draft creation and deletion, letter content, mocked SMTP and Apple Mail send/follow-up, Apple Mail account mapping, header-only inbox scans, reply classification from `.emlx`, free XposedOrNot breach checks, custom URL analysis/contact discovery, German/English/Japanese language matching and draft rewriting, inbox decisions, account deletion drafts, mailbox scan aggregation and keep preservation, reply sync and dedupe, mailbox settings encryption, SSRF blocking, export redaction, and security headers.
+The suite covers the start screen, profile and catalog counts, draft creation and deletion, letter content, mocked SMTP and Apple Mail send/follow-up, Apple Mail account mapping, header-only inbox scans, reply classification from `.emlx`, free XposedOrNot breach checks, custom URL analysis/contact discovery, German/English/Japanese language matching and draft rewriting, single and batch inbox decisions, account deletion drafts, mailbox scan aggregation and keep preservation, reply sync and dedupe, mailbox settings encryption, SSRF blocking, export redaction, and security headers.
 
 The GitHub Actions workflow in `.github/workflows/tests.yml` runs the same test command on every push and pull request.
 

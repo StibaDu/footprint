@@ -50,6 +50,11 @@
   });
 
   // Select-all checkboxes and live selected count.
+  function markSelectedCard(box) {
+    const card = box.closest(".broker-card, .exposure");
+    if (card) card.classList.toggle("selected", box.checked);
+  }
+
   function syncCheckAll(checkbox) {
     const name = checkbox.dataset.checkAll;
     const scopeSelector = checkbox.dataset.scope;
@@ -58,8 +63,7 @@
     $$(`input[type="checkbox"][name="${CSS.escape(name)}"]`, scope).forEach((box) => {
       if (box === checkbox) return;
       box.checked = checkbox.checked;
-      const card = box.closest(".broker-card");
-      if (card) card.classList.toggle("selected", box.checked);
+      markSelectedCard(box);
     });
     updateCounts(name);
   }
@@ -69,6 +73,9 @@
     const checked = boxes.filter((box) => box.checked).length;
     $$(`[data-selected-count="${CSS.escape(name)}"]`).forEach((el) => {
       el.textContent = String(checked);
+    });
+    $$(`[data-requires-selection="${CSS.escape(name)}"]`).forEach((button) => {
+      button.disabled = checked === 0;
     });
     const all = $(`[data-check-all="${CSS.escape(name)}"]`);
     if (all) {
@@ -85,8 +92,7 @@
       return;
     }
     if (input.type === "checkbox" && input.name) {
-      const card = input.closest(".broker-card");
-      if (card) card.classList.toggle("selected", input.checked);
+      markSelectedCard(input);
       updateCounts(input.name);
     }
   });

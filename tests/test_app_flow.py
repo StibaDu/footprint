@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+from datetime import datetime, timedelta, timezone
 
 from app import catalog, service
 from app.db import get_conn, get_request, list_requests, set_setting, upsert_exposure
@@ -242,6 +243,189 @@ def test_bulk_delete_drafts_only(client):
     with get_conn() as conn:
         assert get_request(conn, draft_id) is None
         assert get_request(conn, sent_id) is not None
+
+
+def test_inbox_bulk_keep_selection_and_multi_select_markup(client):
+    create_profile(client)
+    with get_conn() as conn:
+        profile = dict(conn.execute("SELECT * FROM profiles LIMIT 1").fetchone())
+        exp_ids = []
+        for idx in range(3):
+            exp_id, _ = upsert_exposure(
+                conn,
+                profile_id=profile["id"],
+                source_type="account",
+                source_id=f"bulk-keep-{idx}.example",
+                source_name=f"Bulk Keep {idx}",
+                title=f"Account at Bulk Keep {idx}",
+                url=f"https://bulk-keep-{idx}.example",
+                details={"message_count": 1, "sample_subjects": ["Hello"]},
+            )
+            exp_ids.append(exp_id)
+
+    page = client.get("/inbox?status=open&type=account")
+    assert 'id="inbox-bulk-form"' in page.text
+    assert 'action="/inbox/bulk_decision"' in page.text
+    assert 'data-check-all="exposure_ids"' in page.text
+    assert "Select all in this view" in page.text
+    assert "3 actionable" in page.text
+    assert "Keep selected" in page.text
+    assert "Draft requests" in page.text
+    for exp_id in exp_ids:
+        assert f'name="exposure_ids" value="{exp_id}"' in page.text
+
+    response = client.post(
+        "/inbox/bulk_decision",
+        data={
+            "action": "keep",
+            "exposure_ids": [str(exp_ids[0]), str(exp_ids[1])],
+            "return_to": "/inbox?status=open&type=account",
+        },
+        follow_redirects=False,
+    )
+    assert response.status_code == 303
+    assert response.headers["location"].startswith("/inbox?status=open&type=account")
+    assert "msg=" in response.headers["location"]
+    with get_conn() as conn:
+        statuses = {row["id"]: row["status"] for row in conn.execute("SELECT id, status FROM exposures").fetchall()}
+        assert list_requests(conn) == []
+    assert statuses[exp_ids[0]] == "keep"
+    assert statuses[exp_ids[1]] == "keep"
+    assert statuses[exp_ids[2]] == "new"
+
+    after = client.get("/inbox?status=open&type=account")
+    assert f'name="exposure_ids" value="{exp_ids[0]}"' not in after.text
+    assert f'name="exposure_ids" value="{exp_ids[2]}"' in after.text
+    assert "1 actionable" in after.text
+
+
+def test_inbox_bulk_remove_creates_drafts_and_skips_breaches(client):
+    create_profile(client)
+    with get_conn() as conn:
+        profile = dict(conn.execute("SELECT * FROM profiles LIMIT 1").fetchone())
+        broker1, _ = upsert_exposure(
+            conn, profile_id=profile["id"], source_type="broker", source_id="11880-de", source_name="11880.com",
+            title="Listing on 11880.com", url="https://11880.com/p/1", details={"matched": ["Name"]},
+        )
+        broker2, _ = upsert_exposure(
+            conn, profile_id=profile["id"], source_type="broker", source_id="personensuche-de", source_name="Personensuche.de",
+            title="Listing on Personensuche.de", url="https://personensuche.de/p/2", details={"matched": ["Name"]},
+        )
+        breach, _ = upsert_exposure(
+            conn, profile_id=profile["id"], source_type="breach", source_id="breach-1", source_name="Example Breach",
+            title="Breach at Example", url="", details={"email": "erika@example.de", "breach_name": "Example"},
+        )
+
+    response = client.post(
+        "/inbox/bulk_decision",
+        data={
+            "action": "remove",
+            "exposure_ids": [str(broker1), str(broker2), str(breach)],
+            "return_to": "/inbox?status=open",
+        },
+        follow_redirects=False,
+    )
+    assert response.status_code == 303
+    assert response.headers["location"].startswith("/requests?status=draft")
+    assert "msg=" in response.headers["location"]
+    assert "err=" in response.headers["location"]
+    with get_conn() as conn:
+        reqs = list_requests(conn)
+        statuses = {row["id"]: row["status"] for row in conn.execute("SELECT id, status FROM exposures").fetchall()}
+    assert {r["exposure_id"] for r in reqs} == {broker1, broker2}
+    assert all(r["status"] == "draft" for r in reqs)
+    assert statuses[broker1] == "requested"
+    assert statuses[broker2] == "requested"
+    assert statuses[breach] == "new"
+
+
+def test_inbox_bulk_auto_send_and_batch_limit(client, monkeypatch):
+    from urllib.parse import parse_qs, urlparse
+
+    create_profile(client, auto_send_removal="1")
+    set_setting("mail_config", {
+        "email": "privacy.requests@example.de", "display_name": "Erika Mustermann", "imap_host": "x", "imap_port": 993,
+        "imap_ssl": True, "smtp_host": "y", "smtp_port": 465, "smtp_security": "ssl",
+        "username": "privacy.requests@example.de", "password": "pw", "scan_months": 12,
+    })
+    sent_calls = []
+
+    def fake_send(config, *, to_addr, subject, body_text, in_reply_to="", extra_headers=None):
+        sent_calls.append({"to": to_addr, "subject": subject})
+        return {"message_id": f"<bulk-auto-{len(sent_calls)}@example.de>", "to": to_addr, "from": config["email"]}
+
+    monkeypatch.setattr(service.mailer, "send_email", fake_send)
+
+    def fail_live_lookup(*args, **kwargs):
+        raise AssertionError("batch remove must not run live website lookups")
+
+    monkeypatch.setattr(service.scanner, "analyze_custom_url", fail_live_lookup)
+    with get_conn() as conn:
+        profile = dict(conn.execute("SELECT * FROM profiles LIMIT 1").fetchone())
+        broker1, _ = upsert_exposure(
+            conn, profile_id=profile["id"], source_type="broker", source_id="11880-de", source_name="11880.com",
+            title="Listing on 11880.com", url="https://11880.com/p/1", details={"matched": ["Name"]},
+        )
+        broker2, _ = upsert_exposure(
+            conn, profile_id=profile["id"], source_type="broker", source_id="personensuche-de", source_name="Personensuche.de",
+            title="Listing on Personensuche.de", url="https://personensuche.de/p/2", details={"matched": ["Name"]},
+        )
+        manual, _ = upsert_exposure(
+            conn, profile_id=profile["id"], source_type="account", source_id="manual-only.example", source_name="Manual Only",
+            title="Account at Manual Only", url="https://manual-only.example", details={"privacy_email": ""},
+        )
+
+    inbox = client.get("/inbox?status=open")
+    assert "Remove &amp; send" in inbox.text
+    response = client.post(
+        "/inbox/bulk_decision",
+        data={
+            "action": "remove",
+            "exposure_ids": [str(broker1), str(manual), str(broker2)],
+            "return_to": "/inbox?status=open",
+        },
+        follow_redirects=False,
+    )
+    assert response.status_code == 303
+    location = response.headers["location"]
+    assert location.startswith("/requests?status=draft")
+    query = parse_qs(urlparse(location).query)
+    msg = query.get("msg", [""])[0]
+    assert "1 draft request(s)" in msg
+    assert "sent 2 request(s)" in msg
+    assert len(sent_calls) == 2
+    with get_conn() as conn:
+        reqs = list_requests(conn)
+    assert sorted(r["status"] for r in reqs) == ["draft", "sent", "sent"]
+    manual_req = next(r for r in reqs if r["target_name"] == "Manual Only")
+    assert manual_req["channel"] == "manual"
+    assert manual_req["recipient_email"] == ""
+
+    # Auto-send refuses an oversized batch before creating or sending anything.
+    with get_conn() as conn:
+        profile = dict(conn.execute("SELECT * FROM profiles LIMIT 1").fetchone())
+        many_ids = []
+        for idx in range(26):
+            exp_id, _ = upsert_exposure(
+                conn, profile_id=profile["id"], source_type="account", source_id=f"bulk-limit-{idx}.example",
+                source_name=f"Limit {idx}", title=f"Account at Limit {idx}", url=f"https://bulk-limit-{idx}.example",
+                details={"privacy_email": "privacy@example.com"},
+            )
+            many_ids.append(exp_id)
+        before_requests = len(list_requests(conn))
+    blocked = client.post(
+        "/inbox/bulk_decision",
+        data={"action": "remove", "exposure_ids": [str(exp_id) for exp_id in many_ids]},
+        follow_redirects=False,
+    )
+    assert blocked.status_code == 303
+    assert blocked.headers["location"].startswith("/inbox")
+    assert "err=" in blocked.headers["location"]
+    assert len(sent_calls) == 2
+    with get_conn() as conn:
+        assert len(list_requests(conn)) == before_requests
+        statuses = [row["status"] for row in conn.execute("SELECT status FROM exposures WHERE id IN (%s)" % ",".join("?" * len(many_ids)), many_ids).fetchall()]
+    assert set(statuses) == {"new"}
 
 
 def test_inbox_decision_keep_and_custom_url_flow(client, monkeypatch):
@@ -588,7 +772,7 @@ def test_reply_sync_worker_updates_case_and_deduplicates(client, monkeypatch):
         "body": "Bitte bestätigen Sie Ihre E-Mail-Adresse über den Bestätigungslink.",
         "message_id": "<reply-1@11880.com>",
         "in_reply_to": "",
-        "received_at": "2026-12-21T10:00:00+00:00",
+        "received_at": (datetime.now(timezone.utc) + timedelta(hours=1)).isoformat(timespec="seconds"),
         "classification": "verification",
     }
     monkeypatch.setattr(service.mailer, "sync_replies", lambda cfg, active, **kwargs: [fake_reply])
